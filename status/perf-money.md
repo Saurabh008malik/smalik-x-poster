@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
+- [card] score 0.0 | Payday check-in takes 5 minutes. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-06
+- [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-04
+- [card] score 0.0 | Fewer people are filing for new jobless benefits. More are staying on them. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-02
+- [reel] score 0.0 | ACA benchmark premiums are up about 42% since 2025. 😬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-01
 - [card] score 0.0 | Cheap isn't the same as needed. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-27-08
-- [reel] score 0.0 | $58.63. That's the 2026 Thanksgiving dinner for 10. 🦃 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-27-07
-- [card] score 0.0 | Before the next sale: set a cap first. 💵 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-27-06
-- [reel] score 0.0 | One point on your mortgage rate = $232 a month. 🏠 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-27-05
-- [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-27-04
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Wholesale prices are up 6.5% from a year ago. 📈 | 2026-11-14-01
-- [card] score 0.0 | Can someone explain this? 😅 | 2026-11-14-02
-- [card] score 0.0 | Quiet truth. 💛 | 2026-11-14-03
+- [card] score 0.0 | Holiday money tip. 🎁 | 2026-11-14-04
+- [card] score 0.0 | True or False? 🤔 | 2026-11-14-05
+- [text] score 0.0 | Confession time. 👀 | 2026-11-14-06
 
 ## Average score by format
 
-- card: 0.0 over 87 posts
+- card: 0.0 over 86 posts
+- text: 0.0 over 14 posts
 - reel: 0.0 over 16 posts
-- text: 0.0 over 13 posts
