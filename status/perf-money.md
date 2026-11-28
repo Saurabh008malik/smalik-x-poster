@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
+- [card] score 0.0 | Quiet truth. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-08
 - [card] score 0.0 | Payday check-in takes 5 minutes. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-06
+- [reel] score 0.0 | You get paid 26 times a year. Your bills come 12 times. 🗓️ | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-05
 - [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-04
-- [card] score 0.0 | Fewer people are filing for new jobless benefits. More are staying on them. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-02
-- [reel] score 0.0 | ACA benchmark premiums are up about 42% since 2025. 😬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-01
-- [card] score 0.0 | Cheap isn't the same as needed. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-27-08
+- [reel] score 0.0 | Medicare isn't free. 🏥 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-03
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Holiday money tip. 🎁 | 2026-11-14-04
-- [card] score 0.0 | True or False? 🤔 | 2026-11-14-05
-- [text] score 0.0 | Confession time. 👀 | 2026-11-14-06
+- [card] score 0.0 | Jobless claims ticked up to 200,000. 💼 | 2026-11-14-07
+- [card] score 0.0 | Cash vs finance. 💳 | 2026-11-14-08
+- [card] score 0.0 | Prices rose 0.4% in October. 🧾 | 2026-11-15-01
 
 ## Average score by format
 
-- card: 0.0 over 86 posts
-- text: 0.0 over 14 posts
-- reel: 0.0 over 16 posts
+- card: 0.0 over 85 posts
+- reel: 0.0 over 18 posts
+- text: 0.0 over 13 posts
