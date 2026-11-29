@@ -14,6 +14,7 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Weakest — avoid repeating these patterns
 
 - [card] score 0.0 | 𝗗𝗲𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝗼𝗻 𝗸𝗮 𝗽𝗵𝗮𝗶𝗱𝗮 𝘂𝘁𝗵𝗮𝗼, 𝗵𝗮𝗺𝗲𝘀𝗵𝗮 𝗸𝗮𝗮𝗹𝗶 𝗺𝗮𝘁 𝗰𝗵𝗼𝗱𝗼 📝 | 2026-11-16-01
+- [reel] score 0.0 | 𝗗𝗮𝘆 𝟰: 𝗣𝗲𝗵𝗹𝗲 𝘃𝗶𝗱𝗲𝗼 𝗸𝗶 𝘁𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝗯𝗮𝗻𝗮𝗼 🖼️ | 2026-11-16-02
 - [card] score 0.0 | 𝟯 𝘁𝗿𝗮𝘃𝗲𝗹 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 ✈️ | 2026-11-16-03
 - [reel] score 0.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝟭𝟬𝟬𝟬 𝘀𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲𝗿 𝗽𝗮𝗿 𝗽𝗮𝗶𝘀𝗲 𝘀𝗵𝘂𝗿𝘂? ❌ | 2026-11-16-04
 
