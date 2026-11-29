@@ -14,11 +14,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Weakest — avoid repeating these patterns
 
 - [card] score 0.0 | 𝗕𝗔𝗡𝗧𝗢𝗡 𝗞𝗔 𝗦𝗛𝗔𝗧𝗔𝗞, 𝗘𝗡𝗚𝗟𝗔𝗡𝗗 𝗞𝗜 𝗕𝗜𝗚 𝗪𝗜𝗡! 🏏🔥 | 2026-11-15-evening
-- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝟯𝟳/𝟯 𝗜𝗡 𝟭𝟬 𝗢𝗩𝗘𝗥𝗦! 🇮🇳🇳🇿 | 2026-11-15-flash-0900
-- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝟭𝟲𝟲/𝟴 𝗠𝗘𝗜𝗡 𝟯𝟲 𝗢𝗩𝗘𝗥! 😳🇮🇳 | 2026-11-15-flash-1030
+- [card] score 0.0 | 𝗜𝗬𝗘𝗥 𝗠𝗨𝗠𝗕𝗔𝗜 𝗠𝗘𝗜𝗡 𝗪𝗔𝗣𝗔𝗦! 🇮🇳🔥 | 2026-11-15-flash-2100
+- [card] score 0.0 | 𝗪𝗔𝗡𝗚𝗔𝗡𝗨𝗜 𝗧𝗘𝗦𝗧 𝗔𝗕 𝗔𝗔𝗚𝗘! 🇮🇳 | 2026-11-15-flash-2230
 
 ## Average score by format
 
 - reel: 0.7 over 20 posts
-- text: 0.0 over 15 posts
-- card: 0.0 over 147 posts
+- card: 0.0 over 140 posts
+- text: 0.0 over 22 posts
