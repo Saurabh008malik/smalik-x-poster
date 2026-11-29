@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-11-28)
+# What performed best on this page (last 14 days, updated 2026-11-29)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | The average VantageScore 4.0 stayed at 701. 📊 | 2026-11-14-07
 - [card] score 0.0 | The math nobody says out loud. 🧮 | 2026-11-14-08
 - [card] score 0.0 | Revolving credit jumped in September. 📈 | 2026-11-15-01
+- [card] score 0.0 | Can someone explain this? 😤 | 2026-11-15-02
 
 ## Average score by format
 
-- card: 0.0 over 85 posts
+- card: 0.0 over 84 posts
 - reel: 0.0 over 17 posts
 - text: 0.0 over 13 posts
