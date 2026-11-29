@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗨𝗽𝗹𝗼𝗮𝗱 𝗸𝗮𝗿𝗻𝗲 𝘀𝗲 𝗽𝗲𝗵𝗹𝗲 𝘆𝗲 𝟰 𝗰𝗵𝗲𝗰𝗸 𝘇𝗮𝗮𝗿𝗼𝗼𝗿 𝗸𝗮𝗿𝗼 ✅ | 2026-11-15-01
-- [reel] score 0.0 | 𝗦𝗮𝗵𝗶 𝘁𝗮𝗿𝗶𝗸𝗮: 𝗧𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝗮𝘂𝗿 𝘁𝗶𝘁𝗹𝗲 𝗸𝗮 𝗔/𝗕 𝘁𝗲𝘀𝘁 🧪 | 2026-11-15-02
 - [card] score 0.0 | 𝟯 𝗳𝗶𝘁𝗻𝗲𝘀𝘀 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 💪 | 2026-11-15-03
+- [reel] score 0.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝗲𝗸 𝘃𝗶𝗱𝗲𝗼 𝗳𝗹𝗼𝗽 𝘁𝗼 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝗸𝗵𝗮𝘁𝗮𝗺? ❌ | 2026-11-15-04
+- [card] score 0.0 | 𝗗𝗲𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝗼𝗻 𝗸𝗮 𝗽𝗵𝗮𝗶𝗱𝗮 𝘂𝘁𝗵𝗮𝗼, 𝗵𝗮𝗺𝗲𝘀𝗵𝗮 𝗸𝗮𝗮𝗹𝗶 𝗺𝗮𝘁 𝗰𝗵𝗼𝗱𝗼 📝 | 2026-11-16-01
 
 ## Average score by format
 
-- reel: 0.7 over 30 posts
-- card: 0.0 over 26 posts
+- reel: 0.8 over 29 posts
+- card: 0.0 over 25 posts
