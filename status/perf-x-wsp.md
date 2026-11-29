@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-11-29T13:47:20.892528+00:00 -->
-# X performance - wsp (last 10 days, 76 posts read)
+<!-- generated_at: 2026-11-29T22:57:12.044666+00:00 -->
+# X performance - wsp (last 10 days, 73 posts read)
 
 Average per post: 0 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -14,29 +14,29 @@ Average per post: 0 impressions, 0.0 interactions (likes + replies + reposts + q
 - 2 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗪𝗘𝗘𝗞 𝗔𝗛𝗘𝗔𝗗: Thanksgiving week brings PCE inflation data on Wednesday.
 
 ## Weakest posts - do NOT repeat these angles or formats
+- 0 imp | 0 interactions | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦: $INTU fell about 9% premarket as weak guidance overshadowed ...
+- 0 imp | 0 interactions | 𝗩𝗜𝗫: Wall Street's fear gauge hit 30 for the first time since March 30...
 - 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧𝗦: Stock futures fall again after Thursday's selloff.
 - 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧 𝗖𝗟𝗢𝗦𝗘: S&P 500 falls for a sixth straight day, its longest losi...
-- 0 imp | 0 interactions | 𝗧𝗢𝗗𝗔𝗬: Anthropic (ANT) debuts on Nasdaq, but had not traded as of 9:35...
-- 0 imp | 0 interactions | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦: $WMT beat on sales and raised its outlook for the third time...
 
 ## By format (average impressions / interactions per post)
-- other news / text: 66 posts, 0 imp, 0.0 interactions
-- question / poll: 8 posts, 0 imp, 0.0 interactions
+- other news / text: 62 posts, 0 imp, 0.0 interactions
+- question / poll: 9 posts, 0 imp, 0.0 interactions
 - weekly recap: 2 posts, 0 imp, 0.0 interactions
-- with card image: 66 posts, 0 imp, 0.0 interactions
-- text only: 10 posts, 0 imp, 0.0 interactions
+- with card image: 62 posts, 0 imp, 0.0 interactions
+- text only: 11 posts, 0 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
-- 14:00: 2 posts, 2 imp, 0.0 interactions
 - 12:00: 2 posts, 1 imp, 0.0 interactions
+- 14:00: 1 posts, 1 imp, 0.0 interactions
 - 16:00: 7 posts, 1 imp, 0.0 interactions
 - 19:00: 7 posts, 1 imp, 0.0 interactions
-- 15:00: 9 posts, 1 imp, 0.0 interactions
-- 11:00: 8 posts, 0 imp, 0.0 interactions
+- 09:00: 5 posts, 0 imp, 0.0 interactions
+- 15:00: 8 posts, 0 imp, 0.0 interactions
 - 07:00: 8 posts, 0 imp, 0.0 interactions
-- 09:00: 6 posts, 0 imp, 0.0 interactions
-- 10:00: 11 posts, 0 imp, 0.0 interactions
-- 13:00: 8 posts, 0 imp, 0.0 interactions
+- 11:00: 8 posts, 0 imp, 0.0 interactions
+- 10:00: 10 posts, 0 imp, 0.0 interactions
+- 13:00: 9 posts, 0 imp, 0.0 interactions
 - 08:00: 5 posts, 0 imp, 0.0 interactions
 - 17:00: 3 posts, 0 imp, 0.0 interactions
 
