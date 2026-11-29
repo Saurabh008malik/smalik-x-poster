@@ -293,7 +293,11 @@
     ],
     "hook": "Sarah laughed",
     "source": "lamplight_v1 ch10",
-    "done": false
+    "done": true,
+    "video_id": "-NUuOPY70FY",
+    "posted_at": "2026-11-29T02:09:16+00:00",
+    "long_url": "https://youtu.be/dPbUTW_jKpo",
+    "comment_done": true
   },
   {
     "id": "lamplight-11",
