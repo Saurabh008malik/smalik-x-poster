@@ -6,19 +6,19 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | Payment history is the biggest piece of a FICO Score, about 35%. | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-08
+- [reel] score 0.0 | $334 billion. | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-07
 - [card] score 0.0 | Your due date and your statement date are not the same thing. | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-06
 - [reel] score 0.0 | $5,000 on a card at 24% APR. | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-05
 - [text] score 0.0 | Be honest. | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-04
-- [reel] score 0.0 | You don't need to carry a balance to build credit. | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-03
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | The math nobody says out loud. 🧮 | 2026-11-14-08
 - [card] score 0.0 | Revolving credit jumped in September. 📈 | 2026-11-15-01
 - [card] score 0.0 | Can someone explain this? 😤 | 2026-11-15-02
+- [card] score 0.0 | Small wins count. 🟡 | 2026-11-15-03
 
 ## Average score by format
 
-- card: 0.0 over 84 posts
-- reel: 0.0 over 17 posts
+- card: 0.0 over 83 posts
+- reel: 0.0 over 18 posts
 - text: 0.0 over 13 posts
