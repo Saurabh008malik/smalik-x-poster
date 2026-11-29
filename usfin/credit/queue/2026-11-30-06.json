@@ -1,0 +1,20 @@
+{
+  "caption": "Before you buy from a store you've never heard of this week, do 3 things:\n\n1. Search its name plus \"scam\"\n2. Check how new the site is\n3. Pay with a credit card, not a debit card\n\nThe BBB says scammers now use AI-made photos and fake reviews, so a nice-looking site isn't proof.\n\nWhat's your quick check before buying?",
+  "first_comment": "Have you ever been burned by a fake online store? 👇",
+  "sources": [
+    "https://www.wmbfnews.com/2026/11/28/better-business-bureau-warns-cyber-monday-shoppers-about-fake-ads-websites/",
+    "pattern: simple steps"
+  ],
+  "instagram": {
+    "first_comment": "Ever been burned by a fake store? Follow @creditscoretruths for card-safety tips."
+  },
+  "card": {
+    "kicker": "CREDIT HABIT",
+    "headline": "New store? <em>Search it</em> before you pay",
+    "sub": "AI-made photos and reviews can fool you",
+    "theme": "green",
+    "source": "Source: BBB"
+  },
+  "image": "2026-11-30-06.jpg",
+  "publish_at": "2026-11-30T16:00:00+00:00"
+}

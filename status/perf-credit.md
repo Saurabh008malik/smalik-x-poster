@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Revolving credit jumped in September. 📈 | 2026-11-15-01
-- [card] score 0.0 | Can someone explain this? 😤 | 2026-11-15-02
-- [card] score 0.0 | Small wins count. 🟡 | 2026-11-15-03
+- [card] score 0.0 | True or False? 🤔 | 2026-11-15-05
+- [text] score 0.0 | Honest question. 💬 | 2026-11-15-06
+- [card] score 0.0 | Card interest rates, per the Fed. 💳 | 2026-11-15-07
 
 ## Average score by format
 
-- card: 0.0 over 83 posts
-- reel: 0.0 over 18 posts
+- card: 0.0 over 79 posts
+- reel: 0.0 over 17 posts
 - text: 0.0 over 13 posts

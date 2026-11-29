@@ -1,0 +1,19 @@
+{
+  "caption": "Your income is not part of your credit score.\n\nNot your salary, not your job title. Scores look at how you handle credit: payments, balances, history, new accounts, mix.\n\nSomeone earning less can have a higher score than someone earning more.\n\nDid you believe income mattered?",
+  "first_comment": "Which credit myth did you believe the longest? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+    "pattern: myth-buster, nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Which myth fooled you the longest? Follow @creditscoretruths for more credit myths busted."
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "Your income is <em>not</em> in your credit score",
+    "sub": "It scores habits, not paychecks",
+    "theme": "red"
+  },
+  "video": "2026-11-30-03.mp4",
+  "publish_at": "2026-11-30T18:00:00+00:00"
+}

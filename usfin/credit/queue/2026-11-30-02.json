@@ -1,0 +1,21 @@
+{
+  "caption": "5.0% of all US household debt is in some stage of delinquency.\n\nThat's up 0.3 points from the quarter before, per the New York Fed's Q3 report.\n\nThe same report says new credit card delinquencies kept improving slightly.\n\nIs your own debt getting easier or harder to carry this year?",
+  "first_comment": "What's the one bill that feels heaviest right now? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Heaviest bill right now? Tell us below. More credit news at @creditscoretruths."
+  },
+  "card": {
+    "big": "5.0%",
+    "kicker": "NEWS",
+    "headline": "of household debt is now <em>delinquent</em>",
+    "sub": "Up 0.3 points from Q2, NY Fed",
+    "theme": "blue",
+    "source": "Source: New York Fed"
+  },
+  "image": "2026-11-30-02.jpg",
+  "publish_at": "2026-11-30T12:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "$1.285 trillion.\n\nThat's what Americans owed on credit cards at the end of September, up $22 billion in three months, per the New York Fed.\n\nBehind that number are millions of normal monthly statements.\n\nDoes your card balance feel bigger or smaller than a year ago?",
+  "first_comment": "What's one card habit that actually helped you? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "pattern: today's story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Bigger or smaller balance than last year? Follow @creditscoretruths for daily credit truths."
+  },
+  "card": {
+    "big": "$1.285T",
+    "kicker": "DEBT REALITY",
+    "headline": "Americans now owe this on <em>credit cards</em>",
+    "sub": "Up $22B in one quarter, NY Fed",
+    "theme": "gold",
+    "source": "Source: New York Fed"
+  },
+  "video": "2026-11-30-07.mp4",
+  "publish_at": "2026-12-01T01:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "714. That's the average FICO Score in America.\n\nNot 850. Not 800. Most people are somewhere in the middle, and still getting by.\n\nSo if yours isn't perfect, you're in very normal company.\n\nWhere do you think you land: above or below 714?",
+  "first_comment": "No judgment here: do you know your score right now, or only a rough guess? 👇",
+  "sources": [
+    "https://scoretuner.com/learn/scores/average-credit-score/",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Know your number? Tell us the range you're in. Follow @creditscoretruths for daily credit truths."
+  },
+  "card": {
+    "big": "714",
+    "kicker": "SCORE TRUTH",
+    "headline": "The average <em>FICO Score</em> in America",
+    "sub": "April 2026 data, FICO Credit Insights",
+    "theme": "blue",
+    "source": "Source: FICO"
+  },
+  "video": "2026-11-30-01.mp4",
+  "publish_at": "2026-11-30T15:00:00+00:00"
+}
