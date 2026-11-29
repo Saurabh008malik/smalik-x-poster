@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝟯 𝗳𝗶𝘁𝗻𝗲𝘀𝘀 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 💪 | 2026-11-15-03
 - [reel] score 0.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝗲𝗸 𝘃𝗶𝗱𝗲𝗼 𝗳𝗹𝗼𝗽 𝘁𝗼 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝗸𝗵𝗮𝘁𝗮𝗺? ❌ | 2026-11-15-04
 - [card] score 0.0 | 𝗗𝗲𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝗼𝗻 𝗸𝗮 𝗽𝗵𝗮𝗶𝗱𝗮 𝘂𝘁𝗵𝗮𝗼, 𝗵𝗮𝗺𝗲𝘀𝗵𝗮 𝗸𝗮𝗮𝗹𝗶 𝗺𝗮𝘁 𝗰𝗵𝗼𝗱𝗼 📝 | 2026-11-16-01
+- [card] score 0.0 | 𝟯 𝘁𝗿𝗮𝘃𝗲𝗹 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 ✈️ | 2026-11-16-03
 
 ## Average score by format
 
 - reel: 0.8 over 29 posts
-- card: 0.0 over 25 posts
+- card: 0.0 over 24 posts
