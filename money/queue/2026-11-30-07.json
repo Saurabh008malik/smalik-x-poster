@@ -1,0 +1,13 @@
+{
+  "caption": "$25,500. That's the 2027 limit for what you can put into a 401(k) from your own paycheck. 💼\nThe IRS raised it by $1,000 from $24,500. The IRA limit stays at $7,500.\nMost people won't hit the cap, and that's normal. It's just a ceiling.\nDo you know how much of each paycheck currently goes to retirement?",
+  "first_comment": "Do you know your current retirement contribution percentage? 👇",
+  "sources": [
+    "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+    "pattern: big dollar number hook"
+  ],
+  "instagram": {
+    "first_comment": "Know your number. More at @paychecktruths."
+  },
+  "video": "2026-11-30-07.mp4",
+  "publish_at": "2026-12-01T01:00:00+00:00"
+}

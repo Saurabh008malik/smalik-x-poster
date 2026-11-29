@@ -1,0 +1,14 @@
+{
+  "caption": "Rent has basically stopped climbing. 🏠\nApartment List puts the national median rent at $1,384, only 0.1% higher than a year ago.\nThat's flat, not falling, and your own lease may still say otherwise.\nWhen did your landlord last raise your rent, and by how much?",
+  "first_comment": "What does your rent look like compared with a year ago? Higher, lower or the same? 👇",
+  "sources": [
+    "https://www.apartmentlist.com/research/national-rent-data",
+    "https://realestateinvestingtoday.com/apartment-lists-national-rent-report-november-2026/",
+    "pattern: new test (news card)"
+  ],
+  "instagram": {
+    "first_comment": "Rent up, down or flat for you this year? More real numbers at @paychecktruths."
+  },
+  "image": "2026-11-30-02.jpg",
+  "publish_at": "2026-11-30T12:00:00+00:00"
+}

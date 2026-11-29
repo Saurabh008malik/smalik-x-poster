@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Prices rose 0.4% in October. 🧾 | 2026-11-15-01
-- [card] score 0.0 | Unpopular opinion: 😤 | 2026-11-15-02
-- [card] score 0.0 | Quiet truth. 💛 | 2026-11-15-03
+- [card] score 0.0 | True or False? 🤔 | 2026-11-15-05
+- [text] score 0.0 | Be honest. 👀 | 2026-11-15-06
+- [card] score 0.0 | Gas dipped below $4 a gallon. ⛽ | 2026-11-15-07
 
 ## Average score by format
 
-- card: 0.0 over 83 posts
-- reel: 0.0 over 19 posts
+- card: 0.0 over 79 posts
+- reel: 0.0 over 18 posts
 - text: 0.0 over 13 posts
