@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-11-28T17:13:12.032964+00:00 -->
-# X performance - inf (last 10 days, 37 posts read)
+<!-- generated_at: 2026-11-29T01:39:13.555698+00:00 -->
+# X performance - inf (last 10 days, 38 posts read)
 
 Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -21,9 +21,9 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 
 ## By format (average impressions / interactions per post)
 - news with → bullets: 31 posts, 3 imp, 0.0 interactions
-- question / poll: 6 posts, 0 imp, 0.0 interactions
+- question / poll: 7 posts, 0 imp, 0.0 interactions
 - with card image: 31 posts, 3 imp, 0.0 interactions
-- text only: 6 posts, 0 imp, 0.0 interactions
+- text only: 7 posts, 0 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 15:00: 1 posts, 7 imp, 0.0 interactions
@@ -33,8 +33,8 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 13:00: 2 posts, 2 imp, 0.0 interactions
 - 10:00: 6 posts, 2 imp, 0.0 interactions
 - 11:00: 8 posts, 2 imp, 0.1 interactions
-- 12:00: 5 posts, 1 imp, 0.0 interactions
 - 09:00: 5 posts, 1 imp, 0.0 interactions
+- 12:00: 6 posts, 1 imp, 0.0 interactions
 - 21:00: 1 posts, 0 imp, 0.0 interactions
 
 How to use: keep the account's rules, but lean toward the formats, hooks and topics at the top of this file and away from the weakest. Never copy a post; repeat the pattern with new facts. Small samples (under ~5 posts per group) are hints, not proof.
