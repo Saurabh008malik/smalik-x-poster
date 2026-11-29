@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-11-29T01:39:13.555698+00:00 -->
-# X performance - inf (last 10 days, 38 posts read)
+<!-- generated_at: 2026-11-29T13:47:21.300460+00:00 -->
+# X performance - inf (last 10 days, 37 posts read)
 
 Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -20,16 +20,16 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: OpenAI's GPT-6.2 Astra and Sol, out this week
 
 ## By format (average impressions / interactions per post)
-- news with → bullets: 31 posts, 3 imp, 0.0 interactions
+- news with → bullets: 30 posts, 3 imp, 0.0 interactions
 - question / poll: 7 posts, 0 imp, 0.0 interactions
-- with card image: 31 posts, 3 imp, 0.0 interactions
+- with card image: 30 posts, 3 imp, 0.0 interactions
 - text only: 7 posts, 0 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 15:00: 1 posts, 7 imp, 0.0 interactions
 - 20:00: 1 posts, 5 imp, 0.0 interactions
 - 16:00: 2 posts, 5 imp, 0.0 interactions
-- 08:00: 6 posts, 4 imp, 0.0 interactions
+- 08:00: 5 posts, 4 imp, 0.0 interactions
 - 13:00: 2 posts, 2 imp, 0.0 interactions
 - 10:00: 6 posts, 2 imp, 0.0 interactions
 - 11:00: 8 posts, 2 imp, 0.1 interactions
