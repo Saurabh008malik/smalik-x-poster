@@ -122,5 +122,12 @@
     "go_live": "2026-12-09T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 Don't be afraid: the angel says it to Zacharias, to Mary, to Joseph and to the shepherds. Where in the world are you listening from tonight? And which Bible story should Lamplight Scripture tell next?",
     "done": false
+  },
+  {
+    "channel": "sleepy",
+    "title_contains": "Elizabeth I: From the Tower",
+    "go_live": "2026-12-12T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 In March 1554, Elizabeth wrote to her sister so slowly and carefully that the tide turned on the Thames and her barge could not reach the Tower until the next day. Which part of her story will stay with you? And who should The Sleepy Biographer tell next?",
+    "done": false
   }
 ]
