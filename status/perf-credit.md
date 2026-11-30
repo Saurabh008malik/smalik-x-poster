@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | What interest really costs. 🧮 | 2026-11-15-08
 - [card] score 0.0 | Scammers love pretending to be the FTC. 🚨 | 2026-11-16-01
 - [card] score 0.0 | Can someone explain this? 😤 | 2026-11-16-02
+- [card] score 0.0 | On-time is a quiet superpower. 🟡 | 2026-11-16-03
 
 ## Average score by format
 
-- card: 0.0 over 77 posts
+- card: 0.0 over 76 posts
 - reel: 0.0 over 17 posts
 - text: 0.0 over 12 posts
