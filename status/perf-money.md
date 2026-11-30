@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Same loan, different year. 🏠 | 2026-11-15-08
 - [card] score 0.0 | Household debt just hit $19.1 trillion. 📊 | 2026-11-16-01
 - [card] score 0.0 | Unpopular opinion: 😤 | 2026-11-16-02
+- [card] score 0.0 | Quiet truth. 💛 | 2026-11-16-03
 
 ## Average score by format
 
-- card: 0.0 over 77 posts
+- card: 0.0 over 76 posts
 - reel: 0.0 over 18 posts
 - text: 0.0 over 12 posts
