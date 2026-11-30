@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | Quiet truth. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-08
-- [reel] score 0.0 | Retirees got a rare win: the 2027 COLA is 3.6%, while Medicare Part B rises 3.2%. 🧓 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-07
-- [card] score 0.0 | Payday check-in takes 5 minutes. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-06
-- [reel] score 0.0 | You get paid 26 times a year. Your bills come 12 times. 🗓️ | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-05
-- [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-28-04
+- [card] score 0.0 | A budget isn't a punishment. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-30-08
+- [card] score 0.0 | The holiday gift rule that keeps January calm. 🎁 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-30-06
+- [reel] score 0.0 | $5,000 on a credit card quietly costs about $93 a month in interest. 😳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-30-05
+- [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-30-04
+- [reel] score 0.0 | Pay in 4 feels like free money. It isn't. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-11-30-03
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Household debt just hit $19.1 trillion. 📊 | 2026-11-16-01
-- [card] score 0.0 | Unpopular opinion: 😤 | 2026-11-16-02
-- [card] score 0.0 | Quiet truth. 💛 | 2026-11-16-03
+- [card] score 0.0 | Holiday shopping is coming. 🎁 | 2026-11-16-07
+- [card] score 0.0 | Then vs now. 🧾 | 2026-11-16-08
+- [card] score 0.0 | Social Security checks are getting a 3.6% raise in 2027. 📬 | 2026-11-17-01
 
 ## Average score by format
 
-- card: 0.0 over 76 posts
-- reel: 0.0 over 18 posts
+- card: 0.0 over 74 posts
+- reel: 0.0 over 20 posts
 - text: 0.0 over 12 posts
