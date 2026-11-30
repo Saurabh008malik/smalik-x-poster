@@ -44,7 +44,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Work out the slot (always the earliest unposted slot, never skipped for being late)
+      - name: Work out the slot (only the current slot; missed older slots are cancelled)
         id: s
         run: |
           DATE=$(TZ=Asia/Kolkata date +%Y-%m-%d)
@@ -53,15 +53,17 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
             KEY=$(printf "%02d%02d" $((NOWM/60)) $((NOWM%60))); DRY=true
           else
+            # Rule (30 Nov 2026): X posts what is trending NOW. Only the CURRENT slot (at most 45 min old) is filled;
+            # older slots missed while posting was down are cancelled, never posted back-to-back.
             for S in 450 540 630 720 810 900 990 1080 1260 1350; do
               [ "$NOWM" -lt "$S" ] && break
-              [ $(( NOWM - S )) -gt 150 ] && continue
+              [ $(( NOWM - S )) -gt 45 ] && continue
               K=$(printf "%02d%02d" $((S/60)) $((S%60)))
               [ -f "posted/$DATE-flash-$K.json" ] && continue
               [ -f "queue/$DATE-flash-$K.json" ] && continue
               T=$(cat "failed/$DATE-flash-$K.tries" 2>/dev/null | wc -l)
               [ "$T" -ge 3 ] && continue
-              KEY=$K; TRY=$((T+1)); break
+              KEY=$K; TRY=$((T+1))
             done
           fi
           if [ -z "$KEY" ]; then SKIP=yes; echo "Every slot due so far is already posted (or used its 3 tries). Nothing to do."; else

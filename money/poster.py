@@ -165,6 +165,21 @@ def main():
     if len(sys.argv) > 2 and sys.argv[1] == "delete":
         return delete(sys.argv[2])
     now = dt.datetime.now(dt.timezone.utc)
+    # Rule (30 Nov 2026): a post whose slot passed while posting was down (Claude usage over, outage, late make)
+    # is CANCELLED, never posted late or back-to-back. Posting simply continues with the next slot on time.
+    grace = dt.timedelta(minutes=int(os.environ.get("STALE_GRACE_MIN", "90")))
+    skipped_dir = ROOT / "skipped"
+    for f in sorted(QUEUE.glob("*.json")):
+        data = json.loads(f.read_text())
+        if now - dt.datetime.fromisoformat(data["publish_at"]) > grace:
+            skipped_dir.mkdir(exist_ok=True)
+            data.update(skipped_at=now.isoformat(), skip_reason="slot passed while posting was down - cancelled, not posted late")
+            (skipped_dir / f.name).write_text(json.dumps(data, ensure_ascii=False, indent=2))
+            f.unlink()
+            for key in ("image", "video"):
+                if data.get(key) and (QUEUE / data[key]).exists():
+                    shutil.move(str(QUEUE / data[key]), skipped_dir / data[key])
+            print("CANCELLED (missed slot)", f.name, data["publish_at"])
     due = []
     for f in sorted(QUEUE.glob("*.json")):
         data = json.loads(f.read_text())

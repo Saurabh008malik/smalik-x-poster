@@ -50,6 +50,13 @@ jobs:
             SLOT="${{ inputs.slot }}"; DRY="${{ inputs.dry_run }}"
           fi
           DATE=$(TZ=Asia/Kolkata date +%Y-%m-%d)
+          # Rule (30 Nov 2026): X and Cricket Ki Baat are "on-time" pages. A slot whose window has passed
+          # (Claude usage over, outage, late timer) is CANCELLED - never posted late. Windows (IST):
+          # morning 08:30-11:00, evening 19:30-22:30. The next slot posts on time as normal.
+          NHM=$((10#$(TZ=Asia/Kolkata date +%H%M)))
+          if [ "$DRY" = "false" ] && { { [ "$SLOT" = "morning" ] && { [ "$NHM" -lt 830 ] || [ "$NHM" -gt 1100 ]; }; } || { [ "$SLOT" = "evening" ] && { [ "$NHM" -lt 1930 ] || [ "$NHM" -gt 2230 ]; }; }; }; then
+            echo "::warning::$SLOT window is over at $NHM IST - slot cancelled, not posted late"; SLOT=none
+          fi
           echo "slot=$SLOT" >> "$GITHUB_OUTPUT"; echo "date=$DATE" >> "$GITHUB_OUTPUT"; echo "dry=$DRY" >> "$GITHUB_OUTPUT"
           if [ "$SLOT" = "none" ] || { [ -f "posted/$DATE-$SLOT.json" ] && [ "$DRY" = "false" ]; }; then echo "skip=yes" >> "$GITHUB_OUTPUT"; else echo "skip=no" >> "$GITHUB_OUTPUT"; fi
           echo "Slot=$SLOT Date=$DATE Dry=$DRY"
@@ -154,17 +161,28 @@ jobs:
             --max-turns 90
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
 
-      - name: Claude could not make the post - use a reserve post instead
+      - name: Claude could not make a fresh post - cancel this slot (no old reserve posts on X / Cricket Ki Baat)
+        id: cx
         if: steps.s.outputs.skip == 'no' && steps.s.outputs.dry == 'false'
         run: |
+          # Rule (30 Nov 2026): X and Cricket Ki Baat only post fresh, researched-now content. If Claude could not
+          # make it (usage over / outage) or the slot window closed meanwhile, the slot is cancelled.
           F="queue/${{ steps.s.outputs.date }}-${{ steps.s.outputs.slot }}"
-          if ! { test -f "$F.json" && test -f "$F.png" && test -f "$F-fb.jpg"; }; then
-            echo "::warning::Claude was unavailable after 3 attempts - publishing a reserve post so the slot is not missed"
-            python3 reserve/fallback.py "${{ steps.s.outputs.date }}" "${{ steps.s.outputs.slot }}"
+          NHM=$((10#$(TZ=Asia/Kolkata date +%H%M)))
+          LATE=no
+          if [ "${{ steps.s.outputs.slot }}" = "morning" ] && [ "$NHM" -gt 1130 ]; then LATE=yes; fi
+          if [ "${{ steps.s.outputs.slot }}" = "evening" ] && [ "$NHM" -gt 2300 ]; then LATE=yes; fi
+          if ! { test -f "$F.json" && test -f "$F.png" && test -f "$F-fb.jpg"; } || [ "$LATE" = "yes" ]; then
+            echo "::warning::No fresh post in time - ${{ steps.s.outputs.slot }} slot cancelled (late=$LATE)"
+            mkdir -p failed skipped; mv "$F"* skipped/ 2>/dev/null || true
+            echo "$(date -u +%FT%TZ) cancelled: no fresh post in time (late=$LATE)" > "failed/${{ steps.s.outputs.date }}-${{ steps.s.outputs.slot }}.cancelled"
+            echo "cancel=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "cancel=no" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Check the post was made
-        if: steps.s.outputs.skip == 'no'
+        if: steps.s.outputs.skip == 'no' && steps.cx.outputs.cancel != 'yes'
         run: |
           F="queue/${{ steps.s.outputs.date }}-${{ steps.s.outputs.slot }}"
           ls -la queue
@@ -179,7 +197,7 @@ jobs:
           mv queue/${{ steps.s.outputs.date }}-${{ steps.s.outputs.slot }}* drafts/
 
       - name: Publish to X + Facebook
-        if: steps.s.outputs.skip == 'no' && steps.s.outputs.dry == 'false'
+        if: steps.s.outputs.skip == 'no' && steps.s.outputs.dry == 'false' && steps.cx.outputs.cancel != 'yes'
         env:
           X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
           X_CONSUMER_SECRET: ${{ secrets.X_CONSUMER_SECRET }}
@@ -195,5 +213,5 @@ jobs:
           git config user.name "smalik-poster-bot"
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
           git config user.email "actions@users.noreply.github.com"
-          for d in queue posted failed drafts status reserve/used.json; do [ -e "$d" ] && git add -A "$d" || true; done
+          for d in queue posted failed skipped drafts status reserve/used.json; do [ -e "$d" ] && git add -A "$d" || true; done
           git diff --cached --quiet || (git commit -m "Daily post ${{ steps.s.outputs.date }} ${{ steps.s.outputs.slot }}" && for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)

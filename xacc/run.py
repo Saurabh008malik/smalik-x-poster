@@ -59,12 +59,15 @@ def slot(acct, dry=False):
     if dry:
         return out(date=date, key=now.strftime("%H%M"), skip="no", dry="true", **{"try": 1})
     nowm = now.hour * 60 + now.minute
+    # Rule (30 Nov 2026): X posts what is trending NOW. Only the current slot (at most 45 min old) is filled;
+    # slots missed while posting was down are cancelled, never posted late or back-to-back.
+    pick = None
     for s in active_slots(acct, now.date()):
         h, m = map(int, s.split(":"))
         sm = h * 60 + m
         if nowm < sm:
             break
-        if nowm - sm > 150:
+        if nowm - sm > 45:
             continue
         key = f"{h:02d}{m:02d}"
         name = f"{acct}-{date}-{key}"
@@ -74,6 +77,9 @@ def slot(acct, dry=False):
         tries = len(tries_f.read_text().split()) if tries_f.exists() else 0
         if tries >= 3:
             continue
+        pick = (key, tries_f, tries)
+    if pick:
+        key, tries_f, tries = pick
         FAILED.mkdir(exist_ok=True)
         with open(tries_f, "a") as f:
             f.write(dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") + "\n")

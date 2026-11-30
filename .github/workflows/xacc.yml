@@ -1,6 +1,6 @@
 name: X accounts - Wall St Pulse + The Inference (fresh news only)
 
-# Each run fills the earliest unposted slot (up to 2.5 h late) of each account, researched fresh by Claude at that moment.
+# Each run fills only the current slot (at most 45 min late) of each account, researched fresh by Claude at that moment; older missed slots are cancelled (rule 30 Nov 2026).
 # Slots, ramp-up (4 -> 8 -> 12 -> 16 posts a day) and time zones: xacc/accounts.json. Rules: xacc/PROMPT-wsp.md, xacc/PROMPT-inf.md.
 # Main triggers: cron-job.org (one job per account, every 30 min). GitHub's own timers below are only a backup.
 # A slot gets up to 3 tries; the 3rd try falls back to a question post so a slot is never empty.

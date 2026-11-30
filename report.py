@@ -121,7 +121,7 @@ def table(rows, kind):
 def section(name, folder, id_env, tok_env, scheduled, kind, expected):
     p(f"## {name}")
     rows, problems = [], []
-    for sub, state in (("posted", "posted"), ("failed", "failed"), ("queue", "queue")):
+    for sub, state in (("posted", "posted"), ("failed", "failed"), ("skipped", "skipped"), ("queue", "queue")):
         d_ = folder / sub
         for f in sorted(d_.glob("*.json")) if d_.exists() else []:
             d = json.loads(f.read_text())
@@ -137,6 +137,9 @@ def section(name, folder, id_env, tok_env, scheduled, kind, expected):
                 r.update(platform_status(d, kind))
                 if any(v == BAD for k, v in r.items() if k in ("fb", "fbc", "ig", "igc", "x")) or delay > LATE_MIN:
                     problems.append(f.stem)
+            elif state == "skipped":
+                r.update(posted=f"{BAD} cancelled (slot missed while down)", time=BAD, fb=BAD, fbc=NA, ig=BAD, igc=NA, x=BAD if kind == "cricket" else NA)
+                problems.append(f.stem)
             elif state == "failed":
                 r.update(posted=f"{BAD} failed", time=BAD, fb=BAD, fbc=NA, ig=BAD, igc=NA, x=BAD if kind == "cricket" else NA)
                 problems.append(f.stem)

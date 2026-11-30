@@ -78,19 +78,20 @@ jobs:
             return 1
           }
           for SLOT in morning evening; do
-            if [ "$SLOT" = "morning" ]; then DUE=$([ "$HM" -ge 915 ] && echo yes || echo no); else DUE=$([ "$HM" -ge 2015 ] && echo yes || echo no); fi
+            # only inside the slot window (rule 30 Nov 2026: a missed slot is cancelled, never posted late)
+            if [ "$SLOT" = "morning" ]; then DUE=$([ "$HM" -ge 915 ] && [ "$HM" -le 1030 ] && echo yes || echo no); else DUE=$([ "$HM" -ge 2015 ] && [ "$HM" -le 2200 ] && echo yes || echo no); fi
             if [ "$DUE" = "yes" ] && [ ! -f "posted/$IST_TODAY-$SLOT.json" ]; then
               echo "Cricket / X $SLOT post for $IST_TODAY has not gone out."
               cricket_busy_or_capped || gh api -X POST "repos/$REPO/actions/workflows/daily.yml/dispatches" -f ref=main -f "inputs[slot]=$SLOT" -f 'inputs[dry_run]=false'
             fi
           done
-          # X news flashes: any slot more than 15 minutes overdue (and under 2.5 hours) that is still unposted -> restart the flash run.
+          # X news flashes: the current slot 15-40 minutes overdue and still unposted -> restart the flash run (older slots are cancelled).
           # The run researches FRESH news at that moment, so a late post is never old news.
           NOWM=$(( 10#$(TZ=Asia/Kolkata date +%H)*60 + 10#$(TZ=Asia/Kolkata date +%M) ))
           OVERDUE=""
           for S in 450 540 630 720 810 900 990 1080 1260 1350; do
             K=$(printf "%02d%02d" $((S/60)) $((S%60)))
-            if [ "$NOWM" -ge $((S+15)) ] && [ "$NOWM" -le $((S+150)) ] && [ ! -f "posted/$IST_TODAY-flash-$K.json" ]; then OVERDUE="$OVERDUE $K"; fi
+            if [ "$NOWM" -ge $((S+15)) ] && [ "$NOWM" -le $((S+40)) ] && [ ! -f "posted/$IST_TODAY-flash-$K.json" ]; then OVERDUE="$OVERDUE $K"; fi
           done
           if [ -n "$OVERDUE" ]; then
             echo "X flash slot(s) overdue:$OVERDUE"
