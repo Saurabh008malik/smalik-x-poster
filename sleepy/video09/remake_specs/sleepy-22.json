@@ -1,0 +1,16 @@
+{
+ "channel": "sleepy",
+ "hook": "A day of thanks",
+ "text": "On the third of October, eighteen hundred and sixty-three, a proclamation was issued in Lincoln's name. It spoke of the year that was drawing to its close, and how it had been filled with the blessings of fruitful fields and healthful skies. And it invited the people of the United States, in every part of the country, to set apart and observe the last Thursday of November as a day of Thanksgiving and Praise. That year, the last Thursday of November fell on the twenty-sixth. And from that year to this, Americans have kept a national Thanksgiving Day every year.",
+ "images": [
+  "/home/claude/remake/raw/img/r22proc_014.jpg",
+  "/home/claude/remake/raw/img/r22harp_020.jpg",
+  "/home/claude/remake/raw/img/r22lin_024.jpg",
+  "/home/claude/remake/raw/img/r22harp_021.jpg",
+  "/home/claude/remake/raw/img/r22proc_015.jpg"
+ ],
+ "long_title": "Abraham Lincoln: From Log Cabin to the White House",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb"
+}
