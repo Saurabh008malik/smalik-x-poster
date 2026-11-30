@@ -1,4 +1,4 @@
-<!-- generated_at: 2026-11-29T22:57:12.352138+00:00 -->
+<!-- generated_at: 2026-11-30T09:03:39.145435+00:00 -->
 # X performance - inf (last 10 days, 40 posts read)
 
 Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
@@ -8,10 +8,10 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 8 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: NVIDIA reinstates Jensen Huang as CEO
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗣𝗢𝗟𝗜𝗖𝗬: State AGs fight Character.AI's sale of user chats
 - 6 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: Microsoft bets on AI agents at Ignite
+- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: UK trial has an AI agent buy pizza without card details
+- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: ChatGPT and Codex will share one usage limit
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: Pinterest lets parents limit AI content for teens
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: Apple is reportedly building an AI agent
-- 4 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: UK trial has an AI agent buy pizza without card details
-- 4 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: ChatGPT and Codex will share one usage limit
 
 ## Weakest posts - do NOT repeat these angles or formats
 - 0 imp | 0 interactions | 𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘
@@ -30,10 +30,10 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 20:00: 1 posts, 5 imp, 0.0 interactions
 - 16:00: 2 posts, 5 imp, 0.0 interactions
 - 08:00: 5 posts, 4 imp, 0.0 interactions
-- 10:00: 6 posts, 2 imp, 0.0 interactions
-- 13:00: 3 posts, 2 imp, 0.0 interactions
-- 11:00: 8 posts, 1 imp, 0.1 interactions
+- 10:00: 6 posts, 3 imp, 0.0 interactions
+- 13:00: 3 posts, 3 imp, 0.0 interactions
 - 12:00: 7 posts, 1 imp, 0.0 interactions
+- 11:00: 8 posts, 1 imp, 0.1 interactions
 - 09:00: 6 posts, 1 imp, 0.0 interactions
 - 21:00: 1 posts, 0 imp, 0.0 interactions
 
