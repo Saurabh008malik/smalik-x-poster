@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-11-29)
+# What performed best on this page (last 14 days, updated 2026-11-30)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗕𝗔𝗡𝗧𝗢𝗡 𝗞𝗔 𝗦𝗛𝗔𝗧𝗔𝗞, 𝗘𝗡𝗚𝗟𝗔𝗡𝗗 𝗞𝗜 𝗕𝗜𝗚 𝗪𝗜𝗡! 🏏🔥 | 2026-11-15-evening
-- [card] score 0.0 | 𝗜𝗬𝗘𝗥 𝗠𝗨𝗠𝗕𝗔𝗜 𝗠𝗘𝗜𝗡 𝗪𝗔𝗣𝗔𝗦! 🇮🇳🔥 | 2026-11-15-flash-2100
-- [card] score 0.0 | 𝗪𝗔𝗡𝗚𝗔𝗡𝗨𝗜 𝗧𝗘𝗦𝗧 𝗔𝗕 𝗔𝗔𝗚𝗘! 🇮🇳 | 2026-11-15-flash-2230
+- [card] score 0.0 | 𝗗𝗘𝗕𝗨𝗧 𝗣𝗘 𝟳 𝗪𝗜𝗖𝗞𝗘𝗧𝗦! 🔥🏏 | 2026-11-16-evening
+- [reel] score 0.0 | 𝗦𝗔𝗤𝗜𝗕 𝗞𝗛𝗔𝗡 𝗞𝗔 𝗗𝗘𝗕𝗨𝗧 𝗗𝗛𝗔𝗠𝗔𝗔𝗟! 🔥🏏 | 2026-11-16-evening-reel
+- [card] score 0.0 | 𝗣𝗔𝗞 𝘃 𝗦𝗟 𝟮𝗡𝗗 𝗧𝗘𝗦𝗧 𝗞𝗔𝗟! 🇵🇰🇱🇰🏏 | 2026-11-16-flash-0900
 
 ## Average score by format
 
 - reel: 0.7 over 20 posts
-- card: 0.0 over 140 posts
-- text: 0.0 over 22 posts
+- card: 0.0 over 138 posts
+- text: 0.0 over 23 posts
