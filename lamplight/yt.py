@@ -181,7 +181,9 @@ def fetch_parts(it, work):
                 h.update(b)
         if h.hexdigest() != it["sha256"]:
             raise RuntimeError("joined video does not match its checksum - parts damaged, not uploading")
-    if it.get("thumbnail"):
+    if it.get("thumbnail_main"):  # thumbnail kept on main (repo folder of the video), 30 Nov 2026
+        (work / it["thumbnail"]).write_bytes((HERE.parent / it["thumbnail_main"]).read_bytes())
+    elif it.get("thumbnail"):
         (work / it["thumbnail"]).write_bytes(next(tmp.rglob(it["thumbnail"])).read_bytes())
     subprocess.run(["rm", "-rf", str(tmp)], check=True)
 

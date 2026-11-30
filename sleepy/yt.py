@@ -162,7 +162,7 @@ def fetch_parts(it, work):
     subprocess.run(["rm", "-rf", str(tmp)], check=True)
     subprocess.run(["git", "clone", "-q", "--depth", "1", "--single-branch", "--branch", it["parts_branch"],
                     f"https://x-access-token:{os.environ['GH_TOKEN']}@github.com/{repo}.git", str(tmp)], check=True)
-    parts = sorted(tmp.glob(it["video"] + ".part*"))
+    parts = sorted((tmp / it.get("parts_dir", "")).glob(it["video"] + ".part*"))  # parts_dir: parts in a sub-folder (30 Nov 2026)
     if not parts:
         raise RuntimeError("no video parts found on branch " + it["parts_branch"])
     with open(work / it["video"], "wb") as out:
@@ -181,7 +181,9 @@ def fetch_parts(it, work):
                 h.update(b)
         if h.hexdigest() != it["sha256"]:
             raise RuntimeError("joined video does not match its checksum - parts damaged, not uploading")
-    if it.get("thumbnail"):
+    if it.get("thumbnail_main"):  # thumbnail kept on main (repo folder of the video), 30 Nov 2026
+        (work / it["thumbnail"]).write_bytes((HERE.parent / it["thumbnail_main"]).read_bytes())
+    elif it.get("thumbnail"):
         (work / it["thumbnail"]).write_bytes((tmp / it["thumbnail"]).read_bytes())
     subprocess.run(["rm", "-rf", str(tmp)], check=True)
 
