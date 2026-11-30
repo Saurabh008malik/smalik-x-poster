@@ -9,7 +9,11 @@ on:
         description: "publish = post anything due now; whoami = only check which channel is connected"
         default: "publish"
         type: choice
-        options: ["publish", "whoami", "tokentest", "uploadtest", "cleanup"]
+        options: ["publish", "whoami", "tokentest", "uploadtest", "cleanup", "cleanup-list"]
+      branches:
+        description: "cleanup-list only: space-separated backup-*/work-* branches of videos already scheduled or public"
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -35,6 +39,30 @@ jobs:
         if: inputs.action == 'cleanup'
         run: |
           for b in $(git ls-remote --heads origin 'backup-*' | sed 's#.*refs/heads/##'); do echo "deleting $b"; git push -q origin --delete "$b" || true; done
+
+      - name: Cleanup listed branches (only when asked; never a video that is not scheduled/public yet)
+        if: inputs.action == 'cleanup-list'
+        env:
+          LIST: ${{ inputs.branches }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          d = json.load(open("status/yt-buffer.json"))
+          protect = set()
+          for x in d.get("long", []):
+              if x.get("status") not in ("scheduled", "public"):
+                  for k in ("backup_branch", "work_branch"):
+                      if x.get(k): protect.add(x[k])
+                  slug = re.sub(r"[^a-z0-9]+", "-", x.get("title", "").lower().split(":")[0]).strip("-")
+                  for pre in ("backup-", "work-"):
+                      protect.add(f"{pre}{x.get('channel','')}-{slug}")
+          for b in os.environ["LIST"].split():
+              if not re.match(r"^(backup|work)-[a-z0-9-]+$", b) or b in protect:
+                  print("KEPT (protected or not allowed):", b); continue
+              r = subprocess.run(["git", "push", "-q", "origin", "--delete", b])
+              print("deleted" if r.returncode == 0 else "could not delete", b)
+          print("protected:", sorted(protect))
+          PY
 
       - name: Anything due?
         id: d
