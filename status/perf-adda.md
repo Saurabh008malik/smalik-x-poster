@@ -6,10 +6,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [reel] score 3.0 | 𝗗𝗮𝘆 𝟭𝟬: 𝗨𝗽𝗹𝗼𝗮𝗱 𝗸𝗮 𝗮𝗽𝗻𝗮 𝘀𝗰𝗵𝗲𝗱𝘂𝗹 𝗯𝗮𝗻𝗮𝗼 📅 | likes 3, comments 0, shares 0, saves 0, views - | 2026-11-21-02
+- [reel] score 2.0 | 𝗡𝗮𝘆𝗲 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝗸𝗲 𝗹𝗶𝘆𝗲 𝟮 𝗰𝗿𝗼𝗿𝗲 𝗦𝗵𝗼𝗿𝘁𝘀 𝘃𝗶𝗲𝘄𝘀? 😮 | likes 2, comments 0, shares 0, saves 0, views - | 2026-11-30-03
 - [reel] score 2.0 | 𝗗𝗶𝗻 𝟭𝟳: 𝗣𝗹𝗮𝘆𝗹𝗶𝘀𝘁 𝗯𝗮𝗻𝗮𝗼 📂 | likes 2, comments 0, shares 0, saves 0, views - | 2026-11-30-02
 - [reel] score 2.0 | 𝗪𝗮𝘁𝗰𝗵 𝗵𝗼𝘂𝗿𝘀 𝗺𝗲𝗶𝗻 𝗦𝗵𝗼𝗿𝘁𝘀 𝗸𝗮 𝗳𝗲𝗲𝗱 𝗻𝗮𝗵𝗶 𝗷𝘂𝗱𝘁𝗮 ⏳ | likes 2, comments 0, shares 0, saves 0, views - | 2026-11-29-03
 - [reel] score 2.0 | 𝗦𝗵𝗼𝗿𝘁𝘀 𝗸𝗮 𝘁𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹: 𝘀𝗶𝗿𝗳 𝟵:𝟭𝟲 𝗰𝗵𝗮𝗹𝗲𝗴𝗮 📐 | likes 2, comments 0, shares 0, saves 0, views - | 2026-11-28-03
-- [reel] score 2.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝗦𝗵𝗼𝗿𝘁𝘀 𝗸𝗲 𝘃𝗶𝗲𝘄𝘀 𝗮𝗮𝘁𝗲 𝗵𝗶 𝗽𝗮𝗶𝘀𝗮 𝗺𝗶𝗹𝘁𝗮 𝗵𝗮𝗶? ❌ | likes 2, comments 0, shares 0, saves 0, views - | 2026-11-26-04
 
 ## Weakest — avoid repeating these patterns
 
@@ -19,5 +19,5 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Average score by format
 
-- reel: 0.6 over 32 posts
+- reel: 0.7 over 32 posts
 - card: 0.1 over 24 posts
