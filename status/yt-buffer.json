@@ -303,13 +303,25 @@
   {
    "channel": "sleepy",
    "slot": "2026-12-12",
-   "title": "Elizabeth I: The Queen Who Waited",
-   "status": "made-in-progress",
+   "title": "Elizabeth I: From the Tower to the Throne",
+   "status": "ready-cloud",
    "work_branch": "work-sleepy-elizabeth",
    "repo_folder": "sleepy/video09",
    "started": "2026-11-30",
    "playlist": "Kings & Queens for Sleep",
-   "topic_source": "Notion blueprint topic bank months 2-3 (first entry, Elizabeth I 151K elsewhere), no vidIQ"
+   "topic_source": "Notion blueprint topic bank months 2-3 (first entry, Elizabeth I 151K elsewhere), no vidIQ",
+   "backup_branch": "backup-sleepy-elizabeth",
+   "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2026-12-12 Elizabeth I: From the Tower to the Throne",
+   "drive_folder_id": "1jo_uSg4UmGDmfg7A4ML1hLCf_HkBxQsr",
+   "duration": "2:24:18",
+   "schedule_utc": "2026-12-12T00:00:00Z",
+   "shorts": [
+    "sleepy-42",
+    "sleepy-43",
+    "sleepy-44",
+    "sleepy-45"
+   ],
+   "finished": "2026-11-30"
   }
  ],
  "updated": "2026-11-30",

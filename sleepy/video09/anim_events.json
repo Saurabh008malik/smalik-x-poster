@@ -1,0 +1,102 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/eliz/anim/title.mp4"
+ },
+ {
+  "t": 708.2573333333333,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch02.mp4"
+ },
+ {
+  "t": 1411.5546666666667,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch03.mp4"
+ },
+ {
+  "t": 2144.596,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch04.mp4"
+ },
+ {
+  "t": 2865.6213333333335,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch05.mp4"
+ },
+ {
+  "t": 3599.894666666667,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch06.mp4"
+ },
+ {
+  "t": 3842.2750130298537,
+  "secs": 12.0,
+  "path": "/home/claude/eliz/anim/q_tide.mp4"
+ },
+ {
+  "t": 4077.0082045192153,
+  "secs": 20.0,
+  "path": "/home/claude/eliz/anim/map1.mp4"
+ },
+ {
+  "t": 4219.839410192974,
+  "secs": 12.0,
+  "path": "/home/claude/eliz/anim/q_window.mp4"
+ },
+ {
+  "t": 4321.528,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch07.mp4"
+ },
+ {
+  "t": 4673.252144371969,
+  "secs": 12.0,
+  "path": "/home/claude/eliz/anim/q_psalm.mp4"
+ },
+ {
+  "t": 5045.089333333333,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch08.mp4"
+ },
+ {
+  "t": 5813.346666666666,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch09.mp4"
+ },
+ {
+  "t": 6577.926666666666,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch10.mp4"
+ },
+ {
+  "t": 6982.926210273836,
+  "secs": 22.0,
+  "path": "/home/claude/eliz/anim/map2.mp4"
+ },
+ {
+  "t": 7171.168532080751,
+  "secs": 12.0,
+  "path": "/home/claude/eliz/anim/q_tilbury.mp4"
+ },
+ {
+  "t": 7311.397333333333,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch11.mp4"
+ },
+ {
+  "t": 7892.416957335957,
+  "secs": 12.0,
+  "path": "/home/claude/eliz/anim/q_golden.mp4"
+ },
+ {
+  "t": 7988.553333333333,
+  "secs": 7.0,
+  "path": "/home/claude/eliz/anim/ch12.mp4"
+ },
+ {
+  "t": 8430.613856142678,
+  "secs": 12.0,
+  "path": "/home/claude/eliz/anim/q_tomb.mp4"
+ }
+]
