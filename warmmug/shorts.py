@@ -15,11 +15,11 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / "out_short"
 WORK = HERE / "work"
 # first comment posted by the channel on every Short - one is picked by the day of the year
-SHORT_COMMENTS = [
-    '☕ Full version of "{name}" is on the channel - long mixes every week.',
-    "☕ Want the hour-long version? It's on the channel. Headphones on 🎧",
-    '☕ This is a clip from "{name}". The full cozy mix is on the channel.',
-    "☕ Full mixes live on the channel - perfect for studying or winding down.",
+SHORT_COMMENTS = [  # 30 Nov 2026: links in Shorts comments are not clickable - point to the related-video link above the title
+    '☕ Full version of "{name}" - tap the video link just above the title ⬆️ Long mixes every week on the channel.',
+    "☕ Want the hour-long version? Tap the video link above the title ⬆️ Headphones on 🎧",
+    '☕ This is a clip from "{name}". The full cozy mix: tap the link above the title ⬆️',
+    "☕ Full mixes live on the channel - tap the video link above the title ⬆️ Perfect for studying or winding down.",
 ]
 
 LEN = 40          # seconds per Short
@@ -106,13 +106,19 @@ def main():
     sh(["ffmpeg", "-y", "-v", "error", "-ss", str(start), "-t", str(LEN), "-i", str(src),
         "-af", f"afade=t=in:d=1.5,afade=t=out:st={LEN-2.5}:d=2.5,loudnorm=I=-14:TP=-1.5:LRA=11",
         "-ar", "44100", "-ac", "2", "-c:a", "aac", "-b:a", "192k", str(audio)])
-    # gentle slow zoom so the Short isn't a frozen picture
-    frames = LEN * 30
-    sh(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(frame), "-i", str(audio),
-        "-filter_complex", f"[0:v]scale=2160:3840,zoompan=z='1+0.06*on/{frames}':x='iw/2-(iw/zoom/2)':"
-                           f"y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30,format=yuv420p[v]",
-        "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
-        "-c:a", "copy", "-t", str(LEN), "-movflags", "+faststart", str(OUT / "video.mp4")])
+    # 30 Nov 2026: animated Short (particles, music-reactive equaliser, end card) - falls back to the slow zoom
+    try:
+        import anim
+        anim.render(frame, audio, theme, OUT / "video.mp4", LEN, seed=len(log) + 3)
+        print("animated Short rendered")
+    except Exception as e:  # noqa: BLE001
+        print("animation failed, using the slow zoom instead:", str(e)[:200])
+        frames = LEN * 30
+        sh(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(frame), "-i", str(audio),
+            "-filter_complex", f"[0:v]scale=2160:3840,zoompan=z='1+0.06*on/{frames}':x='iw/2-(iw/zoom/2)':"
+                               f"y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30,format=yuv420p[v]",
+            "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+            "-c:a", "copy", "-t", str(LEN), "-movflags", "+faststart", str(OUT / "video.mp4")])
 
     meta = {
         "title": f"{hook} ☕ #lofi #shorts"[:100],

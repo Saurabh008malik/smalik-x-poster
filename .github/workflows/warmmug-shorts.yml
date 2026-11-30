@@ -53,7 +53,7 @@ jobs:
         if: steps.s.outputs.skip == 'no'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
-          pip install -q requests pillow playwright
+          pip install -q requests pillow playwright numpy
           python -m playwright install --with-deps chromium >/dev/null
 
       - name: Build the Short

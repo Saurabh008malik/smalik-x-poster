@@ -155,8 +155,14 @@ def post_comment(ch, it):
 
 
 def short_comment_text(it):
+    """30 Nov 2026: links in Shorts comments are not clickable (YouTube anti-spam rule), so the comment points viewers
+    to the clickable related-video link above the Short's title (set in Studio by the laptop-first task), names the
+    long video so it can be searched, and keeps the URL for anyone who copies it."""
     kind = "bedtime biographies" if it["channel"] == "sleepy" else "Bible stories"
-    return (f"\u25b6 Watch the full video here: {it['long_url']}\n\n"
+    name = it.get("long_title") or it.get("link_title_contains", "")
+    return (f"\u25b6 Full video: tap the video link just above this Short's title \u2b06\ufe0f\n"
+            f"\u201c{name}\u201d \u2014 also on our channel page.\n"
+            f"{it['long_url']}\n\n"
             f"Subscribe and tap the bell for new {kind}. \U0001F319")
 
 
@@ -187,6 +193,13 @@ def comment_pending(s):
 
 
 def fetch_short(it, work):
+    if it.get("file_main"):  # 30 Nov 2026: a remade Short can live on main (ytq/anim/...) instead of a feed branch
+        src = HERE.parent / it["file_main"]
+        if not src.exists():
+            raise RuntimeError("short file missing on main: " + it["file_main"])
+        dst = work / src.name
+        dst.write_bytes(src.read_bytes())
+        return dst
     repo = os.environ["GITHUB_REPOSITORY"]
     tmp = work / ("_" + it["branch"])
     subprocess.run(["rm", "-rf", str(tmp)], check=True)
@@ -209,17 +222,20 @@ def post_short(ch, it):
     work = HERE / "work"
     work.mkdir(exist_ok=True)
     path = fetch_short(it, work)
-    try:  # 27 Nov 2026: new animated top (HyperFrames method); on any problem the original Short is uploaded
-        sys.path.insert(0, str(HERE.parent / "design"))
-        import engine  # noqa: PLC0415
-        newp = path.with_name(path.stem + "_v2.mp4")
-        engine.short_overlay(it.get("channel", ""), it["title"], path, newp)
-        if newp.exists() and newp.stat().st_size > 100_000:
-            path.unlink(missing_ok=True)
-            path = newp
-            summary("   new animated top added")
-    except Exception as e:  # noqa: BLE001
-        summary(f"   animated top skipped, original Short used: {str(e)[:150]}")
+    it["long_title"] = long_v["snippet"]["title"]
+    # 30 Nov 2026: animated Shorts (format anim-v3) already carry their own animated hook and end card
+    if it.get("format") != "anim-v3":
+        try:  # 27 Nov 2026: new animated top (HyperFrames method); on any problem the original Short is uploaded
+            sys.path.insert(0, str(HERE.parent / "design"))
+            import engine  # noqa: PLC0415
+            newp = path.with_name(path.stem + "_v2.mp4")
+            engine.short_overlay(it.get("channel", ""), it["title"], path, newp)
+            if newp.exists() and newp.stat().st_size > 100_000:
+                path.unlink(missing_ok=True)
+                path = newp
+                summary("   new animated top added")
+        except Exception as e:  # noqa: BLE001
+            summary(f"   animated top skipped, original Short used: {str(e)[:150]}")
     title = it["title"]
     if "#shorts" not in title.lower():
         title = (title[:88] + " #Shorts").strip()
@@ -242,6 +258,8 @@ def delete_finished_branches(shorts):
     for it in shorts:
         branches.setdefault(it["branch"], []).append(it.get("done") or it.get("attempts", 0) >= 4)
     for b, flags in branches.items():
+        if b in ("main", "master") or not b.startswith("feed-shorts-"):
+            continue  # never delete anything but temporary feed-shorts-* branches
         if all(flags):
             subprocess.run(["git", "push", "-q", "origin", "--delete", b], check=False)
             summary(f"branch {b} finished and removed")

@@ -40,3 +40,6 @@ If that secret is ever renewed, run the connect workflow again.
 and `build.py` only uses the tracks tagged with that mix in `inbox.json` (`"mix": "<name>"`). Rules that never change:
 YouTube guidelines first (no mass-produced or repetitive uploads), AI-music disclosure on, one original title/art/notes per mix,
 no track reused across mixes, no claims the audio does not back up. Add a new date to `plan.json` only with new tracks and a new theme.
+
+## Animated Shorts from 30 Nov 2026
+`warmmug/anim.py` (called by shorts.py, falls back to the old slow zoom on any error): slow push-in, theme particles (rain, snow, leaves, stars, morning dust), a music-reactive equaliser built from the excerpt itself, the window glow breathing with the bass, and a 4 s end card ("Full mix on the channel", arrow up to the related-video link above the title). First comments now point to that link (links in Shorts comments are not clickable). The laptop-first task sets each Short's Related video to the matching long mix in Studio.
