@@ -79,3 +79,10 @@ Applies to The Sleepy Biographer AND Lamplight Scripture Shorts from now on (and
 - **Long-video link (links in Shorts comments and descriptions are NOT clickable, YouTube rule since 2023):** the only clickable way is YouTube's **Related video** on each Short (Studio web > Content > Shorts > the Short > Related video > pick the long video > Save; needs advanced features; not in the API). The laptop-first scheduled task sets it on every public Short that lacks it and marks `"related_done": true`. The Short's first comment now says "tap the video link just above this Short's title" and names the long video (ytq.short_comment_text).
 - **Remake the queue gradually**: each production run remakes up to 4 already-queued Shorts (earliest first, only ones publishing 2+ days later) in the new format; nothing else in the queue changes.
 - **Long videos (when possible, no extra cost):** more variety and sharper pictures: at least 1500 px source (EDSR upscale otherwise), a new picture every 25-45 s instead of ~52 s, no picture repeated within a chapter, prefer engravings/paintings/documents from the exact period and place; keep the calm 27 Nov animation set.
+
+### Notes from video 9 (Elizabeth I, 30 Nov 2026)
+- Pictures: 4 fetch-assets sets (eliz1-4, ~230 files, min_width 1500, thumb 2400), 158 used, 18-23 per chapter, none repeated inside a chapter; assemble_ma.py now picks a slot per chapter = chapter length / pictures, clamped to 30-45 s (sleepy/tools/elizabeth/).
+- Narration starts while the script is still being written: worker.py waits for chNN.ok, so write and fact-check chapter by chapter and touch the .ok file only after the fixes (don't chain the touch after a heredoc that may fail).
+- tools/anim_short.py wrote ~300 MB per Short at crf 19 (dust + grain do not compress); it now caps video at 5 Mbps (about 40 MB per Short).
+- 2.4 GB long video: push the backup branch in groups of 7 parts (one push per ~630 MB).
+- Lamplight Shorts lamplight-11..24 (v1/v2) have no stored spec, so they cannot be remade with the same text; remake the sleepy ones and v3+ instead.
