@@ -6,10 +6,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "post = publish, dry = only list what would be posted"
+        description: "post = publish, dry = only list, first = one-time launch test post per account"
         default: "post"
         type: choice
-        options: [post, dry]
+        options: [post, dry, first]
 
 permissions:
   contents: write
@@ -53,7 +53,7 @@ jobs:
           ADDA_FB_PAGE_TOKEN: ${{ secrets.ADDA_FB_PAGE_TOKEN }}
           CREDIT_FB_PAGE_ID: ${{ secrets.CREDIT_FB_PAGE_ID }}
           CREDIT_FB_PAGE_TOKEN: ${{ secrets.CREDIT_FB_PAGE_TOKEN }}
-        run: python threads/mirror.py ${{ inputs.mode == 'dry' && 'dry' || '' }}
+        run: python threads/mirror.py ${{ inputs.mode == 'dry' && 'dry' || inputs.mode == 'first' && 'first' || '' }}
       - name: Save ledger
         if: always()
         run: |

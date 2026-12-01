@@ -95,8 +95,9 @@ def page_token(page_id, tok):
     return r.json().get("access_token") if r.ok and r.json().get("access_token") else tok
 
 
-def run(dry=False):
+def run(dry=False, first=False):
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {"done": [], "log": []}
+    ledger.setdefault("first", [])
     done = set(ledger["done"])
     now = dt.datetime.now(dt.timezone.utc)
     changed = False
@@ -106,6 +107,37 @@ def run(dry=False):
             print(f"[{a['key']}] no Threads token yet - skipped")
             continue
         d = ROOT / a["dir"]
+        if first:
+            # one-time launch test: post the account's newest item once (age ignored), then never again
+            if a["key"] in ledger["first"]:
+                print(f"[{a['key']}] first-post test already done")
+                continue
+            files = [f for f in sorted(d.glob("*.json"))
+                     if (lambda i: parse_time(i) and (i.get("facebook_url") or i.get("x_url")))(json.loads(f.read_text()))]
+            if not files:
+                continue
+            f = files[-1]
+            item = json.loads(f.read_text())
+            text = make_text(item)
+            print(f"[{a['key']}] FIRST POST TEST {f.name}: {text[:70]!r}")
+            if dry:
+                continue
+            try:
+                kw = dict(media_type="TEXT", text=text)
+                img = item.get("image") and (d / item["image"])
+                pid, ptok = os.environ.get(a["page_id"]), os.environ.get(a["page_token"])
+                if img and img.exists() and pid and ptok:
+                    kw = dict(media_type="IMAGE", text=text,
+                              image_url=igpost.public_image_url(pid, page_token(pid, ptok), img))
+                media = th_post(token, **kw)
+                print(f"   posted threads id {media}")
+                ledger["first"].append(a["key"])
+                done.add(f"{a['key']}/{f.name}")
+                ledger["log"].append(f"{a['key']}|{now.isoformat()}")
+                changed = True
+            except Exception as e:
+                print(f"   FAILED: {e}")
+            continue
         recent = [t for t in ledger["log"] if t.startswith(a["key"] + "|") and
                   now - dt.datetime.fromisoformat(t.split("|")[1]) < dt.timedelta(hours=24)]
         for f in sorted(d.glob("*.json")):
@@ -156,4 +188,4 @@ def run(dry=False):
 
 
 if __name__ == "__main__":
-    run(dry=len(sys.argv) > 1 and sys.argv[1] == "dry")
+    run(dry=len(sys.argv) > 1 and sys.argv[1] == "dry", first=len(sys.argv) > 1 and sys.argv[1] == "first")
