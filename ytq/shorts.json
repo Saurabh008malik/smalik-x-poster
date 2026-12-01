@@ -1321,7 +1321,8 @@
     ],
     "hook": "Moses in the basket",
     "source": "exodus ch2",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-26",
