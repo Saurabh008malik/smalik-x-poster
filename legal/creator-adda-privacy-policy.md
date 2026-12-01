@@ -1,4 +1,4 @@
-# Privacy Policy - Smalik Pin Poster
+# Privacy Policy - Creator Adda Pin Poster (Creator Adda)
 
 Last updated: 1 December 2026
 
