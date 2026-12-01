@@ -1,17 +1,17 @@
 {
-  "caption": "Free, takes 10 minutes, and most people haven't done it.\nA credit freeze blocks new accounts being opened in your name. You do it with each bureau: Equifax, Experian and TransUnion.\nBy federal law it's free, and you can lift it when you need to apply.\nHave you frozen yours yet?",
-  "first_comment": "Is your credit frozen, yes or no? Why? 👇",
+  "caption": "Get your free credit reports from one place only: AnnualCreditReport.com.\n\nThe FTC says it's the only authorized site, and not to contact the three bureaus individually.\nThen read each line, not just the score.\n\nWhen's your next check-in?",
+  "first_comment": "Save this for your next money check-up. When will you do it? 👇",
   "sources": [
-    "https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts",
-    "pattern: practical tip"
+    "https://consumer.ftc.gov/articles/free-credit-reports",
+    "pattern: reassurance / how-to list"
   ],
   "instagram": {
-    "first_comment": "Frozen or unfrozen? Tell us @creditscoretruths 👇"
+    "first_comment": "Save this for your next credit check-up. @creditscoretruths"
   },
   "card": {
     "kicker": "CREDIT HABIT",
-    "headline": "A credit freeze is <em>free</em> at all 3 bureaus",
-    "sub": "Equifax, Experian, TransUnion",
+    "headline": "Use <em>AnnualCreditReport.com</em> for free reports",
+    "sub": "The only authorized site, says the FTC",
     "theme": "green",
     "source": "Source: FTC"
   },

@@ -1,18 +1,19 @@
 {
-  "caption": "A hard inquiry stays on your report for 2 years.\nBut FICO says it only counts toward your score for the first 12 months, and the effect is usually small.\nIt isn't a life sentence.\nWhat's the myth about credit you believed longest?",
-  "first_comment": "What credit myth did you believe the longest? 👇",
+  "caption": "Amounts owed is 30% of a FICO score.\n\nThat's nearly as big as payment history (35%).\nHow much of your limit you use really matters.\n\nDid you know it counted that much?",
+  "first_comment": "Do you know your utilization right now? Roughly? 👇",
   "sources": [
-    "https://www.myfico.com/credit-education/credit-scores/credit-inquiries",
-    "pattern: myth-buster"
+    "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+    "pattern: myth-buster with proof"
   ],
   "instagram": {
-    "first_comment": "Which credit myth fooled you the longest? @creditscoretruths 👇"
+    "first_comment": "Which part of your score surprised you most? @creditscoretruths"
   },
   "card": {
+    "big": "30%",
     "kicker": "CREDIT MYTH",
-    "headline": "A hard inquiry <em>stops</em> counting after 12 months",
-    "sub": "It stays on your report for 2 years",
-    "theme": "red",
+    "headline": "What you <em>owe</em> weighs almost as much as paying on time",
+    "sub": "Payment history is 35%",
+    "theme": "gold",
     "source": "Source: myFICO"
   },
   "video": "2026-12-01-03.mp4",

@@ -1,20 +1,20 @@
 {
-  "caption": "About 32 million US adults have no credit score.\nBut most of them already have a credit file. It's just too thin or too old to score.\nBlank isn't bad, it's just blank.\nWhat was the first thing that got you a score?",
-  "first_comment": "Did you build your first score with a card, a loan or something else? 👇",
+  "caption": "14.5%.\n\nThat's how fast credit card-type (revolving) debt grew in September, at an annual rate, per the Fed.\nThe balance now sits at about $1.37 trillion.\n\nA seasonal blip or a habit? Hard to say from one month.\n\nWhat's the first thing you cut when card bills creep up?",
+  "first_comment": "Which is harder to control: online shopping or groceries? 👇",
   "sources": [
-    "pattern: big number hook",
-    "https://www.wpxi.com/news/about-32-million/PC2KQGJ7X45DVEF5TFXO5TD23Y/"
+    "https://www.federalreserve.gov/releases/g19/20261106/",
+    "pattern: big number hook"
   ],
   "instagram": {
-    "first_comment": "Be honest: how did your first score start? Tell us at @creditscoretruths 👇"
+    "first_comment": "Where does your card spending creep up the most? Follow @creditscoretruths for daily credit truths."
   },
   "card": {
-    "big": "32M",
-    "kicker": "SCORE TRUTH",
-    "headline": "US adults have <em>no</em> credit score",
-    "sub": "Most have a file, just thin or stale",
-    "theme": "blue",
-    "source": "Source: CFPB data (Dec 2020)"
+    "big": "14.5%",
+    "kicker": "NEWS",
+    "headline": "Card-type debt grew this fast in <em>September</em>",
+    "sub": "Annualized, Fed G.19 report",
+    "theme": "red",
+    "source": "Source: Federal Reserve G.19"
   },
   "video": "2026-12-01-01.mp4",
   "publish_at": "2026-12-01T15:00:00+00:00"

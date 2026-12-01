@@ -1,20 +1,20 @@
 {
-  "caption": "Cyber Monday online spending is forecast at $15.2B-$15.7B, and about $1.09B of it on pay-later plans (Adobe forecast).\nSplitting a payment doesn't make it smaller. It makes it several due dates.\nWorth checking before you tap 'pay in 4'.\nDo you track your pay-later due dates anywhere?",
-  "first_comment": "How many pay-later plans are you juggling right now? 👇",
+  "caption": "At least 15 states and DC now limit medical debt on credit reports.\n\nThe federal rule was struck down in 2025, so where you live matters a lot.\nLaws and court fights are still changing, so check your own state.\n\nDid you know your state's rule before today?",
+  "first_comment": "Has a medical bill ever shown up on your credit report? 👇",
   "sources": [
-    "https://www.spokesman.com/stories/2026/nov/30/cyber-monday-sales-to-top-15-billion-in-us-despite/",
-    "pattern: news"
+    "https://library.nclc.org/article/latest-keeping-medical-debt-out-credit-reports",
+    "https://www.npr.org/2025/09/25/nx-s1-5552684/medical-debt-credit-report-state-laws"
   ],
   "instagram": {
-    "first_comment": "Pay-later plans: how do you keep the due dates straight? @creditscoretruths 👇"
+    "first_comment": "Know your state's medical debt rule? More at @creditscoretruths."
   },
   "card": {
-    "big": "$1.09B",
+    "big": "15",
     "kicker": "NEWS",
-    "headline": "Pay-later spend forecast for <em>Cyber Monday</em>",
-    "sub": "Several due dates, still a debt",
+    "headline": "States now limit <em>medical debt</em> on credit reports",
+    "sub": "The federal rule was struck down in 2025",
     "theme": "blue",
-    "source": "Source: Adobe Analytics forecast"
+    "source": "Source: NCLC tracker, Sept 2026"
   },
   "image": "2026-12-01-02.jpg",
   "publish_at": "2026-12-01T12:00:00+00:00"

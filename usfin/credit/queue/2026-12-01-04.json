@@ -1,11 +1,8 @@
 {
-  "caption": "Quiet question.\nIf you had to guess your credit score right now, within 20 points, could you?\nNo judgment. Plenty of us avoid looking because we're scared of the number.\nWhen did you last check yours?",
-  "first_comment": "Guess your score before you look. How close were you? 👇",
+  "caption": "Confession time.\n\nWhen did you last look at your actual credit report, not just the score?\nThe score is the headline. The report is the story.\n\nWhat did you find, if you looked?",
+  "first_comment": "Ever found a mistake on yours? 👇",
   "sources": [
-    "pattern: relatable question"
+    "pattern: relatable confession"
   ],
-  "instagram": {
-    "first_comment": "Do you know your number? No judgment here, @creditscoretruths 👇"
-  },
   "publish_at": "2026-12-01T14:00:00+00:00"
 }

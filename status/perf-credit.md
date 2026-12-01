@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-11-30)
+# What performed best on this page (last 14 days, updated 2026-12-01)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Holiday BNPL is climbing. 🎁 | 2026-11-16-07
 - [card] score 0.0 | What a holiday balance really costs. 🎄 | 2026-11-16-08
 - [card] score 0.0 | The average credit card balance per consumer: $6,678. 💳 | 2026-11-17-01
+- [card] score 0.0 | Can someone explain this? 😤 | 2026-11-17-02
 
 ## Average score by format
 
-- card: 0.0 over 74 posts
+- card: 0.0 over 73 posts
 - reel: 0.0 over 19 posts
 - text: 0.0 over 12 posts

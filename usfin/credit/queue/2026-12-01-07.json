@@ -1,20 +1,20 @@
 {
-  "caption": "33.16%.\nThat's the average APR on store credit cards, per WalletHub's November data. General new-card offers average about 22.5%.\nThat 0% off today can get expensive if the balance lingers.\nDo you carry a store card?",
-  "first_comment": "Store card: worth it or never again? 👇",
+  "caption": "$5.2 trillion.\n\nThat's total US consumer credit outstanding (cards, auto, student loans) in September, per the Fed.\nIt grew 6.4% at an annual rate.\n\nBig numbers hide personal ones: your own balance is what you can control.\n\nDo you know your total debt, to the dollar?",
+  "first_comment": "Do you track your total debt monthly? 👇",
   "sources": [
-    "https://wallethub.com/edu/cc/current-credit-card-interest-rates/128285",
+    "https://www.federalreserve.gov/releases/g19/20261106/",
     "pattern: story in one number"
   ],
   "instagram": {
-    "first_comment": "Store cards: yes or no? @creditscoretruths 👇"
+    "first_comment": "Know your own total? @creditscoretruths"
   },
   "card": {
-    "big": "33.16%",
-    "kicker": "CARD TRAP",
-    "headline": "Average <em>store card</em> APR this month",
-    "sub": "New-card offers average about 22.5%",
-    "theme": "gold",
-    "source": "Source: WalletHub, Nov 2026"
+    "big": "$5.2T",
+    "kicker": "NEWS",
+    "headline": "Americans owe this in <em>consumer credit</em>",
+    "sub": "Up 6.4% annualized in September",
+    "theme": "blue",
+    "source": "Source: Federal Reserve G.19"
   },
   "video": "2026-12-01-07.mp4",
   "publish_at": "2026-12-02T01:00:00+00:00"
