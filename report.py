@@ -213,6 +213,29 @@ def x_section():
 
 
 # ---------- GitHub minutes ----------
+def threads_pinterest_section():
+    p("## Threads + Pinterest (new, 1 Dec 2026)")
+    try:
+        t = json.loads((ROOT / "status" / "threads_done.json").read_text())
+    except Exception:
+        t = {"log": [], "first": []}
+    names = {"ckb": "Cricket Ki Baat", "paycheck": "Paycheck Truths", "credit": "Credit Score Truths", "adda": "Creator Adda"}
+    cutoff = NOW - dt.timedelta(days=DAYS)
+    p("| Threads account | First post | Posts in window | Schedule |")
+    p("|---|---|---|---|")
+    for k, n in names.items():
+        mine = [x for x in t.get("log", []) if x.split("|")[0] == k and dt.datetime.fromisoformat(x.split("|")[1]) >= cutoff]
+        p(f"| {n} | {OK if k in t.get('first', []) else WAIT} | {len(mine)} | hourly check at :40, mirrors a fresh Facebook post within 4 h (max 8/day), so it follows that page's own Facebook slots |")
+    pin = ROOT / "status" / "pinterest_done.json"
+    p()
+    p("| Pinterest | Status |")
+    p("|---|---|")
+    p(f"| Poster + workflow (every 3 h) | {OK} built, dry-run verified |")
+    p(f"| Pinterest app approval (app 1647357) | {WAIT} Trial access pending; no pins until approved, then OAuth for 6 accounts |")
+    p(f"| First pins | {WAIT if not pin.exists() else OK} {'not posted yet' if not pin.exists() else 'posted'} |")
+    p("Threads tokens (60 days, created 1 Dec 2026) must be refreshed before about 30 Jan 2027.")
+
+
 def minutes_section():
     p("## GitHub minutes (public repo: unlimited, free)")
     tok, repo = os.environ.get("GH_TOKEN"), os.environ.get("GH_REPO")
@@ -330,6 +353,8 @@ if __name__ == "__main__":
             batch_expected("17:30", start="2026-11-04", skip=("2026-11-05",)))
     if SINCE.astimezone(IST).date() <= dt.date(2026, 11, 5):
         p("_Note: 05 Nov (US day) was skipped on purpose - the daily job was blocked until 06 Nov and Saurabh chose not to backfill._")
+    p()
+    threads_pinterest_section()
     p()
     minutes_section()
     p()
