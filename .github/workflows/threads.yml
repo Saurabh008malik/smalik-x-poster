@@ -33,6 +33,7 @@ jobs:
             posted
             money/posted
             adda/posted
+            usfin/credit/posted
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -43,12 +44,15 @@ jobs:
           THREADS_TOKEN_CKB: ${{ secrets.THREADS_TOKEN_CKB }}
           THREADS_TOKEN_PAYCHECK: ${{ secrets.THREADS_TOKEN_PAYCHECK }}
           THREADS_TOKEN_ADDA: ${{ secrets.THREADS_TOKEN_ADDA }}
+          THREADS_TOKEN_CREDIT: ${{ secrets.THREADS_TOKEN_CREDIT }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           MONEY_FB_PAGE_ID: ${{ secrets.MONEY_FB_PAGE_ID }}
           MONEY_FB_PAGE_TOKEN: ${{ secrets.MONEY_FB_PAGE_TOKEN }}
           ADDA_FB_PAGE_ID: ${{ secrets.ADDA_FB_PAGE_ID }}
           ADDA_FB_PAGE_TOKEN: ${{ secrets.ADDA_FB_PAGE_TOKEN }}
+          CREDIT_FB_PAGE_ID: ${{ secrets.CREDIT_FB_PAGE_ID }}
+          CREDIT_FB_PAGE_TOKEN: ${{ secrets.CREDIT_FB_PAGE_TOKEN }}
         run: python threads/mirror.py ${{ inputs.mode == 'dry' && 'dry' || '' }}
       - name: Save ledger
         if: always()

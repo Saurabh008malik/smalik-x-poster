@@ -3,6 +3,7 @@
 Per account (own name/username only - nothing is ever shared between accounts):
   ckb      Cricket Ki Baat   @realcricketkibaat   <- ./posted        (secret THREADS_TOKEN_CKB)
   paycheck Paycheck Truths   @paychecktruths      <- ./money/posted  (secret THREADS_TOKEN_PAYCHECK)
+  credit   Credit Score Truths @creditscoretruths <- ./usfin/credit/posted (secret THREADS_TOKEN_CREDIT)
   adda     Creator Adda      @real_creator_adda   <- ./adda/posted   (secret THREADS_TOKEN_ADDA)
 Rules: only items that went live in the last MAX_AGE_H hours (a missed slot is never posted late),
 at most DAILY_CAP posts per account per 24 h, image posts get a public image URL from the Page's own photo hosting,
@@ -33,6 +34,8 @@ ACCOUNTS = [
          page_id="FB_PAGE_ID", page_token="FB_PAGE_TOKEN"),
     dict(key="paycheck", name="Paycheck Truths", token="THREADS_TOKEN_PAYCHECK", dir="money/posted",
          page_id="MONEY_FB_PAGE_ID", page_token="MONEY_FB_PAGE_TOKEN"),
+    dict(key="credit", name="Credit Score Truths", token="THREADS_TOKEN_CREDIT", dir="usfin/credit/posted",
+         page_id="CREDIT_FB_PAGE_ID", page_token="CREDIT_FB_PAGE_TOKEN"),
     dict(key="adda", name="Creator Adda", token="THREADS_TOKEN_ADDA", dir="adda/posted",
          page_id="ADDA_FB_PAGE_ID", page_token="ADDA_FB_PAGE_TOKEN"),
 ]
