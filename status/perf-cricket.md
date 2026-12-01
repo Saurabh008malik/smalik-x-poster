@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗭𝗜𝗠𝗕𝗔𝗕𝗪𝗘 𝗡𝗘 𝗝𝗘𝗘𝗧𝗜 𝗦𝗘𝗥𝗜𝗘𝗦! 🇿🇼🔥 | 2026-11-17-evening
-- [reel] score 0.0 | 𝟱𝟳 𝗥𝗨𝗡 𝗦𝗘 𝗦𝗘𝗥𝗜𝗘𝗦 𝗭𝗜𝗠𝗕𝗔𝗕𝗪𝗘 𝗞𝗔! 🔥🇿🇼 | 2026-11-17-evening-reel
-- [card] score 0.0 | 𝗜𝗣𝗟 𝗥𝗲𝘁𝗲𝗻𝘁𝗶𝗼𝗻 𝗗𝗲𝗮𝗱𝗹𝗶𝗻𝗲 𝗔𝗮𝗷 𝗛𝗮𝗶! 🏏 | 2026-11-17-flash-0900
+- [card] score 0.0 | 𝗜𝗣𝗟 𝗥𝗘𝗧𝗘𝗡𝗧𝗜𝗢𝗡 𝗟𝗜𝗦𝗧𝗘𝗡 𝗔𝗔 𝗚𝗔𝗬𝗜𝗜𝗡! 🏏 | 2026-11-17-flash-2100
+- [card] score 0.0 | 𝗣𝗔𝗞𝗜𝗦𝗧𝗔𝗡 𝗡𝗘 𝗜𝗡𝗗𝗜𝗔 𝗞𝗢 𝗟𝗔𝗦𝗧 𝗕𝗔𝗟𝗟 𝗣𝗔𝗥 𝗛𝗔𝗔𝗥𝗔𝗬𝗔! 🏏 | 2026-11-17-flash-2230
+- [card] score 0.0 | 𝗟𝗜𝗧𝗧𝗢𝗡 𝗞𝗔 𝗪𝗢𝗥𝗟𝗗 𝗥𝗘𝗖𝗢𝗥𝗗! 🧤🔥 | 2026-11-18-evening
 
 ## Average score by format
 
-- reel: 0.6 over 25 posts
-- card: 0.0 over 133 posts
+- reel: 0.6 over 28 posts
+- card: 0.0 over 129 posts
 - text: 0.0 over 23 posts
