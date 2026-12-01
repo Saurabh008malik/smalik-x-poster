@@ -1,0 +1,20 @@
+{
+  "caption": "$3,000 on a card at 24% APR, paying $100 a month.\nThat's roughly 47 months, and about $1,600 in interest.\nThe card didn't cost $3,000. It cost closer to $4,600.\nHave you ever worked out your own payoff date?",
+  "first_comment": "Have you ever run your own payoff date? What was it? 👇",
+  "sources": [
+    "pattern: what it really costs",
+    "calculation: standard amortization, 24% APR, $100/mo"
+  ],
+  "instagram": {
+    "first_comment": "Run your own payoff math: what did you find? @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "$1,600",
+    "kicker": "DEBT REALITY",
+    "headline": "Interest to repay <em>$3,000</em> at $100 a month",
+    "sub": "At 24% APR: about 47 months (our math)",
+    "theme": "red"
+  },
+  "video": "2026-12-01-05.mp4",
+  "publish_at": "2026-12-01T22:00:00+00:00"
+}

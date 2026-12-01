@@ -1,0 +1,20 @@
+{
+  "caption": "A hard inquiry stays on your report for 2 years.\nBut FICO says it only counts toward your score for the first 12 months, and the effect is usually small.\nIt isn't a life sentence.\nWhat's the myth about credit you believed longest?",
+  "first_comment": "What credit myth did you believe the longest? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/credit-scores/credit-inquiries",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Which credit myth fooled you the longest? @creditscoretruths 👇"
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "A hard inquiry <em>stops</em> counting after 12 months",
+    "sub": "It stays on your report for 2 years",
+    "theme": "red",
+    "source": "Source: myFICO"
+  },
+  "video": "2026-12-01-03.mp4",
+  "publish_at": "2026-12-01T18:00:00+00:00"
+}

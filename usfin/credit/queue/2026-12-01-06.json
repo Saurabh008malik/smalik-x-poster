@@ -1,0 +1,20 @@
+{
+  "caption": "Free, takes 10 minutes, and most people haven't done it.\nA credit freeze blocks new accounts being opened in your name. You do it with each bureau: Equifax, Experian and TransUnion.\nBy federal law it's free, and you can lift it when you need to apply.\nHave you frozen yours yet?",
+  "first_comment": "Is your credit frozen, yes or no? Why? 👇",
+  "sources": [
+    "https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts",
+    "pattern: practical tip"
+  ],
+  "instagram": {
+    "first_comment": "Frozen or unfrozen? Tell us @creditscoretruths 👇"
+  },
+  "card": {
+    "kicker": "CREDIT HABIT",
+    "headline": "A credit freeze is <em>free</em> at all 3 bureaus",
+    "sub": "Equifax, Experian, TransUnion",
+    "theme": "green",
+    "source": "Source: FTC"
+  },
+  "image": "2026-12-01-06.jpg",
+  "publish_at": "2026-12-01T16:00:00+00:00"
+}

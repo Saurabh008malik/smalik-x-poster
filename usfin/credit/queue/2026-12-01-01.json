@@ -1,0 +1,21 @@
+{
+  "caption": "About 32 million US adults have no credit score.\nBut most of them already have a credit file. It's just too thin or too old to score.\nBlank isn't bad, it's just blank.\nWhat was the first thing that got you a score?",
+  "first_comment": "Did you build your first score with a card, a loan or something else? 👇",
+  "sources": [
+    "pattern: big number hook",
+    "https://www.wpxi.com/news/about-32-million/PC2KQGJ7X45DVEF5TFXO5TD23Y/"
+  ],
+  "instagram": {
+    "first_comment": "Be honest: how did your first score start? Tell us at @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "32M",
+    "kicker": "SCORE TRUTH",
+    "headline": "US adults have <em>no</em> credit score",
+    "sub": "Most have a file, just thin or stale",
+    "theme": "blue",
+    "source": "Source: CFPB data (Dec 2020)"
+  },
+  "video": "2026-12-01-01.mp4",
+  "publish_at": "2026-12-01T15:00:00+00:00"
+}

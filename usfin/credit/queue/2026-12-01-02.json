@@ -1,0 +1,21 @@
+{
+  "caption": "Cyber Monday online spending is forecast at $15.2B-$15.7B, and about $1.09B of it on pay-later plans (Adobe forecast).\nSplitting a payment doesn't make it smaller. It makes it several due dates.\nWorth checking before you tap 'pay in 4'.\nDo you track your pay-later due dates anywhere?",
+  "first_comment": "How many pay-later plans are you juggling right now? 👇",
+  "sources": [
+    "https://www.spokesman.com/stories/2026/nov/30/cyber-monday-sales-to-top-15-billion-in-us-despite/",
+    "pattern: news"
+  ],
+  "instagram": {
+    "first_comment": "Pay-later plans: how do you keep the due dates straight? @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "$1.09B",
+    "kicker": "NEWS",
+    "headline": "Pay-later spend forecast for <em>Cyber Monday</em>",
+    "sub": "Several due dates, still a debt",
+    "theme": "blue",
+    "source": "Source: Adobe Analytics forecast"
+  },
+  "image": "2026-12-01-02.jpg",
+  "publish_at": "2026-12-01T12:00:00+00:00"
+}
