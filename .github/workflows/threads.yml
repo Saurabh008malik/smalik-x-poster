@@ -24,6 +24,16 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          # the repo holds GBs of research files; Threads only needs these (keeps the run to seconds)
+          sparse-checkout: |
+            igpost.py
+            threads
+            status
+            posted
+            money/posted
+            adda/posted
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
