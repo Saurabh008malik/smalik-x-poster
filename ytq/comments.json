@@ -129,5 +129,12 @@
     "go_live": "2026-12-12T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 In March 1554, Elizabeth wrote to her sister so slowly and carefully that the tide turned on the Thames and her barge could not reach the Tower until the next day. Which part of her story will stay with you? And who should The Sleepy Biographer tell next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "Elijah and Elisha",
+    "go_live": "2026-12-12T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 After the wind, the earthquake and the fire, a still small voice. Where in the world are you listening from tonight? And which Bible story should Lamplight Scripture tell next?",
+    "done": false
   }
 ]

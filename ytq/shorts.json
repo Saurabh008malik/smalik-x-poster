@@ -1502,7 +1502,8 @@
     ],
     "hook": "I'm moved",
     "source": "lincoln ch5",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-29",
@@ -1632,7 +1633,8 @@
     ],
     "hook": "I am rising to the work of a human being",
     "source": "marcus ch9",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "sleepy-27",
@@ -1658,7 +1660,8 @@
     ],
     "hook": "palace auction",
     "source": "marcus ch9",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "sleepy-28",
@@ -2453,6 +2456,118 @@
     ],
     "hook": "What did she call the glory of her crown?",
     "source": "elizabeth ch11",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-45",
+    "channel": "lamplight",
+    "branch": "feed-shorts-lamplight-10",
+    "file": "shorts/lamplight_45_elijah_s1.mp4",
+    "publish_after": "2026-12-28T01:35:00Z",
+    "link_title_contains": "Elijah and Elisha",
+    "title": "Fed by Ravens: Elijah by the Brook (1 Kings 17)",
+    "description": "Watch the full story, told slowly and calmly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nLamplight Scripture tells calm Bible stories for sleep and rest. Scripture text: World English Bible (public domain). Narration is AI-generated.\n\n#BibleStories #Elijah #Shorts",
+    "tags": [
+      "bible stories",
+      "bible stories for sleep",
+      "bible story",
+      "sleep story",
+      "calm bible reading",
+      "world english bible",
+      "lamplight scripture",
+      "elijah",
+      "ravens",
+      "1 kings 17",
+      "brook cherith",
+      "elijah fed by ravens"
+    ],
+    "hook": "Why Did Ravens Bring a Prophet Bread?",
+    "source": "elijah ch2",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-46",
+    "channel": "lamplight",
+    "branch": "feed-shorts-lamplight-10",
+    "file": "shorts/lamplight_46_elijah_s2.mp4",
+    "publish_after": "2026-12-29T01:35:00Z",
+    "link_title_contains": "Elijah and Elisha",
+    "title": "A Still Small Voice: Elijah on the Mountain (1 Kings 19)",
+    "description": "Watch the full story, told slowly and calmly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nLamplight Scripture tells calm Bible stories for sleep and rest. Scripture text: World English Bible (public domain). Narration is AI-generated.\n\n#BibleStories #Elijah #Shorts",
+    "tags": [
+      "bible stories",
+      "bible stories for sleep",
+      "bible story",
+      "sleep story",
+      "calm bible reading",
+      "world english bible",
+      "lamplight scripture",
+      "elijah",
+      "still small voice",
+      "1 kings 19",
+      "mount horeb",
+      "mount sinai"
+    ],
+    "hook": "God Was Not in the Fire",
+    "source": "elijah ch8",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-47",
+    "channel": "lamplight",
+    "branch": "feed-shorts-lamplight-10",
+    "file": "shorts/lamplight_47_elijah_s3.mp4",
+    "publish_after": "2026-12-30T01:35:00Z",
+    "link_title_contains": "Elijah and Elisha",
+    "title": "A Cloud Like a Man's Hand (1 Kings 18)",
+    "description": "Watch the full story, told slowly and calmly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nLamplight Scripture tells calm Bible stories for sleep and rest. Scripture text: World English Bible (public domain). Narration is AI-generated.\n\n#BibleStories #Elijah #Shorts",
+    "tags": [
+      "bible stories",
+      "bible stories for sleep",
+      "bible story",
+      "sleep story",
+      "calm bible reading",
+      "world english bible",
+      "lamplight scripture",
+      "elijah",
+      "mount carmel",
+      "1 kings 18",
+      "rain",
+      "cloud like a man's hand"
+    ],
+    "hook": "Seven Times He Looked at the Sea",
+    "source": "elijah ch6",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-48",
+    "channel": "lamplight",
+    "branch": "feed-shorts-lamplight-10",
+    "file": "shorts/lamplight_48_elijah_s4.mp4",
+    "publish_after": "2026-12-31T01:35:00Z",
+    "link_title_contains": "Elijah and Elisha",
+    "title": "Naaman in the Jordan (2 Kings 5)",
+    "description": "Watch the full story, told slowly and calmly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nLamplight Scripture tells calm Bible stories for sleep and rest. Scripture text: World English Bible (public domain). Narration is AI-generated.\n\n#BibleStories #Elijah #Shorts",
+    "tags": [
+      "bible stories",
+      "bible stories for sleep",
+      "bible story",
+      "sleep story",
+      "calm bible reading",
+      "world english bible",
+      "lamplight scripture",
+      "naaman",
+      "elisha",
+      "2 kings 5",
+      "jordan river",
+      "naaman the leper"
+    ],
+    "hook": "Why Would a General Wash Seven Times?",
+    "source": "elijah ch12",
     "format": "anim-v3",
     "done": false
   }
