@@ -1,0 +1,13 @@
+{
+ "text": "𝗙𝗨𝗡𝗗𝗜𝗡𝗚: India's government leads $27M seed for Soket AI\n→ ~$21M is compute and storage, ~$6M private\n→ Open-weight Eka-1: 26.3B params, Apache 2.0\n→ 120B model due Q1 2027, per TechCrunch",
+ "image": "inf-2026-12-01-1315.png",
+ "created_at": "2026-12-01T18:39:40+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2127835052369121680",
+ "posted_at": "2026-12-01T18:39:48.810086+00:00",
+ "confirmed_live": true
+}
