@@ -1,0 +1,68 @@
+name: Pinterest - post fresh pins
+
+on:
+  schedule:
+    - cron: "50 */3 * * *"      # every 3 hours at :50 (US + UK daytime is covered; per-account daily cap applies)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "post = publish, dry = only list, first = one-time test pin per account"
+        default: "dry"
+        type: choice
+        options: [dry, post, first]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pinterest
+  cancel-in-progress: false
+
+jobs:
+  pins:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            igpost.py
+            pinterest
+            status
+            ytq/shorts.json
+            lamplight/queue.json
+            sleepy/queue.json
+            warmmug/published.json
+            warmmug/shorts.json
+            money/posted
+            adda/posted
+            usfin/credit/posted
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Post pins
+        env:
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_API_BASE: ${{ vars.PINTEREST_API_BASE || 'https://api.pinterest.com/v5' }}
+          PINTEREST_REFRESH_LAMPLIGHT: ${{ secrets.PINTEREST_REFRESH_LAMPLIGHT }}
+          PINTEREST_REFRESH_SLEEPY: ${{ secrets.PINTEREST_REFRESH_SLEEPY }}
+          PINTEREST_REFRESH_WARMMUG: ${{ secrets.PINTEREST_REFRESH_WARMMUG }}
+          PINTEREST_REFRESH_PAYCHECK: ${{ secrets.PINTEREST_REFRESH_PAYCHECK }}
+          PINTEREST_REFRESH_CREDIT: ${{ secrets.PINTEREST_REFRESH_CREDIT }}
+          PINTEREST_REFRESH_ADDA: ${{ secrets.PINTEREST_REFRESH_ADDA }}
+          MONEY_FB_PAGE_ID: ${{ secrets.MONEY_FB_PAGE_ID }}
+          MONEY_FB_PAGE_TOKEN: ${{ secrets.MONEY_FB_PAGE_TOKEN }}
+          CREDIT_FB_PAGE_ID: ${{ secrets.CREDIT_FB_PAGE_ID }}
+          CREDIT_FB_PAGE_TOKEN: ${{ secrets.CREDIT_FB_PAGE_TOKEN }}
+          ADDA_FB_PAGE_ID: ${{ secrets.ADDA_FB_PAGE_ID }}
+          ADDA_FB_PAGE_TOKEN: ${{ secrets.ADDA_FB_PAGE_TOKEN }}
+        run: python pinterest/poster.py ${{ github.event_name == 'schedule' && 'post' || inputs.mode }}
+      - name: Save ledger
+        if: always()
+        run: |
+          git config user.name "pinterest-bot"; git config user.email "bot@users.noreply.github.com"
+          git add status/pinterest_done.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "pinterest ledger" && git pull -q --rebase && git push -q)
