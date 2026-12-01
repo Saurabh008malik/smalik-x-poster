@@ -1,0 +1,48 @@
+name: Threads - mirror fresh posts
+
+on:
+  schedule:
+    - cron: "40 * * * *"      # hourly at :40, after the Facebook posts of the hour are live
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "post = publish, dry = only list what would be posted"
+        default: "post"
+        type: choice
+        options: [post, dry]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: threads
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Mirror to Threads
+        env:
+          THREADS_TOKEN_CKB: ${{ secrets.THREADS_TOKEN_CKB }}
+          THREADS_TOKEN_PAYCHECK: ${{ secrets.THREADS_TOKEN_PAYCHECK }}
+          THREADS_TOKEN_ADDA: ${{ secrets.THREADS_TOKEN_ADDA }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          MONEY_FB_PAGE_ID: ${{ secrets.MONEY_FB_PAGE_ID }}
+          MONEY_FB_PAGE_TOKEN: ${{ secrets.MONEY_FB_PAGE_TOKEN }}
+          ADDA_FB_PAGE_ID: ${{ secrets.ADDA_FB_PAGE_ID }}
+          ADDA_FB_PAGE_TOKEN: ${{ secrets.ADDA_FB_PAGE_TOKEN }}
+        run: python threads/mirror.py ${{ inputs.mode == 'dry' && 'dry' || '' }}
+      - name: Save ledger
+        if: always()
+        run: |
+          git config user.name "threads-bot"; git config user.email "bot@users.noreply.github.com"
+          git add status/threads_done.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "threads ledger" && git pull -q --rebase && git push -q)
