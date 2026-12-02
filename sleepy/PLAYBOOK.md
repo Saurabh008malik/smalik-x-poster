@@ -86,3 +86,9 @@ Applies to The Sleepy Biographer AND Lamplight Scripture Shorts from now on (and
 - tools/anim_short.py wrote ~300 MB per Short at crf 19 (dust + grain do not compress); it now caps video at 5 Mbps (about 40 MB per Short).
 - 2.4 GB long video: push the backup branch in groups of 7 parts (one push per ~630 MB).
 - Lamplight Shorts lamplight-11..24 (v1/v2) have no stored spec, so they cannot be remade with the same text; remake the sleepy ones and v3+ instead.
+
+### Notes from video 10 (Beethoven, 2 Dec 2026)
+- Fresh container: Kokoro files come from the kokoro-onnx GitHub release (thewh1teagle/kokoro-onnx, model-files-v1.0) and EDSR_x4.pb from raw.githubusercontent.com; github.com/google/fonts is NOT reachable from a scheduled run, so Gloock and Crimson Pro are taken from npm (@fontsource/gloock, @fontsource/crimson-pro, latin-400 woff2) and converted to .ttf with fontTools (pip fonttools brotli).
+- Commons search terms give mixed results; category jobs in the fetch-assets config ({"category": "Portraits of Ludwig van Beethoven", ...}) were much better (bee5: 121 pictures). Several Commons "jpg" files are really PNG with huge text chunks: re-save every picture as real JPEG before use (PngImagePlugin.MAX_TEXT_CHUNK).
+- Handwritten letters/manuscripts behind Short captions are unreadable: tone them down first (contrast 0.4 + sepia colorize) before anim_short.py.
+- ytq/shorts.json and ytq/comments.json use indent=2; status/yt-buffer.json uses indent=1. Keep the file's own indent when rewriting JSON.
