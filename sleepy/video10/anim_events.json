@@ -1,0 +1,107 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/bee/anim/title.mp4"
+ },
+ {
+  "t": 673.1133333333333,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch02.mp4"
+ },
+ {
+  "t": 1227.179043533311,
+  "secs": 12.0,
+  "path": "/home/claude/bee/anim/q_neefe.mp4"
+ },
+ {
+  "t": 1332.7013333333334,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch03.mp4"
+ },
+ {
+  "t": 1999.612,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch04.mp4"
+ },
+ {
+  "t": 2163.72366640824,
+  "secs": 20.0,
+  "path": "/home/claude/bee/anim/map1.mp4"
+ },
+ {
+  "t": 2672.224,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch05.mp4"
+ },
+ {
+  "t": 3091.5202540538335,
+  "secs": 12.0,
+  "path": "/home/claude/bee/anim/q_fate.mp4"
+ },
+ {
+  "t": 3267.0226666666667,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch06.mp4"
+ },
+ {
+  "t": 3614.549752563787,
+  "secs": 12.0,
+  "path": "/home/claude/bee/anim/q_art.mp4"
+ },
+ {
+  "t": 3854.2560000000003,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch07.mp4"
+ },
+ {
+  "t": 4517.825333333334,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch08.mp4"
+ },
+ {
+  "t": 5161.272000000001,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch09.mp4"
+ },
+ {
+  "t": 5263.248647816148,
+  "secs": 20.0,
+  "path": "/home/claude/bee/anim/map2.mp4"
+ },
+ {
+  "t": 5348.229187662938,
+  "secs": 12.0,
+  "path": "/home/claude/bee/anim/q_beloved.mp4"
+ },
+ {
+  "t": 5775.422666666667,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch10.mp4"
+ },
+ {
+  "t": 6280.119294564444,
+  "secs": 12.0,
+  "path": "/home/claude/bee/anim/q_heart.mp4"
+ },
+ {
+  "t": 6386.776000000001,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch11.mp4"
+ },
+ {
+  "t": 6957.424130556856,
+  "secs": 12.0,
+  "path": "/home/claude/bee/anim/q_strength.mp4"
+ },
+ {
+  "t": 7017.729333333335,
+  "secs": 7.0,
+  "path": "/home/claude/bee/anim/ch12.mp4"
+ },
+ {
+  "t": 7517.729808221227,
+  "secs": 12.0,
+  "path": "/home/claude/bee/anim/q_grill.mp4"
+ }
+]

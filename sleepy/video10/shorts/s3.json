@@ -1,0 +1,16 @@
+{
+ "channel": "sleepy",
+ "hook": "Why Beethoven Scratched Out Napoleon's Name",
+ "text": "Beethoven admired Napoleon Bonaparte, the young First Consul of France, and planned to name a great new symphony after him. Then, in May eighteen hundred and four, news reached Vienna that Napoleon had made himself Emperor. According to Beethoven's pupil Ferdinand Ries, he flew into a rage and tore the title page in half. A surviving copy of the score shows the name Bonaparte scratched out so hard that the pen went through the paper. The symphony was published with a new name: Sinfonia Eroica, to celebrate the memory of a great man.",
+ "images": [
+  "/home/claude/bee/shorts/img/nap_021.jpg",
+  "/home/claude/bee/shorts/img/t3rob_007.jpg",
+  "/home/claude/bee/shorts/img/t3cor_004.jpg",
+  "/home/claude/bee/shorts/img/t3lob_011.jpg",
+  "/home/claude/bee/shorts/img/nap_022.jpg"
+ ],
+ "long_title": "Beethoven: Music Out of Silence",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb"
+}

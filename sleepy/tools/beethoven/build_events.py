@@ -12,7 +12,7 @@ def at(n,needle):
 A=B+'/anim/'
 ev=[dict(t=0.0,secs=24.0,path=A+'title.mp4')]
 for n in range(2,13): ev.append(dict(t=starts[n],secs=7.0,path=A+f'ch{n:02d}.mp4'))
-ev+=[dict(t=at(2,'He did not forget it'),secs=12.0,path=A+'q_neefe.mp4'),
+ev+=[dict(t=at(2,'Ludwig did not forget it'),secs=12.0,path=A+'q_neefe.mp4'),
 dict(t=at(4,'The journey took about a week'),secs=20.0,path=A+'map1.mp4'),
 dict(t=at(5,'The girl was probably'),secs=12.0,path=A+'q_fate.mp4'),
 dict(t=at(6,'So he decided to go on'),secs=12.0,path=A+'q_art.mp4'),
