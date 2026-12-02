@@ -1,0 +1,14 @@
+{
+ "text": "𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: AWS previews Athena powered by DuckDB\n→ Unveiled at today's Data & AI keynote\n→ Claims up to 2x faster queries, 50% lower cost (per a recap)\n→ Preview only; pricing not announced\nWhy it matters: Amazon owns DuckDB's maker.",
+ "image": "inf-2026-12-02-1030.png",
+ "created_at": "2026-12-02T15:43:43+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://dev.to/zubair933/aws-greenlight-iam-for-agents-aws-context-breaking-down-swamis-reinvent-2026-keynote-41bb",
+  "https://aws.amazon.com/blogs/big-data/aws-and-ducklabs-building-the-future-of-analytics-together/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2128153168785920467",
+ "posted_at": "2026-12-02T15:43:53.653652+00:00",
+ "confirmed_live": true
+}
