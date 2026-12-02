@@ -600,7 +600,12 @@
     ],
     "hook": "He looked up and saw Benjamin",
     "source": "lamplight_v2 ch8",
-    "done": false
+    "done": true,
+    "long_title": "The Story of Joseph: Fall Asleep to the Whole Story | Bible Stories for Sleep",
+    "video_id": "nBIz3EUyzGE",
+    "posted_at": "2026-12-02T01:58:44+00:00",
+    "long_url": "https://youtu.be/Ct3CDo4hROU",
+    "comment_done": true
   },
   {
     "id": "lamplight-21",
@@ -1294,9 +1299,14 @@
     ],
     "hook": "One button, the whole Empire",
     "source": "victoria ch11",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-11-30"
+    "remade": "2026-11-30",
+    "long_title": "Queen Victoria: A Long Reign, a Quiet Heart | Biography for Sleep",
+    "video_id": "uGQuqtXW-7I",
+    "posted_at": "2026-12-02T01:58:49+00:00",
+    "long_url": "https://youtu.be/7Ndj1EozRC0",
+    "comment_done": true
   },
   {
     "id": "lamplight-25",
