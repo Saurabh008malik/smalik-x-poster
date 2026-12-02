@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗟𝗜𝗧𝗧𝗢𝗡 𝗞𝗔 𝗪𝗢𝗥𝗟𝗗 𝗥𝗘𝗖𝗢𝗥𝗗! 🧤🔥 | 2026-11-18-evening
-- [reel] score 0.0 | 𝗟𝗜𝗧𝗧𝗢𝗡 𝗡𝗘 𝗧𝗢𝗗𝗔 𝟰𝟳 𝗦𝗔𝗔𝗟 𝗣𝗨𝗥𝗔𝗡𝗔 𝗥𝗘𝗖𝗢𝗥𝗗! 🧤😳 | 2026-11-18-evening-reel
-- [card] score 0.0 | 𝗧𝗢𝗦𝗦 𝗨𝗣𝗗𝗔𝗧𝗘: 𝗘𝗡𝗚𝗟𝗔𝗡𝗗 𝗕𝗔𝗧 𝗙𝗜𝗥𝗦𝗧! 🏏 | 2026-11-18-flash-0900
+- [card] score 0.0 | 𝗣𝗔𝗞 𝗟𝗘𝗔𝗗 𝗕𝗬 𝟭𝟱𝟯! 🇵🇰🔥 | 2026-11-18-flash-2100
+- [card] score 0.0 | 𝗡𝗭 𝗞𝗔 𝗣𝗔𝗖𝗘 𝗣𝗟𝗔𝗡 𝗖𝗟𝗘𝗔𝗥! 🇳🇿🔥 | 2026-11-18-flash-2230
+- [card] score 0.0 | 𝗛𝗔𝗥𝗠𝗘𝗥 𝗞𝗔 𝟲/𝟱𝟭, 𝗦𝗔 𝗞𝗜 𝗝𝗔𝗜𝗝𝗔𝗜𝗞𝗔𝗔𝗥! 🇿🇦🔥 | 2026-11-19-evening
 
 ## Average score by format
 
-- reel: 0.6 over 30 posts
-- card: 0.0 over 128 posts
+- reel: 0.6 over 33 posts
+- card: 0.0 over 125 posts
 - text: 0.0 over 23 posts
