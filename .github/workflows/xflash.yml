@@ -32,6 +32,7 @@ on:
 permissions:
   contents: write
   id-token: write
+  actions: write
 
 concurrency:
   group: xflash
@@ -218,3 +219,11 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "X flash ${{ steps.s.outputs.date }} ${{ steps.s.outputs.key }}"
           for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break || sleep 5; done; git diff --quiet origin/main HEAD
+
+      # Threads mirror: GitHub did not fire its own hourly cron or a workflow_run trigger, so kick it from here (this workflow runs every ~30 min)
+      - name: Kick Threads mirror
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/threads.yml/dispatches" -f ref=main -f 'inputs[mode]=post' || true
