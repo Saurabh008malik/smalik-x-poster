@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗖𝗼𝗺𝗺𝗲𝗻𝘁𝘀 𝗸𝗮 𝗿𝗲𝗽𝗹𝘆 𝗸𝗮𝗿𝗻𝗲 𝗸𝗮 𝘀𝗮𝗵𝗶 𝘁𝗮𝗿𝗶𝗸𝗮 💬 | 2026-11-18-01
-- [reel] score 0.0 | 𝗗𝗮𝘆 𝟲: 𝗣𝗵𝗼𝗻𝗲 𝘀𝗲 𝗽𝗲𝗵𝗹𝗮 𝘃𝗶𝗱𝗲𝗼 𝗿𝗲𝗰𝗼𝗿𝗱 𝗸𝗮𝗿𝗼 🎙️ | 2026-11-18-02
-- [card] score 0.0 | 𝗔𝗮𝗽 𝗲𝗱𝗶𝘁𝗶𝗻𝗴 𝗸𝗶𝘀 𝗮𝗽𝗽 𝘀𝗲 𝗸𝗮𝗿𝘁𝗲 𝗵𝗼? ✂️ | 2026-11-18-03
+- [card] score 0.0 | 𝗖𝗵𝗮𝗻𝗻𝗲𝗹 𝗽𝗿𝗼𝗳𝗶𝗹𝗲 𝗸𝗮 𝗽𝗵𝗮𝗵𝗹𝗮 𝗶𝗺𝗽𝗿𝗲𝘀𝘀𝗶𝗼𝗻 𝘀𝗮𝗵𝗶 𝗸𝗮𝗿𝗼 🖼️ | 2026-11-19-01
+- [reel] score 0.0 | 𝗗𝗮𝘆 𝟳: 𝗣𝗮𝗵𝗹𝗲 𝘃𝗶𝗱𝗲𝗼 𝗸𝗮 𝗲𝗱𝗶𝘁 𝗸𝗮𝗿𝗼 ✂️ | 2026-11-19-02
+- [card] score 0.0 | 𝟯 𝗴𝗮𝗺𝗶𝗻𝗴 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 🎮 | 2026-11-19-03
 
 ## Average score by format
 
-- reel: 0.9 over 33 posts
-- card: 0.1 over 23 posts
+- reel: 0.9 over 34 posts
+- card: 0.1 over 22 posts
