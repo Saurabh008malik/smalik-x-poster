@@ -1,0 +1,13 @@
+{
+  "caption": "A full tank now costs about $52. ⛽\nThe AAA national average dipped under $3.50 a gallon, $3.49 on Dec 1, for the first time since March.\nThat's 15 gallons at $3.49 (our math, your tank may differ).\nHas your weekly gas bill changed lately?",
+  "first_comment": "What does a full tank cost you right now? 👇",
+  "sources": [
+    "https://www.wtnh.com/news/national/gas-prices-dip-below-3-50-for-first-time-since-early-march-aaa/",
+    "pattern: paycheck relatability / cost reveal"
+  ],
+  "instagram": {
+    "first_comment": "Send this to the person who always pays for gas. @paychecktruths 👇"
+  },
+  "video": "2026-12-02-05.mp4",
+  "publish_at": "2026-12-02T22:00:00+00:00"
+}

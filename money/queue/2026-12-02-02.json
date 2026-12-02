@@ -1,0 +1,13 @@
+{
+  "caption": "Credit card debt just hit a record $1.29 trillion. 💳\nThe New York Fed says balances rose about $22 billion last quarter, and total household debt reached $19.1 trillion.\nThe average card rate on accounts paying interest: 22.36%.\nIs paying down a card your priority this month?",
+  "first_comment": "If you carry a balance, what's your card's rate? 👇",
+  "sources": [
+    "https://bankingjournal.aba.com/2026/11/new-york-fed-total-household-debt-reached-19-1t-in-q3/",
+    "pattern: news number card"
+  ],
+  "instagram": {
+    "first_comment": "Does 22% feel normal to you yet? @paychecktruths 👇"
+  },
+  "image": "2026-12-02-02.jpg",
+  "publish_at": "2026-12-02T12:00:00+00:00"
+}
