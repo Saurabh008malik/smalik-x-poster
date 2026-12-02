@@ -1,0 +1,16 @@
+{
+ "channel": "sleepy",
+ "hook": "Who Was Beethoven's Immortal Beloved?",
+ "text": "After Beethoven died, his friends found a letter hidden among his papers. Ten small pages, written in pencil at a spa town in July, eighteen hundred and twelve. It begins: my angel, my all, my very self. It ends: ever yours, ever mine, ever ours. It never names her. For two hundred years, people have argued about who she was. Antonie Brentano? Josephine Brunsvik? There is no certain answer, and there may never be. The letter was never meant for us.",
+ "images": [
+  "/home/claude/bee/shorts/img/s2let_014_soft.jpg",
+  "/home/claude/bee/shorts/img/s2ant_013.jpg",
+  "/home/claude/bee/shorts/img/s2let_015_soft.jpg",
+  "/home/claude/bee/shorts/img/s2let_016_soft.jpg",
+  "/home/claude/bee/shorts/img/s2let_017_soft.jpg"
+ ],
+ "long_title": "Beethoven: Music Out of Silence",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb"
+}

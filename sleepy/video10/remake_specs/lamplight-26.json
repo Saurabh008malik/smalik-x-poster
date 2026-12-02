@@ -1,0 +1,16 @@
+{
+ "channel": "lamplight",
+ "hook": "The Bush That Burned but Was Not Consumed",
+ "text": "Moses led the flock to the back of the wilderness, and came to God's mountain, to Horeb. He looked, and behold, the bush burned with fire, and the bush was not consumed. God called to him out of the middle of the bush, and said, Moses! Moses! He said, Here I am. He said, Take off your sandals, for the place you are standing on is holy ground.",
+ "images": [
+  "/home/claude/remake/img/r26bush_000.jpg",
+  "/home/claude/remake/img/r26hor_011.jpg",
+  "/home/claude/remake/img/r26hor_012.jpg",
+  "/home/claude/remake/img/r26sin_009.jpg",
+  "/home/claude/remake/img/r26hor_013.jpg"
+ ],
+ "long_title": "Exodus: Moses and the Sea",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us"
+}

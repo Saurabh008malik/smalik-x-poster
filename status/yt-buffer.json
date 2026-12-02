@@ -354,12 +354,24 @@
    "channel": "sleepy",
    "slot": "2026-12-16",
    "title": "Beethoven: Music Out of Silence",
-   "status": "made-in-progress",
+   "status": "ready-cloud",
    "work_branch": "work-sleepy-beethoven",
    "repo_folder": "sleepy/video10",
    "started": "2026-12-02",
    "playlist": "Artists & Writers for Sleep",
-   "topic_source": "Notion blueprint topic bank (Beethoven); slot lands on his baptism anniversary (17 Dec 1770), no vidIQ"
+   "topic_source": "Notion blueprint topic bank (Beethoven); slot lands on his baptism anniversary (17 Dec 1770), no vidIQ",
+   "backup_branch": "backup-sleepy-beethoven",
+   "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2026-12-16 Beethoven: Music Out of Silence",
+   "drive_folder_id": "1QRpGfwqIsUmnB72r0ssms9SsXCtiPEEU",
+   "duration": "2:07:56",
+   "schedule_utc": "2026-12-16T00:00:00Z",
+   "shorts": [
+    "sleepy-46",
+    "sleepy-47",
+    "sleepy-48",
+    "sleepy-49"
+   ],
+   "finished": "2026-12-02"
   }
  ],
  "updated": "2026-12-02",
