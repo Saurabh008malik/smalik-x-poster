@@ -1,0 +1,21 @@
+{
+  "caption": "Someone can take out student loans in your name without you knowing.\nIt's called ghost student fraud: stolen identities enroll in classes and collect aid.\nVictims often find out only when the debt goes past due.\nHave you checked StudentAid.gov for aid in your name?",
+  "first_comment": "Have you ever found something on your credit report you didn't recognize? 👇",
+  "sources": [
+    "https://www.aol.com/articles/ghost-student-scams-identity-theft-160000000.html",
+    "pattern: nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Would you notice a loan you never took out? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "$0",
+    "kicker": "CARD TRAP",
+    "headline": "A loan in your name <em>you never took</em>",
+    "sub": "Freeze credit, check StudentAid.gov",
+    "theme": "red",
+    "source": "Source: Investopedia"
+  },
+  "video": "2026-12-03-05.mp4",
+  "publish_at": "2026-12-03T22:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "47% of buy-now-pay-later users say they paid a plan late in the past year.\nThat's up from 41% in 2025 and 34% in 2024.\nMost say it was a week late or less, but late fees and credit reporting can still follow.\nHave you ever lost track of a pay-later due date?",
+  "first_comment": "Which pay-later due date is easiest for you to forget? 👇",
+  "sources": [
+    "https://www.lendingtree.com/personal/buy-now-pay-later-loan-statistics/",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Be honest: how many pay-later plans are active for you right now? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "47%",
+    "kicker": "DEBT REALITY",
+    "headline": "of pay-later users paid <em>late</em> last year",
+    "sub": "Up from 34% in 2024",
+    "theme": "red",
+    "source": "Source: LendingTree survey, Mar 2026"
+  },
+  "video": "2026-12-03-01.mp4",
+  "publish_at": "2026-12-03T15:00:00+00:00"
+}

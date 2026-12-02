@@ -1,0 +1,21 @@
+{
+  "caption": "Hard inquiries don't haunt you forever.\nFICO only counts inquiries from the last 12 months in your score, even though they stay on your report for 2 years.\nShopping for a loan is not a life sentence.\nWhat did you think the number was?",
+  "first_comment": "What did you think hard inquiries cost you? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+    "pattern: myth-buster nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Did you believe inquiries last forever? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "12 mo",
+    "kicker": "CREDIT MYTH",
+    "headline": "Hard inquiries count for <em>12 months</em>, not forever",
+    "sub": "They stay visible on your report for 2 years",
+    "theme": "gold",
+    "source": "Source: myFICO"
+  },
+  "video": "2026-12-03-03.mp4",
+  "publish_at": "2026-12-03T18:00:00+00:00"
+}

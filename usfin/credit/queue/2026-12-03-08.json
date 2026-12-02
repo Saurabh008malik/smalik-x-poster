@@ -1,0 +1,17 @@
+{
+  "caption": "A credit score is a snapshot, not a verdict.\nPayment history is the biggest piece at 35%, and it keeps updating every month.\nToday's habits matter more than last year's mistake.",
+  "first_comment": "",
+  "sources": [
+    "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+    "pattern: reassurance"
+  ],
+  "card": {
+    "kicker": "SCORE TRUTH",
+    "headline": "One bad month is not your <em>whole story</em>",
+    "sub": "Payment history is 35% of a FICO score",
+    "theme": "gold",
+    "source": "Source: myFICO"
+  },
+  "image": "2026-12-03-08.jpg",
+  "publish_at": "2026-12-03T18:00:00+00:00"
+}

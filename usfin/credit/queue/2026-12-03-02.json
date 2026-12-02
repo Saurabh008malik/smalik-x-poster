@@ -1,0 +1,21 @@
+{
+  "caption": "Your credit card delinquency rate is falling, not rising.\nThe Fed's 30+ day rate on bank cards was 2.83% in Q3, down from 2.95% a year earlier.\nBalances are still huge, but more people are paying on time than the headlines suggest.\nDoes that match what you see around you?",
+  "first_comment": "Do you feel better or worse about debt than a year ago? 👇",
+  "sources": [
+    "https://wolfstreet.com/2026/12/01/credit-card-delinquencies-balances-debt-to-income-payment-volume-credit-limits-in-q3-2026-americans-and-their-plastic/",
+    "pattern: news explainer"
+  ],
+  "instagram": {
+    "first_comment": "Better or worse than last year? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "2.83%",
+    "kicker": "NEWS",
+    "headline": "Card delinquencies <em>dipped</em> from 2.95% a year ago",
+    "sub": "30+ days late, bank cards, Q3 2026",
+    "theme": "blue",
+    "source": "Source: Federal Reserve data via Wolf Street"
+  },
+  "image": "2026-12-03-02.jpg",
+  "publish_at": "2026-12-03T12:00:00+00:00"
+}

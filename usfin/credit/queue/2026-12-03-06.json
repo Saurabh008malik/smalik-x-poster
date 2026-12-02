@@ -1,0 +1,21 @@
+{
+  "caption": "Late fee on a pay-later plan? Ask for it back.\nIn LendingTree's November tracker, 89% of users who asked for a late-fee waiver got it reduced or removed.\nIt costs one message. Check your own plan's terms.\nHave you ever asked a lender to waive a fee?",
+  "first_comment": "Has a lender ever waived a fee for you? 👇",
+  "sources": [
+    "https://www.lendingtree.com/personal/buy-now-pay-later-loan-statistics/",
+    "pattern: if X happens, say this"
+  ],
+  "instagram": {
+    "first_comment": "Did asking work for you? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "89%",
+    "kicker": "CREDIT HABIT",
+    "headline": "Ask for the late fee to be <em>waived</em>",
+    "sub": "Most who asked got it reduced or removed",
+    "theme": "green",
+    "source": "Source: LendingTree BNPL tracker, Nov 2026"
+  },
+  "image": "2026-12-03-06.jpg",
+  "publish_at": "2026-12-03T16:00:00+00:00"
+}

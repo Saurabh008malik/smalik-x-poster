@@ -1,0 +1,21 @@
+{
+  "caption": "$4.39 trillion.\nThat's how much unused credit Americans have available, a record, per NY Fed data.\nLimits are up $345B in a year to $5.67T, and balances are $1.28T.\nDo you use your available credit or leave it alone?",
+  "first_comment": "How much of your limit do you actually use? 👇",
+  "sources": [
+    "https://wolfstreet.com/2026/12/01/credit-card-delinquencies-balances-debt-to-income-payment-volume-credit-limits-in-q3-2026-americans-and-their-plastic/",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Do you leave your limit alone? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "$4.39T",
+    "kicker": "NEWS",
+    "headline": "Unused credit in America hit a <em>record</em>",
+    "sub": "Limits $5.67T, balances $1.28T",
+    "theme": "blue",
+    "source": "Source: NY Fed data via Wolf Street"
+  },
+  "video": "2026-12-03-07.mp4",
+  "publish_at": "2026-12-04T01:00:00+00:00"
+}
