@@ -3,6 +3,11 @@ name: Threads - mirror fresh posts
 on:
   schedule:
     - cron: "40 * * * *"      # hourly at :40, after the Facebook posts of the hour are live
+  workflow_run:              # GitHub drops hourly crons on new workflows; ride on the workflows that do run every ~30 min
+    workflows:
+      - "X + Cricket Ki Baat news flash (fresh news only)"
+      - "Money page - publish due posts"
+    types: [completed]
   workflow_dispatch:
     inputs:
       mode:
