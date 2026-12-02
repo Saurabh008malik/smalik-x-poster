@@ -1,0 +1,21 @@
+{
+  "caption": "The average rate on cards that actually carry a balance: 22.36%.\n\nThat's the Fed's Q3 2026 figure, up from 22.15% last quarter.\nAcross all accounts it's 21.19%.\n\nWhat APR is on your main card?",
+  "first_comment": "What's the APR on your main card right now? Honest guess is fine. 👇",
+  "sources": [
+    "https://www.lendingtree.com/credit-cards/study/average-credit-card-interest-rate-in-america/",
+    "pattern: simple fact with numbers"
+  ],
+  "instagram": {
+    "first_comment": "Do you know your APR without looking? @creditscoretruths"
+  },
+  "card": {
+    "big": "22.36%",
+    "kicker": "NEWS",
+    "headline": "Average APR on cards <em>carrying a balance</em>, Q3 2026",
+    "sub": "Up from 22.15% in Q2",
+    "theme": "blue",
+    "source": "Source: Federal Reserve G.19 via LendingTree"
+  },
+  "image": "2026-12-02-02.jpg",
+  "publish_at": "2026-12-02T12:00:00+00:00"
+}

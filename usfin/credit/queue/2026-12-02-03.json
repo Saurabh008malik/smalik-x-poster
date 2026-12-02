@@ -1,0 +1,21 @@
+{
+  "caption": "Freezing your credit costs $0.\n\nSince 2018, federal law says Equifax, Experian and TransUnion can't charge to place or lift a freeze.\nWatch out for paid \"locks\" with monthly fees.\n\nHave you ever frozen yours?",
+  "first_comment": "Have you frozen your credit, or is it still on your to-do list? 👇",
+  "sources": [
+    "https://consumer.ftc.gov/blog/2018/09/free-credit-freezes-are-here",
+    "pattern: myth-buster with proof"
+  ],
+  "instagram": {
+    "first_comment": "Freeze or lock: which one do you use? @creditscoretruths"
+  },
+  "card": {
+    "big": "$0",
+    "kicker": "CREDIT MYTH",
+    "headline": "A credit freeze is <em>free</em> by federal law",
+    "sub": "A \"lock\" can cost monthly",
+    "theme": "green",
+    "source": "Source: FTC"
+  },
+  "video": "2026-12-02-03.mp4",
+  "publish_at": "2026-12-02T18:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "38 points.\n\nThat's how much FICO Scores fell on average for about 3.2 million people with a recent student-loan delinquency, year over year.\nPeople who kept paying gained 6.\n\nHas a missed payment ever cost you points?",
+  "first_comment": "Did a late payment ever show up on your report out of nowhere? 👇",
+  "sources": [
+    "https://placera.se/pressmeddelanden/fair-isaac-fico-score-credit-insights-report-average-fico-score-holds-steady-at-714-as-consumers-show-resilience-20260825",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Have you checked your report since your last late payment? @creditscoretruths"
+  },
+  "card": {
+    "big": "38",
+    "kicker": "SCORE TRUTH",
+    "headline": "Points lost, on average, after a <em>student-loan</em> delinquency",
+    "sub": "Consistent payers gained 6",
+    "theme": "red",
+    "source": "Source: FICO"
+  },
+  "video": "2026-12-02-01.mp4",
+  "publish_at": "2026-12-02T15:00:00+00:00"
+}

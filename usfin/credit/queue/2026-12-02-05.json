@@ -1,0 +1,21 @@
+{
+  "caption": "$3,000 on a card at 22.36% APR.\n\nIf you only pay the minimum, interest alone runs about $56 a month (roughly $3,000 × 22.36% ÷ 12).\nThat's $56 for nothing but waiting.\n\nWould you pay a $56 subscription for that? Be honest.",
+  "first_comment": "Which would hurt more: $56 a month in interest, or a $56 subscription? 👇",
+  "sources": [
+    "https://www.lendingtree.com/credit-cards/study/average-credit-card-interest-rate-in-america/",
+    "pattern: what it really costs"
+  ],
+  "instagram": {
+    "first_comment": "What's the biggest balance you've ever carried? @creditscoretruths"
+  },
+  "card": {
+    "big": "$56",
+    "kicker": "DEBT REALITY",
+    "headline": "A month of interest on <em>$3,000</em> at 22.36%",
+    "sub": "Estimate, before any payments",
+    "theme": "red",
+    "source": "Math based on Fed G.19 average APR"
+  },
+  "video": "2026-12-02-05.mp4",
+  "publish_at": "2026-12-02T22:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "66% of Gen Z uses buy now, pay later.\n\nFICO's survey says 41% of all Americans use it, versus 16% of Boomers.\nSplit payments feel small, but they're still payments you have to track.\n\nDo you use BNPL?",
+  "first_comment": "Do you use pay-later plans, and do you track them somewhere? 👇",
+  "sources": [
+    "https://placera.se/pressmeddelanden/fair-isaac-fico-score-credit-insights-report-average-fico-score-holds-steady-at-714-as-consumers-show-resilience-20260825",
+    "pattern: then vs now / generations"
+  ],
+  "instagram": {
+    "first_comment": "Which generation are you in, and do you use BNPL? @creditscoretruths"
+  },
+  "card": {
+    "big": "66%",
+    "kicker": "NEWS",
+    "headline": "of Gen Z uses <em>buy now, pay later</em>",
+    "sub": "41% of all Americans do",
+    "theme": "blue",
+    "source": "Source: FICO survey"
+  },
+  "video": "2026-12-02-07.mp4",
+  "publish_at": "2026-12-03T01:00:00+00:00"
+}
