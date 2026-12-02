@@ -1,0 +1,14 @@
+{
+ "text": "𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: AWS previews Greenlight to rein in AI agents\n→ Turns plain-language rules into fixed controls agents can't bypass\n→ IAM for Agents gives each agent its own identity\n→ Both in preview; pricing not announced",
+ "image": "inf-2026-12-02-0945.png",
+ "created_at": "2026-12-02T15:14:44+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://x.com/SwamiSivasubram/status/2127839398620446877",
+  "https://dev.to/zubair933/aws-greenlight-iam-for-agents-aws-context-breaking-down-swamis-reinvent-2026-keynote-41bb"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2128145869895602495",
+ "posted_at": "2026-12-02T15:14:53.443864+00:00",
+ "confirmed_live": true
+}
