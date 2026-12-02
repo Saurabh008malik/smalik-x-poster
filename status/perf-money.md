@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | You can't control the rate. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-01-08
-- [card] score 0.0 | Run the 'one point' test before you fall in love with a house. 🏡 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-01-06
-- [reel] score 0.0 | A classic Thanksgiving dinner for 10 cost $58.63 this year. 🦃 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-01-05
-- [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-01-04
-- [reel] score 0.0 | Myth: rent only ever goes up. 🏢 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-01-03
+- [card] score 0.0 | Saving $20 won't change your life. 🌱 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-02-08
+- [card] score 0.0 | Signs you're doing better than you think. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-02-06
+- [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-02-04
+- [reel] score 0.0 | Myth: layoffs keep setting new records. 📉 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-02-03
+- [card] score 0.0 | Credit card debt just hit a record $1.29 trillion. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-02-02
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Cash or finance? 💳 | 2026-11-17-08
-- [card] score 0.0 | ACA health plan prices are going up again for 2027. 🏥 | 2026-11-18-01
-- [card] score 0.0 | Can someone explain why saving $200 a month feels harder every year? 😤 | 2026-11-18-02
+- [text] score 0.0 | Confession time. 👀 | 2026-11-18-06
+- [card] score 0.0 | Retail sales just posted a 13th straight monthly gain. 🛍️ | 2026-11-18-07
+- [card] score 0.0 | $100 vs $1,000, same habit, different weight. 💸 | 2026-11-18-08
 
 ## Average score by format
 
-- card: 0.0 over 69 posts
-- reel: 0.0 over 23 posts
-- text: 0.0 over 12 posts
+- card: 0.0 over 66 posts
+- text: 0.0 over 13 posts
+- reel: 0.0 over 25 posts
