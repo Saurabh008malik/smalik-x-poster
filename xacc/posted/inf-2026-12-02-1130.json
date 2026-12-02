@@ -1,0 +1,13 @@
+{
+ "text": "𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: AWS adds database branching to Aurora for AI agents\n→ Each agent gets an isolated copy of production data\n→ Agents work in parallel without touching the live database\n→ Pricing and availability not stated (ITPro)",
+ "image": "inf-2026-12-02-1130.png",
+ "created_at": "2026-12-02T17:15:10+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2128176182609002968",
+ "posted_at": "2026-12-02T17:15:20.589786+00:00",
+ "confirmed_live": true
+}
