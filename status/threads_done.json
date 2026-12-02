@@ -453,6 +453,14 @@
   "ckb/2026-12-01-flash-2230.json",
   "ckb/2026-12-01-morning-reel.json",
   "ckb/2026-12-01-morning.json",
+  "ckb/2026-12-02-flash-0730.json",
+  "ckb/2026-12-02-flash-0900.json",
+  "ckb/2026-12-02-flash-1030.json",
+  "ckb/2026-12-02-flash-1200.json",
+  "ckb/2026-12-02-flash-1330.json",
+  "ckb/2026-12-02-flash-1500.json",
+  "ckb/2026-12-02-morning-reel.json",
+  "ckb/2026-12-02-morning.json",
   "credit/2026-11-04-01.json",
   "credit/2026-11-04-02.json",
   "credit/2026-11-04-03.json",
@@ -660,7 +668,9 @@
   "credit/2026-12-01-02.json",
   "credit/2026-12-01-03.json",
   "credit/2026-12-01-04.json",
+  "credit/2026-12-01-05.json",
   "credit/2026-12-01-06.json",
+  "credit/2026-12-01-07.json",
   "credit/2026-12-01-08.json",
   "paycheck/2026-10-25-02.json",
   "paycheck/2026-10-25-reel.json",
@@ -963,7 +973,9 @@
   "paycheck/2026-12-01-02.json",
   "paycheck/2026-12-01-03.json",
   "paycheck/2026-12-01-04.json",
+  "paycheck/2026-12-01-05.json",
   "paycheck/2026-12-01-06.json",
+  "paycheck/2026-12-01-07.json",
   "paycheck/2026-12-01-08.json"
  ],
  "log": [
@@ -980,7 +992,10 @@
   "credit|2026-12-01T19:53:29.872693+00:00",
   "credit|2026-12-01T19:53:29.872693+00:00",
   "adda|2026-12-01T19:53:29.872693+00:00",
-  "adda|2026-12-01T19:53:29.872693+00:00"
+  "adda|2026-12-01T19:53:29.872693+00:00",
+  "ckb|2026-12-02T09:52:37.843248+00:00",
+  "ckb|2026-12-02T09:52:37.843248+00:00",
+  "ckb|2026-12-02T09:52:37.843248+00:00"
  ],
  "first": [
   "ckb",
