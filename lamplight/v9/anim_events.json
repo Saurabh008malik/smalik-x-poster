@@ -1,0 +1,107 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/lamp9/anim/title.mp4"
+ },
+ {
+  "t": 706.8226666666667,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch02.mp4"
+ },
+ {
+  "t": 935.83644781963,
+  "secs": 12.0,
+  "path": "/home/claude/lamp9/anim/q2.mp4"
+ },
+ {
+  "t": 1380.1599999999999,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch03.mp4"
+ },
+ {
+  "t": 1656.192174278846,
+  "secs": 12.0,
+  "path": "/home/claude/lamp9/anim/q3.mp4"
+ },
+ {
+  "t": 2056.124,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch04.mp4"
+ },
+ {
+  "t": 2263.581710348871,
+  "secs": 12.0,
+  "path": "/home/claude/lamp9/anim/q4.mp4"
+ },
+ {
+  "t": 2835.890666666666,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch05.mp4"
+ },
+ {
+  "t": 3528.9266666666663,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch06.mp4"
+ },
+ {
+  "t": 3576.290084119642,
+  "secs": 20.0,
+  "path": "/home/claude/lamp9/anim/map1.mp4"
+ },
+ {
+  "t": 3852.4521049645386,
+  "secs": 12.0,
+  "path": "/home/claude/lamp9/anim/q6.mp4"
+ },
+ {
+  "t": 4263.501333333333,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch07.mp4"
+ },
+ {
+  "t": 4321.378448217199,
+  "secs": 20.0,
+  "path": "/home/claude/lamp9/anim/map2.mp4"
+ },
+ {
+  "t": 4913.417333333333,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch08.mp4"
+ },
+ {
+  "t": 5240.286544094,
+  "secs": 12.0,
+  "path": "/home/claude/lamp9/anim/q8.mp4"
+ },
+ {
+  "t": 5628.298666666667,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch09.mp4"
+ },
+ {
+  "t": 6511.196,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch10.mp4"
+ },
+ {
+  "t": 7246.594666666667,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch11.mp4"
+ },
+ {
+  "t": 7655.982104669487,
+  "secs": 12.0,
+  "path": "/home/claude/lamp9/anim/q11.mp4"
+ },
+ {
+  "t": 8055.374666666667,
+  "secs": 7.0,
+  "path": "/home/claude/lamp9/anim/ch12.mp4"
+ },
+ {
+  "t": 8421.687618638185,
+  "secs": 12.0,
+  "path": "/home/claude/lamp9/anim/q12.mp4"
+ }
+]

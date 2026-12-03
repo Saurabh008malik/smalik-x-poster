@@ -1,0 +1,24 @@
+{
+ "channel": "lamplight",
+ "hook": "Fifteen Songs for the Road to Jerusalem",
+ "text": "Three times a year, pilgrims walked to Jerusalem for the great festivals. Almost every road climbs, and from Jericho the road rises more than three thousand feet through bare, dry hills. Fifteen psalms carry the heading, A Song of Ascents, and many readers believe they were sung on that journey. One of them begins at the foot of the hills. I will lift up my eyes to the hills. Where does my help come from? My help comes from the Lord, who made heaven and earth. He will not allow your foot to be moved. He who keeps you will not slumber. Behold, he who keeps Israel will neither slumber nor sleep.",
+ "images": [
+  "/home/claude/lamp9/simg/s3pj_019.jpg",
+  "/home/claude/lamp9/simg/s3jg_023.jpg",
+  "/home/claude/lamp9/simg/s3jg_022.jpg",
+  "/home/claude/lamp9/simg/s3jg_024.jpg"
+ ],
+ "long_title": "The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "title": "Songs of Ascents: The Pilgrims' Psalm (Psalm 121)",
+ "source": "psalms s3",
+ "tags": [
+  "psalm 121",
+  "songs of ascents",
+  "i will lift up my eyes to the hills",
+  "psalms for sleep",
+  "jerusalem pilgrims"
+ ]
+}
