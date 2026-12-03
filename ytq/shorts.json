@@ -365,7 +365,12 @@
     ],
     "hook": "Where is the lamb?",
     "source": "lamplight_v1 ch12",
-    "done": false
+    "done": true,
+    "long_title": "Fall Asleep to the Book of Genesis: Creation to Abraham | Bible Stories for Sleep",
+    "video_id": "L0Jx9sYfkys",
+    "posted_at": "2026-12-03T01:45:20+00:00",
+    "long_url": "https://youtu.be/dPbUTW_jKpo",
+    "comment_done": true
   },
   {
     "id": "lamplight-13",
@@ -1434,9 +1439,14 @@
     ],
     "hook": "A day of thanks",
     "source": "lincoln ch11",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-11-30"
+    "remade": "2026-11-30",
+    "long_title": "Abraham Lincoln: From Log Cabin to the White House | Biography for Sleep",
+    "video_id": "K0-JVBwfM-Q",
+    "posted_at": "2026-12-03T01:45:34+00:00",
+    "long_url": "https://youtu.be/E_GCDAMON5Q",
+    "comment_done": true
   },
   {
     "id": "sleepy-23",
