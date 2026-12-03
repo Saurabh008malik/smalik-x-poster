@@ -9,5 +9,7 @@
     "first_comment": "Send this to the person who always pays for gas. @paychecktruths 👇"
   },
   "video": "2026-12-02-05.mp4",
-  "publish_at": "2026-12-02T22:00:00+00:00"
+  "publish_at": "2026-12-02T22:00:00+00:00",
+  "skipped_at": "2026-12-03T00:15:29.137794+00:00",
+  "skip_reason": "slot passed while posting was down - cancelled, not posted late"
 }
