@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-02)
+# What performed best on this page (last 14 days, updated 2026-12-03)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗣𝗔𝗞 𝗟𝗘𝗔𝗗 𝗕𝗬 𝟭𝟱𝟯! 🇵🇰🔥 | 2026-11-18-flash-2100
-- [card] score 0.0 | 𝗡𝗭 𝗞𝗔 𝗣𝗔𝗖𝗘 𝗣𝗟𝗔𝗡 𝗖𝗟𝗘𝗔𝗥! 🇳🇿🔥 | 2026-11-18-flash-2230
 - [card] score 0.0 | 𝗛𝗔𝗥𝗠𝗘𝗥 𝗞𝗔 𝟲/𝟱𝟭, 𝗦𝗔 𝗞𝗜 𝗝𝗔𝗜𝗝𝗔𝗜𝗞𝗔𝗔𝗥! 🇿🇦🔥 | 2026-11-19-evening
+- [reel] score 0.0 | 𝗛𝗔𝗥𝗠𝗘𝗥 𝗡𝗘 𝗖𝗛𝗔𝗟𝗔𝗬𝗔 𝗝𝗔𝗗𝗢𝗢! 🔥🏏 | 2026-11-19-evening-reel
+- [card] score 0.0 | 𝗡𝗭 𝗡𝗘 𝗞𝗜𝗬𝗔 𝗖𝗢𝗠𝗘𝗕𝗔𝗖𝗞! 🇳🇿🏏 | 2026-11-19-flash-0900
 
 ## Average score by format
 
-- reel: 0.6 over 33 posts
+- reel: 0.5 over 35 posts
 - card: 0.0 over 125 posts
 - text: 0.0 over 23 posts
