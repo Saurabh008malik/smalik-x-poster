@@ -1,0 +1,25 @@
+{
+ "channel": "lamplight",
+ "hook": "America's First Printed Book Was a Psalm Book",
+ "text": "In sixteen forty, in Cambridge, Massachusetts, a small press printed a book of the Psalms in English verse. It is known today as the Bay Psalm Book, and it is the first book known to have been printed in British North America. The colonists wanted psalms they could sing together, so the translators turned the Hebrew into plain rhyming lines. Psalm twenty-three began, The Lord to me a shepherd is, want therefore shall not I. Only eleven copies are known to survive. In twenty thirteen, one of them sold at auction for more than fourteen million dollars.",
+ "images": [
+  "/home/claude/lamp9/simg/s4bp_033.jpg",
+  "/home/claude/lamp9/simg/s4pg_034.jpg",
+  "/home/claude/lamp9/simg/s4bp_030.jpg",
+  "/home/claude/lamp9/simg/s4bp_032.jpg",
+  "/home/claude/lamp9/simg/s4bp_029.jpg"
+ ],
+ "long_title": "The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "title": "The Bay Psalm Book: America's First Printed Book (1640)",
+ "source": "psalms s4",
+ "tags": [
+  "bay psalm book",
+  "psalm 23",
+  "psalms",
+  "1640",
+  "american history"
+ ]
+}

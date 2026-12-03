@@ -1,0 +1,25 @@
+{
+ "channel": "lamplight",
+ "hook": "There Is a Psalm on the Moon",
+ "text": "In July of nineteen sixty-nine, the first astronauts to walk on the Moon left behind a small silicon disc, about the size of a coin, etched with tiny messages of goodwill from leaders around the world. Among them was a message from Pope Paul the Sixth, and the words he chose came from Psalm eight, an ancient song about the night sky. When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained; what is man, that you think of him? What is the son of man, that you care for him? An ancient song about the moon and the stars now lies in the moon's own dust, looking back at the earth.",
+ "images": [
+  "/home/claude/lamp9/simg/s2gd_005.jpg",
+  "/home/claude/lamp9/simg/s2ap_013.jpg",
+  "/home/claude/lamp9/simg/s2gd_006.jpg",
+  "/home/claude/lamp9/simg/s2er_017.jpg",
+  "/home/claude/lamp9/simg/s2er_015.jpg"
+ ],
+ "long_title": "The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "title": "The Psalm Left on the Moon (Psalm 8)",
+ "source": "psalms s2",
+ "tags": [
+  "psalm 8",
+  "apollo 11",
+  "psalms for sleep",
+  "moon",
+  "when i consider your heavens"
+ ]
+}

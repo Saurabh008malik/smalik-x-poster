@@ -1,0 +1,24 @@
+{
+ "channel": "lamplight",
+ "hook": "The Psalm Monks Sang Every Night",
+ "text": "About fifteen hundred years ago, a monk named Benedict wrote a rule of life for monasteries. For the very last prayer of the day, sung just before sleep, he chose three psalms to be sung every night. The first was Psalm four. It begins with a cry for help, moves through worry, and then turns gently toward bed. Search your own heart on your bed, and be still. And it ends with these words. In peace I will both lay myself down and sleep, for you, the Lord alone, make me live in safety. For fifteen centuries, by candlelight, tired people have sung that line as the last thing before the silence of the night.",
+ "images": [
+  "/home/claude/lamp9/simg/s1sb_001.jpg",
+  "/home/claude/lamp9/simg/s1sb_002.jpg",
+  "/home/claude/lamp9/simg/s1sb_004.jpg",
+  "/home/claude/lamp9/simg/s1sb_000.jpg"
+ ],
+ "long_title": "The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "title": "The Psalm Monks Sang Before Sleep (Psalm 4)",
+ "source": "psalms s1",
+ "tags": [
+  "psalm 4",
+  "psalms for sleep",
+  "compline",
+  "rule of benedict",
+  "night prayer"
+ ]
+}

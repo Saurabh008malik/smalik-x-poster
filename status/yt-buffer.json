@@ -378,13 +378,25 @@
   {
    "channel": "lamplight",
    "slot": "2026-12-16",
-   "title": "The Psalms for Sleep: Songs of Rest and Quiet Trust",
-   "status": "made-in-progress",
+   "title": "The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace",
+   "status": "ready-cloud",
    "work_branch": "work-lamplight-psalms",
    "repo_folder": "lamplight/v9",
    "started": "2026-12-03",
    "playlist": "Bible Stories for Sleep",
-   "topic_source": "Notion blueprint 'next ideas' (Psalms for Sleep: slow reading of about 30 Psalms), no vidIQ"
+   "topic_source": "Notion blueprint 'next ideas' (Psalms for Sleep: slow reading of about 30 Psalms), no vidIQ",
+   "backup_branch": "backup-lamplight-psalms",
+   "drive_folder": "YouTube 2-week buffer/Lamplight Scripture/2026-12-16 The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace",
+   "drive_folder_id": "13YTuK8hZdJbIe35uzBQad3_7k0s3OEpW",
+   "duration": "2:30:37",
+   "schedule_utc": "2026-12-16T00:00:00Z",
+   "shorts": [
+    "lamplight-49",
+    "lamplight-50",
+    "lamplight-51",
+    "lamplight-52"
+   ],
+   "finished": "2026-12-03"
   }
  ],
  "updated": "2026-12-03",
@@ -403,7 +415,8 @@
   "2026-11-30: Saurabh away without laptop until ~14 Dec. Long videos are uploaded by the cloud uploader (sleepy-publish / lamplight-publish, queue.json with parts_branch + parts_dir + thumbnail_main), not the laptop. 9 Dec Marie Antoinette (p6Pcj3JMjEE) and The First Christmas (qhyRXECr3XU) scheduled from the cloud.",
   "2026-11-30 run: horizon 14 Dec. Made sleepy 12 Dec (Elizabeth I: From the Tower to the Throne, 2:24:18, 158 public-domain pictures at 30-45 s each, no repeats inside a chapter, 20 animations; backup-sleepy-elizabeth; metadata+thumbnails A/B in repo sleepy/video09 and Drive) and handed it to the cloud uploader: scheduled 44Z7e4HlDmw for 2026-12-12 00:00 UTC. Topic from the Notion blueprint topic bank (Elizabeth I), no vidIQ. 4 new anim-v3 Shorts sleepy-42..45 on feed-shorts-sleepy-10 for 23-26 Dec; first comment queued. Remade sleepy-21..24 as anim-v3 with fresh pictures (feed branches updated, dates/titles unchanged); fixed feed-shorts-sleepy-5 file names that did not match the queue (23_s4, 24_s2, 25_s3). Lamplight-11..24 (v1/v2) have no stored Short spec, so they are skipped by the remake. Still open: lamplight 12 Dec (next run). Shorts: sleepy to 26 Dec, lamplight to 27 Dec (1/day, no gaps). Warm Mug: mixes 27 Nov and 2 Dec planned; 7 Dec and 12 Dec have no plan entry: 0 untagged unused tracks; the monthly free-music task refills on 3 Dec. Short excerpts still plentiful.",
   "2026-12-01 run: horizon 15 Dec. Made lamplight 12 Dec (Elijah and Elisha: Fire on the Mountain and a Still Small Voice, 2:54:39, 151 public-domain pictures at 30-45 s, none repeated inside a chapter, 20 animations; backup-lamplight-elijah; metadata+thumbnails A/B in repo lamplight/v8 and Drive) and handed it to the cloud uploader: scheduled PeMZ_B16JsA for 2026-12-12 00:00 UTC. Topic from the Notion blueprint gaps (Kings prophets), no vidIQ. Scripture now parsed from open-bibles eng-web.usfx.xml (v8/tools/web.py). 4 new anim-v3 Shorts lamplight-45..48 on feed-shorts-lamplight-10 for 28-31 Dec; first comment queued. Remade sleepy-25, sleepy-26, sleepy-27 and lamplight-25 as anim-v3 with fresh pictures (feed branches updated, dates/titles unchanged; lamplight-25 uses 5 pictures, EDSR upscale skipped after an out-of-memory stop). All long slots to the horizon are now covered for both channels (next open: 16 Dec). Shorts: sleepy to 26 Dec, lamplight to 31 Dec (1/day, no gaps). Warm Mug: 2 Dec slow-tide mix has 12 tagged unused tracks; 7 Dec and 12 Dec still have no plan entry (0 untagged unused tracks); the monthly free-music task refills on 3 Dec. Short excerpts still plentiful.",
-  "2026-12-02 run: horizon 16 Dec. Made sleepy 16 Dec (Beethoven: Music Out of Silence, 2:07:56, 13.4K-word script fact-checked, 134 public-domain pictures at 30-45 s, none repeated inside a chapter, 21 animations incl. 7 quote cards and 2 maps; backup-sleepy-beethoven; metadata+thumbnails A/B in repo sleepy/video10 and Drive) and handed it to the cloud uploader: scheduled _ykFuFHfXrI for 2026-12-16 00:00 UTC (playlist Artists & Writers for Sleep). Topic from the Notion blueprint topic bank (Beethoven; slot is the eve of his baptism anniversary), no vidIQ. 4 new anim-v3 Shorts sleepy-46..49 on feed-shorts-sleepy-11 for 27-30 Dec; first comment queued. Remade lamplight-26, lamplight-27, sleepy-28, sleepy-29 as anim-v3 with fresh pictures (feed branches updated, dates/titles unchanged). Still open: lamplight 16 Dec (next run). Shorts: sleepy to 30 Dec, lamplight to 31 Dec (1/day, no gaps). Warm Mug: 2 Dec slow-tide mix posted; 7 Dec and 12 Dec still have no plan entry (0 unused tracks); the monthly free-music task refills on 3 Dec. Short excerpts still plentiful (77 tracks, 42 Shorts used)."
+  "2026-12-02 run: horizon 16 Dec. Made sleepy 16 Dec (Beethoven: Music Out of Silence, 2:07:56, 13.4K-word script fact-checked, 134 public-domain pictures at 30-45 s, none repeated inside a chapter, 21 animations incl. 7 quote cards and 2 maps; backup-sleepy-beethoven; metadata+thumbnails A/B in repo sleepy/video10 and Drive) and handed it to the cloud uploader: scheduled _ykFuFHfXrI for 2026-12-16 00:00 UTC (playlist Artists & Writers for Sleep). Topic from the Notion blueprint topic bank (Beethoven; slot is the eve of his baptism anniversary), no vidIQ. 4 new anim-v3 Shorts sleepy-46..49 on feed-shorts-sleepy-11 for 27-30 Dec; first comment queued. Remade lamplight-26, lamplight-27, sleepy-28, sleepy-29 as anim-v3 with fresh pictures (feed branches updated, dates/titles unchanged). Still open: lamplight 16 Dec (next run). Shorts: sleepy to 30 Dec, lamplight to 31 Dec (1/day, no gaps). Warm Mug: 2 Dec slow-tide mix posted; 7 Dec and 12 Dec still have no plan entry (0 unused tracks); the monthly free-music task refills on 3 Dec. Short excerpts still plentiful (77 tracks, 42 Shorts used).",
+  "2026-12-03 run: horizon 17 Dec. Made lamplight 16 Dec (The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace, 2:30:37, 32 psalm readings from the WEB with gentle history, fact-checked (Benedict's Compline psalms 4/91/134, Psalm 8 on the Apollo 11 disc, Mishnah Middot 2:5, Watts, Luther); 125 public-domain pictures (sets psalms1-4) at 30-45 s, none repeated inside a chapter; 21 animations incl. 7 scripture cards and 2 maps; backup-lamplight-psalms; metadata+thumbnails A/B in repo lamplight/v9 and Drive). Topic from the Notion blueprint 'next ideas' (Psalms for Sleep), no vidIQ. 8 small pictures (Utrecht Psalter, Aivazovsky, Polenov) left out instead of EDSR (EDSR x4 took 15+ min per picture on 2 shared cores). 4 new anim-v3 Shorts lamplight-49..52 on feed-shorts-lamplight-11 for 1-4 Jan 2027 (fresh pictures, set psalms_shorts); first comment queued. Remade lamplight-28 and lamplight-29 as anim-v3 (fresh pictures, set remake_1203; dates/titles unchanged); sleepy-30/31 (Austen) skipped this run: no fresh HD Austen pictures found. Shorts: sleepy to 30 Dec, lamplight to 4 Jan (1/day, no gaps to the horizon). All long slots to the horizon covered for both channels. Warm Mug: the 3 Dec monthly refill added only 2 new tracks, so 7, 12 and 17 Dec still have no mix (12+ tracks needed); Shorts excerpts still plentiful."
  ],
  "warmmug_related": {
   "date": "2026-12-01",

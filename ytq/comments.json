@@ -147,5 +147,12 @@
     "go_live": "2026-12-16T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 By the time the Ninth Symphony was first played in 1824, Beethoven could no longer hear the orchestra, and a young singer had to turn him round so he could see the audience cheering. Which part of his story will stay with you? And who should The Sleepy Biographer tell next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "The Psalms for Sleep",
+    "go_live": "2026-12-16T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 In peace I will both lay myself down and sleep. Which psalm do you return to at night? And which Bible story should Lamplight Scripture tell next?",
+    "done": false
   }
 ]
