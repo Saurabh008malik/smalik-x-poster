@@ -705,6 +705,7 @@
   "credit/2026-12-02-07.json",
   "credit/2026-12-02-08.json",
   "credit/2026-12-03-02.json",
+  "credit/2026-12-03-04.json",
   "paycheck/2026-10-25-02.json",
   "paycheck/2026-10-25-reel.json",
   "paycheck/2026-10-25-reel2.json",
@@ -1017,7 +1018,8 @@
   "paycheck/2026-12-02-06.json",
   "paycheck/2026-12-02-07.json",
   "paycheck/2026-12-02-08.json",
-  "paycheck/2026-12-03-02.json"
+  "paycheck/2026-12-03-02.json",
+  "paycheck/2026-12-03-04.json"
  ],
  "log": [
   "ckb|2026-12-01T02:20:55.210269+00:00",
