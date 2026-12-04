@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | A credit score is a snapshot, not a verdict. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-08
-- [reel] score 0.0 | $4.39 trillion. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-07
-- [card] score 0.0 | Late fee on a pay-later plan? Ask for it back. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-06
-- [reel] score 0.0 | Someone can take out student loans in your name without you knowing. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-05
-- [text] score 0.0 | Confession time: when did you last read your own credit report, line by line? | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-04
+- [card] score 0.0 | Signs you're doing better than you think: your score is higher than before the pandemic. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-08
+- [card] score 0.0 | If a 'bank' calls or texts about fraud, say this: | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-06
+- [text] score 0.0 | Quick confession question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-04
+- [reel] score 0.0 | TRUE OR FALSE: checking your own credit score lowers it. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-03
+- [card] score 0.0 | Mortgage balances for borrowers with scores under 620 are up 43% since April 2019. 📈 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-02
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Credit card debt hit a new record. 💳 | 2026-11-20-01
-- [card] score 0.0 | Can someone explain this? 😤 | 2026-11-20-02
-- [card] score 0.0 | Signs you're doing better with credit than you think: 🟡 | 2026-11-20-03
+- [text] score 0.0 | Quick question. 💬 | 2026-11-20-06
+- [card] score 0.0 | A new New York Fed study looked at who got credit cards. 📊 | 2026-11-20-07
+- [card] score 0.0 | Same $1,285,000,000,000 headline, two ways to see it. 🧮 | 2026-11-20-08
 
 ## Average score by format
 
-- card: 0.0 over 60 posts
-- reel: 0.0 over 30 posts
-- text: 0.0 over 12 posts
+- card: 0.0 over 58 posts
+- text: 0.0 over 13 posts
+- reel: 0.0 over 31 posts
