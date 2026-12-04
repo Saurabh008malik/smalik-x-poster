@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗝𝗔𝗜𝗦𝗪𝗔𝗟 𝗞𝗔 𝟴𝟱 𝗢𝗙𝗙 𝟴𝟵! 🔥🇮🇳 | 2026-11-20-evening
-- [reel] score 0.0 | 𝗝𝗔𝗜𝗦𝗪𝗔𝗟 𝟴𝟱 𝗢𝗙𝗙 𝟴𝟵! 🔥 | 2026-11-20-evening-reel
-- [card] score 0.0 | 𝗡𝗜𝗖𝗛𝗢𝗟𝗟𝗦 𝗞𝗔 𝗖𝗔𝗥𝗥𝗬 𝗬𝗢𝗨𝗥 𝗕𝗔𝗧! 🏏🇳🇿 | 2026-11-20-flash-0900
+- [card] score 0.0 | 𝗧𝟮𝟬𝗜 𝗦𝗘𝗥𝗜𝗘𝗦 𝗞𝗔𝗟 𝗦𝗘! 🏏🔥 | 2026-11-20-flash-2100
+- [card] score 0.0 | 𝗔𝗨𝗦𝗧𝗥𝗔𝗟𝗜𝗔 𝗞𝗘 𝗣𝗔𝗖𝗘 𝗔𝗧𝗧𝗔𝗖𝗞 𝗣𝗘 𝗗𝗛𝗔𝗞𝗞𝗔! 🇦🇺 | 2026-11-20-flash-2230
+- [card] score 0.0 | 𝗛𝗢𝗕𝗔𝗥𝗧 𝗞𝗔 𝗣𝗘𝗛𝗟𝗔 𝗪𝗜𝗡! 🔥💜 | 2026-11-21-evening
 
 ## Average score by format
 
-- reel: 0.5 over 40 posts
-- card: 0.0 over 121 posts
+- reel: 0.5 over 43 posts
+- card: 0.0 over 117 posts
 - text: 0.0 over 23 posts
