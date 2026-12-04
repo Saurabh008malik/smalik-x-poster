@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Dickens Wrote A Christmas Carol in Six Weeks",
+ "text": "In the autumn of eighteen forty-three, Charles Dickens was worried about money, and troubled by the poor children he saw all around him in London. So he began a small Christmas book. He wrote it in about six weeks. At night, when all sober folks had gone to bed, he walked the black streets of London, fifteen and twenty miles, with the story turning in his head. He wept and laughed as he wrote. The book came out six days before Christmas. Every copy of the first printing was sold by Christmas Eve.",
+ "images": [
+  "/home/claude/remake/img/k34dev_019.jpg",
+  "/home/claude/remake/img/k34man_016.jpg",
+  "/home/claude/remake/img/k34rac_005.jpg",
+  "/home/claude/remake/img/k34rac_010.jpg",
+  "/home/claude/remake/img/k34rac_012.jpg"
+ ],
+ "long_title": "Charles Dickens and the Story of A Christmas Carol",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "k34dev_019.jpg",
+   "title": "File:Diapositief glaspositief toverlantaarnplaat \u2013 010.465 \u2013 Londen, zooals door Dickens gezien \u2013 nr. 37, asset N1KbFaHoWZQcOgSar8aldYVp.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_toverlantaarnplaat_\u2013_010.465_\u2013_Londen,_zooals_door_Dickens_gezien_\u2013_nr._37,_asset_N1KbFaHoWZQcOgSar8aldYVp.tif",
+   "license": "Public domain",
+   "artist": "E.G. Wood",
+   "query": "Devonshire Terrace Dickens",
+   "width": 3456,
+   "height": 3448,
+   "asset_set": "remake_1204d"
+  },
+  {
+   "file": "k34man_016.jpg",
+   "title": "File:Christmas Carol Manuscript 06.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Carol_Manuscript_06.png",
+   "license": "Public domain",
+   "artist": "\nDickens, Charles, 1812-1870.",
+   "query": "Christmas Carol manuscript Dickens Morgan",
+   "width": 5000,
+   "height": 3106,
+   "asset_set": "remake_1204d"
+  },
+  {
+   "file": "k34rac_005.jpg",
+   "title": "File:A Christmas Carol-Rackham-107.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Christmas_Carol-Rackham-107.jpg",
+   "license": "Public domain",
+   "artist": "Rackham",
+   "query": "Rackham Christmas Carol 1915",
+   "width": 1736,
+   "height": 2424,
+   "asset_set": "remake_1204d"
+  },
+  {
+   "file": "k34rac_010.jpg",
+   "title": "File:A Christmas Carol-Rackham-035.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Christmas_Carol-Rackham-035.jpg",
+   "license": "Public domain",
+   "artist": "Rackham",
+   "query": "Rackham Christmas Carol 1915",
+   "width": 1706,
+   "height": 2342,
+   "asset_set": "remake_1204d"
+  },
+  {
+   "file": "k34rac_012.jpg",
+   "title": "File:A Christmas Carol-Rackham-133.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Christmas_Carol-Rackham-133.jpg",
+   "license": "Public domain",
+   "artist": "Rackham",
+   "query": "Rackham Christmas Carol 1915",
+   "width": 1706,
+   "height": 2270,
+   "asset_set": "remake_1204d"
+  }
+ ]
+}

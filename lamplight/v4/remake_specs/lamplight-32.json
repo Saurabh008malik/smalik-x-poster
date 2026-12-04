@@ -1,0 +1,61 @@
+{
+ "channel": "lamplight",
+ "hook": "The Lord Is My Shepherd (Psalm 23)",
+ "text": "The Lord is my shepherd; I shall lack nothing. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name's sake. Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me. You prepare a table before me in the presence of my enemies. You anoint my head with oil. My cup runs over. Surely goodness and loving kindness shall follow me all the days of my life, and I will dwell in the Lord's house forever.",
+ "images": [
+  "/home/claude/remake/img/r32gsh_018.jpg",
+  "/home/claude/remake/img/r32gsh_021.jpg",
+  "/home/claude/remake/img/r32gsh_023.jpg",
+  "/home/claude/remake/img/r32gsh_022.jpg"
+ ],
+ "long_title": "The Life of David: Shepherd, Poet and King",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "r32gsh_018.jpg",
+   "title": "File:The Lord is my Good Shepherd.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Lord_is_my_Good_Shepherd.jpg",
+   "license": "Public domain",
+   "artist": "Bernhard Plockhorst",
+   "query": "Good Shepherd painting sheep",
+   "width": 3938,
+   "height": 5501,
+   "asset_set": "remake_1204"
+  },
+  {
+   "file": "r32gsh_021.jpg",
+   "title": "File:Le Bon Pasteur Philippe de Champaigne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Bon_Pasteur_Philippe_de_Champaigne.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Philippe de Champaigne",
+   "query": "Good Shepherd painting sheep",
+   "width": 2467,
+   "height": 2987,
+   "asset_set": "remake_1204"
+  },
+  {
+   "file": "r32gsh_023.jpg",
+   "title": "File:El Buen Pastor, de Crist\u00f3bal Garc\u00eda Salmer\u00f3n (Museo del Prado).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Buen_Pastor,_de_Crist\u00f3bal_Garc\u00eda_Salmer\u00f3n_(Museo_del_Prado).jpg",
+   "license": "Public domain",
+   "artist": "Crist\u00f3bal Garc\u00eda Salmer\u00f3n",
+   "query": "Good Shepherd painting sheep",
+   "width": 2230,
+   "height": 2952,
+   "asset_set": "remake_1204"
+  },
+  {
+   "file": "r32gsh_022.jpg",
+   "title": "File:Baumkirchen, Guter Hirte am Pfarrhof.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Baumkirchen,_Guter_Hirte_am_Pfarrhof.JPG",
+   "license": "Public domain",
+   "artist": "Haneburger",
+   "query": "Good Shepherd painting sheep",
+   "width": 2424,
+   "height": 3080,
+   "asset_set": "remake_1204"
+  }
+ ]
+}

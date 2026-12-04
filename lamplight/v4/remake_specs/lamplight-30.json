@@ -1,0 +1,73 @@
+{
+ "channel": "lamplight",
+ "hook": "Five Smooth Stones from the Brook",
+ "text": "He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd's bag which he had. His sling was in his hand; and he came near to the Philistine. Then David said to the Philistine, You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the Lord of Armies, the God of the armies of Israel, whom you have defied. David put his hand in his bag, took a stone and slung it, and struck the Philistine in his forehead. The stone sank into his forehead, and he fell on his face to the earth.",
+ "images": [
+  "/home/claude/remake/img/g30bib_026.jpg",
+  "/home/claude/remake/img/g30eng_017.jpg",
+  "/home/claude/remake/img/g30bib_023.jpg",
+  "/home/claude/remake/img/r30gol_010.jpg",
+  "/home/claude/remake/img/g30sla_004.jpg"
+ ],
+ "long_title": "The Life of David: Shepherd, Poet and King",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "g30bib_026.jpg",
+   "title": "File:The art Bible, comprising the Old and new Testaments - with numerous illustrations (1896) (14596205827).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_art_Bible,_comprising_the_Old_and_new_Testaments_-_with_numerous_illustrations_(1896)_(14596205827).jpg",
+   "license": "No restrictions",
+   "artist": "Internet Archive Book Images",
+   "query": "David Goliath Bible illustration 1 Samuel 17",
+   "width": 1986,
+   "height": 2072,
+   "asset_set": "remake_1204b"
+  },
+  {
+   "file": "g30eng_017.jpg",
+   "title": "File:David verslaat Goliath, RP-P-1934-235.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_verslaat_Goliath,_RP-P-1934-235.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "David Goliath sling engraving",
+   "width": 4584,
+   "height": 7100,
+   "asset_set": "remake_1204b"
+  },
+  {
+   "file": "g30bib_023.jpg",
+   "title": "File:Tissot Drawing 264 The defiance of Goliath 1 Samuel 17 10 for Brunoff 252 Le d\u00e9fi de Goliath.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_264_The_defiance_of_Goliath_1_Samuel_17_10_for_Brunoff_252_Le_d\u00e9fi_de_Goliath.jpg",
+   "license": "Public domain",
+   "artist": "James Tissot",
+   "query": "David Goliath Bible illustration 1 Samuel 17",
+   "width": 3456,
+   "height": 4608,
+   "asset_set": "remake_1204b"
+  },
+  {
+   "file": "r30gol_010.jpg",
+   "title": "File:David with the Head of Goliath by John Rogers Herbert, 1850.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_with_the_Head_of_Goliath_by_John_Rogers_Herbert,_1850.jpg",
+   "license": "Public domain",
+   "artist": "John Rogers Herbert",
+   "query": "David Goliath sling painting",
+   "width": 2598,
+   "height": 3840,
+   "asset_set": "remake_1204"
+  },
+  {
+   "file": "g30sla_004.jpg",
+   "title": "File:David slaying Goliath 1579 print by Ambrosius Francken I, S.I 1058, Prints Department, Royal Library of Belgium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_slaying_Goliath_1579_print_by_Ambrosius_Francken_I,_S.I_1058,_Prints_Department,_Royal_Library_of_Belgium.jpg",
+   "license": "Public domain",
+   "artist": "Ambrosius Francken I / Jan Collaert (I)",
+   "query": "David slays Goliath",
+   "width": 5607,
+   "height": 4077,
+   "asset_set": "remake_1204b"
+  }
+ ]
+}

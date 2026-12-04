@@ -1592,7 +1592,9 @@
     ],
     "hook": "Five smooth stones",
     "source": "david ch3",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-04"
   },
   {
     "id": "lamplight-31",
@@ -1644,7 +1646,9 @@
     ],
     "hook": "Psalm 23",
     "source": "david ch12",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-04"
   },
   {
     "id": "sleepy-26",
@@ -2094,7 +2098,9 @@
     ],
     "hook": "six weeks",
     "source": "dickens ch09",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-04"
   },
   {
     "id": "sleepy-35",
