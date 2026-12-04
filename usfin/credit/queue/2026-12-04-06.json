@@ -1,0 +1,20 @@
+{
+  "caption": "If a 'bank' calls or texts about fraud, say this:\n'I'll call you back on the number on my card.'\nThen hang up and do exactly that.\nImposter scams cost Americans $3.5 billion in 2025, per the FTC. Real banks won't mind the callback.\nSave this for the next time your phone rings.",
+  "first_comment": "Who in your family needs to see this one? 👇",
+  "sources": [
+    "https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-testifies-joint-economic-committee-agencys-efforts-combat-fraud",
+    "pattern: if X happens, say this"
+  ],
+  "instagram": {
+    "first_comment": "Do you have a go-to line for suspicious calls? @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT HABIT",
+    "headline": "Call back on the number <em>on your card</em>",
+    "sub": "Never the one in the text",
+    "theme": "green",
+    "source": "Source: FTC"
+  },
+  "image": "2026-12-04-06.jpg",
+  "publish_at": "2026-12-04T16:00:00+00:00"
+}

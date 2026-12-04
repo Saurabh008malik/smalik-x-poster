@@ -1,0 +1,21 @@
+{
+  "caption": "$2,563 a month. 🏠\nThat's the average monthly payment for a first-time homebuyer, up 57% since 2019, per FICO's fall 2026 report.\nSame era, same paycheck math, very different housing bill.\nSend this to someone saving for a down payment. What would you cut first to afford it?",
+  "first_comment": "What's the monthly housing payment you'd be comfortable with? 👇",
+  "sources": [
+    "https://placera.se/pressmeddelanden/fair-isaac-fico-score-credit-insights-report-average-fico-score-holds-steady-at-714-as-consumers-show-resilience-20260825",
+    "pattern: then vs now"
+  ],
+  "instagram": {
+    "first_comment": "What would you give up to afford a first home? @creditscoretruths"
+  },
+  "card": {
+    "big": "$2,563",
+    "kicker": "DEBT REALITY",
+    "headline": "A first-time buyer's average monthly payment",
+    "sub": "Up 57% since 2019",
+    "theme": "red",
+    "source": "Source: FICO Credit Insights"
+  },
+  "video": "2026-12-04-05.mp4",
+  "publish_at": "2026-12-04T22:00:00+00:00"
+}

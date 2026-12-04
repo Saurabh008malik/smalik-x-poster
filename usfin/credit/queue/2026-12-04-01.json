@@ -1,0 +1,21 @@
+{
+  "caption": "$15.9 billion. That's what Americans reported losing to scams in 2025 — a record. 😳\nImposter scams alone cost $3.5 billion.\nThe real total is likely higher, because many people never report.\nWhich scam text or call have you actually received lately?",
+  "first_comment": "Which scam message has shown up on your phone most this month? 👇",
+  "sources": [
+    "https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-testifies-joint-economic-committee-agencys-efforts-combat-fraud",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "What's the most convincing scam message you've seen lately? @creditscoretruths"
+  },
+  "card": {
+    "big": "$15.9B",
+    "kicker": "NEWS",
+    "headline": "Reported <em>scam losses</em> hit a record in 2025",
+    "sub": "Imposter scams alone: $3.5B",
+    "theme": "red",
+    "source": "Source: FTC"
+  },
+  "video": "2026-12-04-01.mp4",
+  "publish_at": "2026-12-04T15:00:00+00:00"
+}

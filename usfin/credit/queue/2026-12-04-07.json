@@ -1,0 +1,21 @@
+{
+  "caption": "688. 💳\nThat's the median credit score on new cards issued in 2020–22, down from 699 in 2017–19, per a New York Fed analysis.\nEasier approvals then, more delinquencies later. Cards issued since 2023 have gone mostly to higher-score borrowers.\nDid you get a card in those years?",
+  "first_comment": "Did you open a new card during 2020–22? 👇",
+  "sources": [
+    "https://libertystreeteconomics.newyorkfed.org/2026/11/a-look-at-the-wider-divide-in-credit-card-delinquency-by-income/",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "How many cards do you carry right now? @creditscoretruths"
+  },
+  "card": {
+    "big": "688",
+    "kicker": "NEWS",
+    "headline": "Median score on cards issued in <em>2020–22</em>",
+    "sub": "It was 699 in 2017–19",
+    "theme": "blue",
+    "source": "Source: NY Fed Liberty Street"
+  },
+  "video": "2026-12-04-07.mp4",
+  "publish_at": "2026-12-05T01:00:00+00:00"
+}

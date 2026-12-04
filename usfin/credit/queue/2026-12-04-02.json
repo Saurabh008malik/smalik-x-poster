@@ -1,0 +1,21 @@
+{
+  "caption": "Mortgage balances for borrowers with scores under 620 are up 43% since April 2019. 📈\nPrices over the same stretch rose about 30%.\nHigher-score borrowers' balances moved closer to inflation.\nDoes that match what you see among people you know?",
+  "first_comment": "Do you think it's harder to qualify for a home than it was in 2019? 👇",
+  "sources": [
+    "https://placera.se/pressmeddelanden/fair-isaac-fico-score-credit-insights-report-average-fico-score-holds-steady-at-714-as-consumers-show-resilience-20260825",
+    "pattern: news explained simply"
+  ],
+  "instagram": {
+    "first_comment": "Has buying a home felt out of reach for you? @creditscoretruths"
+  },
+  "card": {
+    "big": "43%",
+    "kicker": "NEWS",
+    "headline": "Lower-score mortgage balances grew faster than <em>prices</em>",
+    "sub": "Inflation over the same span: 30%",
+    "theme": "blue",
+    "source": "Source: FICO Credit Insights, Aug 2026"
+  },
+  "image": "2026-12-04-02.jpg",
+  "publish_at": "2026-12-04T12:00:00+00:00"
+}
