@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | If your landlord sends a rent increase, say this. 🏠 | 2026-11-19-08
 - [card] score 0.0 | Food prices jumped 0.5% in October. 🛒 | 2026-11-20-01
 - [card] score 0.0 | Can someone explain why a "quick grocery run" is now a $90 mistake? 😤 | 2026-11-20-02
+- [card] score 0.0 | Quiet truth. 💛 | 2026-11-20-03
 
 ## Average score by format
 
-- card: 0.0 over 61 posts
+- card: 0.0 over 60 posts
 - reel: 0.0 over 29 posts
 - text: 0.0 over 12 posts
