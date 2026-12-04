@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | Signs you're getting ahead. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-08
-- [reel] score 0.0 | $1.10 billion. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-07
-- [card] score 0.0 | One list that saves you from pay-later surprises. 📝 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-06
-- [reel] score 0.0 | Cyber Monday's best electronics deals hit 32% off. 📺 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-05
-- [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-04
+- [card] score 0.0 | You don't have to feel rich to be getting ahead. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-08
+- [card] score 0.0 | Say this before January bills arrive. 📝 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-06
+- [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-04
+- [reel] score 0.0 | Myth: the mortgage rate in the headline is the rate you'll get. 🏠 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-03
+- [card] score 0.0 | ADP says private employers added just 76,000 jobs in November. 💼 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-02
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Food prices jumped 0.5% in October. 🛒 | 2026-11-20-01
-- [card] score 0.0 | Can someone explain why a "quick grocery run" is now a $90 mistake? 😤 | 2026-11-20-02
-- [card] score 0.0 | Quiet truth. 💛 | 2026-11-20-03
+- [text] score 0.0 | Confession time. 👀 | 2026-11-20-06
+- [card] score 0.0 | The Fed meets Dec. 8-9, and markets expect a rate hike. 📈 | 2026-11-20-07
+- [card] score 0.0 | Signs you're doing better than you think. 🙌 | 2026-11-20-08
 
 ## Average score by format
 
-- card: 0.0 over 60 posts
-- reel: 0.0 over 29 posts
-- text: 0.0 over 12 posts
+- card: 0.0 over 58 posts
+- text: 0.0 over 13 posts
+- reel: 0.0 over 30 posts
