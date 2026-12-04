@@ -1,0 +1,13 @@
+{
+ "text": "𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: Alibaba releases open-weight Qwen4-35B-A3B\n→ Takes text, image and video; 1M-token context\n→ Mixture-of-experts: ~3.8B active parameters per token\n→ Apache 2.0 license; runs in llama.cpp, vLLM, MLX",
+ "image": "inf-2026-12-04-0730.png",
+ "created_at": "2026-12-04T12:38:46+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://huggingface.co/blog/qwen4"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2128831402909077846",
+ "posted_at": "2026-12-04T12:38:57.303523+00:00",
+ "confirmed_live": true
+}
