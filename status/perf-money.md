@@ -6,10 +6,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | Signs you're getting ahead. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-08
+- [reel] score 0.0 | $1.10 billion. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-07
 - [card] score 0.0 | One list that saves you from pay-later surprises. 📝 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-06
 - [reel] score 0.0 | Cyber Monday's best electronics deals hit 32% off. 📺 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-05
 - [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-04
-- [reel] score 0.0 | Myth: nobody's hiring. 🔍 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-03
 
 ## Weakest — avoid repeating these patterns
 
@@ -20,5 +20,5 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Average score by format
 
 - card: 0.0 over 61 posts
-- reel: 0.0 over 28 posts
+- reel: 0.0 over 29 posts
 - text: 0.0 over 12 posts
