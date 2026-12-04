@@ -1,0 +1,13 @@
+{
+ "text": "𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: OpenAI's Q4 revenue is reportedly ~20% short of its internal target\n→ ~$50B annualized at end of Nov, flat in 2 months (WSJ via CNBC)\n→ Growth slowed after GPT-6.2's muted debut, per WSJ\n→ OpenAI hasn't commented yet",
+ "image": "inf-2026-12-04-0815.png",
+ "created_at": "2026-12-04T13:39:52+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2128846795065422223",
+ "posted_at": "2026-12-04T13:40:07.055342+00:00",
+ "confirmed_live": true
+}
