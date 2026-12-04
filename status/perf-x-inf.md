@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-04T01:30:03.939445+00:00 -->
-# X performance - inf (last 10 days, 49 posts read)
+<!-- generated_at: 2026-12-04T14:04:49.946535+00:00 -->
+# X performance - inf (last 10 days, 50 posts read)
 
 Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -20,19 +20,19 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗔𝗜 𝗦𝗔𝗙𝗘𝗧𝗬: Anthropic's Siren test tempts Claude out of weakened sandbo...
 
 ## By format (average impressions / interactions per post)
-- news with → bullets: 43 posts, 3 imp, 0.0 interactions
+- news with → bullets: 44 posts, 3 imp, 0.0 interactions
 - question / poll: 6 posts, 1 imp, 0.0 interactions
-- with card image: 43 posts, 3 imp, 0.0 interactions
+- with card image: 44 posts, 3 imp, 0.0 interactions
 - text only: 6 posts, 1 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 15:00: 1 posts, 8 imp, 0.0 interactions
 - 20:00: 1 posts, 5 imp, 0.0 interactions
-- 08:00: 5 posts, 5 imp, 0.0 interactions
-- 07:00: 4 posts, 4 imp, 0.0 interactions
-- 13:00: 9 posts, 3 imp, 0.0 interactions
+- 08:00: 5 posts, 4 imp, 0.0 interactions
 - 10:00: 9 posts, 3 imp, 0.0 interactions
-- 12:00: 8 posts, 1 imp, 0.0 interactions
+- 13:00: 9 posts, 3 imp, 0.0 interactions
+- 07:00: 5 posts, 3 imp, 0.0 interactions
+- 12:00: 8 posts, 2 imp, 0.0 interactions
 - 11:00: 7 posts, 1 imp, 0.1 interactions
 - 09:00: 4 posts, 1 imp, 0.0 interactions
 - 21:00: 1 posts, 0 imp, 0.0 interactions

@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-04T01:30:03.645750+00:00 -->
-# X performance - wsp (last 10 days, 94 posts read)
+<!-- generated_at: 2026-12-04T14:04:49.623863+00:00 -->
+# X performance - wsp (last 10 days, 97 posts read)
 
 Average per post: 0 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -14,17 +14,17 @@ Average per post: 0 impressions, 0.0 interactions (likes + replies + reposts + q
 - 2 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗠𝗔𝗥𝗞𝗘𝗧 𝗖𝗟𝗢𝗦𝗘: Stocks claw back most of a brutal morning selloff, per A...
 
 ## Weakest posts - do NOT repeat these angles or formats
+- 0 imp | 0 interactions | 𝗗𝗔𝗧𝗔: Consumer confidence jumped 11.4 points to 103.3 in November, bea...
 - 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧𝗦: Stocks reverse lower a day after their best session since Apr...
 - 0 imp | 0 interactions | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦: Best Buy beat Q3 estimates, raised its outlook and posted it...
 - 0 imp | 0 interactions | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦: $ADI Q4 revenue jumped 42% to $4.37B, above its own $4.3B ou...
-- 0 imp | 0 interactions | 𝗝𝗨𝗦𝗧 𝗜𝗡: Sanofi agreed to buy $INSM in an all-cash deal worth about $4...
 
 ## By format (average impressions / interactions per post)
 - question / poll: 7 posts, 1 imp, 0.0 interactions
-- other news / text: 86 posts, 0 imp, 0.0 interactions
+- other news / text: 89 posts, 0 imp, 0.0 interactions
 - weekly recap: 1 posts, 0 imp, 0.0 interactions
 - text only: 8 posts, 0 imp, 0.0 interactions
-- with card image: 86 posts, 0 imp, 0.0 interactions
+- with card image: 89 posts, 0 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 18:00: 1 posts, 1 imp, 0.0 interactions
@@ -33,12 +33,14 @@ Average per post: 0 impressions, 0.0 interactions (likes + replies + reposts + q
 - 12:00: 5 posts, 0 imp, 0.0 interactions
 - 09:00: 5 posts, 0 imp, 0.0 interactions
 - 13:00: 9 posts, 0 imp, 0.0 interactions
+- 07:00: 13 posts, 0 imp, 0.0 interactions
 - 11:00: 10 posts, 0 imp, 0.0 interactions
 - 19:00: 7 posts, 0 imp, 0.0 interactions
-- 07:00: 12 posts, 0 imp, 0.0 interactions
 - 08:00: 6 posts, 0 imp, 0.0 interactions
 - 10:00: 14 posts, 0 imp, 0.0 interactions
 - 15:00: 13 posts, 0 imp, 0.0 interactions
+- 22:00: 1 posts, 0 imp, 0.0 interactions
+- 20:00: 1 posts, 0 imp, 0.0 interactions
 - 17:00: 3 posts, 0 imp, 0.0 interactions
 
 How to use: keep the account's rules, but lean toward the formats, hooks and topics at the top of this file and away from the weakest. Never copy a post; repeat the pattern with new facts. Small samples (under ~5 posts per group) are hints, not proof.
