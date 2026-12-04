@@ -6,10 +6,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | A credit score is a snapshot, not a verdict. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-08
+- [reel] score 0.0 | $4.39 trillion. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-07
 - [card] score 0.0 | Late fee on a pay-later plan? Ask for it back. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-06
 - [reel] score 0.0 | Someone can take out student loans in your name without you knowing. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-05
 - [text] score 0.0 | Confession time: when did you last read your own credit report, line by line? | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-04
-- [reel] score 0.0 | Hard inquiries don't haunt you forever. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-03-03
 
 ## Weakest — avoid repeating these patterns
 
@@ -20,5 +20,5 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Average score by format
 
 - card: 0.0 over 61 posts
-- reel: 0.0 over 29 posts
+- reel: 0.0 over 30 posts
 - text: 0.0 over 12 posts
