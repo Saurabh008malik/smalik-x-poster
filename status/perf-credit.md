@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | The math nobody says out loud. 🧮 | 2026-11-19-08
 - [card] score 0.0 | Credit card debt hit a new record. 💳 | 2026-11-20-01
 - [card] score 0.0 | Can someone explain this? 😤 | 2026-11-20-02
+- [card] score 0.0 | Signs you're doing better with credit than you think: 🟡 | 2026-11-20-03
 
 ## Average score by format
 
-- card: 0.0 over 61 posts
+- card: 0.0 over 60 posts
 - reel: 0.0 over 30 posts
 - text: 0.0 over 12 posts
