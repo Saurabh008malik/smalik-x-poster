@@ -1,4 +1,4 @@
-<!-- generated_at: 2026-12-04T23:34:54.591078+00:00 -->
+<!-- generated_at: 2026-12-05T08:31:42.266241+00:00 -->
 # X performance - wsp (last 10 days, 95 posts read)
 
 Average per post: 1 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
@@ -20,11 +20,11 @@ Average per post: 1 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗧𝗢𝗗𝗔𝗬: October PCE inflation and revised Q3 GDP are due at 8:30am ET.
 
 ## By format (average impressions / interactions per post)
-- other news / text: 87 posts, 1 imp, 0.0 interactions
-- question / poll: 7 posts, 1 imp, 0.0 interactions
+- other news / text: 86 posts, 1 imp, 0.0 interactions
+- question / poll: 8 posts, 0 imp, 0.0 interactions
 - weekly recap: 1 posts, 0 imp, 0.0 interactions
-- with card image: 87 posts, 1 imp, 0.0 interactions
-- text only: 8 posts, 0 imp, 0.0 interactions
+- with card image: 86 posts, 1 imp, 0.0 interactions
+- text only: 9 posts, 0 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 09:00: 5 posts, 6 imp, 0.0 interactions
@@ -32,12 +32,12 @@ Average per post: 1 impressions, 0.0 interactions (likes + replies + reposts + q
 - 14:00: 1 posts, 1 imp, 0.0 interactions
 - 16:00: 7 posts, 1 imp, 0.0 interactions
 - 07:00: 13 posts, 1 imp, 0.0 interactions
+- 11:00: 10 posts, 0 imp, 0.0 interactions
 - 12:00: 5 posts, 0 imp, 0.0 interactions
 - 13:00: 8 posts, 0 imp, 0.0 interactions
-- 11:00: 10 posts, 0 imp, 0.0 interactions
-- 19:00: 7 posts, 0 imp, 0.0 interactions
 - 10:00: 15 posts, 0 imp, 0.0 interactions
 - 08:00: 6 posts, 0 imp, 0.0 interactions
+- 19:00: 7 posts, 0 imp, 0.0 interactions
 - 22:00: 1 posts, 0 imp, 0.0 interactions
 - 20:00: 1 posts, 0 imp, 0.0 interactions
 - 17:00: 3 posts, 0 imp, 0.0 interactions
