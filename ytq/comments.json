@@ -67,8 +67,10 @@
     "title_contains": "The Life of David",
     "go_live": "2026-12-05T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 If you are listening tonight, tell us where in the world you are, and which Bible story you would like Lamplight Scripture to tell next.",
-    "done": false,
-    "attempts": 0
+    "done": true,
+    "attempts": 0,
+    "video_id": "jeLfxY9kcGE",
+    "posted_at": "2026-12-05T01:09:58+00:00"
   },
   {
     "channel": "sleepy",
@@ -111,7 +113,9 @@
     "title_contains": "Charles Dickens",
     "go_live": "2026-12-05T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 Dickens wrote A Christmas Carol in about six weeks, walking the dark streets of London at night with the story in his head. Do you read or watch A Christmas Carol every December? And who should The Sleepy Biographer tell next?",
-    "done": false
+    "done": true,
+    "video_id": "vxKCRzAq-A0",
+    "posted_at": "2026-12-05T01:10:00+00:00"
   },
   {
     "channel": "sleepy",
