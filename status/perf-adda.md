@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 𝗸𝗮 𝗲𝗸 𝗳𝗼𝗿𝗺𝘂𝗹𝗮: 𝗧𝗼𝗽𝗶𝗰 → 𝗧𝗶𝘁𝗹𝗲 → 𝗧𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 → 𝗦𝗰𝗿𝗶𝗽𝘁 🎯 | 2026-11-21-04
 - [card] score 0.0 | 𝗣𝗲𝗵𝗹𝗲 𝟯𝟬 𝘀𝗲𝗰𝗼𝗻𝗱 𝗸𝗮 𝗻𝘂𝗺𝗯𝗲𝗿 𝗱𝗲𝗸𝗵𝗼, 𝗽𝗲𝗵𝗹𝗲 𝗵𝗶 𝗴𝗮𝗹𝘁𝗶 𝗽𝗮𝗸𝗮𝗱𝗼 📊 | 2026-11-22-01
 - [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟭: 𝗣𝗹𝗮𝘆𝗹𝗶𝘀𝘁 𝗯𝗮𝗻𝗮𝗼 📂 | 2026-11-22-02
+- [card] score 0.0 | 𝟯 𝗲𝗱𝘂𝗰𝗮𝘁𝗶𝗼𝗻 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 📚 | 2026-11-22-03
 
 ## Average score by format
 
-- reel: 0.9 over 35 posts
+- reel: 0.9 over 34 posts
 - card: 0.1 over 18 posts
