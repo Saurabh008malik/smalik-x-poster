@@ -15,10 +15,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [card] score 0.0 | 𝗛𝗢𝗕𝗔𝗥𝗧 𝗞𝗔 𝗣𝗘𝗛𝗟𝗔 𝗪𝗜𝗡! 🔥💜 | 2026-11-21-evening
 - [reel] score 0.0 | 𝗧𝗥𝗘𝗡𝗔𝗠𝗔𝗡 𝟱𝟱* 𝗢𝗙𝗙 𝟯𝟯! 🔥💜 | 2026-11-21-evening-reel
-- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝟯𝟰𝟰/𝟮, 𝗟𝗘𝗔𝗗 𝗦𝗜𝗥𝗙 𝟮𝟰 𝗗𝗨𝗥! 🇮🇳🔥 | 2026-11-21-flash-0900
+- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗞𝗜 𝟭𝟭𝟴 𝗞𝗜 𝗟𝗘𝗔𝗗! 🇮🇳🔥 | 2026-11-21-flash-2100
 
 ## Average score by format
 
 - reel: 0.5 over 45 posts
-- card: 0.0 over 116 posts
-- text: 0.0 over 23 posts
+- text: 0.0 over 24 posts
+- card: 0.0 over 108 posts
