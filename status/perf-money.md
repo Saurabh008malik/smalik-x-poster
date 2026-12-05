@@ -7,18 +7,18 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [reel] score 1.0 | Gas fell about 15% in a month. ⛽ | likes 1, comments 0, shares 0, saves 0, views - | 2026-12-04-01
 - [card] score 0.0 | You don't have to feel rich to be getting ahead. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-08
+- [reel] score 0.0 | Economists expect pay to be up about 3% from a year ago in today's jobs report. 💵 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-07
 - [card] score 0.0 | Say this before January bills arrive. 📝 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-06
 - [reel] score 0.0 | Typical U.S. asking rent is about $1,962 a month. 🏢 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-05
-- [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-04
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Signs you're doing better than you think. 🙌 | 2026-11-20-08
 - [card] score 0.0 | Mortgage rates are still way above last year. 🏠 | 2026-11-21-01
 - [card] score 0.0 | Can someone explain this? 😅 | 2026-11-21-02
+- [card] score 0.0 | Quiet truth. 💛 | 2026-11-21-03
 
 ## Average score by format
 
-- reel: 0.0 over 31 posts
-- card: 0.0 over 57 posts
+- reel: 0.0 over 32 posts
+- card: 0.0 over 56 posts
 - text: 0.0 over 12 posts
