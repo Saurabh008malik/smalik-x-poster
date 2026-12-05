@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Student loans are still the shakiest part of household credit. 📚 | 2026-11-21-01
-- [card] score 0.0 | Can someone explain this? 😤 | 2026-11-21-02
-- [card] score 0.0 | Small steps still count. 🌱 | 2026-11-21-03
+- [card] score 0.0 | True or False? 🤔 | 2026-11-21-05
+- [text] score 0.0 | Honest question. 💬 | 2026-11-21-06
+- [card] score 0.0 | A lot more people have a collection account than you'd think. 📞 | 2026-11-21-07
 
 ## Average score by format
 
-- card: 0.0 over 56 posts
-- reel: 0.0 over 33 posts
+- card: 0.0 over 52 posts
+- reel: 0.0 over 32 posts
 - text: 0.0 over 12 posts
