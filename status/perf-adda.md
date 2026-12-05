@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗨𝗽𝗹𝗼𝗮𝗱 𝘀𝗲 𝗽𝗲𝗵𝗹𝗲 𝘆𝗲 𝟰 𝗰𝗵𝗲𝗰𝗸 𝗸𝗮𝗿𝗼 ✅ | 2026-11-21-01
-- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟬: 𝗨𝗽𝗹𝗼𝗮𝗱 𝗸𝗮 𝗮𝗽𝗻𝗮 𝘀𝗰𝗵𝗲𝗱𝘂𝗹 𝗯𝗮𝗻𝗮𝗼 📅 | 2026-11-21-02
-- [card] score 0.0 | 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 𝗦𝘁𝘂𝗱𝗶𝗼 𝗺𝗲𝗶𝗻 𝗔𝘀𝗸 𝗦𝘁𝘂𝗱𝗶𝗼 𝗮𝘂𝗿 𝗛𝗲𝗹𝗽 𝗮𝗮𝘆𝗲 𝗲𝗸 𝗵𝗶 𝗰𝗵𝗮𝘁 𝗺𝗲𝗶𝗻 📢 | 2026-11-21-03
+- [reel] score 0.0 | 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 𝗸𝗮 𝗲𝗸 𝗳𝗼𝗿𝗺𝘂𝗹𝗮: 𝗧𝗼𝗽𝗶𝗰 → 𝗧𝗶𝘁𝗹𝗲 → 𝗧𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 → 𝗦𝗰𝗿𝗶𝗽𝘁 🎯 | 2026-11-21-04
+- [card] score 0.0 | 𝗣𝗲𝗵𝗹𝗲 𝟯𝟬 𝘀𝗲𝗰𝗼𝗻𝗱 𝗸𝗮 𝗻𝘂𝗺𝗯𝗲𝗿 𝗱𝗲𝗸𝗵𝗼, 𝗽𝗲𝗵𝗹𝗲 𝗵𝗶 𝗴𝗮𝗹𝘁𝗶 𝗽𝗮𝗸𝗮𝗱𝗼 📊 | 2026-11-22-01
+- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟭: 𝗣𝗹𝗮𝘆𝗹𝗶𝘀𝘁 𝗯𝗮𝗻𝗮𝗼 📂 | 2026-11-22-02
 
 ## Average score by format
 
-- reel: 0.9 over 36 posts
-- card: 0.1 over 20 posts
+- reel: 0.9 over 35 posts
+- card: 0.1 over 18 posts
