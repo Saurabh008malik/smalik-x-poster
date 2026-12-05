@@ -6,19 +6,19 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | Signs you're doing better than you think: your score is higher than before the pandemic. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-08
+- [reel] score 0.0 | 688. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-07
 - [card] score 0.0 | If a 'bank' calls or texts about fraud, say this: | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-06
 - [reel] score 0.0 | $2,563 a month. 🏠 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-05
 - [text] score 0.0 | Quick confession question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-04
-- [reel] score 0.0 | TRUE OR FALSE: checking your own credit score lowers it. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-04-03
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Same $1,285,000,000,000 headline, two ways to see it. 🧮 | 2026-11-20-08
 - [card] score 0.0 | Student loans are still the shakiest part of household credit. 📚 | 2026-11-21-01
 - [card] score 0.0 | Can someone explain this? 😤 | 2026-11-21-02
+- [card] score 0.0 | Small steps still count. 🌱 | 2026-11-21-03
 
 ## Average score by format
 
-- card: 0.0 over 57 posts
-- reel: 0.0 over 32 posts
+- card: 0.0 over 56 posts
+- reel: 0.0 over 33 posts
 - text: 0.0 over 12 posts
