@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Mortgage rates are still way above last year. 🏠 | 2026-11-21-01
-- [card] score 0.0 | Can someone explain this? 😅 | 2026-11-21-02
-- [card] score 0.0 | Quiet truth. 💛 | 2026-11-21-03
+- [card] score 0.0 | True or False? 🤔 | 2026-11-21-05
+- [text] score 0.0 | Quick question, no judgment. 👀 | 2026-11-21-06
+- [card] score 0.0 | October prices rose 0.4% from September. 🛒⛽ | 2026-11-21-07
 
 ## Average score by format
 
-- reel: 0.0 over 32 posts
-- card: 0.0 over 56 posts
+- reel: 0.0 over 31 posts
+- card: 0.0 over 52 posts
 - text: 0.0 over 12 posts
