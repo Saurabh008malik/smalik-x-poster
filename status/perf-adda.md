@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝘇𝗮𝘆𝗮𝗱𝗮 𝗵𝗮𝘀𝗵𝘁𝗮𝗴 𝘀𝗲 𝘇𝗮𝘆𝗮𝗱𝗮 𝘃𝗶𝗲𝘄𝘀? ❌ | 2026-11-22-04
 - [card] score 0.0 | 𝗘𝗻𝗱 𝘀𝗰𝗿𝗲𝗲𝗻 𝗸𝗮 𝘀𝗮𝗵𝗶 𝗶𝘀𝘁𝗲𝗺𝗮𝗮𝗹 𝗸𝗮𝗿𝗼 🎬 | 2026-11-23-01
 - [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟮: 𝗘𝗻𝗱 𝘀𝗰𝗿𝗲𝗲𝗻 𝗹𝗮𝗴𝗮𝗼 🎬 | 2026-11-23-02
+- [card] score 0.0 | 𝟯 𝗰𝗼𝗼𝗸𝗶𝗻𝗴 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 🍳 | 2026-11-23-03
 
 ## Average score by format
 
-- reel: 0.9 over 34 posts
+- reel: 1.0 over 33 posts
 - card: 0.1 over 16 posts
