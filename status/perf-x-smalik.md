@@ -1,4 +1,4 @@
-<!-- generated_at: 2026-12-05T17:32:49.655492+00:00 -->
+<!-- generated_at: 2026-12-06T01:57:23.370949+00:00 -->
 # X performance - smalik (last 10 days, 100 posts read)
 
 Average per post: 33 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
@@ -23,11 +23,11 @@ Average per post: 33 impressions, 0.0 interactions (likes + replies + reposts + 
 - other news / text: 9 posts, 40 imp, 0.0 interactions
 - question / poll: 91 posts, 32 imp, 0.0 interactions
 - with card image: 82 posts, 39 imp, 0.0 interactions
-- text only: 18 posts, 4 imp, 0.0 interactions
+- text only: 18 posts, 5 imp, 0.0 interactions
 
 ## By hour (account local time, UTC+5h)
 - 13:00: 7 posts, 48 imp, 0.0 interactions
-- 02:00: 7 posts, 47 imp, 0.0 interactions
+- 02:00: 7 posts, 48 imp, 0.0 interactions
 - 22:00: 6 posts, 45 imp, 0.2 interactions
 - 16:00: 6 posts, 42 imp, 0.0 interactions
 - 04:00: 8 posts, 38 imp, 0.0 interactions
@@ -35,13 +35,13 @@ Average per post: 33 impressions, 0.0 interactions (likes + replies + reposts + 
 - 20:00: 8 posts, 36 imp, 0.1 interactions
 - 19:00: 7 posts, 35 imp, 0.0 interactions
 - 01:00: 9 posts, 28 imp, 0.2 interactions
-- 23:00: 8 posts, 27 imp, 0.0 interactions
-- 17:00: 6 posts, 22 imp, 0.0 interactions
+- 23:00: 8 posts, 28 imp, 0.0 interactions
+- 17:00: 6 posts, 23 imp, 0.0 interactions
 - 05:00: 1 posts, 22 imp, 0.0 interactions
 - 18:00: 3 posts, 12 imp, 0.0 interactions
-- 21:00: 2 posts, 7 imp, 0.0 interactions
+- 21:00: 2 posts, 8 imp, 0.0 interactions
+- 03:00: 3 posts, 6 imp, 0.0 interactions
 - 00:00: 2 posts, 5 imp, 0.0 interactions
-- 03:00: 3 posts, 4 imp, 0.0 interactions
 - 15:00: 1 posts, 2 imp, 0.0 interactions
 
 How to use: keep the account's rules, but lean toward the formats, hooks and topics at the top of this file and away from the weakest. Never copy a post; repeat the pattern with new facts. Small samples (under ~5 posts per group) are hints, not proof.

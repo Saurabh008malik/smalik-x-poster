@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-05T17:32:50.493548+00:00 -->
-# X performance - inf (last 10 days, 45 posts read)
+<!-- generated_at: 2026-12-06T01:57:23.976612+00:00 -->
+# X performance - inf (last 10 days, 43 posts read)
 
 Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -7,11 +7,11 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 - 13 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: AWS CEO keynote is today
 - 12 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: AWS re:Invent starts today in Las Vegas
 - 8 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗣𝗢𝗟𝗜𝗖𝗬: EU's AI nudifier ban starts Wednesday
-- 8 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗣𝗢𝗟𝗜𝗖𝗬: State AGs fight Character.AI's sale of user chats
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: NVIDIA announces Nemotron 4 open models
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: ChatGPT and Codex will share one usage limit
 - 6 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: Gemini 4 Neon arrives in Google's AI Mode
 - 6 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗜 𝗧𝗢𝗢𝗟: Google Labs opens Pillowfort, an AI game builder
+- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: AWS adds database branching to Aurora for AI agents
 
 ## Weakest posts - do NOT repeat these angles or formats
 - 0 imp | 0 interactions | 𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘
@@ -20,16 +20,15 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗔𝗜 𝗦𝗔𝗙𝗘𝗧𝗬: Anthropic's Siren test tempts Claude out of weakened sandbo...
 
 ## By format (average impressions / interactions per post)
-- news with → bullets: 39 posts, 3 imp, 0.0 interactions
+- news with → bullets: 37 posts, 3 imp, 0.0 interactions
 - question / poll: 6 posts, 1 imp, 0.0 interactions
-- with card image: 39 posts, 3 imp, 0.0 interactions
+- with card image: 37 posts, 3 imp, 0.0 interactions
 - text only: 6 posts, 1 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
-- 15:00: 1 posts, 8 imp, 0.0 interactions
 - 08:00: 5 posts, 4 imp, 0.0 interactions
 - 10:00: 9 posts, 4 imp, 0.0 interactions
-- 13:00: 8 posts, 3 imp, 0.0 interactions
+- 13:00: 7 posts, 3 imp, 0.0 interactions
 - 07:00: 5 posts, 3 imp, 0.0 interactions
 - 12:00: 6 posts, 2 imp, 0.0 interactions
 - 11:00: 7 posts, 2 imp, 0.1 interactions
