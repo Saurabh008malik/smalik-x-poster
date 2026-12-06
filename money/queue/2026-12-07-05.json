@@ -1,0 +1,13 @@
+{
+  "caption": "A $5,000 card balance costs about $82 a month. 💳\nBankrate puts the average credit card APR at 19.77%.\nThat's about $989 a year in interest, before you've paid down a dollar.\nWould you rather see that number on your statement every month?",
+  "first_comment": "Do you know the APR on your main card without looking? 👇",
+  "sources": [
+    "https://www.bankrate.com/credit-cards/advice/current-interest-rates/",
+    "pattern: paycheck relatability"
+  ],
+  "instagram": {
+    "first_comment": "Do you know your APR? Follow @paychecktruths for daily money truths."
+  },
+  "video": "2026-12-07-05.mp4",
+  "publish_at": "2026-12-07T22:00:00+00:00"
+}

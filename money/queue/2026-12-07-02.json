@@ -1,0 +1,13 @@
+{
+  "caption": "Consumer sentiment rose to 55.7 in early December, up from 51.5. 📈\nThat's the best reading in about 10 months, but still low by historical standards.\nThe University of Michigan says people still feel squeezed by the cost of living.\nDoes your own budget feel better or worse than a month ago?",
+  "first_comment": "What changed most in your budget since November? 👇",
+  "sources": [
+    "https://www.sca.isr.umich.edu/",
+    "pattern: news explainer"
+  ],
+  "instagram": {
+    "first_comment": "Better or worse than last month? Follow @paychecktruths."
+  },
+  "image": "2026-12-07-02.jpg",
+  "publish_at": "2026-12-07T12:00:00+00:00"
+}
