@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-05)
+# What performed best on this page (last 14 days, updated 2026-12-06)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | True or False? 🤔 | 2026-11-21-05
-- [text] score 0.0 | Honest question. 💬 | 2026-11-21-06
-- [card] score 0.0 | A lot more people have a collection account than you'd think. 📞 | 2026-11-21-07
+- [card] score 0.0 | Same balance. Very different look. 👀 | 2026-11-21-08
+- [card] score 0.0 | The average card rate is a little lower than it was. 💳 | 2026-11-23-01
+- [card] score 0.0 | Can someone explain this? 🤔 | 2026-11-23-02
 
 ## Average score by format
 
-- card: 0.0 over 52 posts
+- card: 0.0 over 50 posts
 - reel: 0.0 over 32 posts
-- text: 0.0 over 12 posts
+- text: 0.0 over 11 posts
