@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Same balance. Very different look. 👀 | 2026-11-21-08
 - [card] score 0.0 | The average card rate is a little lower than it was. 💳 | 2026-11-23-01
 - [card] score 0.0 | Can someone explain this? 🤔 | 2026-11-23-02
+- [card] score 0.0 | Credit isn't built by one big move. 🌱 | 2026-11-23-03
 
 ## Average score by format
 
-- card: 0.0 over 50 posts
+- card: 0.0 over 49 posts
 - reel: 0.0 over 32 posts
 - text: 0.0 over 11 posts
