@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝟵𝟵.𝟵𝟰 – 𝗰𝗿𝗶𝗰𝗸𝗲𝘁 𝗸𝗮 𝘀𝗮𝗯𝘀𝗲 𝗺𝗮𝘀𝗵𝗵𝗼𝗼𝗿 𝗮𝘃𝗲𝗿𝗮𝗴𝗲! 🐐 | 2026-11-22-evening
 - [text] score 0.0 | 𝗙𝗔𝗡 𝗣𝗢𝗟𝗟 🗳️ | 2026-11-22-flash-2100
 - [text] score 0.0 | 𝗬𝗢𝗨𝗥 𝗖𝗔𝗟𝗟 🏏 | 2026-11-22-flash-2230
+- [card] score 0.0 | 𝗕𝗔𝗡𝗚𝗟𝗔𝗗𝗘𝗦𝗛 𝟴𝟱/𝟲 𝗣𝗘 𝗟𝗟𝗔𝗗𝗔𝗞𝗛𝗔𝗗𝗔𝗔𝗬𝗔! 😳🏏 | 2026-11-23-evening
 
 ## Average score by format
 
 - reel: 0.5 over 44 posts
 - text: 0.0 over 18 posts
-- card: 0.0 over 104 posts
+- card: 0.0 over 103 posts
