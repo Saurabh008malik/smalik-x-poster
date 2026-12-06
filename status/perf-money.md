@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-05)
+# What performed best on this page (last 14 days, updated 2026-12-06)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | True or False? 🤔 | 2026-11-21-05
-- [text] score 0.0 | Quick question, no judgment. 👀 | 2026-11-21-06
-- [card] score 0.0 | October prices rose 0.4% from September. 🛒⛽ | 2026-11-21-07
+- [card] score 0.0 | $1,000 saved vs $1,000 surprise bill. 😬 | 2026-11-21-08
+- [card] score 0.0 | Thanksgiving dinner for 10 now averages $58.63. 🦃 | 2026-11-23-01
+- [card] score 0.0 | Can someone explain this? 😅 | 2026-11-23-02
 
 ## Average score by format
 
 - reel: 0.0 over 31 posts
-- card: 0.0 over 52 posts
-- text: 0.0 over 12 posts
+- card: 0.0 over 50 posts
+- text: 0.0 over 11 posts
