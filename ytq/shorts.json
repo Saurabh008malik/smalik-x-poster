@@ -1547,8 +1547,13 @@
     ],
     "hook": "I'm moved",
     "source": "lincoln ch5",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Abraham Lincoln: From Log Cabin to the White House | Biography for Sleep",
+    "video_id": "pA-p2hIaeEk",
+    "posted_at": "2026-12-06T01:39:41+00:00",
+    "long_url": "https://youtu.be/E_GCDAMON5Q",
+    "comment_done": true
   },
   {
     "id": "lamplight-29",
