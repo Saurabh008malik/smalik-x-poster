@@ -1,0 +1,21 @@
+{
+  "caption": "Found a mistake on your credit report? Disputing it is free. ✅\nYou can file a dispute with each bureau at no cost, so there's no need to pay anyone to do it.\nSave this for the next time you check your reports.\nHave you ever found an error on yours?",
+  "first_comment": "Ever found a mistake on your credit report? What was it? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+    "https://www.transunion.com/annual-credit-report",
+    "pattern: if X happens"
+  ],
+  "instagram": {
+    "first_comment": "Save this for your next report check. @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT HABIT",
+    "headline": "Found an error? Disputing it is <em>free</em>",
+    "sub": "File with each bureau that shows it",
+    "theme": "green",
+    "source": "Source: TransUnion, CFPB"
+  },
+  "image": "2026-12-07-06.jpg",
+  "publish_at": "2026-12-07T16:00:00+00:00"
+}

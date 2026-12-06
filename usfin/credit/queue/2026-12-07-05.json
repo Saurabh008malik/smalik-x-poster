@@ -1,0 +1,21 @@
+{
+  "caption": "About 1 in 20. 😳\n5.0% of all US debt is in some stage of delinquency, up 0.3 points from last quarter, per the New York Fed.\nThe same report says overall credit quality remains strong.\nDoes that match what you see around you?",
+  "first_comment": "Does 1 in 20 feel high or low to you? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "pattern: math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "1 in 20 dollars of debt is behind. Does that match your world? @creditscoretruths"
+  },
+  "card": {
+    "big": "1 in 20",
+    "kicker": "DEBT REALITY",
+    "headline": "dollars of US debt are <em>behind</em> on payments",
+    "sub": "5.0% of $19.1T, NY Fed Q3",
+    "theme": "red",
+    "source": "Source: New York Fed"
+  },
+  "video": "2026-12-07-05.mp4",
+  "publish_at": "2026-12-07T22:00:00+00:00"
+}

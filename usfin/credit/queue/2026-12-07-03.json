@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: you have to pay to see your credit report. ❌\nThe CFPB says you can get a free report from each of the 3 bureaus once a week.\nWhen no free report applies, the most a bureau can charge is $16.\nWhen did you last actually read yours?",
+  "first_comment": "When did you last look at your full credit report? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Free weekly reports from all three bureaus. When did you last check? @creditscoretruths"
+  },
+  "card": {
+    "big": "1/week",
+    "kicker": "CREDIT MYTH",
+    "headline": "Your credit report is <em>free</em> to check",
+    "sub": "Free from each of the 3 bureaus, weekly",
+    "theme": "green",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-07-03.mp4",
+  "publish_at": "2026-12-07T18:00:00+00:00"
+}

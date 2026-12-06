@@ -1,0 +1,21 @@
+{
+  "caption": "7.72%. 🎓\nThat's the share of student-loan balances newly seriously delinquent in Q3, down from 14.26% a year earlier, per the New York Fed.\nStill high, but a big drop.\nAre student loans a part of your monthly budget right now?",
+  "first_comment": "Are student loans in your monthly budget right now? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Student-loan delinquency nearly halved in a year. Where are you? @creditscoretruths"
+  },
+  "card": {
+    "big": "7.72%",
+    "kicker": "NEWS",
+    "headline": "Student-loan delinquency nearly <em>halved</em>",
+    "sub": "Down from 14.26% a year earlier",
+    "theme": "blue",
+    "source": "Source: New York Fed"
+  },
+  "video": "2026-12-07-07.mp4",
+  "publish_at": "2026-12-08T01:00:00+00:00"
+}

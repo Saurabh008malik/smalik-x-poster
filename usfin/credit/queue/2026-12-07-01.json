@@ -1,0 +1,21 @@
+{
+  "caption": "$1.29 trillion. 💳\nThat's what Americans now owe on credit cards, a record, per the New York Fed's Q3 report.\nIt's up $22 billion in just one quarter.\nWhat's the one card habit that actually helped you pay yours down?",
+  "first_comment": "Be honest: is your card balance higher or lower than a year ago? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Record card balances: where do you stand vs a year ago? Follow @creditscoretruths for daily credit truths."
+  },
+  "card": {
+    "big": "$1.29T",
+    "kicker": "DEBT REALITY",
+    "headline": "Card balances hit a <em>record</em> high",
+    "sub": "Up $22B in one quarter",
+    "theme": "red",
+    "source": "Source: New York Fed"
+  },
+  "video": "2026-12-07-01.mp4",
+  "publish_at": "2026-12-07T15:00:00+00:00"
+}
