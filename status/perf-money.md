@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | $1,000 saved vs $1,000 surprise bill. 😬 | 2026-11-21-08
 - [card] score 0.0 | Thanksgiving dinner for 10 now averages $58.63. 🦃 | 2026-11-23-01
 - [card] score 0.0 | Can someone explain this? 😅 | 2026-11-23-02
+- [card] score 0.0 | Quiet truth. 💛 | 2026-11-23-03
 
 ## Average score by format
 
 - reel: 0.0 over 31 posts
-- card: 0.0 over 50 posts
+- card: 0.0 over 49 posts
 - text: 0.0 over 11 posts
