@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-05)
+# What performed best on this page (last 14 days, updated 2026-12-06)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗞𝗜 𝟭𝟭𝟴 𝗞𝗜 𝗟𝗘𝗔𝗗! 🇮🇳🔥 | 2026-11-21-flash-2100
-- [card] score 0.0 | 𝗜𝗣𝗟 𝗔𝘂𝗰𝘁𝗶𝗼𝗻 𝗸𝗲 𝗹𝗶𝘆𝗲 𝗿𝗲𝗴𝗶𝘀𝘁𝗿𝗮𝘁𝗶𝗼𝗻 𝟮𝟯 𝗡𝗼𝘃 𝘁𝗮𝗸! 🏏 | 2026-11-21-flash-2230
 - [card] score 0.0 | 𝟵𝟵.𝟵𝟰 – 𝗰𝗿𝗶𝗰𝗸𝗲𝘁 𝗸𝗮 𝘀𝗮𝗯𝘀𝗲 𝗺𝗮𝘀𝗵𝗵𝗼𝗼𝗿 𝗮𝘃𝗲𝗿𝗮𝗴𝗲! 🐐 | 2026-11-22-evening
+- [text] score 0.0 | 𝗙𝗔𝗡 𝗣𝗢𝗟𝗟 🏏 | 2026-11-22-flash-0900
+- [text] score 0.0 | 𝗬𝗢𝗨𝗥 𝗖𝗔𝗟𝗟 🏏 | 2026-11-22-flash-1030
 
 ## Average score by format
 
 - reel: 0.5 over 44 posts
 - text: 0.0 over 24 posts
-- card: 0.0 over 107 posts
+- card: 0.0 over 105 posts
