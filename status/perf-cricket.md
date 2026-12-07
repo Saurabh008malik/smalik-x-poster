@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗕𝗔𝗡𝗚𝗟𝗔𝗗𝗘𝗦𝗛 𝟴𝟱/𝟲 𝗣𝗘 𝗟𝗟𝗔𝗗𝗔𝗞𝗛𝗔𝗗𝗔𝗔𝗬𝗔! 😳🏏 | 2026-11-23-evening
-- [reel] score 0.0 | 𝗖𝗘𝗡𝗧𝗨𝗥𝗜𝗢𝗡 𝗠𝗘𝗜𝗡 𝗕𝗔𝗡 𝟴𝟱/𝟲! 🔥🏏 | 2026-11-23-evening-reel
-- [card] score 0.0 | 𝗪𝗘𝗟𝗟𝗜𝗡𝗚𝗧𝗢𝗡 𝗠𝗘𝗜𝗡 𝗜𝗡𝗗𝗜𝗔 𝗞𝗔 𝗗𝗔𝗕𝗗𝗛𝗔! 🇮🇳🏏 | 2026-11-23-flash-0900
+- [card] score 0.0 | 𝗕𝗔𝗡𝗚𝗟𝗔𝗗𝗘𝗦𝗛 𝟵𝟭 𝗣𝗘 𝗔𝗟𝗟 𝗢𝗨𝗧! 😳🏏 | 2026-11-23-flash-2100
+- [card] score 0.0 | 𝗦𝗔 𝟴𝟴/𝟭, 𝗦𝗜𝗥𝗙 𝟯 𝗥𝗨𝗡 𝗣𝗘𝗖𝗛𝗘! 🏏 | 2026-11-23-flash-2230
+- [card] score 0.0 | 𝗩𝗔𝗜𝗕𝗛𝗔𝗩 𝗞𝗔 𝟮𝟬𝟰, 𝗦𝗜𝗥𝗙 𝟱𝟯 𝗚𝗘𝗡𝗗 𝗠𝗘𝗜𝗡! 🔥😳 | 2026-11-24-evening
 
 ## Average score by format
 
-- reel: 0.5 over 44 posts
-- card: 0.0 over 103 posts
+- reel: 0.4 over 47 posts
+- card: 0.0 over 99 posts
 - text: 0.0 over 17 posts
