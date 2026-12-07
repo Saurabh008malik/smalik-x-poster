@@ -1,0 +1,65 @@
+{
+ "channel": "sleepy",
+ "hook": "Each Island Had Its Own Tortoise",
+ "text": "In September eighteen thirty-five, the Beagle reached the Galápagos Islands. On one island, the acting governor, an Englishman named Nicholas Lawson, told young Charles Darwin something odd. The giant tortoises, he said, differed from island to island. He could look at a shell and tell you which island it came from. Darwin noted it, but did not think much of it at the time. Islands within sight of each other, with the same rocks and the same weather, and different creatures? Years later, that small remark helped change how he saw all of life.",
+ "images": [
+  "/home/claude/dar/shorts/img/s2tt_006.jpg",
+  "/home/claude/dar/shorts/img/tort2_002.jpg",
+  "/home/claude/dar/shorts/img/tort2_006.jpg",
+  "/home/claude/dar/shorts/img/s2tt_007.jpg"
+ ],
+ "long_title": "Charles Darwin: The Quiet Voyage of a Curious Mind",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s2tt_006.jpg",
+   "title": "File:TestudoElephantopusFord.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TestudoElephantopusFord.jpg",
+   "license": "Public domain",
+   "artist": "G.H.Ford",
+   "query": "Giant tortoise Testudo illustration",
+   "width": 3015,
+   "height": 1976,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "tort2_002.jpg",
+   "title": "File:Mating Galapagos Tortoises Farther.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mating_Galapagos_Tortoises_Farther.jpg",
+   "license": "CC0",
+   "artist": "Thecodemachine",
+   "query": "Galapagos tortoise",
+   "width": 6000,
+   "height": 3376,
+   "asset_set": "dar6",
+   "w2": 3840,
+   "h2": 2161
+  },
+  {
+   "file": "tort2_006.jpg",
+   "title": "File:The Galapagos tortoises (Plate 5) BHL4373905.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Galapagos_tortoises_(Plate_5)_BHL4373905.jpg",
+   "license": "Public domain",
+   "artist": "Garman, Samuel",
+   "query": "Galapagos tortoise",
+   "width": 2271,
+   "height": 3319,
+   "asset_set": "dar6",
+   "w2": 2271,
+   "h2": 3319
+  },
+  {
+   "file": "s2tt_007.jpg",
+   "title": "File:The reptile book; a comprehensive popularised work on the structure and habits of the turtles, tortoises, crocodilians, lizards and snakes which inhabit the United States and northern Mexico (1915) (14803276463).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_reptile_book;_a_comprehensive_popularised_work_on_the_structure_and_habits_of_the_turtles,_tortoises,_crocodilians,_lizards_and_snakes_which_inhabit_the_United_States_and_northern_Mexico_(1915)_(14803276463).jpg",
+   "license": "No restrictions",
+   "artist": "Internet Archive Book Images",
+   "query": "Giant tortoise Testudo illustration",
+   "width": 1934,
+   "height": 3112,
+   "asset_set": "darwin_shorts"
+  }
+ ]
+}
