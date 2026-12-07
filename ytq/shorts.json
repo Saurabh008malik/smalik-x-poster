@@ -1813,7 +1813,9 @@
     ],
     "hook": "But if not",
     "source": "daniel ch5",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-07"
   },
   {
     "id": "lamplight-34",
@@ -1840,7 +1842,9 @@
     ],
     "hook": "Four men in the fire",
     "source": "daniel ch6",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-07"
   },
   {
     "id": "lamplight-35",
@@ -2156,7 +2160,9 @@
     ],
     "hook": "blacking",
     "source": "dickens ch03",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-07"
   },
   {
     "id": "sleepy-36",
@@ -2182,7 +2188,9 @@
     ],
     "hook": "westminster hall",
     "source": "dickens ch05",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-07"
   },
   {
     "id": "sleepy-37",
@@ -2863,6 +2871,114 @@
     ],
     "hook": "America's First Printed Book Was a Psalm Book",
     "source": "psalms s4",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-50",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-12",
+    "file": "shorts/sleepy_50_darwin_s1.mp4",
+    "publish_after": "2026-12-31T01:33:00Z",
+    "link_title_contains": "Charles Darwin: The Quiet Voyage",
+    "title": "Why Darwin Put a Beetle in His Mouth",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "charles darwin",
+      "beetle collecting",
+      "cambridge",
+      "naturalist",
+      "darwin beetle story"
+    ],
+    "hook": "Why Darwin Put a Beetle in His Mouth",
+    "source": "darwin ch3",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-51",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-12",
+    "file": "shorts/sleepy_51_darwin_s2.mp4",
+    "publish_after": "2027-01-01T01:34:00Z",
+    "link_title_contains": "Charles Darwin: The Quiet Voyage",
+    "title": "Each Island Had Its Own Tortoise",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "charles darwin",
+      "galapagos tortoise",
+      "galapagos islands",
+      "hms beagle",
+      "nicholas lawson"
+    ],
+    "hook": "Each Island Had Its Own Tortoise",
+    "source": "darwin ch8",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-52",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-12",
+    "file": "shorts/sleepy_52_darwin_s3.mp4",
+    "publish_after": "2027-01-02T01:33:00Z",
+    "link_title_contains": "Charles Darwin: The Quiet Voyage",
+    "title": "Seashells on Top of the Andes?",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "charles darwin",
+      "andes",
+      "fossil shells",
+      "geology",
+      "voyage of the beagle"
+    ],
+    "hook": "Seashells on Top of the Andes?",
+    "source": "darwin ch7",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-53",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-12",
+    "file": "shorts/sleepy_53_darwin_s4.mp4",
+    "publish_after": "2027-01-03T01:35:00Z",
+    "link_title_contains": "Charles Darwin: The Quiet Voyage",
+    "title": "The 1858 Letter That Changed Darwin's Plans",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "charles darwin",
+      "alfred russel wallace",
+      "natural selection",
+      "origin of species",
+      "history of science"
+    ],
+    "hook": "The 1858 Letter That Changed Darwin's Plans",
+    "source": "darwin ch11",
     "format": "anim-v3",
     "done": false
   }

@@ -158,5 +158,12 @@
     "go_live": "2026-12-16T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 In peace I will both lay myself down and sleep. Which psalm do you return to at night? And which Bible story should Lamplight Scripture tell next?",
     "done": false
+  },
+  {
+    "channel": "sleepy",
+    "title_contains": "Charles Darwin: The Quiet Voyage",
+    "go_live": "2026-12-19T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 At Cambridge, young Charles Darwin once had a rare beetle in each hand, saw a third, and popped one into his mouth to free a hand. It squirted something fiery and he lost all three. Which part of his voyage will stay with you? And who should The Sleepy Biographer tell next?",
+    "done": false
   }
 ]
