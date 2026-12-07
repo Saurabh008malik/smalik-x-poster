@@ -725,7 +725,12 @@
     ],
     "hook": "Will he pay us back?",
     "source": "lamplight_v2 ch12",
-    "done": false
+    "done": true,
+    "long_title": "The Story of Joseph: Fall Asleep to the Whole Story | Bible Stories for Sleep",
+    "video_id": "BUXYpqwXu08",
+    "posted_at": "2026-12-07T01:40:49+00:00",
+    "long_url": "https://youtu.be/Ct3CDo4hROU",
+    "comment_done": true
   },
   {
     "id": "sleepy-01",
@@ -1694,8 +1699,13 @@
     ],
     "hook": "I am rising to the work of a human being",
     "source": "marcus ch9",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Marcus Aurelius: The Emperor Who Wrote to Himself | Biography for Sleep",
+    "video_id": "SgEG17JyOvY",
+    "posted_at": "2026-12-07T01:40:58+00:00",
+    "long_url": "https://youtu.be/f0D0gYWpTTI",
+    "comment_done": true
   },
   {
     "id": "sleepy-27",
