@@ -8,16 +8,16 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 - [reel] score 3.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝗨𝗽𝗹𝗼𝗮𝗱 𝗸𝗲 𝗯𝗮𝗮𝗱 𝘁𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝗻𝗮𝗵𝗶 𝗯𝗮𝗱𝗮𝗹 𝘀𝗮𝗸𝘁𝗲? ❌ | likes 3, comments 0, shares 0, saves 0, views - | 2026-12-04-04
 - [reel] score 3.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝗙𝗲𝗯𝗿𝘂𝗮𝗿𝘆 𝘀𝗲 𝘀𝗮𝗯 𝗺𝗼𝗻𝗲𝘁𝗶𝘀𝗮𝘁𝗶𝗼𝗻 𝗯𝗮𝗻𝗱? ❌ | likes 3, comments 0, shares 0, saves 0, views - | 2026-12-01-04
 - [reel] score 3.0 | 𝟯 𝘁𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹, 𝟯 𝗮𝗹𝗮𝗴 𝗼𝗱𝗶𝗲𝗻𝗰𝗲 🖼️ | likes 3, comments 0, shares 0, saves 0, views - | 2026-12-01-03
+- [reel] score 2.0 | 𝗗𝗮𝘆 𝟮𝟮: 𝗧𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝗸𝗮 𝘀𝗶𝘇𝗲 𝘀𝗮𝗵𝗶 𝗵𝗮𝗶? 🖼️ | likes 2, comments 0, shares 0, saves 0, views - | 2026-12-07-02
 - [reel] score 2.0 | 𝗧𝗶𝘁𝗹𝗲 𝗸𝗶 𝗹𝗶𝗺𝗶𝘁: 𝟭𝟬𝟬 𝗰𝗵𝗮𝗿𝗮𝗰𝘁𝗲𝗿𝘀 🔢 | likes 2, comments 0, shares 0, saves 0, views - | 2026-12-04-03
-- [reel] score 2.0 | 𝗗𝗮𝘆 𝟭𝟴: 𝗘𝗻𝗱 𝘀𝗰𝗿𝗲𝗲𝗻 𝗹𝗮𝗴𝗮𝗼 🎬 | likes 2, comments 0, shares 0, saves 0, views - | 2026-12-01-02
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗘𝗻𝗱 𝘀𝗰𝗿𝗲𝗲𝗻 𝗸𝗮 𝘀𝗮𝗵𝗶 𝗶𝘀𝘁𝗲𝗺𝗮𝗮𝗹 𝗸𝗮𝗿𝗼 🎬 | 2026-11-23-01
-- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟮: 𝗘𝗻𝗱 𝘀𝗰𝗿𝗲𝗲𝗻 𝗹𝗮𝗴𝗮𝗼 🎬 | 2026-11-23-02
-- [card] score 0.0 | 𝟯 𝗰𝗼𝗼𝗸𝗶𝗻𝗴 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 🍳 | 2026-11-23-03
+- [card] score 0.0 | 𝗣𝗵𝗼𝗻𝗲 𝘀𝗲 𝘃𝗶𝗱𝗲𝗼 𝗸𝗶 𝗹𝗶𝗴𝗵𝘁 𝗸𝗲 𝟰 𝘁𝗮𝗿𝗲𝗲𝗸𝗲 💡 | 2026-11-24-01
+- [card] score 0.0 | 𝗧𝗶𝘁𝗹𝗲 𝗮𝘂𝗿 𝘁𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝘁𝗲𝘀𝘁 𝗸𝗮𝗿𝗻𝗮 𝘀𝗲𝗲𝗸𝗵𝗼 🧪 | 2026-11-24-03
+- [reel] score 0.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝗺𝗲𝗵𝗲𝗻𝗴𝗲 𝗰𝗮𝗺𝗲𝗿𝗮 𝘀𝗲 𝗵𝗶 𝗮𝗰𝗵𝗵𝗮 𝘃𝗶𝗱𝗲𝗼 𝗯𝗮𝗻𝘁𝗮 𝗵𝗮𝗶? ❌ | 2026-11-24-04
 
 ## Average score by format
 
-- reel: 1.0 over 33 posts
-- card: 0.1 over 16 posts
+- reel: 1.1 over 34 posts
+- card: 0.1 over 15 posts
