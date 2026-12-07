@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Seashells on Top of the Andes?",
+ "text": "In March eighteen thirty-five, Charles Darwin crossed the Andes with mules and guides, by a high pass called the Portillo. The air was thin and freezing. And there, thousands of feet above the sea, he found seashells, turned to stone inside the mountain rock. A few weeks earlier he had felt an earthquake, and seen a stretch of coast lifted out of the sea by about eight or nine feet. Now he understood. These mountains had once been the sea floor, raised up, little by little, over unimaginable time.",
+ "images": [
+  "/home/claude/dar/shorts/img/s3ac_018.jpg",
+  "/home/claude/dar/shorts/img/s3an_021.jpg",
+  "/home/claude/dar/shorts/img/s3an_022.jpg",
+  "/home/claude/dar/shorts/img/s3an_020.jpg",
+  "/home/claude/dar/shorts/img/s3an_023.jpg"
+ ],
+ "long_title": "Charles Darwin: The Quiet Voyage of a Curious Mind",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s3ac_018.jpg",
+   "title": "File:Aconcagua. (Unsplash).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aconcagua._(Unsplash).jpg",
+   "license": "CC0",
+   "artist": "Nicolas Prieto nicolasp",
+   "query": "Aconcagua painting",
+   "width": 3556,
+   "height": 2423,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "s3an_021.jpg",
+   "title": "File:Researches concerning the institutions and monuments of the ancient inhabitants of America (Plate 15) (8113262979).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Researches_concerning_the_institutions_and_monuments_of_the_ancient_inhabitants_of_America_(Plate_15)_(8113262979).jpg",
+   "license": "Public domain",
+   "artist": "Humboldt, Alexander von; Williams, Helen Maria",
+   "query": "Andes cordillera engraving",
+   "width": 3200,
+   "height": 1967,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "s3an_022.jpg",
+   "title": "File:Researches concerning the institutions and monuments of the ancient inhabitants of America (Plate 20) (8113278922).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Researches_concerning_the_institutions_and_monuments_of_the_ancient_inhabitants_of_America_(Plate_20)_(8113278922).jpg",
+   "license": "Public domain",
+   "artist": "Humboldt, Alexander von; Williams, Helen Maria",
+   "query": "Andes cordillera engraving",
+   "width": 3194,
+   "height": 1918,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "s3an_020.jpg",
+   "title": "File:Researches concerning the institutions and monuments of the ancient inhabitants of America (Plate 13) (8113271832).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Researches_concerning_the_institutions_and_monuments_of_the_ancient_inhabitants_of_America_(Plate_13)_(8113271832).jpg",
+   "license": "Public domain",
+   "artist": "Humboldt, Alexander von; Williams, Helen Maria",
+   "query": "Andes cordillera engraving",
+   "width": 3200,
+   "height": 1966,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "s3an_023.jpg",
+   "title": "File:Researches concerning the institutions and monuments of the ancient inhabitants of America (Plate 8) (8113266472).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Researches_concerning_the_institutions_and_monuments_of_the_ancient_inhabitants_of_America_(Plate_8)_(8113266472).jpg",
+   "license": "Public domain",
+   "artist": "Humboldt, Alexander von; Williams, Helen Maria",
+   "query": "Andes cordillera engraving",
+   "width": 1780,
+   "height": 3200,
+   "asset_set": "darwin_shorts"
+  }
+ ]
+}

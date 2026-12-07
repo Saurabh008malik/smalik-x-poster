@@ -1,0 +1,61 @@
+{
+ "channel": "lamplight",
+ "hook": "But If Not: Three Friends Before the King",
+ "text": "A golden image on a wide plain, and three friends who would not bow. The king threatened them with the furnace. This was their quiet answer. Shadrach, Meshach, and Abednego answered the king, Nebuchadnezzar, we have no need to answer you in this matter. If it happens, our God whom we serve is able to deliver us from the burning fiery furnace; and he will deliver us out of your hand, O king. But if not, let it be known to you, O king, that we will not serve your gods or worship the golden image which you have set up.",
+ "images": [
+  "/home/claude/remake/img/r33ff_024.jpg",
+  "/home/claude/remake/img/r33ng_033.jpg",
+  "/home/claude/remake/img/r33ff_025.jpg",
+  "/home/claude/remake/img/r33ff_027.jpg"
+ ],
+ "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "r33ff_024.jpg",
+   "title": "File:Drie jongelingen in de brandende oven d'Afgoderije Nebucadnezars (titel op object), RP-P-1896-A-19368-471.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Drie_jongelingen_in_de_brandende_oven_d'Afgoderije_Nebucadnezars_(titel_op_object),_RP-P-1896-A-19368-471.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "fiery furnace Daniel engraving",
+   "width": 6158,
+   "height": 3502,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r33ng_033.jpg",
+   "title": "File:Pieter Aertsen 019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Aertsen_019.jpg",
+   "license": "Public domain",
+   "artist": "Pieter Aertsen",
+   "query": "Nebuchadnezzar golden image Dura",
+   "width": 2880,
+   "height": 3802,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r33ff_025.jpg",
+   "title": "File:Nebukadnezar in verwondering over de aanwezigheid van vier jongelingen in de vurige oven Historie van de drie jongelingen (serietitel), RP-T-1910-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nebukadnezar_in_verwondering_over_de_aanwezigheid_van_vier_jongelingen_in_de_vurige_oven_Historie_van_de_drie_jongelingen_(serietitel),_RP-T-1910-6.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "fiery furnace Daniel engraving",
+   "width": 5426,
+   "height": 4328,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r33ff_027.jpg",
+   "title": "File:Drie jongelingen in de brandende oven en het feestmaal van Belsassar, RP-P-1933-37.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Drie_jongelingen_in_de_brandende_oven_en_het_feestmaal_van_Belsassar,_RP-P-1933-37.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "fiery furnace Daniel engraving",
+   "width": 4184,
+   "height": 6476,
+   "asset_set": "remake_1207"
+  }
+ ]
+}

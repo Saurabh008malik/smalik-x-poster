@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "Why Young Dickens Cried in Westminster Hall",
+ "text": "One evening in eighteen thirty-three, a young shorthand reporter crept up a dark court off Fleet Street and dropped a story into a magazine's letter-box. He did not sign his name. Weeks later, in a bookshop, he opened the new issue, and there it was, in print. He walked to Westminster Hall and stayed inside for half an hour, because his eyes were so dimmed with joy and pride that they were not fit to be seen in the street. His name was Charles Dickens.",
+ "images": [
+  "/home/claude/remake/img/r36wh_015.jpg",
+  "/home/claude/remake/img/r36bz_023.jpg",
+  "/home/claude/remake/img/r36wh_016.jpg",
+  "/home/claude/remake/img/r35hm_012.jpg"
+ ],
+ "long_title": "Charles Dickens and the Story of A Christmas Carol",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "r36wh_015.jpg",
+   "title": "File:\"The School of Legislation\" in Lincoln's-Inn Hall, from the \"Illustrated London News\" MET DP841095.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:\"The_School_of_Legislation\"_in_Lincoln's-Inn_Hall,_from_the_\"Illustrated_London_News\"_MET_DP841095.jpg",
+   "license": "Public domain",
+   "artist": "George Frederic Watts",
+   "query": "Westminster Hall interior engraving",
+   "width": 3514,
+   "height": 2804,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r36bz_023.jpg",
+   "title": "File:Sketches by Boz illustrated by George Cruikshank 1837.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sketches_by_Boz_illustrated_by_George_Cruikshank_1837.jpg",
+   "license": "Public domain",
+   "artist": "George Cruikshank",
+   "query": "Dickens Sketches by Boz illustration Cruikshank",
+   "width": 3164,
+   "height": 4863,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r36wh_016.jpg",
+   "title": "File:American Independence Day, London, 4th July 1918 - Central Hall, Westminster. Mr Winston Churchill speaking- 'germany must be beaten, must know she is beaten, must feel she is beaten.' Art.IWMART1122.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Independence_Day,_London,_4th_July_1918_-_Central_Hall,_Westminster._Mr_Winston_Churchill_speaking-_'germany_must_be_beaten,_must_know_she_is_beaten,_must_feel_she_is_beaten.'_Art.IWMART1122.jpg",
+   "license": "Public domain",
+   "artist": "Henry Rushbury",
+   "query": "Westminster Hall interior engraving",
+   "width": 3508,
+   "height": 2632,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r35hm_012.jpg",
+   "title": "File:Hungerford Market, Strand, London (BM 1880,1113.2832).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hungerford_Market,_Strand,_London_(BM_1880,1113.2832).jpg",
+   "license": "Public domain",
+   "artist": "\nPrint made by: Charles Ingrey\n\nPublished by: William New",
+   "query": "Hungerford Market London",
+   "width": 2500,
+   "height": 1842,
+   "asset_set": "remake_1207"
+  }
+ ]
+}

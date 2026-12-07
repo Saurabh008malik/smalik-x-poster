@@ -1,0 +1,107 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/dar/anim/title.mp4"
+ },
+ {
+  "t": 718.5797468860806,
+  "secs": 12.0,
+  "path": "/home/claude/dar/anim/q_father.mp4"
+ },
+ {
+  "t": 814.924,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch02.mp4"
+ },
+ {
+  "t": 1583.5439999999999,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch03.mp4"
+ },
+ {
+  "t": 2319.0626666666667,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch04.mp4"
+ },
+ {
+  "t": 2966.49457297154,
+  "secs": 20.0,
+  "path": "/home/claude/dar/anim/map1.mp4"
+ },
+ {
+  "t": 3060.7013333333334,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch05.mp4"
+ },
+ {
+  "t": 3495.0891898032696,
+  "secs": 12.0,
+  "path": "/home/claude/dar/anim/q_forest.mp4"
+ },
+ {
+  "t": 3778.0226666666667,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch06.mp4"
+ },
+ {
+  "t": 4598.973333333333,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch07.mp4"
+ },
+ {
+  "t": 5328.66,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch08.mp4"
+ },
+ {
+  "t": 5829.833871081773,
+  "secs": 12.0,
+  "path": "/home/claude/dar/anim/q_stab.mp4"
+ },
+ {
+  "t": 5915.172623886304,
+  "secs": 12.0,
+  "path": "/home/claude/dar/anim/q_mystery.mp4"
+ },
+ {
+  "t": 6002.114666666666,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch09.mp4"
+ },
+ {
+  "t": 6114.397706567432,
+  "secs": 20.0,
+  "path": "/home/claude/dar/anim/map2.mp4"
+ },
+ {
+  "t": 6718.622666666666,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch10.mp4"
+ },
+ {
+  "t": 7014.373166480724,
+  "secs": 12.0,
+  "path": "/home/claude/dar/anim/q_think.mp4"
+ },
+ {
+  "t": 7517.490666666667,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch11.mp4"
+ },
+ {
+  "t": 7918.416252061694,
+  "secs": 12.0,
+  "path": "/home/claude/dar/anim/q_barn.mp4"
+ },
+ {
+  "t": 8294.825333333334,
+  "secs": 7.0,
+  "path": "/home/claude/dar/anim/ch12.mp4"
+ },
+ {
+  "t": 8999.270894679046,
+  "secs": 12.0,
+  "path": "/home/claude/dar/anim/q_grand.mp4"
+ }
+]

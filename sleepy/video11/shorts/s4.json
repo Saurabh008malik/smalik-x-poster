@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "The 1858 Letter That Changed Darwin's Plans",
+ "text": "For twenty years, Charles Darwin had quietly worked on his theory of natural selection, telling only a few close friends. Then, in June eighteen fifty-eight, a letter arrived at his home in Kent. It came from a young naturalist named Alfred Russel Wallace, collecting in the islands of what is now Indonesia. Inside was an essay with almost exactly the same idea. Darwin was stunned. His friends arranged for both men's work to be read together in London. A year later, On the Origin of Species was published. Wallace stayed generous all his life.",
+ "images": [
+  "/home/claude/dar/shorts/img/s4wa_041.jpg",
+  "/home/claude/dar/shorts/img/s4ma_029.jpg",
+  "/home/claude/dar/shorts/img/s4li_037.jpg",
+  "/home/claude/dar/shorts/img/s4ma_035.jpg"
+ ],
+ "long_title": "Charles Darwin: The Quiet Voyage of a Curious Mind",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s4wa_041.jpg",
+   "title": "File:Alfred Russel Wallace BHL21397143.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfred_Russel_Wallace_BHL21397143.jpg",
+   "license": "Public domain",
+   "artist": "Marchant, James; Wallace, Alfred Russel",
+   "query": "Alfred Russel Wallace photograph",
+   "width": 2600,
+   "height": 4094,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "s4ma_029.jpg",
+   "title": "File:The Malay Archipelago, the land of the orang-utan and the bird of paradise BHL46293658.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Malay_Archipelago,_the_land_of_the_orang-utan_and_the_bird_of_paradise_BHL46293658.jpg",
+   "license": "Public domain",
+   "artist": "Wallace, Alfred Russel",
+   "query": "Malay Archipelago Wallace illustration",
+   "width": 3261,
+   "height": 2055,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "s4li_037.jpg",
+   "title": "File:Exterior of The Linnean Society of London.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_The_Linnean_Society_of_London.JPG",
+   "license": "CC0",
+   "artist": "Tomgsimpson",
+   "query": "Burlington House Linnean Society",
+   "width": 3456,
+   "height": 5184,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "s4ma_035.jpg",
+   "title": "File:The Malay Archipelago, the land of the orang-utan and the bird of paradise BHL46292993.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Malay_Archipelago,_the_land_of_the_orang-utan_and_the_bird_of_paradise_BHL46292993.jpg",
+   "license": "Public domain",
+   "artist": "Wallace, Alfred Russel",
+   "query": "Malay Archipelago Wallace illustration",
+   "width": 2055,
+   "height": 3261,
+   "asset_set": "darwin_shorts"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "channel": "lamplight",
+ "hook": "Four Men Walking in the Fire (Daniel 3)",
+ "text": "The king looked into the furnace, and could not believe his eyes. Then Nebuchadnezzar the king was astonished and rose up in haste. He spoke and said to his counselors, Didn't we cast three men bound into the middle of the fire? They answered the king, True, O king. He answered, Look, I see four men loose, walking in the middle of the fire, and they are unharmed. The appearance of the fourth is like a son of the gods. Not a hair of their heads was singed, and there was not even the smell of smoke on them.",
+ "images": [
+  "/home/claude/remake/img/r34yi_034.jpg",
+  "/home/claude/remake/img/r33sm_032.jpg",
+  "/home/claude/remake/img/r33ff_029.jpg",
+  "/home/claude/remake/img/r34bb_035.jpg"
+ ],
+ "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "r34yi_034.jpg",
+   "title": "File:Adrianoupolitis Konstantinos - The story of Daniel and the Three Youths in the Fiery Furnace - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adrianoupolitis_Konstantinos_-_The_story_of_Daniel_and_the_Three_Youths_in_the_Fiery_Furnace_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "\nAdrianoupolitis Konstantinos Details on Google Art Project",
+   "query": "Daniel three youths furnace icon",
+   "width": 2130,
+   "height": 2874,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r33sm_032.jpg",
+   "title": "File:Shadrach, Meshach, and Abednego in the Furnace).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shadrach,_Meshach,_and_Abednego_in_the_Furnace).jpeg",
+   "license": "Public domain",
+   "artist": "Luca Giordano",
+   "query": "Shadrach Meshach Abednego painting",
+   "width": 2048,
+   "height": 2528,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r33ff_029.jpg",
+   "title": "File:Heilige Ireneus van Rome en gezellen, Heilige Christiana van Georgi\u00eb, Heilige Ananias, Heilige Azarias en Heilige Misael van Babylon, Heilige Florianus en gezellen (15-17 december) Alle heiligen en de Christelijke feest, RP-P-OB-20.803.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Heilige_Ireneus_van_Rome_en_gezellen,_Heilige_Christiana_van_Georgi\u00eb,_Heilige_Ananias,_Heilige_Azarias_en_Heilige_Misael_van_Babylon,_Heilige_Florianus_en_gezellen_(15-17_december)_Alle_heiligen_en_de_Christelijke_feest,_RP-P-OB-20.803.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "fiery furnace Daniel engraving",
+   "width": 3744,
+   "height": 6120,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r34bb_035.jpg",
+   "title": "File:1811 Pinkerton Map of Persia ( Iraq, Iran, Afghanistan) - Geographicus - Persia-pinkerton-1811.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1811_Pinkerton_Map_of_Persia_(_Iraq,_Iran,_Afghanistan)_-_Geographicus_-_Persia-pinkerton-1811.jpg",
+   "license": "Public domain",
+   "artist": "John Pinkerton",
+   "query": "Babylon ruins 19th century engraving",
+   "width": 6000,
+   "height": 4383,
+   "asset_set": "remake_1207"
+  }
+ ]
+}

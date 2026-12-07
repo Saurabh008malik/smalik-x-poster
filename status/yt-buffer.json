@@ -403,13 +403,25 @@
   {
    "channel": "sleepy",
    "slot": "2026-12-19",
-   "title": "Charles Darwin (sleep biography)",
-   "status": "made-in-progress",
+   "title": "Charles Darwin: The Quiet Voyage of a Curious Mind",
+   "status": "ready-cloud",
    "work_branch": "work-sleepy-darwin",
    "repo_folder": "sleepy/video11",
    "started": "2026-12-07",
    "playlist": "Scientists & Inventors for Sleep",
-   "topic_source": "Notion blueprint topic bank (Charles Darwin); Scientists & Inventors playlist not used since Newton, no vidIQ"
+   "topic_source": "Notion blueprint topic bank (Charles Darwin); Scientists & Inventors playlist not used since Newton, no vidIQ",
+   "backup_branch": "backup-sleepy-darwin",
+   "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2026-12-19 Charles Darwin: The Quiet Voyage of a Curious Mind",
+   "drive_folder_id": "13LcpHco2V8CweCQtzTbqZaKf6vUE1lX6",
+   "duration": "2:30:41",
+   "schedule_utc": "2026-12-19T00:00:00Z",
+   "shorts": [
+    "sleepy-50",
+    "sleepy-51",
+    "sleepy-52",
+    "sleepy-53"
+   ],
+   "finished": "2026-12-07"
   }
  ],
  "updated": "2026-12-07",

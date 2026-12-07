@@ -1,0 +1,65 @@
+{
+ "channel": "sleepy",
+ "hook": "Why Darwin Put a Beetle in His Mouth",
+ "text": "At Cambridge, a young student named Charles Darwin was mad about beetles. One day he tore some old bark off a tree and saw two rare ones. He grabbed one in each hand. Then he saw a third, a new kind he could not bear to lose. So he popped the beetle from his right hand into his mouth. It squirted a burning, bitter fluid onto his tongue. He had to spit it out, and he lost it, and the third one too. He told the story happily for the rest of his life.",
+ "images": [
+  "/home/claude/dar/shorts/img/s4ma_031.jpg",
+  "/home/claude/dar/shorts/img/study_043.jpg",
+  "/home/claude/dar/shorts/img/cam2_023.jpg",
+  "/home/claude/dar/shorts/img/s4ma_030.jpg"
+ ],
+ "long_title": "Charles Darwin: The Quiet Voyage of a Curious Mind",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s4ma_031.jpg",
+   "title": "File:The Malay Archipelago (Fig. 4) (7402224912).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Malay_Archipelago_(Fig._4)_(7402224912).jpg",
+   "license": "Public domain",
+   "artist": "Wallace, Alfred Russel",
+   "query": "Malay Archipelago Wallace illustration",
+   "width": 3008,
+   "height": 1817,
+   "asset_set": "darwin_shorts"
+  },
+  {
+   "file": "study_043.jpg",
+   "title": "File:Guide to the study of insects (Pl. 2) BHL19784466.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guide_to_the_study_of_insects_(Pl._2)_BHL19784466.jpg",
+   "license": "Public domain",
+   "artist": "Packard, A. S.",
+   "query": "Darwin study photograph",
+   "width": 2658,
+   "height": 4244,
+   "asset_set": "dar7",
+   "w2": 2658,
+   "h2": 4244
+  },
+  {
+   "file": "cam2_023.jpg",
+   "title": "File:Cambridge University, St. John's from river and Wren Library.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cambridge_University,_St._John's_from_river_and_Wren_Library.jpg",
+   "license": "Public domain",
+   "artist": "Photos taken for William Winfield; uploaded by Kimberlyblaker",
+   "query": "River Cam painting 19th century",
+   "width": 2400,
+   "height": 1800,
+   "asset_set": "dar7",
+   "w2": 2400,
+   "h2": 1800
+  },
+  {
+   "file": "s4ma_030.jpg",
+   "title": "File:The Malay Archipelago (Fig. 34) (7402231148).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Malay_Archipelago_(Fig._34)_(7402231148).jpg",
+   "license": "Public domain",
+   "artist": "Wallace, Alfred Russel",
+   "query": "Malay Archipelago Wallace illustration",
+   "width": 3008,
+   "height": 1817,
+   "asset_set": "darwin_shorts"
+  }
+ ]
+}

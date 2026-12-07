@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "At Twelve, Dickens Worked in a Blacking Factory",
+ "text": "When Charles Dickens was about twelve, his family's money ran out. He was sent to work in a crumbling old warehouse by the River Thames, overrun with rats. For ten hours a day he covered little pots of boot blacking with paper, tied them with string, and pasted on the labels. That same winter his father was taken to a debtors' prison. For more than twenty years, Dickens told almost nobody about it. But he never forgot. And you can feel that hungry child in nearly every book he wrote.",
+ "images": [
+  "/home/claude/remake/img/r35th_007.jpg",
+  "/home/claude/remake/img/r35hm_013.jpg",
+  "/home/claude/remake/img/r35th_005.jpg",
+  "/home/claude/remake/img/r35hs_000.jpg",
+  "/home/claude/remake/img/r35ms_001.jpg"
+ ],
+ "long_title": "Charles Dickens and the Story of A Christmas Carol",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "r35th_007.jpg",
+   "title": "File:William Pengree Sherlock - A view of the Thames in London (1820s).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Pengree_Sherlock_-_A_view_of_the_Thames_in_London_(1820s).jpg",
+   "license": "Public domain",
+   "artist": "William Pengree Sherlock",
+   "query": "Thames London 1820s painting",
+   "width": 6568,
+   "height": 3799,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r35hm_013.jpg",
+   "title": "File:New Hungerford Market, London (BM 1867,0309.1641).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Hungerford_Market,_London_(BM_1867,0309.1641).jpg",
+   "license": "Public domain",
+   "artist": "\nPrint made by: John Samuel Templeton\n\nAfter: Robert William Billings\nPublished by: Robert William Billings\nPublished by",
+   "query": "Hungerford Market London",
+   "width": 2500,
+   "height": 1947,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r35th_005.jpg",
+   "title": "File:Greenwich Hospital from the Thames RMG BHC1826.tiff",
+   "page": "https://commons.wikimedia.org/wiki/File:Greenwich_Hospital_from_the_Thames_RMG_BHC1826.tiff",
+   "license": "Public domain",
+   "artist": "David Roberts",
+   "query": "Thames London 1820s painting",
+   "width": 7200,
+   "height": 3280,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r35hs_000.jpg",
+   "title": "File:Old and new London - a narrative of its history, its people, and its places (1873) (14781396901).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_and_new_London_-_a_narrative_of_its_history,_its_people,_and_its_places_(1873)_(14781396901).jpg",
+   "license": "No restrictions",
+   "artist": "Thornbury, Walter, 1828-1876",
+   "query": "Hungerford Stairs Thames",
+   "width": 3264,
+   "height": 2312,
+   "asset_set": "remake_1207"
+  },
+  {
+   "file": "r35ms_001.jpg",
+   "title": "File:Marshalsea Prison - DPLA - 51dc7ac608dc97c517664440b24da9a7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marshalsea_Prison_-_DPLA_-_51dc7ac608dc97c517664440b24da9a7.jpg",
+   "license": "Public domain",
+   "artist": "Rowlandson, Thomas, 1756-1827",
+   "query": "Marshalsea prison",
+   "width": 4177,
+   "height": 2929,
+   "asset_set": "remake_1207"
+  }
+ ]
+}
