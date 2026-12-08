@@ -1,0 +1,112 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/lamp10/anim/title.mp4"
+ },
+ {
+  "t": 227.86516894232724,
+  "secs": 20.0,
+  "path": "/home/claude/lamp10/anim/map1.mp4"
+ },
+ {
+  "t": 689.852,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch02.mp4"
+ },
+ {
+  "t": 1017.6620736405755,
+  "secs": 12.0,
+  "path": "/home/claude/lamp10/anim/q2.mp4"
+ },
+ {
+  "t": 1345.2666666666667,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch03.mp4"
+ },
+ {
+  "t": 1545.0911276070592,
+  "secs": 12.0,
+  "path": "/home/claude/lamp10/anim/q3.mp4"
+ },
+ {
+  "t": 2092.5506666666665,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch04.mp4"
+ },
+ {
+  "t": 2167.0561305781343,
+  "secs": 20.0,
+  "path": "/home/claude/lamp10/anim/map2.mp4"
+ },
+ {
+  "t": 2573.508128227728,
+  "secs": 12.0,
+  "path": "/home/claude/lamp10/anim/q4.mp4"
+ },
+ {
+  "t": 2823.3626666666664,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch05.mp4"
+ },
+ {
+  "t": 3133.2076679089023,
+  "secs": 12.0,
+  "path": "/home/claude/lamp10/anim/q5.mp4"
+ },
+ {
+  "t": 3485.8466666666664,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch06.mp4"
+ },
+ {
+  "t": 3979.901892018779,
+  "secs": 12.0,
+  "path": "/home/claude/lamp10/anim/q6.mp4"
+ },
+ {
+  "t": 4356.626666666666,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch07.mp4"
+ },
+ {
+  "t": 4682.730278490495,
+  "secs": 12.0,
+  "path": "/home/claude/lamp10/anim/q7.mp4"
+ },
+ {
+  "t": 5094.905333333333,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch08.mp4"
+ },
+ {
+  "t": 5810.229333333333,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch09.mp4"
+ },
+ {
+  "t": 6582.2519999999995,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch10.mp4"
+ },
+ {
+  "t": 7430.754666666666,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch11.mp4"
+ },
+ {
+  "t": 7694.9872745556995,
+  "secs": 12.0,
+  "path": "/home/claude/lamp10/anim/q11.mp4"
+ },
+ {
+  "t": 8213.678666666667,
+  "secs": 7.0,
+  "path": "/home/claude/lamp10/anim/ch12.mp4"
+ },
+ {
+  "t": 8730.318426618656,
+  "secs": 12.0,
+  "path": "/home/claude/lamp10/anim/q12.mp4"
+ }
+]

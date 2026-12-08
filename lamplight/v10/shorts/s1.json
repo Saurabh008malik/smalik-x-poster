@@ -1,0 +1,82 @@
+{
+ "hook": "Why did this father run?",
+ "title": "Why Did the Father Run? (The Prodigal Son)",
+ "source": "parables s1",
+ "tags": [
+  "prodigal son",
+  "luke 15",
+  "parables of jesus",
+  "father and son",
+  "rembrandt"
+ ],
+ "text": "A young son has wasted everything in a far country. Starving, feeding pigs, he decides to walk home and ask to be a hired worker. But while he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him. It is often pointed out that a dignified older man in that world did not run. He would have to gather up his long robes, and people would stare. This father did not care. He had been watching the road the whole time.",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp10/simg/s1_pm_007.jpg",
+  "/home/claude/lamp10/simg/s1_pe_018.jpg",
+  "/home/claude/lamp10/simg/s1_pr_009.jpg",
+  "/home/claude/lamp10/simg/s1_pm_000.jpg",
+  "/home/claude/lamp10/simg/s1_pe_016.jpg"
+ ],
+ "long_title": "The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s1_pm_007.jpg",
+   "title": "File:Murillo - The Prodigal Son Feeding Swine, NGI.4544.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murillo_-_The_Prodigal_Son_Feeding_Swine,_NGI.4544.jpg",
+   "license": "Public domain",
+   "artist": "Bartolom\u00e9 Esteban Murillo",
+   "query": "Murillo prodigal son",
+   "width": 3000,
+   "height": 2308,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s1_pe_018.jpg",
+   "title": "File:The Prodigal Son MET DP835946.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Prodigal_Son_MET_DP835946.jpg",
+   "license": "CC0",
+   "artist": "Pieter de Jode II",
+   "query": "prodigal son engraving 17th century",
+   "width": 2798,
+   "height": 3500,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s1_pr_009.jpg",
+   "title": "File:Giuseppe Bazzani Return of the Prodigal son.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giuseppe_Bazzani_Return_of_the_Prodigal_son.jpg",
+   "license": "Public domain",
+   "artist": "Giuseppe Bazzani",
+   "query": "Bartolome Esteban Murillo Return of the Prodigal Son",
+   "width": 5000,
+   "height": 3866,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s1_pm_000.jpg",
+   "title": "File:Bartolom\u00e9 Esteban Murillo, The Return of the Prodigal Son, 1667-1670, NGA 34956.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bartolom\u00e9_Esteban_Murillo,_The_Return_of_the_Prodigal_Son,_1667-1670,_NGA_34956.jpg",
+   "license": "CC0",
+   "artist": "Bartolom\u00e9 Esteban Murillo",
+   "query": "Murillo prodigal son",
+   "width": 4000,
+   "height": 3658,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s1_pe_016.jpg",
+   "title": "File:Terugkeer van de verloren zoon Gelijkenis van de verloren zoon (serietitel), RP-P-OB-66.731.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Terugkeer_van_de_verloren_zoon_Gelijkenis_van_de_verloren_zoon_(serietitel),_RP-P-OB-66.731.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "prodigal son engraving 17th century",
+   "width": 4836,
+   "height": 5894,
+   "asset_set": "par_shorts"
+  }
+ ]
+}

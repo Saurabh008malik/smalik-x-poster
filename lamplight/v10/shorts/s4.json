@@ -1,0 +1,82 @@
+{
+ "hook": "A parable about going to sleep",
+ "title": "The Parable About Going to Sleep (Mark 4)",
+ "source": "parables s4",
+ "tags": [
+  "mark 4",
+  "seed growing secretly",
+  "parables of jesus",
+  "sleep",
+  "sower"
+ ],
+ "text": "One of the shortest parables is found only in the gospel of Mark. A farmer scatters seed on the ground, and then goes home and goes to bed. He sleeps and rises, night and day, and the seed springs up and grows, though he doesn't know how. The earth bears fruit by itself. First the blade, then the ear, then the full grain in the ear. He did nothing to hurry it. He simply slept, and the earth did its quiet work.",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp10/simg/s4_ms_037.jpg",
+  "/home/claude/lamp10/simg/s4_ms_041.jpg",
+  "/home/claude/lamp10/simg/s4_wf_042.jpg",
+  "/home/claude/lamp10/simg/s4_ms_038.jpg",
+  "/home/claude/lamp10/simg/s4_ms_040.jpg"
+ ],
+ "long_title": "The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s4_ms_037.jpg",
+   "title": "File:The Sower - Vincent Van Gogh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sower_-_Vincent_Van_Gogh.jpg",
+   "license": "Public domain",
+   "artist": "Vincent van Gogh",
+   "query": "Millet sower",
+   "width": 5472,
+   "height": 6492,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s4_ms_041.jpg",
+   "title": "File:Jean-Fran\u00e7ois Millet - The Sower - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Fran\u00e7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Jean-Fran\u00e7ois Millet",
+   "query": "Millet sower",
+   "width": 3990,
+   "height": 4913,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s4_wf_042.jpg",
+   "title": "File:John William Inchbold - Cornfield at sunset - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_William_Inchbold_-_Cornfield_at_sunset_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "\nJohn  William Inchbold (1830 - 1888) \u2013 Artist (British) Born in Leeds. Died in Leeds. Details on Google Art Project",
+   "query": "wheat field sunset painting 19th century",
+   "width": 6342,
+   "height": 4164,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s4_ms_038.jpg",
+   "title": "File:The Sower- Jean-Fran\u00e7ois Millet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sower-_Jean-Fran\u00e7ois_Millet.jpg",
+   "license": "Public domain",
+   "artist": "Jean-Fran\u00e7ois Millet",
+   "query": "Millet sower",
+   "width": 4841,
+   "height": 6169,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s4_ms_040.jpg",
+   "title": "File:Le semeur - (estampe) (1er ou 2\u00e8me \u00e9tat) - Jean-Fran\u00e7ois Millet - btv1b10508207p.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_semeur_-_(estampe)_(1er_ou_2\u00e8me_\u00e9tat)_-_Jean-Fran\u00e7ois_Millet_-_btv1b10508207p.jpg",
+   "license": "Public domain",
+   "artist": "\nMillet, Jean-Fran\u00e7ois (1814-1875). Graveur",
+   "query": "Millet sower",
+   "width": 4126,
+   "height": 4371,
+   "asset_set": "par_shorts"
+  }
+ ]
+}
