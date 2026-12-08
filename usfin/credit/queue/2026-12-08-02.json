@@ -1,0 +1,21 @@
+{
+  "caption": "The average credit card APR is about 19.71%. 💳\nThat's down from the record 20.79% in August 2024, according to Bankrate.\nStill, on a $5,000 balance that's real money every month.\nWhat's the rate on your main card? Do you know it off the top of your head?",
+  "first_comment": "Do you know your card's APR without looking? 👇",
+  "sources": [
+    "https://www.bankrate.com/credit-cards/current-interest-rates/",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "What's your APR, roughly? No judgment. 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "19.71%",
+    "kicker": "NEWS",
+    "headline": "Average card APR sits below its <em>2024 peak</em>",
+    "sub": "Record was 20.79% in Aug 2024",
+    "theme": "blue",
+    "source": "Source: Bankrate, Nov. 4, 2026"
+  },
+  "image": "2026-12-08-02.jpg",
+  "publish_at": "2026-12-08T12:00:00+00:00"
+}

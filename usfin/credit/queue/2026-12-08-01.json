@@ -1,0 +1,21 @@
+{
+  "caption": "$35.2 billion. 📉\nThat's how much revolving credit (mostly credit cards) shrank in October, per the Fed's report out yesterday.\nIt's a 2.6% drop at an annual rate, to about $1.36 trillion.\nOne month isn't a trend, but it's worth watching going into the holidays.\nAre you planning to spend more or less on cards this December?",
+  "first_comment": "Be honest: are your cards lighter or heavier than a year ago? 👇",
+  "sources": [
+    "https://www.federalreserve.gov/releases/g19/current/default.htm",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Lighter or heavier than last December? Tell us. 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "$35.2B",
+    "kicker": "NEWS",
+    "headline": "Americans <em>cut</em> revolving credit in October",
+    "sub": "Fed: a 2.6% annual-rate drop, to $1.36T",
+    "theme": "blue",
+    "source": "Source: Federal Reserve G.19"
+  },
+  "video": "2026-12-08-01.mp4",
+  "publish_at": "2026-12-08T15:00:00+00:00"
+}

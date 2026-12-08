@@ -1,0 +1,22 @@
+{
+  "caption": "Myth: closing a card erases its history. ❌\nA closed account in good standing can generally stay on your report for up to about 10 years.\nWhat closing does change: your total available limit, which can push your utilization up.\nIf you're thinking of closing one, check your own situation first.\nHave you ever closed an old card? What happened?",
+  "first_comment": "Did closing a card ever change your score for you? 👇",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/",
+    "https://www.myfico.com/credit-education",
+    "pattern: myth-buster / nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Ever closed an old card? What happened? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "10 yrs",
+    "kicker": "CREDIT MYTH",
+    "headline": "Closing a card won't <em>delete</em> its history",
+    "sub": "Good-standing accounts can stay ~10 years",
+    "theme": "red",
+    "source": "Source: Experian, myFICO"
+  },
+  "video": "2026-12-08-03.mp4",
+  "publish_at": "2026-12-08T18:00:00+00:00"
+}

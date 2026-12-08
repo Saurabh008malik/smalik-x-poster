@@ -1,0 +1,21 @@
+{
+  "caption": "Payment history is the biggest slice of a FICO Score: about 35%. 🌱\nThat means the habit that moves things most is also the simplest one: pay on time, every time you can.\nA score is a snapshot of habits, and habits can change.\nWhat's one bill you've put on autopay that made life easier?",
+  "first_comment": "What's the one bill you put on autopay? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+    "pattern: reassurance"
+  ],
+  "instagram": {
+    "first_comment": "Best thing you ever put on autopay? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "35%",
+    "kicker": "SCORE TRUTH",
+    "headline": "On-time payments are the <em>biggest</em> slice of your score",
+    "sub": "Habits you can change",
+    "theme": "gold",
+    "source": "Source: myFICO"
+  },
+  "image": "2026-12-08-08.jpg",
+  "publish_at": "2026-12-08T18:00:00+00:00"
+}

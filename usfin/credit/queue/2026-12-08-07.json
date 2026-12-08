@@ -1,0 +1,21 @@
+{
+  "caption": "$470 million. 📱\nThat's what people reported losing to scam texts in 2024, per the FTC. The most common: fake package delivery messages.\nIt's peak season for them. Don't tap the link. Go to the carrier's site yourself, and report junk texts to 7726.\nHave you gotten one of these this month?",
+  "first_comment": "Got a fake delivery text this month? 👇",
+  "sources": [
+    "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2025/04/top-text-scams-2024",
+    "pattern: 'if X happens, say this' / big number"
+  ],
+  "instagram": {
+    "first_comment": "Fake delivery text this month? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "$470M",
+    "kicker": "CARD TRAP",
+    "headline": "Lost to <em>scam texts</em> in 2024. Fake packages led.",
+    "sub": "FTC: type the carrier's site yourself",
+    "theme": "gold",
+    "source": "Source: FTC"
+  },
+  "video": "2026-12-08-07.mp4",
+  "publish_at": "2026-12-09T01:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "caption": "Pay the statement balance, not just the minimum. ✅\nThe minimum keeps you out of trouble. The statement balance, paid by the due date, is what usually avoids interest on new purchases.\nCheck your own card's terms, as grace periods can differ.\nSave this for your next statement.",
+  "first_comment": "Do you pay on the due date or earlier? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/",
+    "pattern: simple steps"
+  ],
+  "instagram": {
+    "first_comment": "Due date or earlier: which are you? 👇 @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT HABIT",
+    "headline": "Pay the <em>statement balance</em>, not the minimum",
+    "sub": "Usually avoids interest on new purchases",
+    "theme": "green",
+    "source": "Source: CFPB"
+  },
+  "image": "2026-12-08-06.jpg",
+  "publish_at": "2026-12-08T16:00:00+00:00"
+}
