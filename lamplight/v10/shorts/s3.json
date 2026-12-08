@@ -1,0 +1,82 @@
+{
+ "hook": "Even the wise ones fell asleep",
+ "title": "Even the Wise Ones Fell Asleep (Matthew 25)",
+ "source": "parables s3",
+ "tags": [
+  "ten virgins",
+  "matthew 25",
+  "parables of jesus",
+  "wise and foolish",
+  "oil lamps"
+ ],
+ "text": "Ten young women wait in the dark with their lamps for a wedding procession. The bridegroom is late. While the bridegroom delayed, they all slumbered and slept. All ten of them. The wise ones too. Their difference was never that some stayed awake. It was only that five had brought a little extra oil. Then, at midnight, the cry goes up. Behold! The bridegroom is coming! And they wake, and trim their lamps, and the little flames come back up bright.",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp10/simg/s3_wv_031.jpg",
+  "/home/claude/lamp10/simg/s3_wv_030.jpg",
+  "/home/claude/lamp10/simg/s3_wv_029.jpg",
+  "/home/claude/lamp10/simg/s3_wv_032.jpg",
+  "/home/claude/lamp10/simg/s3_wv_035.jpg"
+ ],
+ "long_title": "The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s3_wv_031.jpg",
+   "title": "File:Peter von Cornelius - The Parable of Wise and Foolish Virgins (unfinished) - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peter_von_Cornelius_-_The_Parable_of_Wise_and_Foolish_Virgins_(unfinished)_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Peter von Cornelius",
+   "query": "Wise and foolish virgins painting",
+   "width": 3466,
+   "height": 2573,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s3_wv_030.jpg",
+   "title": "File:Hieronymus Francken II - Wise virgins and foolish virgins (Matthew 25-1-13) - M.Ob.565 MNW - National Museum in Warsaw.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hieronymus_Francken_II_-_Wise_virgins_and_foolish_virgins_(Matthew_25-1-13)_-_M.Ob.565_MNW_-_National_Museum_in_Warsaw.jpg",
+   "license": "Public domain",
+   "artist": "Hieronymous Francken II",
+   "query": "Wise and foolish virgins painting",
+   "width": 4000,
+   "height": 2216,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s3_wv_029.jpg",
+   "title": "File:William Blake - The Parable of the Wise and Foolish Virgins - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Blake_-_The_Parable_of_the_Wise_and_Foolish_Virgins_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "William Blake",
+   "query": "Wise and foolish virgins painting",
+   "width": 4933,
+   "height": 5885,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s3_wv_032.jpg",
+   "title": "File:Charles Ricketts - The Wise and Foolish Virgins.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Ricketts_-_The_Wise_and_Foolish_Virgins.jpg",
+   "license": "Public domain",
+   "artist": "Charles Ricketts",
+   "query": "Wise and foolish virgins painting",
+   "width": 3200,
+   "height": 2359,
+   "asset_set": "par_shorts"
+  },
+  {
+   "file": "s3_wv_035.jpg",
+   "title": "File:The Wise and Foolish Virgins, by Henry Ossawa Tanner, 1907-08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Wise_and_Foolish_Virgins,_by_Henry_Ossawa_Tanner,_1907-08.jpg",
+   "license": "Public domain",
+   "artist": "Henry Ossawa Tanner",
+   "query": "Wise and foolish virgins painting",
+   "width": 2932,
+   "height": 2048,
+   "asset_set": "par_shorts"
+  }
+ ]
+}
