@@ -1356,8 +1356,13 @@
     ],
     "hook": "Moses in the basket",
     "source": "exodus ch2",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Exodus: Moses and the Sea | Fall Asleep to the Whole Story | Bible Stories for Sleep",
+    "video_id": "fK0id9F-Ckw",
+    "posted_at": "2026-12-08T02:06:35+00:00",
+    "long_url": "https://youtu.be/1oOxYrNFf9A",
+    "comment_done": true
   },
   {
     "id": "lamplight-26",
@@ -1731,8 +1736,13 @@
     ],
     "hook": "palace auction",
     "source": "marcus ch9",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Marcus Aurelius: The Emperor Who Wrote to Himself | Biography for Sleep",
+    "video_id": "ZQAlH00j1b4",
+    "posted_at": "2026-12-08T02:06:41+00:00",
+    "long_url": "https://youtu.be/f0D0gYWpTTI",
+    "comment_done": true
   },
   {
     "id": "sleepy-28",
