@@ -6,19 +6,19 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | A bit of good news on cards. 🌱 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-07-08
+- [reel] score 0.0 | 7.72%. 🎓 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-07-07
 - [card] score 0.0 | Found a mistake on your credit report? Disputing it is free. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-07-06
 - [reel] score 0.0 | About 1 in 20. 😳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-07-05
 - [text] score 0.0 | Quick question, no judgment. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-07-04
-- [reel] score 0.0 | Myth: you have to pay to see your credit report. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-07-03
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Same $5,000 balance. Different rate. 👀 | 2026-11-23-08
 - [card] score 0.0 | FHA loans are getting new score options. 🏠 | 2026-11-24-01
 - [card] score 0.0 | Can someone explain this? 😤 | 2026-11-24-02
+- [card] score 0.0 | Nobody tells you this. 🧠 | 2026-11-24-03
 
 ## Average score by format
 
-- card: 0.0 over 46 posts
-- reel: 0.0 over 34 posts
+- card: 0.0 over 45 posts
+- reel: 0.0 over 35 posts
 - text: 0.0 over 11 posts
