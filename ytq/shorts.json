@@ -1881,7 +1881,9 @@
     ],
     "hook": "Writing on the wall",
     "source": "daniel ch8",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-08"
   },
   {
     "id": "lamplight-36",
@@ -1908,7 +1910,9 @@
     ],
     "hook": "Open window",
     "source": "daniel ch9",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-08"
   },
   {
     "id": "sleepy-30",
@@ -2252,7 +2256,9 @@
     ],
     "hook": "let them eat cake",
     "source": "marie ch1",
-    "done": false
+    "done": false,
+    "format": "anim-v3",
+    "remade": "2026-12-08"
   },
   {
     "id": "sleepy-39",

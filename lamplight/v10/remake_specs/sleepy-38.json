@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "She Probably Never Said \u201cLet Them Eat Cake\u201d",
+ "text": "Ask almost anyone what Marie Antoinette said, and they will tell you: let them eat cake. It is the most famous line in her story. And there is no good evidence that she ever said it. A very similar story, about a great princess and some hungry peasants, appears in the memoirs of Jean-Jacques Rousseau. He wrote it in the seventeen-sixties, while she was still a girl in Austria. The story was older than she was. It was simply attached to her name.",
+ "images": [
+  "/home/claude/remake/img/r38ma.jpg",
+  "/home/claude/remake/img/r38al.jpg",
+  "/home/claude/remake/img/r38jr.jpg",
+  "/home/claude/remake/img/r38bu.jpg"
+ ],
+ "long_title": "Marie Antoinette: The Last Queen of Versailles",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "r38ma.jpg",
+   "title": "File:After \u00c9lisabeth-Louise Vig\u00e9e Le Brun, Marie-Antoinette, after 1783, NGA 46065.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:After_\u00c9lisabeth-Louise_Vig\u00e9e_Le_Brun,_Marie-Antoinette,_after_1783,_NGA_46065.jpg",
+   "license": "CC0",
+   "artist": "After \u00c9lisabeth Louise Vig\u00e9e Le Brun",
+   "query": "Marie Antoinette portrait Vig\u00e9e Le Brun",
+   "width": 3152,
+   "height": 4000,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r38al.jpg",
+   "title": "File:Pierre-Michel Alix after \u00c9lisabeth-Louise Vig\u00e9e Le Brun, Queen Marie-Antoinette, c. 1789, NGA 3061.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierre-Michel_Alix_after_\u00c9lisabeth-Louise_Vig\u00e9e_Le_Brun,_Queen_Marie-Antoinette,_c._1789,_NGA_3061.jpg",
+   "license": "CC0",
+   "artist": "Pierre-Michel Alix",
+   "query": "Marie Antoinette portrait Vig\u00e9e Le Brun",
+   "width": 3111,
+   "height": 4000,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r38jr.jpg",
+   "title": "File:Jean Jacques Rousseau LCCN2004669285.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean_Jacques_Rousseau_LCCN2004669285.jpg",
+   "license": "Public domain",
+   "artist": "Popular Graphic Arts",
+   "query": "Jean-Jacques Rousseau portrait",
+   "width": 8297,
+   "height": 10919,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r38bu.jpg",
+   "title": "File:Portrait de Jean-Jacques Rousseau (1712-1778), \u00e9crivain, philosophe, musicien, S1855(10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Jean-Jacques_Rousseau_(1712-1778),_\u00e9crivain,_philosophe,_musicien,_S1855(10).jpg",
+   "license": "CC0",
+   "artist": "Anonyme, sculpteur",
+   "query": "Jean-Jacques Rousseau portrait",
+   "width": 7862,
+   "height": 5759,
+   "asset_set": "remake_1208"
+  }
+ ]
+}

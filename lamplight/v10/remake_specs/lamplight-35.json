@@ -1,0 +1,61 @@
+{
+ "channel": "lamplight",
+ "hook": "The Writing on the Wall",
+ "text": "A great feast in Babylon, lit by many lamps. And then, in the brightest place in the hall, this happened. In the same hour, the fingers of a man's hand came out and wrote near the lamp stand on the plaster of the wall of the king's palace. The king saw the part of the hand that wrote. Only an old man named Daniel could read it. This is the writing that was inscribed: MENE, MENE, TEKEL, UPHARSIN. This is the interpretation of the thing: MENE: God has counted your kingdom, and brought it to an end. TEKEL: you are weighed in the balances, and are found wanting.",
+ "images": [
+  "/home/claude/remake/img/r35wa.jpg",
+  "/home/claude/remake/img/r35bf.jpg",
+  "/home/claude/remake/img/r35mt.jpg",
+  "/home/claude/remake/img/r35pl.jpg"
+ ],
+ "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "r35wa.jpg",
+   "title": "File:The Bible panorama, or The Holy Scriptures in picture and story (1891) (14782623624).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Bible_panorama,_or_The_Holy_Scriptures_in_picture_and_story_(1891)_(14782623624).jpg",
+   "license": "No restrictions",
+   "artist": "Foster, William A. [from old catalog]",
+   "query": "Daniel praying window Jerusalem",
+   "width": 2634,
+   "height": 3254,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r35bf.jpg",
+   "title": "File:Bartholom\u00e4us Strobl dJ (Umkreis) Gastmahl des K\u00f6nigs Balthasar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bartholom\u00e4us_Strobl_dJ_(Umkreis)_Gastmahl_des_K\u00f6nigs_Balthasar.jpg",
+   "license": "Public domain",
+   "artist": "Circle of Bartlomiej Strobel",
+   "query": "Belshazzar's feast painting",
+   "width": 5047,
+   "height": 3310,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r35mt.jpg",
+   "title": "File:Feestmaal van Belsassar, RP-P-OB-32.093.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Feestmaal_van_Belsassar,_RP-P-OB-32.093.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Mene Tekel engraving",
+   "width": 7186,
+   "height": 6140,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r35pl.jpg",
+   "title": "File:Feestmaal van Belsassar Geschiedenis van Dani\u00ebl (serietitel) Theatrum Biblicum Hoc Est Historiae Sacrae Veteris et Novi Testamenti Tabulis Aeneis Expressae (serietitel), RP-P-1976-30-210.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Feestmaal_van_Belsassar_Geschiedenis_van_Dani\u00ebl_(serietitel)_Theatrum_Biblicum_Hoc_Est_Historiae_Sacrae_Veteris_et_Novi_Testamenti_Tabulis_Aeneis_Expressae_(serietitel),_RP-P-1976-30-210.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Mene Tekel engraving",
+   "width": 5638,
+   "height": 4506,
+   "asset_set": "remake_1208"
+  }
+ ]
+}

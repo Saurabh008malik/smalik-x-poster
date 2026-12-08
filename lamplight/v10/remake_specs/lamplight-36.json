@@ -1,0 +1,61 @@
+{
+ "channel": "lamplight",
+ "hook": "An Open Window Toward Jerusalem",
+ "text": "A decree was signed: for thirty days, no one may ask anything of any god or any man, except the king. An old man heard the news, and went home. When Daniel knew that the writing was signed, he went into his house, now his windows were open in his room toward Jerusalem, and he kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before. Before long, he was sent down into the den of lions.",
+ "images": [
+  "/home/claude/remake/img/r36an.jpg",
+  "/home/claude/remake/img/r36lc.jpg",
+  "/home/claude/remake/img/r36pc.jpg",
+  "/home/claude/remake/img/r36pd.jpg"
+ ],
+ "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "r36an.jpg",
+   "title": "File:Bible primer, Old Testament, for use in the primary department of Sunday schools (1919) (14759121666).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bible_primer,_Old_Testament,_for_use_in_the_primary_department_of_Sunday_schools_(1919)_(14759121666).jpg",
+   "license": "No restrictions",
+   "artist": "Hult, Adolf, 1869-1943;\n\nAugustana synod. [from old catalog]",
+   "query": "Daniel praying window Jerusalem",
+   "width": 2772,
+   "height": 3392,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r36lc.jpg",
+   "title": "File:Daniel in the lions' den LCCN91723960.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_in_the_lions'_den_LCCN91723960.jpg",
+   "license": "Public domain",
+   "artist": "Currier &amp; Ives.",
+   "query": "Daniel lions den painting",
+   "width": 4366,
+   "height": 6138,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r36pc.jpg",
+   "title": "File:(Venice) Daniele nella fossa dei leoni di Pietro Da Cortona - Gallerie Accademia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:(Venice)_Daniele_nella_fossa_dei_leoni_di_Pietro_Da_Cortona_-_Gallerie_Accademia.jpg",
+   "license": "Public domain",
+   "artist": "Didier Descouens",
+   "query": "Daniel lions den painting",
+   "width": 7176,
+   "height": 13610,
+   "asset_set": "remake_1208"
+  },
+  {
+   "file": "r36pd.jpg",
+   "title": "File:(Venice) Daniele nella fossa dei leoni di Pietro Da Cortona - Gallerie Accademia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:(Venice)_Daniele_nella_fossa_dei_leoni_di_Pietro_Da_Cortona_-_Gallerie_Accademia.jpg",
+   "license": "Public domain",
+   "artist": "Didier Descouens",
+   "query": "Daniel lions den painting",
+   "width": 7176,
+   "height": 13610,
+   "asset_set": "remake_1208"
+  }
+ ]
+}
