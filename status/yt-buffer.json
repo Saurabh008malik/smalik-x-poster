@@ -428,12 +428,24 @@
   {
    "channel": "lamplight",
    "slot": "2026-12-19",
-   "title": "The Parables of Jesus for Sleep",
-   "status": "made-in-progress",
+   "title": "The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs",
+   "status": "ready-cloud",
    "work_branch": "work-lamplight-parables",
    "repo_folder": "lamplight/v10",
    "started": "2026-12-08",
-   "playlist": "Bible Stories for Sleep"
+   "playlist": "Bible Stories for Sleep",
+   "backup_branch": "backup-lamplight-parables",
+   "drive_folder": "YouTube 2-week buffer/Lamplight Scripture/2026-12-19 The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs",
+   "drive_folder_id": "18Z952XLEp5FIqIJyFXkEUBvnSX-S9BxM",
+   "duration": "2:28:10",
+   "schedule_utc": "2026-12-19T00:00:00Z",
+   "shorts": [
+    "lamplight-53",
+    "lamplight-54",
+    "lamplight-55",
+    "lamplight-56"
+   ],
+   "finished": "2026-12-08"
   }
  ],
  "updated": "2026-12-08",

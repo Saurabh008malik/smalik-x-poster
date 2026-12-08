@@ -165,5 +165,12 @@
     "go_live": "2026-12-19T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 At Cambridge, young Charles Darwin once had a rare beetle in each hand, saw a third, and popped one into his mouth to free a hand. It squirted something fiery and he lost all three. Which part of his voyage will stay with you? And who should The Sleepy Biographer tell next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "The Parables of Jesus for Sleep",
+    "go_live": "2026-12-19T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 Come to me, all you who labor and are heavily burdened, and I will give you rest. Which parable has stayed with you the longest? And which Bible story should Lamplight Scripture tell next?",
+    "done": false
   }
 ]
