@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗣𝗵𝗼𝗻𝗲 𝘀𝗲 𝘃𝗶𝗱𝗲𝗼 𝗸𝗶 𝗹𝗶𝗴𝗵𝘁 𝗸𝗲 𝟰 𝘁𝗮𝗿𝗲𝗲𝗸𝗲 💡 | 2026-11-24-01
-- [card] score 0.0 | 𝗧𝗶𝘁𝗹𝗲 𝗮𝘂𝗿 𝘁𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝘁𝗲𝘀𝘁 𝗸𝗮𝗿𝗻𝗮 𝘀𝗲𝗲𝗸𝗵𝗼 🧪 | 2026-11-24-03
-- [reel] score 0.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝗺𝗲𝗵𝗲𝗻𝗴𝗲 𝗰𝗮𝗺𝗲𝗿𝗮 𝘀𝗲 𝗵𝗶 𝗮𝗰𝗵𝗵𝗮 𝘃𝗶𝗱𝗲𝗼 𝗯𝗮𝗻𝘁𝗮 𝗵𝗮𝗶? ❌ | 2026-11-24-04
+- [card] score 0.0 | 𝗣𝗵𝗼𝗻𝗲 𝘀𝗲 𝘀𝗮𝗮𝗳 𝗮𝘄𝗮𝗮𝘇 𝗿𝗲𝗰𝗼𝗿𝗱 𝗸𝗮𝗿𝗻𝗲 𝗸𝗲 𝟰 𝘁𝗮𝗿𝗲𝗲𝗸𝗲 🎤 | 2026-11-25-01
+- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟰: 𝗖𝗼𝗺𝗺𝗲𝗻𝘁 𝗽𝗮𝗿 𝗵𝗲𝗮𝗿𝘁 𝗱𝗼 ❤️ | 2026-11-25-02
+- [card] score 0.0 | 𝗔𝗮𝗽𝗸𝗮 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝗸𝗶𝘀 𝗻𝗶𝗰𝗵𝗲 𝗺𝗲𝗶𝗻 𝗵𝗮𝗶? 🎯 | 2026-11-25-03
 
 ## Average score by format
 
-- reel: 1.1 over 34 posts
-- card: 0.1 over 15 posts
+- reel: 1.0 over 34 posts
+- card: 0.2 over 13 posts
