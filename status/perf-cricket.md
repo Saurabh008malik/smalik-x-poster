@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗩𝗔𝗜𝗕𝗛𝗔𝗩 𝗞𝗔 𝟮𝟬𝟰, 𝗦𝗜𝗥𝗙 𝟱𝟯 𝗚𝗘𝗡𝗗 𝗠𝗘𝗜𝗡! 🔥😳 | 2026-11-24-evening
-- [reel] score 0.0 | 𝟮𝟴 𝗦𝗜𝗫𝗘𝗦, 𝟮𝟬𝟰 𝗥𝗨𝗡! 🤯🔥 | 2026-11-24-evening-reel
-- [card] score 0.0 | 𝗖𝗘𝗡𝗧𝗨𝗥𝗜𝗢𝗡 𝗧𝗘𝗦𝗧 𝗠𝗘𝗜𝗡 𝗔𝗕 𝗗𝗔𝗬 𝟮! 🏏🔥 | 2026-11-24-flash-0900
+- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗔 𝗦𝗘𝗠𝗜-𝗙𝗜𝗡𝗔𝗟 𝗠𝗘𝗜𝗡! 🇮🇳🔥 | 2026-11-24-flash-2100
+- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗔 𝘃 𝗦𝗥𝗜 𝗟𝗔𝗡𝗞𝗔 𝗔 𝗦𝗘𝗠𝗜! 🇮🇳 | 2026-11-24-flash-2230
+- [card] score 0.0 | 𝗠𝗨𝗟𝗗𝗘𝗥 𝗞𝗔 𝗢𝗟𝗟-𝗥𝗢𝗨𝗡𝗗 𝗧𝗢𝗢𝗙𝗔𝗡! 🔥🏏 | 2026-11-25-evening
 
 ## Average score by format
 
-- reel: 0.3 over 49 posts
-- card: 0.0 over 98 posts
+- reel: 0.3 over 52 posts
+- card: 0.0 over 95 posts
 - text: 0.0 over 17 posts
