@@ -1387,8 +1387,13 @@
     ],
     "hook": "The burning bush",
     "source": "exodus ch4",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Exodus: Moses and the Sea | Fall Asleep to the Whole Story | Bible Stories for Sleep",
+    "video_id": "7A_qzGTLPcA",
+    "posted_at": "2026-12-09T01:43:30+00:00",
+    "long_url": "https://youtu.be/1oOxYrNFf9A",
+    "comment_done": true
   },
   {
     "id": "lamplight-27",
@@ -1768,8 +1773,13 @@
     ],
     "hook": "burned letters",
     "source": "marcus ch10",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Marcus Aurelius: The Emperor Who Wrote to Himself | Biography for Sleep",
+    "video_id": "-4b3e8NuB_A",
+    "posted_at": "2026-12-09T01:43:36+00:00",
+    "long_url": "https://youtu.be/f0D0gYWpTTI",
+    "comment_done": true
   },
   {
     "id": "sleepy-29",
