@@ -1,0 +1,21 @@
+{
+  "caption": "Then vs now. 💳\nIn 2021 the average card rate was 14.60%. In Q3 2026 it's 21.19% across all accounts, per the Federal Reserve.\nThat's 6.59 points higher on the same plastic.\nDid you notice your rate creep up?",
+  "first_comment": "Do you know your card's APR off the top of your head? 👇",
+  "sources": [
+    "https://www.federalreserve.gov/releases/g19/current/default.htm",
+    "pattern: then vs now"
+  ],
+  "instagram": {
+    "first_comment": "Know your APR? Drop it below. @creditscoretruths"
+  },
+  "card": {
+    "big": "21.19%",
+    "kicker": "CARD TRAP",
+    "headline": "Card rates, <em>2021 vs now</em>: 14.60% to 21.19%",
+    "sub": "All accounts, Q3 2026",
+    "theme": "blue",
+    "source": "Source: Federal Reserve G.19"
+  },
+  "video": "2026-12-09-07.mp4",
+  "publish_at": "2026-12-10T01:00:00+00:00"
+}

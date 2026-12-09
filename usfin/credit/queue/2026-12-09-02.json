@@ -1,0 +1,21 @@
+{
+  "caption": "The CFPB will never call to demand payment or ask for your sensitive financial info. 🚫\nIf someone claims to be the CFPB, you can verify at (855) 411-2372 and report scams at ReportFraud.ftc.gov.\nHoliday season is peak scam season, so slow down on any 'urgent' message.\nHave you ever almost fallen for a fake agency call?",
+  "first_comment": "Ever got a 'government' call that felt off? What gave it away? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/about-us/newsroom/",
+    "pattern: new test"
+  ],
+  "instagram": {
+    "first_comment": "Spotted a fake-agency call? Share what tipped you off. @creditscoretruths"
+  },
+  "card": {
+    "big": "Never",
+    "kicker": "NEWS",
+    "headline": "The CFPB will <em>never</em> demand payment from you",
+    "sub": "Verify: (855) 411-2372",
+    "theme": "blue",
+    "source": "Source: CFPB, Nov. 24"
+  },
+  "image": "2026-12-09-02.jpg",
+  "publish_at": "2026-12-09T12:00:00+00:00"
+}

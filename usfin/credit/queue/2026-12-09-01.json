@@ -1,0 +1,21 @@
+{
+  "caption": "7 years. 🗓️\nThat's how long most negative items can generally stay on your credit report, per the CFPB.\nNot forever. Bankruptcy can run up to 10.\nThe damage also fades as the item ages and newer on-time payments pile up.\nWhat's the one thing on your report you're waiting to see disappear?",
+  "first_comment": "Which negative item are you waiting out right now? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-stay-on-my-credit-report-en-323/",
+    "pattern: number hook"
+  ],
+  "instagram": {
+    "first_comment": "Counting down the years on something? Tell us below. @creditscoretruths"
+  },
+  "card": {
+    "big": "7 yrs",
+    "kicker": "SCORE TRUTH",
+    "headline": "Most <em>negative marks</em> can't stay forever",
+    "sub": "Bankruptcy can last up to 10 years",
+    "theme": "gold",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-09-01.mp4",
+  "publish_at": "2026-12-09T15:00:00+00:00"
+}

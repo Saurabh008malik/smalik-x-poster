@@ -1,0 +1,19 @@
+{
+  "caption": "Quick habit worth keeping. ✅\nAutopay the minimum on every card so you can never be late, then pay the rest yourself each month.\nA late payment can follow you for years, and autopay is a safety net, not a plan.\nCheck your own situation and card terms.\nDo you use autopay?",
+  "first_comment": "Autopay on or off for your cards, and why? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-stay-on-my-credit-report-en-323/",
+    "pattern: simple formula"
+  ],
+  "instagram": {
+    "first_comment": "Autopay fans or skeptics? @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT HABIT",
+    "headline": "Autopay the <em>minimum</em>, pay the rest yourself",
+    "sub": "A safety net against late marks",
+    "theme": "green"
+  },
+  "image": "2026-12-09-06.jpg",
+  "publish_at": "2026-12-09T16:00:00+00:00"
+}

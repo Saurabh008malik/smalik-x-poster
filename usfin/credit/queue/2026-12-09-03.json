@@ -1,0 +1,22 @@
+{
+  "caption": "You don't have one credit score. 🤯\nFICO's average is 714. VantageScore's average was 701 in July 2026.\nSame person, different model, different number.\nLenders choose which one they look at, so a gap isn't always a mistake.\nWhich score do you usually check?",
+  "first_comment": "Which app or score do you check, and what number does it show? 👇",
+  "sources": [
+    "https://www.fico.com/de/newsroom/fico-score-credit-insights-report-average-fico-score-dips-714",
+    "https://www.acainternational.org/news/average-credit-score-holds-steady-but-consumer-financial-pressure-runs-deep/",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Two apps, two different scores? Tell us the gap. @creditscoretruths"
+  },
+  "card": {
+    "big": "714",
+    "kicker": "CREDIT MYTH",
+    "headline": "You have <em>many</em> scores, not one",
+    "sub": "VantageScore's average: 701",
+    "theme": "red",
+    "source": "Source: FICO, VantageScore"
+  },
+  "video": "2026-12-09-03.mp4",
+  "publish_at": "2026-12-09T18:00:00+00:00"
+}

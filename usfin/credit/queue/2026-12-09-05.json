@@ -1,0 +1,21 @@
+{
+  "caption": "A 1-point rate gap isn't small. 🏠\nFreddie Mac's 30-year average was 7.21% on Dec. 3, vs 6.19% a year earlier.\nOn a $300,000 loan, that's about $203 more a month, roughly $73,000 over 30 years (principal and interest only).\nWould that change what you'd buy?",
+  "first_comment": "What monthly payment is your real ceiling? 👇",
+  "sources": [
+    "https://www.freddiemac.com/pmms",
+    "pattern: what it really costs"
+  ],
+  "instagram": {
+    "first_comment": "What payment would make you walk away? @creditscoretruths"
+  },
+  "card": {
+    "big": "$203",
+    "kicker": "DEBT REALITY",
+    "headline": "More a month on a <em>$300K</em> loan than last year",
+    "sub": "7.21% vs 6.19%, 30-yr fixed",
+    "theme": "red",
+    "source": "Source: Freddie Mac"
+  },
+  "video": "2026-12-09-05.mp4",
+  "publish_at": "2026-12-09T22:00:00+00:00"
+}
