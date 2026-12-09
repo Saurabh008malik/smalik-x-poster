@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟰: 𝗖𝗼𝗺𝗺𝗲𝗻𝘁 𝗽𝗮𝗿 𝗵𝗲𝗮𝗿𝘁 𝗱𝗼 ❤️ | 2026-11-25-02
-- [card] score 0.0 | 𝗔𝗮𝗽𝗸𝗮 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝗸𝗶𝘀 𝗻𝗶𝗰𝗵𝗲 𝗺𝗲𝗶𝗻 𝗵𝗮𝗶? 🎯 | 2026-11-25-03
-- [reel] score 0.0 | 𝗣𝗮𝗵𝗹𝗲 𝟭𝟬 𝘃𝗶𝗱𝗲𝗼 𝗸𝗮𝗵𝗮𝗮𝗻 𝗸𝗮𝗿𝗼 𝗮𝗮𝗷 𝘀𝗲 𝘀𝗵𝘂𝗿𝘂 🚀 | 2026-11-25-04
+- [card] score 0.0 | 𝗦𝗵𝗼𝗿𝘁𝘀 𝗸𝗮 𝗽𝗮𝗵𝗹𝗮 𝗵𝗼𝗼𝗸 𝗮𝗶𝘀𝗲 𝗯𝗮𝗻𝗮𝗼 🎣 | 2026-11-26-01
+- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟱: 𝗗𝗲𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝗼𝗻 𝗸𝗶 𝗽𝗮𝗵𝗹𝗶 𝗹𝗮𝗶𝗻 𝗹𝗶𝗸𝗵𝗼 ✍️ | 2026-11-26-02
+- [card] score 0.0 | 𝟯 𝘁𝗲𝗰𝗵 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 📱 | 2026-11-26-03
 
 ## Average score by format
 
-- reel: 1.0 over 34 posts
+- reel: 1.0 over 35 posts
 - card: 0.2 over 12 posts
