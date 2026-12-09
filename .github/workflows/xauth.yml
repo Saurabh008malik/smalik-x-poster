@@ -32,6 +32,13 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
       - run: pip install -q requests requests-oauthlib cryptography
       - name: Run
         env:

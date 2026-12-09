@@ -31,6 +31,13 @@ jobs:
       HAVE_ADDA: ${{ secrets.ADDA_FB_PAGE_ID != '' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
       - name: Restart any page that has no posts for its next day
         run: |
           US_TARGET=$(TZ=America/New_York date -d '+12 hours' +%F)

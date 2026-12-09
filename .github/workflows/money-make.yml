@@ -28,6 +28,13 @@ jobs:
       HAVE_PAGE: ${{ secrets.MONEY_FB_PAGE_ID != '' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
 
       - name: Decide what to do
         id: s

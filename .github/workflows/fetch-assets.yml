@@ -11,6 +11,13 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q requests
@@ -28,5 +35,5 @@ jobs:
         run: |
           git config user.name smalik-poster-bot; git config user.email actions@users.noreply.github.com
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
-          git add research/assets && git commit -q -m "assets: ${{ inputs.name }}" || exit 0
+          git add --sparse research/assets && git commit -q -m "assets: ${{ inputs.name }}" || exit 0
           for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break || sleep 5; done; git diff --quiet origin/main HEAD
