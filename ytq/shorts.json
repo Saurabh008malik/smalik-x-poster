@@ -2052,7 +2052,8 @@
     ],
     "hook": "Where You Go, I Will Go",
     "source": "ruth ch2",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-38",
@@ -2078,7 +2079,8 @@
     ],
     "hook": "For Such a Time as This",
     "source": "esther ch10",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-39",
@@ -2104,7 +2106,8 @@
     ],
     "hook": "The Night the King Could Not Sleep",
     "source": "esther ch11",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-40",
@@ -3117,6 +3120,114 @@
     ],
     "hook": "A parable about going to sleep",
     "source": "parables s4",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-54",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-13",
+    "file": "shorts/sleepy_54_andersen_s1.mp4",
+    "publish_after": "2027-01-04T01:34:00Z",
+    "link_title_contains": "Hans Christian Andersen: The Storyteller",
+    "title": "He Danced for a Famous Dancer in His Socks",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "hans christian andersen",
+      "copenhagen",
+      "royal danish theatre",
+      "fairy tale author",
+      "danish golden age"
+    ],
+    "hook": "He Danced for a Star in His Socks",
+    "source": "andersen ch3",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-55",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-13",
+    "file": "shorts/sleepy_55_andersen_s2.mp4",
+    "publish_after": "2027-01-05T01:34:00Z",
+    "link_title_contains": "Hans Christian Andersen: The Storyteller",
+    "title": "Was The Ugly Duckling Really Andersen's Own Story?",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "hans christian andersen",
+      "the ugly duckling",
+      "fairy tales",
+      "gisselfeld",
+      "fairy tale history"
+    ],
+    "hook": "Was the Ugly Duckling Really Andersen?",
+    "source": "andersen ch8",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-56",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-13",
+    "file": "shorts/sleepy_56_andersen_s3.mp4",
+    "publish_after": "2027-01-06T01:34:00Z",
+    "link_title_contains": "Hans Christian Andersen: The Storyteller",
+    "title": "The Emperor's New Clothes Line Added at the Last Minute",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "hans christian andersen",
+      "the emperor's new clothes",
+      "fairy tales",
+      "fairy tale history",
+      "literature history"
+    ],
+    "hook": "The Famous Line Added at the Last Minute",
+    "source": "andersen ch7",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-57",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-13",
+    "file": "shorts/sleepy_57_andersen_s4.mp4",
+    "publish_after": "2027-01-07T01:34:00Z",
+    "link_title_contains": "Hans Christian Andersen: The Storyteller",
+    "title": "The Fortune Teller Who Predicted Andersen's Fame",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "hans christian andersen",
+      "odense",
+      "fortune teller",
+      "fairy tale author",
+      "denmark history"
+    ],
+    "hook": "A Fortune Teller's Prediction Came True",
+    "source": "andersen ch11",
     "format": "anim-v3",
     "done": false
   }

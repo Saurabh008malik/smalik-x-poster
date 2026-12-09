@@ -176,5 +176,12 @@
     "go_live": "2026-12-19T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 Come to me, all you who labor and are heavily burdened, and I will give you rest. Which parable has stayed with you the longest? And which Bible story should Lamplight Scripture tell next?",
     "done": false
+  },
+  {
+    "channel": "sleepy",
+    "title_contains": "Hans Christian Andersen: The Storyteller",
+    "go_live": "2026-12-23T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 When Hans Christian Andersen left Odense at fourteen, a fortune teller told his mother that one day the whole town would be lit up in his honour. Forty eight years later, it was. Which of his fairy tales did you grow up with? And who should The Sleepy Biographer tell next?",
+    "done": false
   }
 ]
