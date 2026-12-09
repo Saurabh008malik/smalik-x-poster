@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗣𝗵𝗼𝗻𝗲 𝘀𝗲 𝘀𝗮𝗮𝗳 𝗮𝘄𝗮𝗮𝘇 𝗿𝗲𝗰𝗼𝗿𝗱 𝗸𝗮𝗿𝗻𝗲 𝗸𝗲 𝟰 𝘁𝗮𝗿𝗲𝗲𝗸𝗲 🎤 | 2026-11-25-01
 - [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟰: 𝗖𝗼𝗺𝗺𝗲𝗻𝘁 𝗽𝗮𝗿 𝗵𝗲𝗮𝗿𝘁 𝗱𝗼 ❤️ | 2026-11-25-02
 - [card] score 0.0 | 𝗔𝗮𝗽𝗸𝗮 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝗸𝗶𝘀 𝗻𝗶𝗰𝗵𝗲 𝗺𝗲𝗶𝗻 𝗵𝗮𝗶? 🎯 | 2026-11-25-03
+- [reel] score 0.0 | 𝗣𝗮𝗵𝗹𝗲 𝟭𝟬 𝘃𝗶𝗱𝗲𝗼 𝗸𝗮𝗵𝗮𝗮𝗻 𝗸𝗮𝗿𝗼 𝗮𝗮𝗷 𝘀𝗲 𝘀𝗵𝘂𝗿𝘂 🚀 | 2026-11-25-04
 
 ## Average score by format
 
 - reel: 1.0 over 34 posts
-- card: 0.2 over 13 posts
+- card: 0.2 over 12 posts
