@@ -1,0 +1,61 @@
+{
+ "channel": "lamplight",
+ "hook": "Where You Go, I Will Go",
+ "text": "On a dusty road out of Moab, a grieving widow told her daughter-in-law to go back home. But Ruth would not leave her. This is what she said. Ruth said, Don't urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God. Where you die, I will die, and there I will be buried. May the Lord do so to me, and more also, if anything but death parts you and me.",
+ "images": [
+  "/home/claude/hca/remake/img/r1eng_001.jpg",
+  "/home/claude/hca/remake/img/r1eng_002.jpg",
+  "/home/claude/hca/remake/img/r1eng_000.jpg",
+  "/home/claude/hca/remake/img/r1eng_003.jpg"
+ ],
+ "long_title": "Ruth and Esther: Two Women of Quiet Courage",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "r1eng_001.jpg",
+   "title": "File:Orpa verlaat Ruth en Naomi, RP-P-OB-45.846.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orpa_verlaat_Ruth_en_Naomi,_RP-P-OB-45.846.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Ruth and Naomi engraving",
+   "width": 6142,
+   "height": 4666,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "r1eng_002.jpg",
+   "title": "File:Hendrick Goltzius, Oprah forlader Ruth og Naomi, 1580, KKSgb18729, Statens Museum for Kunst.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hendrick_Goltzius,_Oprah_forlader_Ruth_og_Naomi,_1580,_KKSgb18729,_Statens_Museum_for_Kunst.jpg",
+   "license": "Public domain",
+   "artist": "Hendrik Goltzius",
+   "query": "Ruth and Naomi engraving",
+   "width": 5969,
+   "height": 4736,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "r1eng_000.jpg",
+   "title": "File:Orpha Leaving Ruth and Naomi print by Adriaen de Weerdt, S.V 95728, Prints Department, Royal Library of Belgium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orpha_Leaving_Ruth_and_Naomi_print_by_Adriaen_de_Weerdt,_S.V_95728,_Prints_Department,_Royal_Library_of_Belgium.jpg",
+   "license": "Public domain",
+   "artist": "Philip Galle / Adriaen de Weerdt",
+   "query": "Ruth and Naomi engraving",
+   "width": 6426,
+   "height": 5126,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "r1eng_003.jpg",
+   "title": "File:Boaz koopt het land van Ruth en Naomi Geschiedenis van Ruth en Boaz (serietitel), RP-P-1968-231.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boaz_koopt_het_land_van_Ruth_en_Naomi_Geschiedenis_van_Ruth_en_Boaz_(serietitel),_RP-P-1968-231.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Ruth and Naomi engraving",
+   "width": 5884,
+   "height": 4238,
+   "asset_set": "remake_1209"
+  }
+ ]
+}

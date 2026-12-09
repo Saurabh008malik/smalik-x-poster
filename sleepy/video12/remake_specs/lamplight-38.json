@@ -1,0 +1,73 @@
+{
+ "channel": "lamplight",
+ "hook": "For Such a Time as This",
+ "text": "A decree had gone out against her people, and Queen Esther was afraid to go to the king without being called. Then her cousin Mordecai sent her these words. For if you remain silent now, then relief and deliverance will come to the Jews from another place, but you and your father's house will perish. Who knows if you haven't come to the kingdom for such a time as this? And Esther sent back her answer. If I perish, I perish.",
+ "images": [
+  "/home/claude/hca/remake/img/e2mor_022.jpg",
+  "/home/claude/hca/remake/img/e2bef_012.jpg",
+  "/home/claude/hca/remake/img/e2mor_024.jpg",
+  "/home/claude/hca/remake/img/e2mor_026.jpg",
+  "/home/claude/hca/remake/img/e2mor_027.jpg"
+ ],
+ "long_title": "Ruth and Esther: Two Women of Quiet Courage",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "e2mor_022.jpg",
+   "title": "File:Ester y Mardoqueo escribiendo la primera carta del Purim (Ester, 9-20-21) - Aert de GELDER - Google Cultural Institute.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ester_y_Mardoqueo_escribiendo_la_primera_carta_del_Purim_(Ester,_9-20-21)_-_Aert_de_GELDER_-_Google_Cultural_Institute.jpg",
+   "license": "Public domain",
+   "artist": "Arent de Gelder",
+   "query": "Mordecai Esther painting",
+   "width": 6045,
+   "height": 5000,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "e2bef_012.jpg",
+   "title": "File:Esther before Ahasuerus, Franciszek Smuglewicz, 1778.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Esther_before_Ahasuerus,_Franciszek_Smuglewicz,_1778.jpg",
+   "license": "Public domain",
+   "artist": "Franciszek Smuglewicz",
+   "query": "Esther before Ahasuerus painting",
+   "width": 6295,
+   "height": 4724,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "e2mor_024.jpg",
+   "title": "File:The Festival of Esther.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Festival_of_Esther.jpg",
+   "license": "Public domain",
+   "artist": "Edward Armitage",
+   "query": "Mordecai Esther painting",
+   "width": 3746,
+   "height": 2500,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "e2mor_026.jpg",
+   "title": "File:Esther and Mordecai before King Ahasuerus (Esther 8-1- 12) MET DP812214.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Esther_and_Mordecai_before_King_Ahasuerus_(Esther_8-1-_12)_MET_DP812214.jpg",
+   "license": "CC0",
+   "artist": "Giovanni De Vecchi",
+   "query": "Mordecai Esther painting",
+   "width": 2670,
+   "height": 3703,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "e2mor_027.jpg",
+   "title": "File:Hendrick van Steenwijk the Younger, Esther and Mordecai, 1616, NGA 133837.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hendrick_van_Steenwijk_the_Younger,_Esther_and_Mordecai,_1616,_NGA_133837.jpg",
+   "license": "CC0",
+   "artist": "\nHendrick van Steenwijk the Younger",
+   "query": "Mordecai Esther painting",
+   "width": 2610,
+   "height": 4000,
+   "asset_set": "remake_1209"
+  }
+ ]
+}

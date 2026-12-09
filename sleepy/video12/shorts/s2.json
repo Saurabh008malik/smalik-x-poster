@@ -1,0 +1,75 @@
+{
+ "channel": "sleepy",
+ "hook": "Was the Ugly Duckling Really Andersen?",
+ "text": "In the summer of eighteen forty two, Hans Christian Andersen was staying at Gisselfeld, a manor house in southern Zealand, with a moat, swans, and great burdock leaves along the water. There he began a story about a big grey duckling that everyone in the duck yard laughed at. It runs away, survives a long, lonely winter, and in spring it sees its own reflection. It is a swan. Andersen had been a poor, awkward boy, mocked in his own town. He is often reported to have called the story a reflection of his own life.",
+ "images": [
+  "/home/claude/hca/shorts/img/gis_018.jpg",
+  "/home/claude/hca/shorts/img/s2duck_009.jpg",
+  "/home/claude/hca/shorts/img/s2duck_010.jpg",
+  "/home/claude/hca/shorts/img/s2duck_012.jpg",
+  "/home/claude/hca/shorts/img/s2duck_014.jpg"
+ ],
+ "long_title": "Hans Christian Andersen: The Storyteller of Winter Tales",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "gis_018.jpg",
+   "title": "File:Gisselfeld 1821.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gisselfeld_1821.jpg",
+   "license": "Public domain",
+   "artist": "S\u00f8ren L. Lange",
+   "query": "Gisselfeld",
+   "width": 3655,
+   "height": 2852,
+   "asset_set": "hca6",
+   "w2": 3655,
+   "h2": 2852
+  },
+  {
+   "file": "s2duck_009.jpg",
+   "title": "File:Constant artz ducklings on a sunlit riverbank015427).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Constant_artz_ducklings_on_a_sunlit_riverbank015427).jpg",
+   "license": "Public domain",
+   "artist": "Constant Artz",
+   "query": "ducklings painting 19th century",
+   "width": 3200,
+   "height": 1889,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s2duck_010.jpg",
+   "title": "File:Simon Simonsen - En gravhund blandt h\u00f8ns og \u00e6llinger p\u00e5 en g\u00e5rdsplads - 1898.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Simon_Simonsen_-_En_gravhund_blandt_h\u00f8ns_og_\u00e6llinger_p\u00e5_en_g\u00e5rdsplads_-_1898.png",
+   "license": "Public domain",
+   "artist": "Simon Simonsen",
+   "query": "ducklings painting 19th century",
+   "width": 2723,
+   "height": 2100,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s2duck_012.jpg",
+   "title": "File:Emil Wennerwald - Solnedgang ved en s\u00f8 med sv\u00f8mmende \u00e6llinger.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Emil_Wennerwald_-_Solnedgang_ved_en_s\u00f8_med_sv\u00f8mmende_\u00e6llinger.png",
+   "license": "Public domain",
+   "artist": "Emil Wennerwald",
+   "query": "ducklings painting 19th century",
+   "width": 2362,
+   "height": 1840,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s2duck_014.jpg",
+   "title": "File:Georg Achen - Aftenstemning fra en skovs\u00f8 med \u00e6nder og \u00e6llinger.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Georg_Achen_-_Aftenstemning_fra_en_skovs\u00f8_med_\u00e6nder_og_\u00e6llinger.png",
+   "license": "Public domain",
+   "artist": "Georg Achen",
+   "query": "ducklings painting 19th century",
+   "width": 1670,
+   "height": 2400,
+   "asset_set": "andersen_shorts"
+  }
+ ]
+}

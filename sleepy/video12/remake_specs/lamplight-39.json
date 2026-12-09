@@ -1,0 +1,61 @@
+{
+ "channel": "lamplight",
+ "hook": "The Night the King Could Not Sleep",
+ "text": "One sleepless night in the palace at Susa quietly changed everything. On that night, the king couldn't sleep. He commanded the book of records of the chronicles to be brought, and they were read to the king. It was found written that Mordecai had told of Bigthana and Teresh, two of the king's eunuchs, who were doorkeepers, who had tried to lay hands on the King Ahasuerus. The king said, What honor and dignity has been given to Mordecai for this? Then the king's servants who attended him said, Nothing has been done for him. A forgotten kindness, written in an old book, was about to be remembered.",
+ "images": [
+  "/home/claude/hca/remake/img/e3tri_031.jpg",
+  "/home/claude/hca/remake/img/e3tri_030.jpg",
+  "/home/claude/hca/remake/img/e3tri_037.jpg",
+  "/home/claude/hca/remake/img/e3tri_032.jpg"
+ ],
+ "long_title": "Ruth and Esther: Two Women of Quiet Courage",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "e3tri_031.jpg",
+   "title": "File:B040 Rembrandt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:B040_Rembrandt.jpg",
+   "license": "Public domain",
+   "artist": "Rembrandt",
+   "query": "Triumph of Mordecai painting",
+   "width": 4572,
+   "height": 3792,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "e3tri_030.jpg",
+   "title": "File:Lucas van Leyden - The Triumph of Mordecai - 1929.50 - Cleveland Museum of Art.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_van_Leyden_-_The_Triumph_of_Mordecai_-_1929.50_-_Cleveland_Museum_of_Art.tif",
+   "license": "CC0",
+   "artist": "\nLucas van Leyden",
+   "query": "Triumph of Mordecai painting",
+   "width": 5112,
+   "height": 3784,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "e3tri_037.jpg",
+   "title": "File:The Triumph of Mordecai MET DP-14284-001FXD.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Mordecai_MET_DP-14284-001FXD.jpg",
+   "license": "CC0",
+   "artist": "Jean-Fran\u00e7ois de Troy",
+   "query": "Triumph of Mordecai painting",
+   "width": 4000,
+   "height": 1851,
+   "asset_set": "remake_1209"
+  },
+  {
+   "file": "e3tri_032.jpg",
+   "title": "File:Mordecais triumf (Gerbrand van den Eeckhout) - Nationalmuseum - 216223.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Mordecais_triumf_(Gerbrand_van_den_Eeckhout)_-_Nationalmuseum_-_216223.tif",
+   "license": "Public domain",
+   "artist": "Gerbrand van den Eeckhout",
+   "query": "Triumph of Mordecai painting",
+   "width": 4148,
+   "height": 3064,
+   "asset_set": "remake_1209"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "A Fortune Teller's Prediction Came True",
+ "text": "When Hans Christian Andersen left Odense at fourteen, his worried mother asked a fortune teller about him. As he remembered it, the old woman read the cards and said: your son will become a great man, and one day the whole town of Odense will be lit up in his honour. Forty eight years later, on the sixth of December eighteen sixty seven, Odense made him an honorary citizen. Candles shone in the windows, and a torchlight procession came to the town hall. And Andersen, standing at the window, had a terrible toothache.",
+ "images": [
+  "/home/claude/hca/shorts/img/s4ode_049.jpg",
+  "/home/claude/hca/shorts/img/s4ode_045.jpg",
+  "/home/claude/hca/shorts/img/s4ode_046.jpg",
+  "/home/claude/hca/shorts/img/s4ode_050.jpg"
+ ],
+ "long_title": "Hans Christian Andersen: The Storyteller of Winter Tales",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s4ode_049.jpg",
+   "title": "File:Peder Severin Kr\u00f8yer - Lille gade i Sora - 1880.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Peder_Severin_Kr\u00f8yer_-_Lille_gade_i_Sora_-_1880.png",
+   "license": "Public domain",
+   "artist": "Peder Severin Kr\u00f8yer",
+   "query": "Odense photograph 1860s",
+   "width": 2738,
+   "height": 4276,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s4ode_045.jpg",
+   "title": "File:Carl Frederik Aagaard - Dyrehaven - 1869.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Carl_Frederik_Aagaard_-_Dyrehaven_-_1869.png",
+   "license": "Public domain",
+   "artist": "Carl Frederik Aagaard",
+   "query": "Odense photograph 1860s",
+   "width": 3629,
+   "height": 2493,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s4ode_046.jpg",
+   "title": "File:Carl Frederik Aagaard - Parti fra en lille s\u00f8 i udkanten af en landsby - 1861.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Carl_Frederik_Aagaard_-_Parti_fra_en_lille_s\u00f8_i_udkanten_af_en_landsby_-_1861.png",
+   "license": "Public domain",
+   "artist": "Carl Frederik Aagaard",
+   "query": "Odense photograph 1860s",
+   "width": 3254,
+   "height": 2360,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s4ode_050.jpg",
+   "title": "File:Carl Frederik Aagaard - To bondepiger henter vand ved en kilde i skoven - 1865.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Carl_Frederik_Aagaard_-_To_bondepiger_henter_vand_ved_en_kilde_i_skoven_-_1865.png",
+   "license": "Public domain",
+   "artist": "Carl Frederik Aagaard",
+   "query": "Odense photograph 1860s",
+   "width": 2486,
+   "height": 1840,
+   "asset_set": "andersen_shorts"
+  }
+ ]
+}

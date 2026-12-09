@@ -1,0 +1,107 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/hca/anim/title.mp4"
+ },
+ {
+  "t": 811.9266666666666,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch02.mp4"
+ },
+ {
+  "t": 1436.8231578605948,
+  "secs": 12.0,
+  "path": "/home/claude/hca/anim/q_fortune.mp4"
+ },
+ {
+  "t": 1557.8106666666667,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch03.mp4"
+ },
+ {
+  "t": 2289.422666666667,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch04.mp4"
+ },
+ {
+  "t": 2986.496,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch05.mp4"
+ },
+ {
+  "t": 3407.19149360651,
+  "secs": 12.0,
+  "path": "/home/claude/hca/anim/q_travel.mp4"
+ },
+ {
+  "t": 3664.574666666667,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch06.mp4"
+ },
+ {
+  "t": 3866.4600434984136,
+  "secs": 20.0,
+  "path": "/home/claude/hca/anim/map1.mp4"
+ },
+ {
+  "t": 4363.362666666667,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch07.mp4"
+ },
+ {
+  "t": 4846.325876956325,
+  "secs": 12.0,
+  "path": "/home/claude/hca/anim/q_child.mp4"
+ },
+ {
+  "t": 5074.46,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch08.mp4"
+ },
+ {
+  "t": 5168.465600176425,
+  "secs": 20.0,
+  "path": "/home/claude/hca/anim/map2.mp4"
+ },
+ {
+  "t": 5433.586699011284,
+  "secs": 12.0,
+  "path": "/home/claude/hca/anim/q_swan.mp4"
+ },
+ {
+  "t": 5749.469333333333,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch09.mp4"
+ },
+ {
+  "t": 5964.389849149326,
+  "secs": 12.0,
+  "path": "/home/claude/hca/anim/q_fir.mp4"
+ },
+ {
+  "t": 6328.96629479643,
+  "secs": 12.0,
+  "path": "/home/claude/hca/anim/q_summer.mp4"
+ },
+ {
+  "t": 6531.841333333334,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch10.mp4"
+ },
+ {
+  "t": 6941.831981274604,
+  "secs": 12.0,
+  "path": "/home/claude/hca/anim/q_life.mp4"
+ },
+ {
+  "t": 7235.677333333334,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch11.mp4"
+ },
+ {
+  "t": 7864.097333333334,
+  "secs": 7.0,
+  "path": "/home/claude/hca/anim/ch12.mp4"
+ }
+]
