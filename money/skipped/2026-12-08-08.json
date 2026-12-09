@@ -9,5 +9,7 @@
     "first_comment": "Your money win this year? Follow @paychecktruths."
   },
   "image": "2026-12-08-08.jpg",
-  "publish_at": "2026-12-08T18:00:00+00:00"
+  "publish_at": "2026-12-08T18:00:00+00:00",
+  "skipped_at": "2026-12-09T15:06:48.881276+00:00",
+  "skip_reason": "slot passed while posting was down - cancelled, not posted late"
 }

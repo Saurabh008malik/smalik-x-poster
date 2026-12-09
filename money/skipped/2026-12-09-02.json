@@ -10,5 +10,7 @@
     "first_comment": "Tax numbers for 2027 are out. Save this one. @paychecktruths"
   },
   "image": "2026-12-09-02.jpg",
-  "publish_at": "2026-12-09T12:00:00+00:00"
+  "publish_at": "2026-12-09T12:00:00+00:00",
+  "skipped_at": "2026-12-09T15:06:48.881276+00:00",
+  "skip_reason": "slot passed while posting was down - cancelled, not posted late"
 }
