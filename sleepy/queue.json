@@ -274,5 +274,43 @@
     "video_id": "6zQ_dv5dl1E",
     "url": "https://youtu.be/6zQ_dv5dl1E",
     "posted_at": "2026-12-07T11:16:32+00:00"
+  },
+  {
+    "id": "andersen",
+    "kind": "long",
+    "publish_after": "2026-12-09T10:41:48Z",
+    "schedule_at": "2026-12-23T00:00:00Z",
+    "parts_branch": "backup-sleepy-andersen",
+    "parts_dir": "sleepy_v12",
+    "sha256": "92a2b6f028bfffd3c791f1cc92894a7691332dccd0114a03160186770389664c",
+    "video": "sleepy_v12_andersen.mp4",
+    "thumbnail": "thumbnail.jpg",
+    "thumbnail_main": "sleepy/video12/thumbnail.jpg",
+    "title": "Hans Christian Andersen: The Storyteller of Winter Tales | Biography for Sleep",
+    "description": "Fall asleep to the true story of Hans Christian Andersen, the shoemaker's son from Odense who became the world's best-loved teller of fairy tales. In this calm, slow biography we follow him from a one-room home in Odense in 1805, his father's puppet theatre and his mother's washing stone by the river, to Copenhagen at fourteen with thirteen rigsdaler and an enormous dream: the dancer who thought he was mad, the singer who took him in, hungry years at the Royal Theatre, and the kind Jonas Collin. Then the hard school years in Slagelse and Elsinore, the long road south to Rome and Naples, and the thin little booklet of 1835 that began everything: The Tinderbox, The Princess and the Pea, Thumbelina, The Little Mermaid and The Emperor's New Clothes. Then Jenny Lind and The Nightingale, The Ugly Duckling, and the winter tales published just before Christmas 1844, The Fir Tree and The Snow Queen, and The Little Match Girl a year later. Then fame across Europe, Charles Dickens, paper cuts and long journeys, the night Odense was lit up in his honour in 1867, and a last quiet summer at Rolighed by the sea in 1875. About 141 minutes of gentle narration over a quiet fireside sound, with calm animated chapter cards, quote cards and two journey maps.\n\n🌙 CHAPTERS\n0:00 1. A Shoemaker's Room in Odense\n13:31 2. The Boy Who Wanted to Be Famous\n25:57 3. Hungry Years in the Capital\n38:09 4. The Schoolboy of Slagelse and Elsinore\n49:46 5. A Walk to Amager and a Letter Kept Close\n1:01:04 6. The Long Road South to Rome\n1:12:43 7. Fairy Tales, Told for Children\n1:24:34 8. The Nightingale and the Ugly Duckling\n1:35:49 9. The Fir Tree and the Snow Queen\n1:48:51 10. A Visit to England and the Fairy Tale of a Life\n2:00:35 11. Paper Cuts, Long Journeys, and the Lights of Odense\n2:11:04 12. Summer at Rolighed, and Goodnight\n\n📚 SOURCES\n- Hans Christian Andersen's own writings (public domain): The Fairy Tale of My Life (Mit Livs Eventyr, 1855; earlier German version 1847, English by Mary Howitt as The True Story of My Life, 1847) and his fairy tales and stories (1835 to 1872)\n- The H.C. Andersen Centre, University of Southern Denmark (andersen.sdu.dk): chronology, year-by-year timeline, letters and list of the tales with their publication dates\n- H.C. Andersen Information (hcandersen-homepage.dk): dates in the life of H.C. Andersen\n- Encyclopaedia Britannica: Hans Christian Andersen; Odense City Museums (H.C. Andersen's House and Childhood Home)\nImagined moments are framed as imagined in the narration. The hard parts of his life (poverty, his father's early death, his mother's struggles, loneliness and unhappy loves) are included, told calmly and gently.\n\n🎙 Narration: AI-generated voice (Kokoro, open source). Research, script writing, fact-checking and production: The Sleepy Biographer. This video is labelled as altered/synthetic content. No music recordings are used: the only sound under the voice is a fireside sound synthesized by us.\n🖼 Images: public-domain paintings, prints, illustrations and photographs from Wikimedia Commons (including a portrait of Andersen by Carl Bloch, lithographs and photographs from the 1860s and 1870s, illustrations by Vilhelm Pedersen, Lorenz Frølich, Hans Tegner and others, Andersen's own paper cuts and drawings, and paintings of Copenhagen, Elsinore, Rome and Naples by Eckersberg, Købke, Constantin Hansen and others of the Danish Golden Age). Animated title, chapter cards, quote cards and maps (coastlines from Natural Earth, public domain): made by us.\n\nThis is a calm history story for rest and sleep. It is not medical, legal or financial advice.\n\nNew biography every Tuesday and Friday. Subscribe for more calm history for sleep.\n\n#HistoryForSleep #BiographyForSleep #HansChristianAndersen",
+    "tags": [
+      "hans christian andersen",
+      "andersen biography",
+      "hans christian andersen life story",
+      "fairy tales",
+      "the snow queen",
+      "the ugly duckling",
+      "the little mermaid",
+      "the fir tree",
+      "christmas sleep story",
+      "denmark history",
+      "history for sleep",
+      "biography for sleep",
+      "fall asleep to history",
+      "sleep story for adults",
+      "bedtime history",
+      "calm biography",
+      "history documentary",
+      "relaxing history",
+      "artists and writers for sleep"
+    ],
+    "playlist": "Artists & Writers for Sleep",
+    "category": "27",
+    "done": false
   }
 ]

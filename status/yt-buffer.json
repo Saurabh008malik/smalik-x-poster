@@ -453,12 +453,24 @@
    "channel": "sleepy",
    "slot": "2026-12-23",
    "title": "Hans Christian Andersen: The Storyteller of Winter Tales",
-   "status": "made-in-progress",
+   "status": "ready-cloud",
    "work_branch": "work-sleepy-andersen",
    "repo_folder": "sleepy/video12",
    "started": "2026-12-09",
    "playlist": "Artists & Writers for Sleep",
-   "topic_source": "Notion blueprint topic bank (Hans Christian Andersen), Christmas week fit (The Fir Tree, The Snow Queen), no vidIQ"
+   "topic_source": "Notion blueprint topic bank (Hans Christian Andersen), Christmas week fit (The Fir Tree, The Snow Queen), no vidIQ",
+   "backup_branch": "backup-sleepy-andersen",
+   "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2026-12-23 Hans Christian Andersen: The Storyteller of Winter Tales",
+   "drive_folder_id": "1VyJ3TR3EM5CWIVD9I2KkGcVmW1H39CiK",
+   "duration": "2:21:16",
+   "schedule_utc": "2026-12-23T00:00:00Z",
+   "shorts": [
+    "sleepy-54",
+    "sleepy-55",
+    "sleepy-56",
+    "sleepy-57"
+   ],
+   "finished": "2026-12-09"
   }
  ],
  "updated": "2026-12-09",

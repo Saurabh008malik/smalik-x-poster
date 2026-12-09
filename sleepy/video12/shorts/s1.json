@@ -1,0 +1,65 @@
+{
+ "channel": "sleepy",
+ "hook": "He Danced for a Star in His Socks",
+ "text": "In September of eighteen nineteen, a fourteen year old boy from Odense arrived in Copenhagen with almost no money and one letter of introduction. He went straight to the most famous dancer in the city, Madame Schall. To be lighter on his feet, he took off his boots, and danced and sang for her in his stockings, using his big hat as a tambourine. She thought he was out of his mind, and sent him away. That night he cried. But he did not go home. His name was Hans Christian Andersen.",
+ "images": [
+  "/home/claude/hca/shorts/img/harb_068.jpg",
+  "/home/claude/hca/shorts/img/s1sch_008.jpg",
+  "/home/claude/hca/shorts/img/s1bal_002.jpg",
+  "/home/claude/hca/shorts/img/eck_030.jpg"
+ ],
+ "long_title": "Hans Christian Andersen: The Storyteller of Winter Tales",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "harb_068.jpg",
+   "title": "File:Carl Bille - En dansk bark under sejl i K\u00f8benhavns Havn, i baggrunden Frederik V's mastekran p\u00e5 Holmen - 1855.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Carl_Bille_-_En_dansk_bark_under_sejl_i_K\u00f8benhavns_Havn,_i_baggrunden_Frederik_V's_mastekran_p\u00e5_Holmen_-_1855.png",
+   "license": "Public domain",
+   "artist": "Carl Bille",
+   "query": "Copenhagen harbour 19th century painting",
+   "width": 6849,
+   "height": 4627,
+   "asset_set": "hca6",
+   "w2": 3840,
+   "h2": 2594
+  },
+  {
+   "file": "s1sch_008.jpg",
+   "title": "File:Anna Margrethe Schall (solodanserinde).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anna_Margrethe_Schall_(solodanserinde).jpg",
+   "license": "Public domain",
+   "artist": "Niels Bredal",
+   "query": "Anna Margrethe Schall",
+   "width": 2561,
+   "height": 2983,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s1bal_002.jpg",
+   "title": "File:Clary 3e costume (Mle Bigottini.) (NYPL b12147582-5073713).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Clary_3e_costume_(Mle_Bigottini.)_(NYPL_b12147582-5073713).jpg",
+   "license": "Public domain",
+   "artist": "Scan by NYPL",
+   "query": "ballet dancer lithograph 1820s",
+   "width": 2565,
+   "height": 4008,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "eck_030.jpg",
+   "title": "File:Eckersberg, CW - Thorvaldsens ankomst p\u00e5 K\u00f8benhavns red.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eckersberg,_CW_-_Thorvaldsens_ankomst_p\u00e5_K\u00f8benhavns_red.jpg",
+   "license": "Public domain",
+   "artist": "Christoffer Wilhelm Eckersberg",
+   "query": "Eckersberg painting Copenhagen",
+   "width": 3771,
+   "height": 2817,
+   "asset_set": "hca5",
+   "w2": 3771,
+   "h2": 2817
+  }
+ ]
+}

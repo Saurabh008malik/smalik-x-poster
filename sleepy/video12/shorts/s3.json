@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "The Famous Line Added at the Last Minute",
+ "text": "The Emperor's New Clothes came out in April of eighteen thirty seven. Two swindlers sell a vain emperor a cloth that is invisible to anyone who is stupid. Nobody dares to admit they see nothing, so the emperor walks through the streets wearing nothing at all. In Hans Christian Andersen's first draft, the story ended differently. Then, while the book was already being printed, he changed the ending, and gave a little child in the crowd the words everyone remembers. But he has nothing on.",
+ "images": [
+  "/home/claude/hca/shorts/img/s3emp_029.jpg",
+  "/home/claude/hca/shorts/img/s3emp_028.jpg",
+  "/home/claude/hca/shorts/img/s3kej_035.jpg",
+  "/home/claude/hca/shorts/img/s3kej_039.jpg",
+  "/home/claude/hca/shorts/img/s3emp_031.jpg"
+ ],
+ "long_title": "Hans Christian Andersen: The Storyteller of Winter Tales",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s3emp_029.jpg",
+   "title": "File:How beautiful the Emperors new clothes are.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:How_beautiful_the_Emperors_new_clothes_are.jpg",
+   "license": "Public domain",
+   "artist": "Thomas Heath Robinson",
+   "query": "Emperor's New Clothes illustration",
+   "width": 1688,
+   "height": 2080,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s3emp_028.jpg",
+   "title": "File:Stories from Hans Andersen - Edmund Dulac color plate at page 209.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stories_from_Hans_Andersen_-_Edmund_Dulac_color_plate_at_page_209.jpg",
+   "license": "Public domain",
+   "artist": "Edmund Dulac",
+   "query": "Emperor's New Clothes illustration",
+   "width": 1761,
+   "height": 2213,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s3kej_035.jpg",
+   "title": "File:Robert Neergaard, Illustration til Kejserens nye kl\u00e6der , 1895, KKS9662, Statens Museum for Kunst.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Neergaard,_Illustration_til_Kejserens_nye_kl\u00e6der_,_1895,_KKS9662,_Statens_Museum_for_Kunst.jpg",
+   "license": "Public domain",
+   "artist": "Robert Neergaard",
+   "query": "Kejserens nye kl\u00e6der",
+   "width": 3161,
+   "height": 4118,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s3kej_039.jpg",
+   "title": "File:Hey M\u00e4rchen 042.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hey_M\u00e4rchen_042.jpg",
+   "license": "Public domain",
+   "artist": "Paul Hey",
+   "query": "Kejserens nye kl\u00e6der",
+   "width": 1585,
+   "height": 2258,
+   "asset_set": "andersen_shorts"
+  },
+  {
+   "file": "s3emp_031.jpg",
+   "title": "File:Stories from Hans Andersen - Edmund Dulac color plate at page 215.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stories_from_Hans_Andersen_-_Edmund_Dulac_color_plate_at_page_215.jpg",
+   "license": "Public domain",
+   "artist": "Edmund Dulac",
+   "query": "Emperor's New Clothes illustration",
+   "width": 1621,
+   "height": 2256,
+   "asset_set": "andersen_shorts"
+  }
+ ]
+}
