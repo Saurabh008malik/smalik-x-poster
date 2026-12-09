@@ -41,8 +41,8 @@ QUEUE, POSTED, FAILED = ROOT / "queue", ROOT / "posted", ROOT / "failed"
 
 # ---------------- X ----------------
 def x_auth():
-    return OAuth1(os.environ["X_CONSUMER_KEY"], os.environ["X_CONSUMER_SECRET"],
-                  os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_TOKEN_SECRET"])
+    import xtoken  # uses xacc/tokens/smk.enc when connected, else the X_ACCESS_TOKEN secrets
+    return xtoken.user_auth()
 
 
 def post_x(text, image):

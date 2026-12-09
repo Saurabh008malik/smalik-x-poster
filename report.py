@@ -193,8 +193,8 @@ def x_section():
     p("## X (@Smalik_wc) replies")
     try:
         from requests_oauthlib import OAuth1
-        auth = OAuth1(os.environ["X_CONSUMER_KEY"], os.environ["X_CONSUMER_SECRET"],
-                      os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_TOKEN_SECRET"])
+        import xtoken
+        auth = xtoken.user_auth()
         me = requests.get("https://api.x.com/2/users/me", auth=auth, timeout=30).json()["data"]
         r = requests.get(f"https://api.x.com/2/users/{me['id']}/mentions", auth=auth, timeout=30,
                          params={"max_results": 20, "start_time": SINCE.strftime("%Y-%m-%dT%H:%M:%SZ"),

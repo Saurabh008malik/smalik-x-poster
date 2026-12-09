@@ -59,7 +59,7 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           NAMES: ${{ inputs.names }}
         run: |
-          pip install -q requests requests-oauthlib
+          pip install -q requests requests-oauthlib cryptography
           if [ "${{ inputs.mode }}" = "instagram" ]; then python poster.py instagram $NAMES
           else python poster.py ${{ (inputs.mode == 'check' || inputs.mode == 'comment') && inputs.mode || '' }}; fi
 

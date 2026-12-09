@@ -78,7 +78,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-inter fonts-noto-color-emoji >/dev/null
-          pip install -q requests requests-oauthlib playwright
+          pip install -q requests requests-oauthlib cryptography playwright
           python -m playwright install --with-deps chromium >/dev/null
 
       - name: Learn from what performed best

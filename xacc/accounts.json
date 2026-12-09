@@ -89,5 +89,12 @@
       "22:30",
       "19:30"
     ]
+  },
+  "smk": {
+    "_note": "Only for connecting @Smalik_wc to the X app (xauth.yml, account = smk). Posting is done by poster.py, not xacc/run.py.",
+    "name": "Saurabh Malik",
+    "handle": "Smalik_wc",
+    "tz_offset_minutes": 330,
+    "go_live": "2026-11-01"
   }
 }

@@ -32,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests requests-oauthlib
+      - run: pip install -q requests requests-oauthlib cryptography
       - name: Build report
         env:
           X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
