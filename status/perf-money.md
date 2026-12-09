@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | $5 a day vs $1,825 a year. ☕ | 2026-11-24-08
 - [card] score 0.0 | Household debt just hit $19.1 trillion. 😬 | 2026-11-25-01
 - [card] score 0.0 | Can someone explain this? 😅 | 2026-11-25-02
+- [card] score 0.0 | Quiet truth. 💛 | 2026-11-25-03
 
 ## Average score by format
 
 - reel: 0.0 over 34 posts
-- card: 0.0 over 40 posts
+- card: 0.0 over 39 posts
 - text: 0.0 over 11 posts
