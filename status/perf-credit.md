@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Can someone explain this? 😤 | 2026-11-25-02
 - [card] score 0.0 | A score is a snapshot. 🌱 | 2026-11-25-03
 - [card] score 0.0 | Old card, still works? Read this. 💡 | 2026-11-25-04
+- [card] score 0.0 | True or False? 🤔 | 2026-11-25-05
 
 ## Average score by format
 
-- card: 0.0 over 38 posts
+- card: 0.0 over 37 posts
 - text: 0.0 over 11 posts
 - reel: 0.0 over 35 posts
