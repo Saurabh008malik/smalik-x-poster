@@ -1,0 +1,13 @@
+{
+  "caption": "$25,500. 💼 That's the most you can put into a 401(k) in 2027, up $1,000 from $24,500 this year, per the IRS.\nMost people won't max it, and that's normal. But the number resets every January.\nWhat's one money number you check at the start of every year?",
+  "first_comment": "Do you know what percent of your paycheck goes to your 401(k) right now? 👇",
+  "sources": [
+    "https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+    "pattern: big number / dollar amount hook"
+  ],
+  "instagram": {
+    "first_comment": "Know your own number before January. Follow @paychecktruths for more plain-English money facts."
+  },
+  "video": "2026-12-09-01.mp4",
+  "publish_at": "2026-12-09T15:00:00+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "caption": "37.4%. ⛽ That's how much gasoline prices are up over the past 12 months, per the BLS October CPI.\nThey did dip 0.7% in October before seasonal adjustment, but the yearly jump is what hits the budget.\nHow much more are you spending to fill up compared to last year?",
+  "first_comment": "Has gas changed how often you drive? 👇",
+  "sources": [
+    "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "One number, one big budget line. @paychecktruths"
+  },
+  "video": "2026-12-09-07.mp4",
+  "publish_at": "2026-12-10T01:00:00+00:00"
+}
