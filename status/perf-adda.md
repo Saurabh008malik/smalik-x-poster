@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗦𝗵𝗼𝗿𝘁𝘀 𝗸𝗮 𝗽𝗮𝗵𝗹𝗮 𝗵𝗼𝗼𝗸 𝗮𝗶𝘀𝗲 𝗯𝗮𝗻𝗮𝗼 🎣 | 2026-11-26-01
-- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟱: 𝗗𝗲𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝗼𝗻 𝗸𝗶 𝗽𝗮𝗵𝗹𝗶 𝗹𝗮𝗶𝗻 𝗹𝗶𝗸𝗵𝗼 ✍️ | 2026-11-26-02
-- [card] score 0.0 | 𝟯 𝘁𝗲𝗰𝗵 𝗰𝗵𝗮𝗻𝗻𝗲𝗹 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮𝘀 📱 | 2026-11-26-03
+- [card] score 0.0 | 𝗧𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝗸𝗶 𝗮𝗸𝗵𝗮𝗮𝗿𝗶 𝗳𝗮𝗶𝘀𝗹𝗮 𝗮𝗮𝗽 𝗸𝗮𝗿𝗼, 𝗮𝗮𝗽𝗸𝗶 𝗺𝗮𝗮𝗻𝗮𝗶 𝗻𝗮𝗵𝗶 🧪 | 2026-11-27-01
+- [reel] score 0.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝟭𝟬𝟬𝟬 𝘀𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲𝗿 𝗵𝗼𝘁𝗲 𝗵𝗶 𝗺𝗼𝗻𝗲𝘁𝗶𝘀𝗮𝘁𝗶𝗼𝗻 𝗼𝗻? ❌ | 2026-11-27-04
+- [card] score 0.0 | 𝗨𝗽𝗹𝗼𝗮𝗱 𝗱𝗮𝗯𝗮𝗻𝗲 𝘀𝗲 𝗽𝗲𝗵𝗹𝗲 𝘆𝗲 𝟱 𝗰𝗵𝗲𝗲𝘇𝗲𝗶𝗻 𝗰𝗵𝗲𝗰𝗸 𝗸𝗮𝗿𝗼 ✅ | 2026-11-28-01
 
 ## Average score by format
 
-- reel: 1.0 over 35 posts
-- card: 0.2 over 12 posts
+- reel: 0.9 over 36 posts
+- card: 0.2 over 11 posts
