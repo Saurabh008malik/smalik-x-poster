@@ -2307,7 +2307,8 @@
     ],
     "hook": "rhine handover",
     "source": "marie ch3",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "sleepy-40",
@@ -2359,7 +2360,8 @@
     ],
     "hook": "diamond necklace",
     "source": "marie ch9",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-41",
@@ -2386,7 +2388,8 @@
     ],
     "hook": "Shepherds in the Night",
     "source": "nativity ch9",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-42",
@@ -3238,6 +3241,90 @@
     ],
     "hook": "A Fortune Teller's Prediction Came True",
     "source": "andersen ch11",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-57",
+    "channel": "lamplight",
+    "branch": "feed-shorts-lamplight-13",
+    "file": "shorts/lamplight_57_isaiah_s1.mp4",
+    "publish_after": "2027-01-09T01:32:00Z",
+    "link_title_contains": "Isaiah for Sleep",
+    "title": "Here I Am, Send Me: Isaiah's Vision in the Temple (Isaiah 6)",
+    "description": "Watch the full story, told slowly and calmly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nLamplight Scripture tells calm Bible stories for sleep and rest. Scripture text: World English Bible (public domain). Narration is AI-generated.\n\n#BibleStories #Isaiah #Shorts",
+    "tags": [
+      "bible stories",
+      "bible stories for sleep",
+      "bible story",
+      "sleep story",
+      "calm bible reading",
+      "world english bible",
+      "lamplight scripture",
+      "isaiah 6",
+      "here i am send me",
+      "holy holy holy",
+      "seraphim",
+      "book of isaiah"
+    ],
+    "hook": "A burning coal touched the prophet's lips",
+    "source": "isaiah s1",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-58",
+    "channel": "lamplight",
+    "branch": "feed-shorts-lamplight-13",
+    "file": "shorts/lamplight_58_isaiah_s3.mp4",
+    "publish_after": "2027-01-10T01:32:00Z",
+    "link_title_contains": "Isaiah for Sleep",
+    "title": "The Great Isaiah Scroll: Found in a Cave by the Dead Sea",
+    "description": "Watch the full story, told slowly and calmly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nLamplight Scripture tells calm Bible stories for sleep and rest. Scripture text: World English Bible (public domain). Narration is AI-generated.\n\n#BibleStories #Isaiah #Shorts",
+    "tags": [
+      "bible stories",
+      "bible stories for sleep",
+      "bible story",
+      "sleep story",
+      "calm bible reading",
+      "world english bible",
+      "lamplight scripture",
+      "great isaiah scroll",
+      "dead sea scrolls",
+      "qumran",
+      "book of isaiah",
+      "biblical archaeology"
+    ],
+    "hook": "A stray goat, a cave, and Isaiah's scroll",
+    "source": "isaiah s3",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-59",
+    "channel": "lamplight",
+    "branch": "feed-shorts-lamplight-13",
+    "file": "shorts/lamplight_59_isaiah_s4.mp4",
+    "publish_after": "2027-01-11T01:32:00Z",
+    "link_title_contains": "Isaiah for Sleep",
+    "title": "Handel's Messiah Opens With Isaiah 40 (Dublin, 1742)",
+    "description": "Watch the full story, told slowly and calmly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nLamplight Scripture tells calm Bible stories for sleep and rest. Scripture text: World English Bible (public domain). Narration is AI-generated.\n\n#BibleStories #Isaiah #Shorts",
+    "tags": [
+      "bible stories",
+      "bible stories for sleep",
+      "bible story",
+      "sleep story",
+      "calm bible reading",
+      "world english bible",
+      "lamplight scripture",
+      "handels messiah",
+      "comfort ye my people",
+      "isaiah 40",
+      "handel",
+      "christmas music history"
+    ],
+    "hook": "Messiah's first night was in Dublin",
+    "source": "isaiah s4",
     "format": "anim-v3",
     "done": false
   }

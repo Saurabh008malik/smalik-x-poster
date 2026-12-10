@@ -1,0 +1,82 @@
+{
+ "hook": "A stray goat, a cave, and Isaiah's scroll",
+ "title": "The Great Isaiah Scroll: Found in a Cave by the Dead Sea",
+ "tags": [
+  "great isaiah scroll",
+  "dead sea scrolls",
+  "qumran",
+  "book of isaiah",
+  "biblical archaeology"
+ ],
+ "text": "In the winter of nineteen forty-six into forty-seven, according to the usual account, a young Bedouin shepherd was searching for a stray goat in the cliffs above the Dead Sea. He threw a stone into a cave and heard something break. Inside were tall clay jars, and in some of them, old scrolls wrapped in linen. One was the whole book of Isaiah, all sixty-six chapters, on seventeen sheets of leather sewn together, about twenty-four feet long. Scholars date it to about the second century before Christ, around a thousand years older than any complete copy known before. And chapter by chapter, it tells largely the same book.",
+ "source": "isaiah s3",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp11/simg/s3_kq_022.jpg",
+  "/home/claude/lamp11/simg/s3_jr_006.jpg",
+  "/home/claude/lamp11/simg/s3_jr_008.jpg",
+  "/home/claude/lamp11/simg/s3_kq_020.jpg",
+  "/home/claude/lamp11/simg/s3_df_012.jpg"
+ ],
+ "long_title": "Isaiah for Sleep: Comfort, My People, and the Promise of Light",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s3_kq_022.jpg",
+   "title": "File:Palestine Qumran BW 6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palestine_Qumran_BW_6.jpg",
+   "license": "Public domain",
+   "artist": "Berthold Werner",
+   "query": "Khirbet Qumran",
+   "width": 2592,
+   "height": 3872,
+   "asset_set": "isa_shorts2"
+  },
+  {
+   "file": "s3_jr_006.jpg",
+   "title": "File:Dead Sea Scroll jar and lid - MET 64.26a, b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll_jar_and_lid_-_MET_64.26a,_b.jpg",
+   "license": "CC0",
+   "artist": "",
+   "query": "Dead Sea Scrolls jar",
+   "width": 3000,
+   "height": 4000,
+   "asset_set": "isa_shorts"
+  },
+  {
+   "file": "s3_jr_008.jpg",
+   "title": "File:Jarre à manuscrit de la mer Morte (Louvre, AO 31164).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarre_à_manuscrit_de_la_mer_Morte_(Louvre,_AO_31164).jpg",
+   "license": "Public domain",
+   "artist": "Tangopaso",
+   "query": "Dead Sea Scrolls jar",
+   "width": 2112,
+   "height": 2816,
+   "asset_set": "isa_shorts"
+  },
+  {
+   "file": "s3_kq_020.jpg",
+   "title": "File:Palestine Qumran BW 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palestine_Qumran_BW_1.jpg",
+   "license": "Public domain",
+   "artist": "Berthold Werner",
+   "query": "Khirbet Qumran",
+   "width": 3872,
+   "height": 2592,
+   "asset_set": "isa_shorts2"
+  },
+  {
+   "file": "s3_df_012.jpg",
+   "title": "File:Dea sea scroll display is.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Dea_sea_scroll_display_is.JPG",
+   "license": "Public domain",
+   "artist": "No machine-readable author provided. Bantosh~commonswiki assumed (based on copyright claims).",
+   "query": "Dead Sea Scrolls fragment",
+   "width": 2848,
+   "height": 2136,
+   "asset_set": "isa_shorts2"
+  }
+ ]
+}

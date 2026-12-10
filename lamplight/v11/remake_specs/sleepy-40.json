@@ -1,0 +1,22 @@
+{
+ "hook": "The Queen Who Built Herself a Village",
+ "text": "At the far end of the gardens of Versailles, Marie Antoinette had a little village built. A dozen thatched cottages around a pond, a water mill with a turning wheel, a dairy, and a stone tower. It had a real working farm, run by a farmer and his family. The famous story that the Queen milked the cows herself is mostly legend. But here, in a plain white dress and a straw hat, she could walk without guards or ceremony.",
+ "images": [
+  "/home/claude/lamp11/simg/sleepy-40_hr_007.jpg"
+ ],
+ "voice": "bm_george",
+ "speed": 0.74,
+ "image_sources": [
+  {
+   "file": "sleepy-40_hr_007.jpg",
+   "title": "File:Le Hameau de la Reine in de Tuin van Versailles, RP-F-F05856.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Hameau_de_la_Reine_in_de_Tuin_van_Versailles,_RP-F-F05856.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Hameau de la Reine Versailles",
+   "width": 4632,
+   "height": 2398,
+   "asset_set": "remake_1210"
+  }
+ ]
+}

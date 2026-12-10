@@ -1,0 +1,96 @@
+{
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "label": "L A M P L I G H T   S C R I P T U R E",
+ "end_line": "The whole story of the first Christmas is waiting for you. The link is in the description. Subscribe, and tap the bell, for more Bible stories for sleep.",
+ "hook": "Shepherds in the Night",
+ "title": "Good News of Great Joy: The Shepherds (Luke 2)",
+ "source": "nativity ch9",
+ "text": "Out in the fields near Bethlehem, a few shepherds were keeping watch over their flock by night. They were not important people. And then, in the dark, there was light. Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified. The angel said to them, Don't be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David's city, a Savior, who is Christ the Lord. This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough. Suddenly, there was with the angel a multitude of the heavenly army praising God and saying, Glory to God in the highest, on earth peace, good will toward men.",
+ "images": [
+  "/home/claude/lamp11/simg/lamplight-41_as_043.jpg",
+  "/home/claude/lamp11/simg/lamplight-41_as_038.jpg",
+  "/home/claude/lamp11/simg/lamplight-41_as_039.jpg",
+  "/home/claude/lamp11/simg/lamplight-41_as_040.jpg",
+  "/home/claude/lamp11/simg/lamplight-41_as_042.jpg",
+  "/home/claude/lamp11/simg/lamplight-41_sf_045.jpg"
+ ],
+ "tags": [
+  "shepherds",
+  "luke 2",
+  "glory to god in the highest",
+  "christmas story",
+  "nativity"
+ ],
+ "image_sources": [
+  {
+   "file": "lamplight-41_as_043.jpg",
+   "title": "File:Jacopo Bassano, The Annunciation to the Shepherds, probably 1555-1560, NGA 267.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacopo_Bassano,_The_Annunciation_to_the_Shepherds,_probably_1555-1560,_NGA_267.jpg",
+   "license": "CC0",
+   "artist": "Attributed to Jacopo Bassano",
+   "query": "annunciation to the shepherds painting",
+   "width": 2318,
+   "height": 3015,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "lamplight-41_as_038.jpg",
+   "title": "File:The Annunciation to the Shepherds - Nationalmuseum - 17077.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Annunciation_to_the_Shepherds_-_Nationalmuseum_-_17077.tif",
+   "license": "Public domain",
+   "artist": "After Jacopo Bassano",
+   "query": "annunciation to the shepherds painting",
+   "width": 2999,
+   "height": 3555,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "lamplight-41_as_039.jpg",
+   "title": "File:Joachim Wtewael - The Annunciation to the Shepherds - BF.2006.1 - Museum of Fine Arts.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Wtewael_-_The_Annunciation_to_the_Shepherds_-_BF.2006.1_-_Museum_of_Fine_Arts.jpg",
+   "license": "Public domain",
+   "artist": "Joachim Wtewael",
+   "query": "annunciation to the shepherds painting",
+   "width": 2562,
+   "height": 3200,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "lamplight-41_as_040.jpg",
+   "title": "File:Philips Wouwerman - Annunciation to the Shepherds, Lempertz-1057-1480 de0a7112e8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philips_Wouwerman_-_Annunciation_to_the_Shepherds,_Lempertz-1057-1480_de0a7112e8.jpg",
+   "license": "Public domain",
+   "artist": "Philips Wouwerman",
+   "query": "annunciation to the shepherds painting",
+   "width": 2560,
+   "height": 1838,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "lamplight-41_as_042.jpg",
+   "title": "File:Jacopo Bassano - Annunciation to the Shepherds - 1935.297 - Art Institute of Chicago.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacopo_Bassano_-_Annunciation_to_the_Shepherds_-_1935.297_-_Art_Institute_of_Chicago.jpg",
+   "license": "Public domain",
+   "artist": "After Jacopo Bassano",
+   "query": "annunciation to the shepherds painting",
+   "width": 2401,
+   "height": 3000,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "lamplight-41_sf_045.jpg",
+   "title": "File:Bethlehem and surroundings. Flocks on the Shepherds' Fields. Evening scene with Bethlehem in the distance LOC matpc.02611.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bethlehem_and_surroundings._Flocks_on_the_Shepherds'_Fields._Evening_scene_with_Bethlehem_in_the_distance_LOC_matpc.02611.jpg",
+   "license": "Public domain",
+   "artist": "Matson Collection",
+   "query": "shepherds field Bethlehem photograph",
+   "width": 6519,
+   "height": 4799,
+   "asset_set": "remake_1210"
+  }
+ ],
+ "channel": "lamplight",
+ "long_title": "The First Christmas: The Nativity Story from Luke and Matthew"
+}

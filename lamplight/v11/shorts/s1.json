@@ -1,0 +1,70 @@
+{
+ "hook": "A burning coal touched the prophet's lips",
+ "title": "Here I Am, Send Me: Isaiah's Vision in the Temple (Isaiah 6)",
+ "tags": [
+  "isaiah 6",
+  "here i am send me",
+  "holy holy holy",
+  "seraphim",
+  "book of isaiah"
+ ],
+ "text": "In the year that King Uzziah died, the young Isaiah saw a vision in the temple. The Lord on a high throne, and the seraphim around him, calling to one another. Holy, holy, holy, is the Lord of Armies! The whole earth is full of his glory! Isaiah was terrified. Woe is me, he said, for I am a man of unclean lips. Then one of the seraphim took a live coal from the altar with tongs, and touched his mouth with it. Your iniquity is taken away. Then a voice asked, Whom shall I send? And Isaiah answered, Here I am. Send me!",
+ "source": "isaiah s1",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp11/simg/s1_pi_001.jpg",
+  "/home/claude/lamp11/simg/s1_cl_000.jpg",
+  "/home/claude/lamp11/simg/s1_ip_007.jpg",
+  "/home/claude/lamp11/simg/s1_pi_004.jpg"
+ ],
+ "long_title": "Isaiah for Sleep: Comfort, My People, and the Promise of Light",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s1_pi_001.jpg",
+   "title": "File:Исайя пророк.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Исайя_пророк.jpg",
+   "license": "CC0",
+   "artist": "PravoslavnyChristianin",
+   "query": "prophet Isaiah icon",
+   "width": 2061,
+   "height": 3000,
+   "asset_set": "isa_shorts2"
+  },
+  {
+   "file": "s1_cl_000.jpg",
+   "title": "File:Aleijadinho Santuario Isaias 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleijadinho_Santuario_Isaias_01.jpg",
+   "license": "Public domain",
+   "artist": "Aleijadinho and workshop",
+   "query": "Isaiah lips coal seraph",
+   "width": 2304,
+   "height": 3456,
+   "asset_set": "isa_shorts2"
+  },
+  {
+   "file": "s1_ip_007.jpg",
+   "title": "File:(Venezia) I profeti Isaia da Veronese.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:(Venezia)_I_profeti_Isaia_da_Veronese.jpg",
+   "license": "Public domain",
+   "artist": "Didier Descouens",
+   "query": "Isaiah prophet painting",
+   "width": 4264,
+   "height": 14474,
+   "asset_set": "isa1"
+  },
+  {
+   "file": "s1_pi_004.jpg",
+   "title": "File:Isaias, PA08265.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaias,_PA08265.jpg",
+   "license": "Public domain",
+   "artist": "de Etten, Ferdinant (artist) (graphic artist)",
+   "query": "prophet Isaiah icon",
+   "width": 1604,
+   "height": 2073,
+   "asset_set": "isa_shorts2"
+  }
+ ]
+}

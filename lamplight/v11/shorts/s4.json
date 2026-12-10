@@ -1,0 +1,82 @@
+{
+ "hook": "Messiah's first night was in Dublin",
+ "title": "Handel's Messiah Opens With Isaiah 40 (Dublin, 1742)",
+ "tags": [
+  "handels messiah",
+  "comfort ye my people",
+  "isaiah 40",
+  "handel",
+  "christmas music history"
+ ],
+ "text": "In the summer of seventeen forty-one, George Frideric Handel began setting a text his friend Charles Jennens had gathered from the Bible, much of it from Isaiah. By the dates on his own manuscript, he finished in about three and a half weeks. The first performance was in Dublin, on the thirteenth of April, seventeen forty-two, to raise money for prisoners held for debt and for hospitals. So many people wanted to come that ladies were asked not to wear hooped skirts, and gentlemen to leave their swords at home. And the very first words sung are from Isaiah chapter forty. Comfort ye, comfort ye my people.",
+ "source": "isaiah s4",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp11/simg/s4_gh_011.jpg",
+  "/home/claude/lamp11/simg/s4_gh_016.jpg",
+  "/home/claude/lamp11/simg/s4_du_027.jpg",
+  "/home/claude/lamp11/simg/s4_gh_015.jpg",
+  "/home/claude/lamp11/simg/s4_gh_010.jpg"
+ ],
+ "long_title": "Isaiah for Sleep: Comfort, My People, and the Promise of Light",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s4_gh_011.jpg",
+   "title": "File:John Theodore Heins - Portrait of George Frideric Handel (c.1740).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Theodore_Heins_-_Portrait_of_George_Frideric_Handel_(c.1740).jpg",
+   "license": "Public domain",
+   "artist": "\nJohn Theodore Heins (1697-1756)",
+   "query": "George Frideric Handel portrait",
+   "width": 2820,
+   "height": 3558,
+   "asset_set": "isa_shorts"
+  },
+  {
+   "file": "s4_gh_016.jpg",
+   "title": "File:George Frideric Handel by Thomas Hudson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Frideric_Handel_by_Thomas_Hudson.jpg",
+   "license": "Public domain",
+   "artist": "\nThomas Hudson (died 1779)",
+   "query": "George Frideric Handel portrait",
+   "width": 2400,
+   "height": 3030,
+   "asset_set": "isa_shorts"
+  },
+  {
+   "file": "s4_du_027.jpg",
+   "title": "File:Royal Exchange, Dublin.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Exchange,_Dublin.png",
+   "license": "Public domain",
+   "artist": "James Malton",
+   "query": "Dublin 18th century view engraving",
+   "width": 2000,
+   "height": 1492,
+   "asset_set": "isa_shorts"
+  },
+  {
+   "file": "s4_gh_015.jpg",
+   "title": "File:George Frideric Handel by Francis Kyte.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Frideric_Handel_by_Francis_Kyte.jpg",
+   "license": "Public domain",
+   "artist": "Francis Kyte",
+   "query": "George Frideric Handel portrait",
+   "width": 2400,
+   "height": 2716,
+   "asset_set": "isa_shorts"
+  },
+  {
+   "file": "s4_gh_010.jpg",
+   "title": "File:George Frideric Handel by Houbraken 1760.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Frideric_Handel_by_Houbraken_1760.jpg",
+   "license": "Public domain",
+   "artist": "Jacobus Houbraken / After Francis Kyte",
+   "query": "George Frideric Handel portrait",
+   "width": 3650,
+   "height": 5750,
+   "asset_set": "isa_shorts"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "hook": "The Diamond Necklace She Never Wanted",
+ "text": "Two Paris jewellers made a necklace of hundreds of diamonds, and offered it to the Queen. She said no. Then a clever swindler convinced a cardinal that the Queen secretly wanted it. She brought him forged letters, and arranged a meeting at night, in a dark grove at Versailles, with a young woman who only looked like the Queen. The necklace vanished. The Queen was innocent. But many people never believed it.",
+ "images": [
+  "/home/claude/lamp11/simg/sleepy-41_cr_021.jpg",
+  "/home/claude/lamp11/simg/sleepy-41_md_002.jpg",
+  "/home/claude/lamp11/simg/sleepy-41_jm_030_up.jpg",
+  "/home/claude/lamp11/simg/sleepy-41_cr_020.jpg",
+  "/home/claude/lamp11/simg/sleepy-41_cr_022.jpg"
+ ],
+ "voice": "bm_george",
+ "speed": 0.74,
+ "image_sources": [
+  {
+   "file": "sleepy-41_cr_021.jpg",
+   "title": "File:Louis-René-Édouard Prince de Rohan-Guéméné. G.38833.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis-René-Édouard_Prince_de_Rohan-Guéméné._G.38833.jpg",
+   "license": "CC0",
+   "artist": "Dupin, Jean Pierre Julien (dit Dupin fils) (après 1787), graveur",
+   "query": "Cardinal de Rohan portrait",
+   "width": 3737,
+   "height": 5540,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "sleepy-41_md_002.jpg",
+   "title": "File:Philipp Jacob Nicodemo - Marie Antoinette.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Philipp_Jacob_Nicodemo_-_Marie_Antoinette.png",
+   "license": "Public domain",
+   "artist": "\nPhilipp Jacob Nicodemo (1728-1794)",
+   "query": "Marie Antoinette dauphine portrait 1770",
+   "width": 2805,
+   "height": 3381,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "sleepy-41_jm_030_up.jpg",
+   "title": "File:Comtesse de La Motte - née à Fontette le 22 juillet 1756 - estampe - F. Bonneville del. sc. - btv1b6942346m.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Comtesse_de_La_Motte_-_née_à_Fontette_le_22_juillet_1756_-_estampe_-_F._Bonneville_del._sc._-_btv1b6942346m.jpg",
+   "license": "Public domain",
+   "artist": "\nBonneville, François (17..-18.. ; graveur). Graveur\n\nBonneville, François (17..-18.. ; graveur). Dessinateur du modèle",
+   "query": "Jeanne de la Motte",
+   "width": 2576,
+   "height": 3488,
+   "asset_set": "remake_1210",
+   "note": "EDSR x4 upscale"
+  },
+  {
+   "file": "sleepy-41_cr_020.jpg",
+   "title": "File:Rohan-Guéméné. G.38834.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rohan-Guéméné._G.38834.jpg",
+   "license": "CC0",
+   "artist": "Anonyme, graveur",
+   "query": "Cardinal de Rohan portrait",
+   "width": 4043,
+   "height": 5785,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "sleepy-41_cr_022.jpg",
+   "title": "File:Louis René Edouard prince de Rohan Guéméné cardinal de la Ste Eglise Romaine - évêque Prince de Strasbourg... - estampe - Brion del. ; Chapuy sculp. - btv1b69423048.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_René_Edouard_prince_de_Rohan_Guéméné_cardinal_de_la_Ste_Eglise_Romaine_-_évêque_Prince_de_Strasbourg..._-_estampe_-_Brion_del._;_Chapuy_sculp._-_btv1b69423048.jpg",
+   "license": "Public domain",
+   "artist": "\nChapuy, Jean-Baptiste (1760-18..). Graveur\n\nBrion de La Tour, Louis (17..-1823? ; fils). Dessinateur du modèle",
+   "query": "Cardinal de Rohan portrait",
+   "width": 3400,
+   "height": 4824,
+   "asset_set": "remake_1210"
+  }
+ ],
+ "long_title": "Marie Antoinette: The Last Queen of Versailles"
+}

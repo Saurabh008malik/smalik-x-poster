@@ -1,0 +1,59 @@
+{
+ "hook": "At Fourteen, She Was Handed Over on an Island",
+ "text": "In May seventeen seventy, a fourteen-year-old archduchess from Vienna came to the river Rhine. On a small island in the middle of the river, the French had built a wooden pavilion, with an Austrian side and a French side. According to later accounts, she was dressed again entirely in French clothes, and said goodbye to most of her Austrian attendants. She walked in as Antoine of Austria. She walked out as the Dauphine of France.",
+ "images": [
+  "/home/claude/lamp11/simg/sleepy-39_md_001.jpg",
+  "/home/claude/lamp11/simg/sleepy-39_md_000.jpg",
+  "/home/claude/lamp11/simg/sleepy-39_md_002.jpg",
+  "/home/claude/lamp11/simg/sleepy-39_md_003.jpg"
+ ],
+ "voice": "bm_george",
+ "speed": 0.74,
+ "image_sources": [
+  {
+   "file": "sleepy-39_md_001.jpg",
+   "title": "File:Johann Michael Millitz - Erzherzogin Marie Antoinette, Dauphine von Frankreich.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johann_Michael_Millitz_-_Erzherzogin_Marie_Antoinette,_Dauphine_von_Frankreich.jpg",
+   "license": "Public domain",
+   "artist": "Johann Michael Militz",
+   "query": "Marie Antoinette dauphine portrait 1770",
+   "width": 3170,
+   "height": 4722,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "sleepy-39_md_000.jpg",
+   "title": "File:Portrait de la Dauphine en Hébé - btv1b530281988.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_la_Dauphine_en_Hébé_-_btv1b530281988.jpg",
+   "license": "Public domain",
+   "artist": "\nDrouais. Illustrateur",
+   "query": "Marie Antoinette dauphine portrait 1770",
+   "width": 6072,
+   "height": 7872,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "sleepy-39_md_002.jpg",
+   "title": "File:Philipp Jacob Nicodemo - Marie Antoinette.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Philipp_Jacob_Nicodemo_-_Marie_Antoinette.png",
+   "license": "Public domain",
+   "artist": "\nPhilipp Jacob Nicodemo (1728-1794)",
+   "query": "Marie Antoinette dauphine portrait 1770",
+   "width": 2805,
+   "height": 3381,
+   "asset_set": "remake_1210"
+  },
+  {
+   "file": "sleepy-39_md_003.jpg",
+   "title": "File:(Portrait de) Marie Antoinette Jos. Jea. Dauphine de France. MDCCLXX - (estampe) (État décrit dans l'Inventaire du fonds français, graveurs du XVIIIe siècle) - Dessiné par Vassé Sculpteur du Roi, Dessinateur... - btv1b53186498v.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:(Portrait_de)_Marie_Antoinette_Jos._Jea._Dauphine_de_France._MDCCLXX_-_(estampe)_(État_décrit_dans_l'Inventaire_du_fonds_français,_graveurs_du_XVIIIe_siècle)_-_Dessiné_par_Vassé_Sculpteur_du_Roi,_Dessinateur..._-_btv1b53186498v.jpg",
+   "license": "Public domain",
+   "artist": "\nDemarteau, Gilles (1722-1776). Graveur\n\nVassé, Louis-Claude (1716-1772). Dessinateur du modèle",
+   "query": "Marie Antoinette dauphine portrait 1770",
+   "width": 2376,
+   "height": 2714,
+   "asset_set": "remake_1210"
+  }
+ ],
+ "long_title": "Marie Antoinette: The Last Queen of Versailles"
+}
