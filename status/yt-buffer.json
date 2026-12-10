@@ -477,12 +477,23 @@
   {
    "channel": "lamplight",
    "slot": "2026-12-23",
-   "title": "Isaiah for Sleep: Comfort, My People (working title)",
-   "status": "made-in-progress",
+   "title": "Isaiah for Sleep: Comfort, My People, and the Promise of Light",
+   "status": "ready-cloud",
    "work_branch": "work-lamplight-isaiah",
    "repo_folder": "lamplight/v11",
    "started": "2026-12-10",
-   "playlist": "Bible Stories for Sleep"
+   "playlist": "Bible Stories for Sleep",
+   "backup_branch": "backup-lamplight-isaiah",
+   "drive_folder": "YouTube 2-week buffer/Lamplight Scripture/2026-12-23 Isaiah for Sleep: Comfort, My People, and the Promise of Light",
+   "drive_folder_id": "1qcsl1qOKY6mofEEBD36Y9baW_Uius6pL",
+   "duration": "2:36:29",
+   "schedule_utc": "2026-12-23T00:00:00Z",
+   "shorts": [
+    "lamplight-57",
+    "lamplight-58",
+    "lamplight-59"
+   ],
+   "finished": "2026-12-10"
   }
  ],
  "updated": "2026-12-10",

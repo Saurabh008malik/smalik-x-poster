@@ -183,5 +183,12 @@
     "go_live": "2026-12-23T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 When Hans Christian Andersen left Odense at fourteen, a fortune teller told his mother that one day the whole town would be lit up in his honour. Forty eight years later, it was. Which of his fairy tales did you grow up with? And who should The Sleepy Biographer tell next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "Isaiah for Sleep",
+    "go_live": "2026-12-23T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 Those who wait for the Lord will renew their strength. Which words of Isaiah have stayed with you the longest? And which Bible story should Lamplight Scripture tell next?",
+    "done": false
   }
 ]
