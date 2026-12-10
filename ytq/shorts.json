@@ -1418,8 +1418,13 @@
     ],
     "hook": "Stand still",
     "source": "exodus ch8",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Exodus: Moses and the Sea | Fall Asleep to the Whole Story | Bible Stories for Sleep",
+    "video_id": "VxDZwdJYd2E",
+    "posted_at": "2026-12-10T01:56:35+00:00",
+    "long_url": "https://youtu.be/1oOxYrNFf9A",
+    "comment_done": true
   },
   {
     "id": "lamplight-28",
