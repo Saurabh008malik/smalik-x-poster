@@ -1,0 +1,19 @@
+{
+  "caption": "Myth: you need to carry a balance to build credit.\nTruth: paying the statement in full builds the same history, and you skip the interest.\nCheck your own situation, but there's no score bonus for paying interest.\nWho told you to carry a balance?",
+  "first_comment": "Who first told you to carry a balance? 👇",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Who told you this myth? @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "Carrying a balance <em>doesn't</em> build credit",
+    "sub": "Paying in full builds it, minus interest",
+    "theme": "red"
+  },
+  "video": "2026-12-10-03.mp4",
+  "publish_at": "2026-12-10T18:00:00+00:00"
+}

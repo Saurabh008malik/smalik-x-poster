@@ -1,0 +1,21 @@
+{
+  "caption": "Card rates just got a nudge up.\nThe average APR on a new card is 24%, which LendingTree calls the highest since 2025.\nIf you carry a balance, the rate matters more than the rewards.\nWhat's the APR on the card you use most?",
+  "first_comment": "What APR are you paying right now? 👇",
+  "sources": [
+    "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "What APR are you paying? @creditscoretruths"
+  },
+  "card": {
+    "big": "24%",
+    "kicker": "NEWS",
+    "headline": "Average <em>new card</em> APR is the highest since 2025",
+    "sub": "Variable rates follow the Fed",
+    "theme": "blue",
+    "source": "Source: CNBC, LendingTree"
+  },
+  "image": "2026-12-10-02.jpg",
+  "publish_at": "2026-12-10T12:00:00+00:00"
+}

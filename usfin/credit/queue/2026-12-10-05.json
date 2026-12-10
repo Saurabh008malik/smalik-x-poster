@@ -1,0 +1,20 @@
+{
+  "caption": "$1,000 on a card at 24% APR is about $20 a month in interest if you carry it.\nThat's $20 for nothing, every month, on one thousand dollars.\nSimple math: balance × APR ÷ 12.\nWhat would you do with an extra $20 a month?",
+  "first_comment": "What would you do with $20 a month? 👇",
+  "sources": [
+    "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+    "pattern: what it really costs"
+  ],
+  "instagram": {
+    "first_comment": "What would you do with $20 a month? @creditscoretruths"
+  },
+  "card": {
+    "big": "$20",
+    "kicker": "DEBT REALITY",
+    "headline": "What <em>$1,000</em> on a 24% card costs each month",
+    "sub": "Balance × APR ÷ 12",
+    "theme": "red"
+  },
+  "video": "2026-12-10-05.mp4",
+  "publish_at": "2026-12-10T22:00:00+00:00"
+}

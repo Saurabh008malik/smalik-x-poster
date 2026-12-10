@@ -1,0 +1,21 @@
+{
+  "caption": "The Fed raised rates a quarter point to a 4%–4.25% target range.\nThat's the number behind today's card, HELOC and variable-rate headlines.\nOne number, and it moves what you owe.\nHas your variable-rate debt changed lately?",
+  "first_comment": "Do you have any variable-rate debt? 👇",
+  "sources": [
+    "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Any variable-rate debt? @creditscoretruths"
+  },
+  "card": {
+    "big": "4–4.25%",
+    "kicker": "NEWS",
+    "headline": "The Fed's <em>new</em> target range",
+    "sub": "A quarter-point hike on Dec. 9",
+    "theme": "gold",
+    "source": "Source: CNBC"
+  },
+  "video": "2026-12-10-07.mp4",
+  "publish_at": "2026-12-11T01:00:00+00:00"
+}

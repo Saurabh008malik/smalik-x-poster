@@ -1,0 +1,21 @@
+{
+  "caption": "The Fed's quarter-point hike will cost card borrowers about $2 billion in extra interest over the next year.\nThat's WalletHub's estimate, and most card rates are variable, so it can show up fast.\nCheck your own statement for your APR.\nDid you know your card's rate is variable?",
+  "first_comment": "Do you know your card's APR off the top of your head? 👇",
+  "sources": [
+    "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Do you know your APR? Tell us below. @creditscoretruths"
+  },
+  "card": {
+    "big": "$2B",
+    "kicker": "NEWS",
+    "headline": "Fed's hike adds <em>extra interest</em> on card balances",
+    "sub": "WalletHub's 12-month estimate",
+    "theme": "blue",
+    "source": "Source: CNBC, WalletHub"
+  },
+  "video": "2026-12-10-01.mp4",
+  "publish_at": "2026-12-10T15:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "caption": "Quick habit worth keeping.\nCard issuers usually report your balance around the statement closing date, not the due date.\nPaying down before it closes can show a lower balance. Check your issuer's date.\nDo you know your statement date?",
+  "first_comment": "Do you know your statement closing date? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/",
+    "pattern: practical habit"
+  ],
+  "instagram": {
+    "first_comment": "Know your statement date? @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT HABIT",
+    "headline": "Pay down <em>before</em> your statement closes",
+    "sub": "That's often when your balance is reported",
+    "theme": "green"
+  },
+  "image": "2026-12-10-06.jpg",
+  "publish_at": "2026-12-10T16:00:00+00:00"
+}

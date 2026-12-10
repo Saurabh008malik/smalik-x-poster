@@ -1,0 +1,21 @@
+{
+  "caption": "HELOCs and adjustable mortgages follow the prime rate, which usually sits about 3 points above the Fed's rate.\nFixed mortgages and existing car loans don't change from this hike.\nCheck your own loan terms.\nWhich of your loans is variable?",
+  "first_comment": "Which of your loans has a variable rate? 👇",
+  "sources": [
+    "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+    "pattern: simple formula"
+  ],
+  "instagram": {
+    "first_comment": "Which loan is variable? @creditscoretruths"
+  },
+  "card": {
+    "big": "+3 pts",
+    "kicker": "NEWS",
+    "headline": "Prime runs about <em>3 points</em> above the Fed rate",
+    "sub": "HELOCs and ARMs follow it",
+    "theme": "blue",
+    "source": "Source: CNBC"
+  },
+  "image": "2026-12-10-08.jpg",
+  "publish_at": "2026-12-10T18:00:00+00:00"
+}
