@@ -7,18 +7,18 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [reel] score 4.0 | 𝟵𝟱 𝗥𝗨𝗡, 𝟰𝟰 𝗚𝗘𝗡𝗗! 😳🔥 | likes 4, comments 0, shares 0, saves 0, views - | 2026-12-03-morning-reel
 - [reel] score 3.0 | 𝗣𝗨𝗡𝗝𝗔𝗕 𝗡𝗘 𝗟𝗚𝗔𝗬𝗔 𝟮𝟬𝟯/𝟴! 🏏🔥 | likes 3, comments 0, shares 0, saves 0, views - | 2026-12-04-flash-1330
-- [reel] score 3.0 | 𝗕𝗔𝗥𝗜𝗦𝗛 𝗡𝗘 𝗕𝗔𝗖𝗛𝗔𝗬𝗔! 🌧️ | likes 3, comments 0, shares 0, saves 0, views - | 2026-12-01-morning-reel
+- [reel] score 1.0 | 𝟭𝟱 𝗠𝗘𝗜𝗡 𝗞𝗜𝗦𝗞𝗔 𝗡𝗔𝗔𝗠? 😳🇮🇳 | likes 1, comments 0, shares 0, saves 0, views - | 2026-12-10-morning-reel
 - [reel] score 1.0 | 𝗥𝗔𝗭𝗔: 𝟮/𝟭𝟭 𝗔𝗨𝗥 𝟯𝟱*! 😳🔥 | likes 1, comments 0, shares 0, saves 0, views - | 2026-12-09-morning-reel
-- [reel] score 1.0 | 𝟭 𝗪𝗜𝗖𝗞𝗘𝗧 𝗦𝗘 𝗧𝗜𝗧𝗟𝗘! 😳🔥 | likes 1, comments 0, shares 0, saves 0, views - | 2026-12-07-morning-reel
+- [reel] score 1.0 | 𝗨𝗚𝗔𝗡𝗗𝗔 𝗞𝗜 𝗣𝗔𝗛𝗟𝗜 𝗢𝗗𝗜 𝗝𝗘𝗘𝗧! 🇺🇬🏏 | likes 1, comments 0, shares 0, saves 0, views - | 2026-12-09-flash-2230
 
 ## Weakest — avoid repeating these patterns
 
 - [card] score 0.0 | 𝗕𝗨𝗠𝗥𝗔𝗛 𝗔𝗕 𝗧𝗘𝗦𝗧 𝗥𝗔𝗡𝗞𝗜𝗡𝗚 𝗠𝗘𝗜𝗡 𝗡𝗢.𝟮! 🔥🇮🇳 | 2026-11-26-evening
 - [reel] score 0.0 | 𝟯 𝗜𝗡𝗗𝗜𝗔𝗡 𝗧𝗢𝗣-𝟭𝟬 𝗠𝗘𝗜𝗡! 🇮🇳🔥 | 2026-11-26-evening-reel
-- [card] score 0.0 | 𝗜𝗟𝗧𝟮𝟬 𝗔𝗮𝗷 𝗥𝗮𝗮𝘁! 🏏🔥 | 2026-11-26-flash-0900
+- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗔 𝟯𝟭𝟳/𝟴! 🔥🇮🇳 | 2026-11-26-flash-2100
 
 ## Average score by format
 
-- reel: 0.2 over 59 posts
-- card: 0.0 over 90 posts
+- reel: 0.2 over 63 posts
+- card: 0.0 over 88 posts
 - text: 0.0 over 17 posts
