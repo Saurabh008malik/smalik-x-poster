@@ -1,0 +1,21 @@
+{
+  "caption": "The average VantageScore 4.0 held at 701 in October.\nEarly-stage delinquencies fell 13% from the month before.\nBut late-stage (90–119 days) subprime delinquencies edged up, from 2.71% to 2.80% year over year.\nSo the picture is mixed. Where do you think you sit?",
+  "first_comment": "Do you know which scoring model your lender will actually use? 👇",
+  "sources": [
+    "https://newslink.mba.org/cmf-newslinks/2026/december/mba-commercial-multifamily-newslink-thursday-dec-3-2026/vantagescore-consumer-credit-demand-increases-but-subprime-borrowers-face-growing-repayment-pressure/",
+    "pattern: Reassurance list"
+  ],
+  "instagram": {
+    "first_comment": "Know your number? Tell us the range you're in at @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "701",
+    "kicker": "NEWS",
+    "headline": "The average <em>VantageScore</em> held steady in October",
+    "sub": "Early delinquencies fell 13% month over month",
+    "theme": "blue",
+    "source": "Source: VantageScore CreditGauge"
+  },
+  "image": "2026-12-11-02.jpg",
+  "publish_at": "2026-12-11T12:00:00+00:00"
+}

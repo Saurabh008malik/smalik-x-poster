@@ -1,0 +1,21 @@
+{
+  "caption": "Paid a bill 10 days late?\nA late payment generally isn't reported to the credit bureaus until you're 30 days past due.\nYou may still owe a late fee, so pay as soon as you can.\nCheck your own card agreement for the details.",
+  "first_comment": "Do you set payment reminders, or rely on autopay? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/",
+    "pattern: Reassurance list"
+  ],
+  "instagram": {
+    "first_comment": "Autopay or calendar reminder? Tell @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "30 days",
+    "kicker": "CREDIT HABIT",
+    "headline": "Late by 10 days? Not on your report <em>yet</em>",
+    "sub": "Still pay fast: late fees can apply",
+    "theme": "green",
+    "source": "Source: CFPB"
+  },
+  "image": "2026-12-11-06.jpg",
+  "publish_at": "2026-12-11T16:00:00+00:00"
+}

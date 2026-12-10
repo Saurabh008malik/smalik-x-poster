@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | A score is a snapshot, not a verdict. 🌱 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-09-08
-- [reel] score 0.0 | Then vs now. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-09-07
-- [card] score 0.0 | Quick habit worth keeping. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-09-06
-- [reel] score 0.0 | A 1-point rate gap isn't small. 🏠 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-09-05
-- [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-09-04
+- [card] score 0.0 | HELOCs and adjustable mortgages follow the prime rate, which usually sits about 3 points above the Fed's rate. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-10-08
+- [card] score 0.0 | Quick habit worth keeping. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-10-06
+- [text] score 0.0 | Honest question. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-10-04
+- [reel] score 0.0 | Myth: you need to carry a balance to build credit. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-10-03
+- [card] score 0.0 | Card rates just got a nudge up. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-10-02
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | Home equity borrowing just hit a milestone. 🏠 | 2026-11-26-01
-- [card] score 0.0 | Can someone explain this? 😤 | 2026-11-26-02
-- [card] score 0.0 | Progress isn't always loud. 🌱 | 2026-11-26-03
+- [text] score 0.0 | Confession time. 💬 | 2026-11-26-06
+- [card] score 0.0 | Good sign in the latest data. 📉 | 2026-11-26-07
+- [card] score 0.0 | Then vs now, card edition. 💳 | 2026-11-26-08
 
 ## Average score by format
 
-- card: 0.0 over 34 posts
-- reel: 0.0 over 38 posts
-- text: 0.0 over 11 posts
+- card: 0.0 over 32 posts
+- text: 0.0 over 12 posts
+- reel: 0.0 over 39 posts

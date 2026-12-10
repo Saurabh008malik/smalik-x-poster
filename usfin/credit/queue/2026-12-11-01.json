@@ -1,0 +1,22 @@
+{
+  "caption": "5.8 million. That's how many credit-report complaints the CFPB logged in 2025.\nIn 2019 it was about 154,500.\nThe CFPB notes many are filed in bulk through third-party credit-repair services, so it's not only more errors.\nHave you ever actually checked your own report line by line?",
+  "first_comment": "When did you last read your full credit report, start to finish? 👇",
+  "sources": [
+    "https://files.consumerfinance.gov/f/documents/cfpb_2025-cr-annual-report_2026-03.pdf",
+    "https://www.creditandcollectionnews.com/consumer-reporting-complaints-to-cfpb-up-3654-since-2019/",
+    "pattern: The math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Which line on your report surprised you most? Tell us at @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "5.8M",
+    "kicker": "NEWS",
+    "headline": "Credit-report <em>complaints</em> hit a record in 2025",
+    "sub": "Up from about 154,500 in 2019",
+    "theme": "blue",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-11-01.mp4",
+  "publish_at": "2026-12-11T15:00:00+00:00"
+}

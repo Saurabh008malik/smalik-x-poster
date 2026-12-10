@@ -1,0 +1,21 @@
+{
+  "caption": "Your salary is not in your credit score.\nNeither is your job title or your savings balance.\nPayment history is the biggest slice of a FICO score (35%), then amounts owed (30%).\nWhat did you think was in there?",
+  "first_comment": "What's the biggest credit myth you believed for years? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+    "pattern: Nobody tells you hook"
+  ],
+  "instagram": {
+    "first_comment": "Which myth fooled you? Share it with @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "35%",
+    "kicker": "CREDIT MYTH",
+    "headline": "Your <em>income</em> isn't in your credit score",
+    "sub": "Payment history is 35% of FICO; amounts owed, 30%",
+    "theme": "gold",
+    "source": "Source: myFICO"
+  },
+  "video": "2026-12-11-03.mp4",
+  "publish_at": "2026-12-11T18:00:00+00:00"
+}

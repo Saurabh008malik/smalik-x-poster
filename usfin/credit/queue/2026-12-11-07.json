@@ -1,0 +1,21 @@
+{
+  "caption": "568,927.\nThat's how many college credit card accounts were open at the end of 2025, per the CFPB.\nUp from 559,285 a year earlier, even as new accounts opened dipped to 50,241.\nDid you open a card in college?",
+  "first_comment": "Was your first card from a school-linked offer or somewhere else? 👇",
+  "sources": [
+    "https://www.consumerfinancemonitor.com/2026/12/04/cfpb-releases-2025-college-credit-card-report/",
+    "pattern: Paycheck relatability"
+  ],
+  "instagram": {
+    "first_comment": "Did a campus table sign you up? Tell @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "568,927",
+    "kicker": "NEWS",
+    "headline": "Open <em>college cards</em> at the end of 2025",
+    "sub": "New accounts: 50,241, down from 51,790",
+    "theme": "blue",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-11-07.mp4",
+  "publish_at": "2026-12-12T01:00:00+00:00"
+}
