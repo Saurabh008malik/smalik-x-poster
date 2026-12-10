@@ -1805,8 +1805,13 @@
     ],
     "hook": "aequanimitas",
     "source": "marcus ch6",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Marcus Aurelius: The Emperor Who Wrote to Himself | Biography for Sleep",
+    "video_id": "-M8lpOGehw0",
+    "posted_at": "2026-12-10T01:37:06+00:00",
+    "long_url": "https://youtu.be/f0D0gYWpTTI",
+    "comment_done": true
   },
   {
     "id": "lamplight-33",
