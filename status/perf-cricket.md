@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-10)
+# What performed best on this page (last 14 days, updated 2026-12-11)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗕𝗨𝗠𝗥𝗔𝗛 𝗔𝗕 𝗧𝗘𝗦𝗧 𝗥𝗔𝗡𝗞𝗜𝗡𝗚 𝗠𝗘𝗜𝗡 𝗡𝗢.𝟮! 🔥🇮🇳 | 2026-11-26-evening
-- [reel] score 0.0 | 𝟯 𝗜𝗡𝗗𝗜𝗔𝗡 𝗧𝗢𝗣-𝟭𝟬 𝗠𝗘𝗜𝗡! 🇮🇳🔥 | 2026-11-26-evening-reel
-- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗔 𝟯𝟭𝟳/𝟴! 🔥🇮🇳 | 2026-11-26-flash-2100
+- [card] score 0.0 | 𝗗𝗜𝗣𝗨 𝟭𝟬𝟯*, 𝗔𝗞𝗘𝗟𝗘 𝗞𝗔𝗟 𝗕𝗔𝗡𝗚𝗟𝗔𝗗𝗘𝗦𝗛 𝗔! 🔥🏏 | 2026-11-27-evening
+- [reel] score 0.0 | 𝟯𝟯/𝟮 𝗦𝗘 𝟮𝟯𝟮/𝟴! 😳🔥 | 2026-11-27-evening-reel
+- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗡𝗘 𝗪𝗔𝗣𝗔𝗦𝗜 𝗞𝗜! 🔥🇮🇳 | 2026-11-27-flash-0900
 
 ## Average score by format
 
-- reel: 0.2 over 63 posts
-- card: 0.0 over 88 posts
+- reel: 0.2 over 64 posts
+- card: 0.0 over 87 posts
 - text: 0.0 over 17 posts
