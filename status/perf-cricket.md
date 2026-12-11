@@ -15,7 +15,7 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [card] score 0.0 | 𝗗𝗜𝗣𝗨 𝟭𝟬𝟯*, 𝗔𝗞𝗘𝗟𝗘 𝗞𝗔𝗟 𝗕𝗔𝗡𝗚𝗟𝗔𝗗𝗘𝗦𝗛 𝗔! 🔥🏏 | 2026-11-27-evening
 - [reel] score 0.0 | 𝟯𝟯/𝟮 𝗦𝗘 𝟮𝟯𝟮/𝟴! 😳🔥 | 2026-11-27-evening-reel
-- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗡𝗘 𝗪𝗔𝗣𝗔𝗦𝗜 𝗞𝗜! 🔥🇮🇳 | 2026-11-27-flash-0900
+- [card] score 0.0 | 𝗣𝗔𝗞 𝗔 𝗞𝗢 𝗖𝗛𝗔𝗛𝗜𝗬𝗘 𝟭𝟳𝟯! 🏏🔥 | 2026-11-27-flash-2100
 
 ## Average score by format
 
