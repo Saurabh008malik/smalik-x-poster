@@ -1,0 +1,20 @@
+{
+  "caption": "Long-standing accounts aren't immune. ⚠️\nFICO says two-cycle delinquency on veteran bankcard accounts rose to 0.9% in Sept 2026 from 0.77% a year earlier, up about 22%.\nStill low, but even long-time borrowers are feeling pressure.\nHave your bills changed this year?",
+  "first_comment": "Which bill has risen most for you this year? 👇",
+  "sources": [
+    "https://www.fico.com/blogs/u-s-bankcard-industry-benchmarking-trends-q3-2026"
+  ],
+  "instagram": {
+    "first_comment": "Which bill rose most for you? @creditscoretruths"
+  },
+  "card": {
+    "big": "+22%",
+    "kicker": "NEWS",
+    "headline": "Even <em>veteran</em> cardholders are slipping",
+    "sub": "Delinquency 0.77% to 0.9% in a year",
+    "theme": "blue",
+    "source": "Source: FICO Q3 2026 benchmark"
+  },
+  "image": "2026-12-12-08.jpg",
+  "publish_at": "2026-12-12T18:00:00+00:00"
+}

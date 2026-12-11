@@ -1,0 +1,21 @@
+{
+  "caption": "$7,723. 😳\nThat's the interest Bankrate's calculator shows on a $5,000 card balance at 20% APR if you only make minimum payments. It would take about 23 years.\nSend this to someone who only pays the minimum.\nWhat's the longest you've carried a balance?",
+  "first_comment": "What's the longest you've carried a card balance? 👇",
+  "sources": [
+    "https://www.wfsb.com/bankrate-article/2026/11/24/current-credit-card-interest-rates/",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Longest you've carried a balance? @creditscoretruths"
+  },
+  "card": {
+    "big": "$7,723",
+    "kicker": "DEBT REALITY",
+    "headline": "Interest on a <em>$5,000</em> balance, minimums only",
+    "sub": "About 23 years at 20% APR",
+    "theme": "red",
+    "source": "Source: Bankrate"
+  },
+  "video": "2026-12-12-05.mp4",
+  "publish_at": "2026-12-12T22:00:00+00:00"
+}

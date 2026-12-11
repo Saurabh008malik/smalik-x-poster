@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: close an old card and its history disappears. ❌\nTruth: an account closed in good standing can generally stay on your report for up to 10 years.\nWhat closing does change is your total available credit, which can raise utilization.\nHave you ever closed a card you later regretted?",
+  "first_comment": "Ever closed a card and regretted it? What happened? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/",
+    "pattern: myth-buster / if X happens"
+  ],
+  "instagram": {
+    "first_comment": "Closed a card and regretted it? Tell us — @creditscoretruths"
+  },
+  "card": {
+    "big": null,
+    "kicker": "CREDIT MYTH",
+    "headline": "Closing a card doesn't <em>erase</em> its history",
+    "sub": "Good-standing accounts can stay up to 10 years",
+    "theme": "gold",
+    "source": ""
+  },
+  "video": "2026-12-12-03.mp4",
+  "publish_at": "2026-12-12T18:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "$598. 💳\nThat's how much the average bank card credit limit shrank between Aug 2024 ($7,575) and Sept 2026 ($6,977), per FICO's bankcard benchmark.\nSmaller limits mean the same balance takes up more of your limit, which can push utilization up.\nHas your limit gone down on any card lately?",
+  "first_comment": "Did any of your limits change this year? Curious what you saw. 👇",
+  "sources": [
+    "https://www.fico.com/blogs/u-s-bankcard-industry-benchmarking-trends-q3-2026",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Seen a limit cut on your cards? Tell us what happened — @creditscoretruths"
+  },
+  "card": {
+    "big": "$598",
+    "kicker": "NEWS",
+    "headline": "Average card limits are <em>shrinking</em>",
+    "sub": "$7,575 in 2024 to $6,977 now",
+    "theme": "red",
+    "source": "Source: FICO"
+  },
+  "video": "2026-12-12-01.mp4",
+  "publish_at": "2026-12-12T15:00:00+00:00"
+}

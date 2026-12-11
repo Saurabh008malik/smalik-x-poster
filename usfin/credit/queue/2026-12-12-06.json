@@ -1,0 +1,21 @@
+{
+  "caption": "Rate shopping for a car or mortgage? 🚗🏠\nMultiple inquiries for the same type of loan in a short window are typically counted as one by FICO scores. The window is usually 14–45 days depending on the model.\nBunch your applications together instead of spreading them over months.\nCheck with each lender; policies vary.",
+  "first_comment": "Have you ever rate-shopped for a loan? How did it go? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/credit-reports/credit-inquiries",
+    "pattern: simple how-to"
+  ],
+  "instagram": {
+    "first_comment": "Rate shopped before? Share your tip — @creditscoretruths"
+  },
+  "card": {
+    "big": null,
+    "kicker": "CREDIT HABIT",
+    "headline": "Rate shop in a <em>short window</em>",
+    "sub": "Same-type loan inquiries can count as one",
+    "theme": "green",
+    "source": "Source: myFICO"
+  },
+  "image": "2026-12-12-06.jpg",
+  "publish_at": "2026-12-12T16:00:00+00:00"
+}
