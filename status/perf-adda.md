@@ -13,9 +13,9 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗧𝗵𝘂𝗺𝗯𝗻𝗮𝗶𝗹 𝗸𝗶 𝗮𝗸𝗵𝗮𝗮𝗿𝗶 𝗳𝗮𝗶𝘀𝗹𝗮 𝗮𝗮𝗽 𝗸𝗮𝗿𝗼, 𝗮𝗮𝗽𝗸𝗶 𝗺𝗮𝗮𝗻𝗮𝗶 𝗻𝗮𝗵𝗶 🧪 | 2026-11-27-01
-- [reel] score 0.0 | 𝗠𝘆𝘁𝗵 𝘃𝘀 𝗙𝗮𝗰𝘁: 𝟭𝟬𝟬𝟬 𝘀𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲𝗿 𝗵𝗼𝘁𝗲 𝗵𝗶 𝗺𝗼𝗻𝗲𝘁𝗶𝘀𝗮𝘁𝗶𝗼𝗻 𝗼𝗻? ❌ | 2026-11-27-04
 - [card] score 0.0 | 𝗨𝗽𝗹𝗼𝗮𝗱 𝗱𝗮𝗯𝗮𝗻𝗲 𝘀𝗲 𝗽𝗲𝗵𝗹𝗲 𝘆𝗲 𝟱 𝗰𝗵𝗲𝗲𝘇𝗲𝗶𝗻 𝗰𝗵𝗲𝗰𝗸 𝗸𝗮𝗿𝗼 ✅ | 2026-11-28-01
+- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟲: 𝗣𝗶𝗻𝗻𝗲𝗱 𝗰𝗼𝗺𝗺𝗲𝗻𝘁 𝗹𝗮𝗴𝗮𝗼 📌 | 2026-11-28-02
+- [reel] score 0.0 | 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 𝗦𝘁𝘂𝗱𝗶𝗼 𝗮𝗯 𝘀𝗮𝘄𝗮𝗮𝗹𝗼𝗻 𝗸𝗮 𝗷𝗮𝘄𝗮𝗮𝗯 𝗱𝗲𝘁𝗮 𝗵𝗮𝗶 ✨ | 2026-11-29-04
 
 ## Average score by format
 
