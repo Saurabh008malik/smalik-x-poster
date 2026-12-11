@@ -1,0 +1,83 @@
+{
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "label": "L A M P L I G H T   S C R I P T U R E",
+ "hook": "Were There Really Three Wise Men?",
+ "title": "Were There Really Three Wise Men? (Matthew 2)",
+ "source": "nativity ch11",
+ "text": "Matthew never says how many wise men came. Because they brought three gifts, people came to imagine three travelers, and later gave them crowns and names. And notice where they found the child. They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him. Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh. A house, not a stable. And Matthew calls Jesus a young child, so the visit may have come many months after the birth.",
+ "images": [
+  "/home/claude/rm11/simg/lamplight-44_ak_053.jpg",
+  "/home/claude/rm11/simg/lamplight-44_mj_016.jpg",
+  "/home/claude/rm11/simg/lamplight-44_mj_013.jpg",
+  "/home/claude/rm11/simg/lamplight-44_ak_056.jpg",
+  "/home/claude/rm11/simg/lamplight-44_ak_051.jpg"
+ ],
+ "tags": [
+  "wise men",
+  "magi",
+  "matthew 2",
+  "gold frankincense and myrrh",
+  "christmas story"
+ ],
+ "channel": "lamplight",
+ "long_title": "The First Christmas: The Nativity Story from Luke and Matthew",
+ "image_sources": [
+  {
+   "file": "lamplight-44_ak_053.jpg",
+   "title": "File:Gerard David - Adoration of the Kings (National Gallery, London).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_David_-_Adoration_of_the_Kings_(National_Gallery,_London).jpg",
+   "license": "Public domain",
+   "artist": "Gerard David",
+   "query": "Adoration of the Kings painting National Gallery",
+   "width": 4180,
+   "height": 4231,
+   "asset_set": "remake_1211b"
+  },
+  {
+   "file": "lamplight-44_mj_016.jpg",
+   "title": "File:Girolamo da Santacroce - The Adoration of the Three Kings - Walters 37261.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Girolamo_da_Santacroce_-_The_Adoration_of_the_Three_Kings_-_Walters_37261.jpg",
+   "license": "Public domain",
+   "artist": "Girolamo da Santacroce",
+   "query": "Magi journey star painting",
+   "width": 1800,
+   "height": 1513,
+   "asset_set": "remake_1211"
+  },
+  {
+   "file": "lamplight-44_mj_013.jpg",
+   "title": "File:The Adoration of the Magi (Matthias Stom) - Nationalmuseum - 18796.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Adoration_of_the_Magi_(Matthias_Stom)_-_Nationalmuseum_-_18796.jpg",
+   "license": "Public domain",
+   "artist": "Matthias Stom",
+   "query": "Magi journey star painting",
+   "width": 3650,
+   "height": 3747,
+   "asset_set": "remake_1211"
+  },
+  {
+   "file": "lamplight-44_ak_056.jpg",
+   "title": "File:Jacopo Bassano (Jacopo dal Ponte) - The Adoration of the Kings - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacopo_Bassano_(Jacopo_dal_Ponte)_-_The_Adoration_of_the_Kings_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Jacopo Bassano",
+   "query": "Adoration of the Kings painting National Gallery",
+   "width": 4001,
+   "height": 3080,
+   "asset_set": "remake_1211b"
+  },
+  {
+   "file": "lamplight-44_ak_051.jpg",
+   "title": "File:Foppa - The Adoration of the Kings, NG729.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Foppa_-_The_Adoration_of_the_Kings,_NG729.png",
+   "license": "Public domain",
+   "artist": "Vincenzo Foppa",
+   "query": "Adoration of the Kings painting National Gallery",
+   "width": 5245,
+   "height": 6000,
+   "asset_set": "remake_1211b"
+  }
+ ]
+}

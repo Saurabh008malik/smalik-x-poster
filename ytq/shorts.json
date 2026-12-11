@@ -2426,7 +2426,8 @@
     ],
     "hook": "No Room in the Inn?",
     "source": "nativity ch8",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-43",
@@ -2453,7 +2454,8 @@
     ],
     "hook": "An Old Man's Long Wait",
     "source": "nativity ch10",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "lamplight-44",
@@ -2480,7 +2482,8 @@
     ],
     "hook": "Were There Really Three Wise Men?",
     "source": "nativity ch11",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "sleepy-42",

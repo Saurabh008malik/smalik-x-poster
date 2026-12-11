@@ -1,0 +1,83 @@
+{
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "label": "L A M P L I G H T   S C R I P T U R E",
+ "hook": "No Room in the Inn?",
+ "title": "No Room in the Inn? What Luke Actually Says (Luke 2:7)",
+ "source": "nativity ch8",
+ "text": "She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn. The gospel never mentions an innkeeper. The Greek word often translated inn, kataluma, can also mean a guest room. Luke uses the same word later, for the upstairs room where Jesus shared the Passover meal. So perhaps the guest room was already full of relatives, and the baby was laid where the animals were fed. Either way, he was born at the edge of things.",
+ "images": [
+  "/home/claude/rm11/simg/lamplight-42_nn_037.jpg",
+  "/home/claude/rm11/simg/lamplight-42_ac_004.jpg",
+  "/home/claude/rm11/simg/lamplight-42_bp_046.jpg",
+  "/home/claude/rm11/simg/lamplight-42_ac_005.jpg",
+  "/home/claude/rm11/simg/lamplight-42_ac_010.jpg"
+ ],
+ "tags": [
+  "no room in the inn",
+  "manger",
+  "luke 2:7",
+  "christmas story",
+  "nativity"
+ ],
+ "channel": "lamplight",
+ "long_title": "The First Christmas: The Nativity Story from Luke and Matthew",
+ "image_sources": [
+  {
+   "file": "lamplight-42_nn_037.jpg",
+   "title": "File:Geertgen tot Sint Jans - Nativity, at Night - WGA08514.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Geertgen_tot_Sint_Jans_-_Nativity,_at_Night_-_WGA08514.jpg",
+   "license": "Public domain",
+   "artist": "After Hugo van der Goes / Geertgen tot Sint Jans",
+   "query": "Nativity at Night painting",
+   "width": 4449,
+   "height": 6000,
+   "asset_set": "remake_1211b"
+  },
+  {
+   "file": "lamplight-42_ac_004.jpg",
+   "title": "File:The Adoration of the Christ Child, detail, c. 1515, by Jacob Cornelisz van Oostsanen and workshop - Art Institute of Chicago - DSC09642.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Adoration_of_the_Christ_Child,_detail,_c._1515,_by_Jacob_Cornelisz_van_Oostsanen_and_workshop_-_Art_Institute_of_Chicago_-_DSC09642.JPG",
+   "license": "CC0",
+   "artist": "Daderot",
+   "query": "Adoration of the Christ Child painting",
+   "width": 4320,
+   "height": 3240,
+   "asset_set": "remake_1211"
+  },
+  {
+   "file": "lamplight-42_bp_046.jpg",
+   "title": "File:Market Place, Bethlehem, Holy Land, (i.e., West Bank)-LCCN2002724971.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Market_Place,_Bethlehem,_Holy_Land,_(i.e.,_West_Bank)-LCCN2002724971.jpg",
+   "license": "Public domain",
+   "artist": "",
+   "query": "Bethlehem photochrom",
+   "width": 3730,
+   "height": 2807,
+   "asset_set": "remake_1211b"
+  },
+  {
+   "file": "lamplight-42_ac_005.jpg",
+   "title": "File:Alessandro Botticelli - The Adoration of the Christ Child - BF.1974.2 - Museum of Fine Arts.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alessandro_Botticelli_-_The_Adoration_of_the_Christ_Child_-_BF.1974.2_-_Museum_of_Fine_Arts.jpg",
+   "license": "Public domain",
+   "artist": "Sandro Botticelli",
+   "query": "Adoration of the Christ Child painting",
+   "width": 3191,
+   "height": 3200,
+   "asset_set": "remake_1211"
+  },
+  {
+   "file": "lamplight-42_ac_010.jpg",
+   "title": "File:The Adoration of the Christ Child MET DT1463.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Adoration_of_the_Christ_Child_MET_DT1463.jpg",
+   "license": "CC0",
+   "artist": "Master of Frankfurt",
+   "query": "Adoration of the Christ Child painting",
+   "width": 2650,
+   "height": 3722,
+   "asset_set": "remake_1211"
+  }
+ ]
+}

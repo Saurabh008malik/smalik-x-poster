@@ -1,0 +1,83 @@
+{
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "label": "L A M P L I G H T   S C R I P T U R E",
+ "hook": "An Old Man's Long Wait",
+ "title": "Simeon's Prayer: Now You Are Releasing Your Servant in Peace (Luke 2)",
+ "source": "nativity ch10",
+ "text": "An old man named Simeon had waited his whole life. It had been revealed to him that he would not die before he saw the Lord's Christ. One day, in the temple courts, a young couple from Galilee walked in with a baby. Simeon took the child in his arms, and said this. Now you are releasing your servant, Master, according to your word, in peace; for my eyes have seen your salvation, which you have prepared before the face of all peoples; a light for revelation to the nations, and the glory of your people Israel.",
+ "images": [
+  "/home/claude/rm11/simg/lamplight-43_sr_019.jpg",
+  "/home/claude/rm11/simg/lamplight-43_sr_020.jpg",
+  "/home/claude/rm11/simg/lamplight-43_sr_017.jpg",
+  "/home/claude/rm11/simg/lamplight-43_ss_023.jpg",
+  "/home/claude/rm11/simg/lamplight-43_sn_011.jpg"
+ ],
+ "tags": [
+  "simeon",
+  "nunc dimittis",
+  "presentation in the temple",
+  "luke 2:29",
+  "christmas story"
+ ],
+ "channel": "lamplight",
+ "long_title": "The First Christmas: The Nativity Story from Luke and Matthew",
+ "image_sources": [
+  {
+   "file": "lamplight-43_sr_019.jpg",
+   "title": "File:Rembrandt - Simeon in the Temple DSC6899.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Simeon_in_the_Temple_DSC6899.jpg",
+   "license": "Public domain",
+   "artist": "Rembrandt",
+   "query": "Simeon Christ Child temple Rembrandt",
+   "width": 3479,
+   "height": 4092,
+   "asset_set": "remake_1211b"
+  },
+  {
+   "file": "lamplight-43_sr_020.jpg",
+   "title": "File:Presentation in the Temple Prado Master.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Presentation_in_the_Temple_Prado_Master.jpg",
+   "license": "Public domain",
+   "artist": "Formerly attributed to Hans Memling",
+   "query": "Simeon Christ Child temple Rembrandt",
+   "width": 3312,
+   "height": 4000,
+   "asset_set": "remake_1211b"
+  },
+  {
+   "file": "lamplight-43_sr_017.jpg",
+   "title": "File:Cleve Presentation in the Temple (detail) 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cleve_Presentation_in_the_Temple_(detail)_02.jpg",
+   "license": "Public domain",
+   "artist": "Joos van Cleve",
+   "query": "Simeon Christ Child temple Rembrandt",
+   "width": 4040,
+   "height": 2888,
+   "asset_set": "remake_1211b"
+  },
+  {
+   "file": "lamplight-43_ss_023.jpg",
+   "title": "File:Arent de Gelder - Simeon's Song of Praise - 1047 - Mauritshuis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arent_de_Gelder_-_Simeon's_Song_of_Praise_-_1047_-_Mauritshuis.jpg",
+   "license": "Public domain",
+   "artist": "Arent de Gelder",
+   "query": "Song of Simeon painting",
+   "width": 4020,
+   "height": 3543,
+   "asset_set": "remake_1211b"
+  },
+  {
+   "file": "lamplight-43_sn_011.jpg",
+   "title": "File:Gerbrand van den Eeckhout - Simeon in the Temple - GE-100 - Leiden Collection.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Simeon_in_the_Temple_-_GE-100_-_Leiden_Collection.jpg",
+   "license": "Public domain",
+   "artist": "Gerbrand van den Eeckhout",
+   "query": "Simeon Nunc Dimittis painting",
+   "width": 2550,
+   "height": 2046,
+   "asset_set": "remake_1211"
+  }
+ ]
+}
