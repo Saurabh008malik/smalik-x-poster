@@ -1,0 +1,14 @@
+{
+  "caption": "Employers cut about 6,000 jobs in November. 😳\nThe BLS says the unemployment rate still fell to 4.0%, because the labor force shrank by 178,000 as people stopped looking.\nSeptember and October were also revised down by 78,000 jobs combined.\nDoes the job market feel better or worse to you than the headline rate?",
+  "first_comment": "Be honest: how does hiring look in your field right now? 👇",
+  "sources": [
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026",
+    "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/",
+    "pattern: test (news explainer)"
+  ],
+  "instagram": {
+    "first_comment": "How does hiring look where you work? @paychecktruths"
+  },
+  "image": "2026-12-12-02.jpg",
+  "publish_at": "2026-12-12T12:00:00+00:00"
+}
