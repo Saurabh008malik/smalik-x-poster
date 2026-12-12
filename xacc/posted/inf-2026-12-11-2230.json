@@ -1,0 +1,15 @@
+{
+ "text": "𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: OpenAI launches GPT-6.3 Astra\n→ Takes audio and video input natively\n→ ~3x the usage of GPT-6.2 on Plus, Pro and Business\n→ API price unchanged: $8 in, $40 out per 1M tokens",
+ "image": "inf-2026-12-11-2230.png",
+ "created_at": "2026-12-12T03:35:05+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+  "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+  "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2131593696831316202",
+ "posted_at": "2026-12-12T03:35:19.475714+00:00",
+ "confirmed_live": true
+}
