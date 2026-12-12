@@ -1609,9 +1609,14 @@
     ],
     "hook": "Not as man sees",
     "source": "david ch1",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-03"
+    "remade": "2026-12-03",
+    "long_title": "The Life of David: Shepherd, Poet and King | Bible Stories for Sleep",
+    "video_id": "BZevYEgVkog",
+    "posted_at": "2026-12-12T01:37:00+00:00",
+    "long_url": "https://youtu.be/jeLfxY9kcGE",
+    "comment_done": true
   },
   {
     "id": "lamplight-30",
@@ -1994,7 +1999,12 @@
     ],
     "hook": "little table",
     "source": "austen ch9",
-    "done": false
+    "done": true,
+    "long_title": "Jane Austen: A Quiet Life of Ink and Wit | Biography for Sleep",
+    "video_id": "Q0P2a-YWIa0",
+    "posted_at": "2026-12-12T01:37:19+00:00",
+    "long_url": "https://youtu.be/eQZi258bW8s",
+    "comment_done": true
   },
   {
     "id": "sleepy-32",
