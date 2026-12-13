@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-12T20:05:26.535803+00:00 -->
-# X performance - wsp (last 10 days, 46 posts read)
+<!-- generated_at: 2026-12-13T08:54:23.900159+00:00 -->
+# X performance - wsp (last 10 days, 42 posts read)
 
 Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -14,16 +14,16 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 3 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: Tech futures sink after a WSJ report that OpenAI's annualized...
 
 ## Weakest posts - do NOT repeat these angles or formats
-- 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧 𝗖𝗟𝗢𝗦𝗘: The Dow rose while the Nasdaq fell Wednesday as health c...
-- 0 imp | 0 interactions | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦: $CRM falls about 10% after hours despite a beat, per CNBC.
-- 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧𝗦: Health care lifts the Dow while chip stocks drag the Nasdaq W...
-- 0 imp | 0 interactions | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦: Macy's and MongoDB sink Wednesday, per Motley Fool.
+- 0 imp | 0 interactions | 𝗡𝗩𝗜𝗗𝗜𝗔: CEO Jensen Huang testifies at 10 a.m. ET today before the Sena...
+- 0 imp | 0 interactions | 𝗤𝗨𝗔𝗡𝗧𝗨𝗠: Crypto stocks sink while quantum names jump premarket on encr...
+- 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧𝗦: Futures slide while cybersecurity stocks jump on encryption f...
+- 0 imp | 0 interactions | 𝗖𝗥𝗬𝗣𝗧𝗢: Bitcoin plunges about 11% to roughly $53,000, its lowest since...
 
 ## By format (average impressions / interactions per post)
-- other news / text: 44 posts, 2 imp, 0.0 interactions
+- other news / text: 40 posts, 2 imp, 0.0 interactions
 - question / poll: 1 posts, 2 imp, 0.0 interactions
 - weekly recap: 1 posts, 0 imp, 0.0 interactions
-- with card image: 45 posts, 2 imp, 0.0 interactions
+- with card image: 41 posts, 2 imp, 0.0 interactions
 - text only: 1 posts, 2 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
@@ -31,14 +31,14 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 09:00: 3 posts, 9 imp, 0.0 interactions
 - 11:00: 3 posts, 3 imp, 0.0 interactions
 - 07:00: 5 posts, 2 imp, 0.0 interactions
+- 21:00: 1 posts, 2 imp, 0.0 interactions
+- 19:00: 4 posts, 2 imp, 0.0 interactions
 - 18:00: 2 posts, 2 imp, 0.0 interactions
-- 19:00: 5 posts, 1 imp, 0.0 interactions
-- 21:00: 1 posts, 1 imp, 0.0 interactions
 - 13:00: 3 posts, 1 imp, 0.0 interactions
 - 10:00: 5 posts, 1 imp, 0.0 interactions
-- 16:00: 4 posts, 0 imp, 0.0 interactions
+- 16:00: 3 posts, 1 imp, 0.0 interactions
 - 12:00: 2 posts, 0 imp, 0.0 interactions
-- 15:00: 7 posts, 0 imp, 0.0 interactions
+- 15:00: 5 posts, 0 imp, 0.0 interactions
 - 17:00: 2 posts, 0 imp, 0.0 interactions
 - 08:00: 1 posts, 0 imp, 0.0 interactions
 - 22:00: 1 posts, 0 imp, 0.0 interactions

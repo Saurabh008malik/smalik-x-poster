@@ -1,7 +1,7 @@
-<!-- generated_at: 2026-12-12T20:05:26.858371+00:00 -->
+<!-- generated_at: 2026-12-13T08:54:24.197400+00:00 -->
 # X performance - inf (last 10 days, 18 posts read)
 
-Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
+Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
 ## Best posts (by impressions) - REPEAT these patterns: topic type, hook, format, length
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: Gemini 4 Neon arrives in Google's AI Mode
@@ -14,14 +14,14 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 2 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗙𝗨𝗡𝗗𝗜𝗡𝗚: Runlayer raises $90M for AI agent security
 
 ## Weakest posts - do NOT repeat these angles or formats
+- 1 imp | 0 interactions | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: Apple, Google, Microsoft, OpenAI, Anthropic and 3 others urg...
 - 0 imp | 0 interactions | 𝗣𝗢𝗟𝗜𝗖𝗬: US officials and top AI firms are reportedly discussing "soft ...
-- 0 imp | 0 interactions | 𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: DeepMind releases AlphaFold Kinome
 - 0 imp | 0 interactions | 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: Anthropic raises its AI risk rating, per Al Jazeera
 - 0 imp | 0 interactions | 𝗣𝗢𝗟𝗜𝗖𝗬: Nvidia's Jensen Huang testifies in the Senate today
 
 ## By format (average impressions / interactions per post)
-- news with → bullets: 18 posts, 2 imp, 0.0 interactions
-- with card image: 18 posts, 2 imp, 0.0 interactions
+- news with → bullets: 18 posts, 3 imp, 0.0 interactions
+- with card image: 18 posts, 3 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 11:00: 1 posts, 7 imp, 0.0 interactions
@@ -29,7 +29,7 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 10:00: 4 posts, 4 imp, 0.0 interactions
 - 13:00: 4 posts, 2 imp, 0.0 interactions
 - 07:00: 3 posts, 2 imp, 0.0 interactions
-- 22:00: 2 posts, 1 imp, 0.0 interactions
+- 22:00: 2 posts, 2 imp, 0.0 interactions
 - 08:00: 2 posts, 1 imp, 0.0 interactions
 - 21:00: 1 posts, 0 imp, 0.0 interactions
 
