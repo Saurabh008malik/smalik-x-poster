@@ -6,16 +6,16 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | Long-standing accounts aren't immune. ⚠️ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-12-08
+- [reel] score 0.0 | 19.77%. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-12-07
 - [card] score 0.0 | Rate shopping for a car or mortgage? 🚗🏠 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-12-06
 - [reel] score 0.0 | $7,723. 😳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-12-05
 - [text] score 0.0 | Be honest. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-12-04
-- [reel] score 0.0 | Myth: close an old card and its history disappears. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-12-03
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | $334 billion. | 2026-11-28-07
 - [reel] score 0.0 | 714. That's the average FICO Score in America. | 2026-11-30-01
 - [card] score 0.0 | 5.0% of all US household debt is in some stage of delinquency. | 2026-11-30-02
+- [reel] score 0.0 | Your income is not part of your credit score. | 2026-11-30-03
 
 ## Average score by format
 
