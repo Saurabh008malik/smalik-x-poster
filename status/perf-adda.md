@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 𝗦𝘁𝘂𝗱𝗶𝗼 𝗮𝗯 𝘀𝗮𝘄𝗮𝗮𝗹𝗼𝗻 𝗸𝗮 𝗷𝗮𝘄𝗮𝗮𝗯 𝗱𝗲𝘁𝗮 𝗵𝗮𝗶 ✨ | 2026-11-29-04
 - [card] score 0.0 | 𝗘𝗻𝗱 𝘀𝗰𝗿𝗲𝗲𝗻 𝗹𝗮𝗴𝗮𝗻𝗲 𝘀𝗲 𝗽𝗲𝗵𝗹𝗲 𝘆𝗲 𝟰 𝗯𝗮𝗮𝘁𝗲𝗻 𝗷𝗮𝗮𝗻 𝗹𝗼 🎬 | 2026-12-01-01
 - [card] score 0.0 | 𝗖𝗼𝗺𝗺𝗲𝗻𝘁𝘀 𝗺𝗲𝗶𝗻 𝗳𝗮𝗹𝘁𝘂 𝗯𝗮𝗮𝘁 𝗿𝗼𝗸𝗻𝗲 𝗸𝗮 𝘁𝗮𝗿𝗶𝗸𝗮 🛡️ | 2026-12-02-01
+- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟵: 𝗖𝗼𝗺𝗺𝗲𝗻𝘁𝘀 𝘀𝗲 𝗻𝗲𝘅𝘁 𝘃𝗶𝗱𝗲𝗼 𝗸𝗮 𝗶𝗱𝗲𝗮 𝗻𝗶𝗸𝗮𝗮𝗹𝗼 💡 | 2026-12-02-02
 
 ## Average score by format
 
-- reel: 0.9 over 36 posts
-- card: 0.2 over 11 posts
+- reel: 0.9 over 33 posts
+- card: 0.1 over 10 posts
