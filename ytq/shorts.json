@@ -1642,9 +1642,14 @@
     ],
     "hook": "Five smooth stones",
     "source": "david ch3",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-04"
+    "remade": "2026-12-04",
+    "long_title": "The Life of David: Shepherd, Poet and King | Bible Stories for Sleep",
+    "video_id": "L6zagowuBQI",
+    "posted_at": "2026-12-13T01:37:08+00:00",
+    "long_url": "https://youtu.be/jeLfxY9kcGE",
+    "comment_done": true
   },
   {
     "id": "lamplight-31",
@@ -2030,7 +2035,12 @@
     ],
     "hook": "M.A.D. letter",
     "source": "austen ch8",
-    "done": false
+    "done": true,
+    "long_title": "Jane Austen: A Quiet Life of Ink and Wit | Biography for Sleep",
+    "video_id": "hJyuK0CGMMU",
+    "posted_at": "2026-12-13T01:37:36+00:00",
+    "long_url": "https://youtu.be/eQZi258bW8s",
+    "comment_done": true
   },
   {
     "id": "sleepy-33",
