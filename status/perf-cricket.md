@@ -14,11 +14,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Weakest — avoid repeating these patterns
 
 - [card] score 0.0 | 𝗧𝗲𝘀𝘁 𝗰𝗿𝗶𝗰𝗸𝗲𝘁 𝗺𝗲𝗶𝗻 𝟭𝟬,𝟬𝟬𝟬 𝗿𝘂𝗻 – 𝘀𝗮𝗯𝘀𝗲 𝗽𝗲𝗵𝗹𝗲! 🧱 | 2026-11-29-evening
-- [text] score 0.0 | 𝗖𝗥𝗜𝗖𝗞𝗘𝗧 𝗧𝗔𝗟𝗞 🎙️ | 2026-11-29-flash-0900
-- [text] score 0.0 | 𝗗𝗘𝗕𝗔𝗧𝗘 🔥 | 2026-11-29-flash-1030
+- [text] score 0.0 | 𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 🏏 | 2026-11-29-flash-2100
+- [reel] score 0.0 | 𝗦𝗥𝗜 𝗟𝗔𝗡𝗞𝗔 𝗔 𝗞𝗘 𝗡𝗔𝗔𝗠 𝗥𝗜𝗦𝗜𝗡𝗚 𝗦𝗧𝗔𝗥𝗦 𝗞𝗜 𝗧𝗜𝗧𝗟𝗘! 🏆 | 2026-11-29-flash-2230
 
 ## Average score by format
 
 - reel: 0.2 over 64 posts
-- card: 0.0 over 85 posts
-- text: 0.0 over 12 posts
+- text: 0.0 over 6 posts
+- card: 0.0 over 84 posts
