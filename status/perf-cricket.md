@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-12)
+# What performed best on this page (last 14 days, updated 2026-12-13)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗧𝗲𝗲𝗻 𝗜𝗖𝗖 𝘁𝗿𝗼𝗽𝗵𝘆, 𝗲𝗸 𝗰𝗮𝗽𝘁𝗮𝗶𝗻! 🧢🏆 | 2026-11-28-evening
-- [text] score 0.0 | 𝗖𝗥𝗜𝗖𝗞𝗘𝗧 𝗧𝗔𝗟𝗞 🎙️ | 2026-11-28-flash-2100
-- [text] score 0.0 | 𝗙𝗔𝗡 𝗣𝗢𝗟𝗟 🗳️ | 2026-11-28-flash-2230
+- [card] score 0.0 | 𝗧𝗲𝘀𝘁 𝗰𝗿𝗶𝗰𝗸𝗲𝘁 𝗺𝗲𝗶𝗻 𝟭𝟬,𝟬𝟬𝟬 𝗿𝘂𝗻 – 𝘀𝗮𝗯𝘀𝗲 𝗽𝗲𝗵𝗹𝗲! 🧱 | 2026-11-29-evening
+- [text] score 0.0 | 𝗖𝗥𝗜𝗖𝗞𝗘𝗧 𝗧𝗔𝗟𝗞 🎙️ | 2026-11-29-flash-0900
+- [text] score 0.0 | 𝗗𝗘𝗕𝗔𝗧𝗘 🔥 | 2026-11-29-flash-1030
 
 ## Average score by format
 
 - reel: 0.2 over 64 posts
-- card: 0.0 over 86 posts
-- text: 0.0 over 15 posts
+- card: 0.0 over 85 posts
+- text: 0.0 over 12 posts
