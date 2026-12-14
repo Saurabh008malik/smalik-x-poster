@@ -1,0 +1,20 @@
+{
+  "caption": "Revolving credit fell in October. 📉\nThe Fed says revolving credit (mostly credit cards) dropped at a 2.6% annual rate, while loans like auto and student debt grew 2.8%.\nTotal consumer credit now sits at $5.224 trillion.\nDid you pay a card down this fall?",
+  "first_comment": "Did you pay down a card this fall? 👇",
+  "sources": [
+    "https://www.federalreserve.gov/releases/g19/20261207/"
+  ],
+  "instagram": {
+    "first_comment": "Did you pay a card down this fall? Tell us at @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "-2.6%",
+    "kicker": "NEWS",
+    "headline": "Card-type debt <em>shrank</em> in October",
+    "sub": "Revolving credit, annualized; loans grew 2.8%",
+    "theme": "blue",
+    "source": "Source: Federal Reserve G.19"
+  },
+  "image": "2026-12-14-02.jpg",
+  "publish_at": "2026-12-14T12:00:00+00:00"
+}

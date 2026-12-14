@@ -1,0 +1,21 @@
+{
+  "caption": "Checking your own score costs you 0 points. ✅\nIt's a soft inquiry, so it doesn't hurt.\nYet 22% of adults think it does, per a FICO survey.\nHow often do you check yours?",
+  "first_comment": "How often do you check your score? 👇",
+  "sources": [
+    "https://www.fico.com/blogs/informed-borrower-opportunity-meeting-america-s-demand-credit-knowledge",
+    "pattern: say-this reassurance"
+  ],
+  "instagram": {
+    "first_comment": "How often do you check yours? Tell us at @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "22%",
+    "kicker": "TRUE OR FALSE?",
+    "headline": "Checking your own score <em>won't</em> lower it",
+    "sub": "22% of adults think it does (FICO poll)",
+    "theme": "green",
+    "source": "Source: FICO / Harris Poll"
+  },
+  "video": "2026-12-14-05.mp4",
+  "publish_at": "2026-12-14T22:00:00+00:00"
+}

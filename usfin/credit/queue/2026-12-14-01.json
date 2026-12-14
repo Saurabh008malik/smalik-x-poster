@@ -1,0 +1,21 @@
+{
+  "caption": "$1.285 trillion. 💳\nThat's what Americans owe on credit cards, a record in the NY Fed's Q3 report.\nIt's up $52 billion in a year.\nWhat's one card habit that actually keeps your balance down?",
+  "first_comment": "What's the one habit that keeps your card balance in check? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Record card debt: how do you keep yours in check? Tell us at @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "$1.285T",
+    "kicker": "NEWS",
+    "headline": "Card debt hit a <em>record</em> in Q3",
+    "sub": "Up $52 billion in a year (NY Fed)",
+    "theme": "blue",
+    "source": "Source: NY Fed"
+  },
+  "video": "2026-12-14-01.mp4",
+  "publish_at": "2026-12-14T15:00:00+00:00"
+}

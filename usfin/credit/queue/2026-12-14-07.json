@@ -1,0 +1,21 @@
+{
+  "caption": "-91 points. 😳\nThe NY Fed found average scores of defaulted federal student-loan borrowers fell from 567 to 476 between late 2024 and late 2025.\nDefault can also lead to wage garnishment.\nDo you know where your loan stands?",
+  "first_comment": "Do you know your loan's status right now? 👇",
+  "sources": [
+    "https://libertystreeteconomics.newyorkfed.org/2026/05/federal-student-loan-defaults-return-after-pandemic-pause/",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Know where your student loan stands? Tell us at @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "-91",
+    "kicker": "DEBT REALITY",
+    "headline": "Student-loan default cost <em>91</em> score points",
+    "sub": "Avg 567 to 476 for defaulters (NY Fed)",
+    "theme": "red",
+    "source": "Source: NY Fed"
+  },
+  "video": "2026-12-14-07.mp4",
+  "publish_at": "2026-12-15T01:00:00+00:00"
+}

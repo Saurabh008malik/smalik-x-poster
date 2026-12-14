@@ -1,0 +1,21 @@
+{
+  "caption": "Carrying a small balance does NOT help your score. 🚫\nYou can pay in full every month and still build credit.\nIn a FICO survey, 72% of Americans believed the myth or weren't sure.\nWho taught you this one?",
+  "first_comment": "Who first told you to carry a balance? 👇",
+  "sources": [
+    "https://www.fico.com/blogs/informed-borrower-opportunity-meeting-america-s-demand-credit-knowledge",
+    "pattern: myth with a big number"
+  ],
+  "instagram": {
+    "first_comment": "Who told you to carry a balance? Tell us at @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "72%",
+    "kicker": "CREDIT MYTH",
+    "headline": "A small balance <em>doesn't</em> help your score",
+    "sub": "72% believe it or aren't sure (FICO poll)",
+    "theme": "red",
+    "source": "Source: FICO / Harris Poll"
+  },
+  "video": "2026-12-14-03.mp4",
+  "publish_at": "2026-12-14T18:00:00+00:00"
+}
