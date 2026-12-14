@@ -194,5 +194,12 @@
     "go_live": "2026-12-23T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 Those who wait for the Lord will renew their strength. Which words of Isaiah have stayed with you the longest? And which Bible story should Lamplight Scripture tell next?",
     "done": false
+  },
+  {
+    "channel": "sleepy",
+    "title_contains": "George Washington: The Quiet Farmer",
+    "go_live": "2026-12-26T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 On Christmas night 1776, the password in Washington's army was Victory or Death, and this year marks 250 years since that crossing of the icy Delaware. Have you ever stood at a place from this story, like Mount Vernon or Valley Forge? And who should The Sleepy Biographer tell next?",
+    "done": false
   }
 ]

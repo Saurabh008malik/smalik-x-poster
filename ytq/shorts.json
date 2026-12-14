@@ -2374,7 +2374,8 @@
     ],
     "hook": "queen's hamlet",
     "source": "marie ch6",
-    "done": false
+    "done": false,
+    "format": "anim-v3"
   },
   {
     "id": "sleepy-41",
@@ -3368,6 +3369,87 @@
     ],
     "hook": "Messiah's first night was in Dublin",
     "source": "isaiah s4",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-58",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-14",
+    "file": "shorts/sleepy_58_washington_s1.mp4",
+    "publish_after": "2027-01-08T01:34:00Z",
+    "link_title_contains": "George Washington: The Quiet Farmer",
+    "title": "A Storm on the Delaware: Christmas Night, 1776",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "george washington",
+      "crossing the delaware",
+      "battle of trenton",
+      "american revolution",
+      "christmas 1776"
+    ],
+    "hook": "A storm hit halfway across the Delaware",
+    "source": "washington ch8",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-59",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-14",
+    "file": "shorts/sleepy_59_washington_s2.mp4",
+    "publish_after": "2027-01-09T01:34:00Z",
+    "link_title_contains": "George Washington: The Quiet Farmer",
+    "title": "How Washington's Army Escaped in One Night (1776)",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "george washington",
+      "battle of long island",
+      "brooklyn heights",
+      "american revolution",
+      "john glover"
+    ],
+    "hook": "Nine thousand soldiers vanished in one night",
+    "source": "washington ch7",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-60",
+    "channel": "sleepy",
+    "branch": "feed-shorts-sleepy-14",
+    "file": "shorts/sleepy_60_washington_s3.mp4",
+    "publish_after": "2027-01-10T01:34:00Z",
+    "link_title_contains": "George Washington: The Quiet Farmer",
+    "title": "Steuben at Valley Forge: The Drill Master Who Needed Help Swearing",
+    "description": "Watch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nThe Sleepy Biographer tells the true stories of remarkable lives in a calm voice, for sleep. Narration is AI-generated; the story is based on historical sources.\n\n#SleepStory #History #Shorts",
+    "tags": [
+      "sleep story",
+      "bedtime story for adults",
+      "history for sleep",
+      "biography",
+      "calm narration",
+      "the sleepy biographer",
+      "george washington",
+      "valley forge",
+      "baron von steuben",
+      "continental army",
+      "american revolution"
+    ],
+    "hook": "The drill master who needed help swearing",
+    "source": "washington ch9",
     "format": "anim-v3",
     "done": false
   }

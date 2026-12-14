@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "The Queen Who Built Herself a Village",
+ "text": "At the far end of the gardens of Versailles, Marie Antoinette had a little village built. A dozen thatched cottages around a pond, a water mill with a turning wheel, a dairy, and a stone tower. It had a real working farm, run by a farmer and his family. The famous story that the Queen milked the cows herself is mostly legend. But here, in a plain white dress and a straw hat, she could walk without guards or ceremony.",
+ "images": [
+  "/home/claude/gw/remake/imgt/rh_016.jpg",
+  "/home/claude/gw/remake/imgt/rh_004.jpg",
+  "/home/claude/gw/remake/imgt/rh_003.jpg",
+  "/home/claude/gw/remake/imgt/rh_007.jpg",
+  "/home/claude/gw/remake/imgt/rh_017.jpg"
+ ],
+ "long_title": "Marie Antoinette: The Last Queen of Versailles",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "rh_016.jpg",
+   "title": "File:Claude Louis Ch\u00e2telet - Vue du hameau prise en avant de l'\u00e9tang - 1786 - Biblioteca Estense Modena.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Claude_Louis_Ch\u00e2telet_-_Vue_du_hameau_prise_en_avant_de_l'\u00e9tang_-_1786_-_Biblioteca_Estense_Modena.jpg",
+   "license": "Public domain",
+   "artist": "Claude-Louis Ch\u00e2telet",
+   "query": "Hameau de la Reine",
+   "width": 4288,
+   "height": 2848,
+   "asset_set": "remake_1214"
+  },
+  {
+   "file": "rh_004.jpg",
+   "title": "File:La Maison du Meunier in het Parc du Petit Trianon 616 Parc du Petit Trianon. La Maison du Meunier (titel op object), RP-F-F16634.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Maison_du_Meunier_in_het_Parc_du_Petit_Trianon_616_Parc_du_Petit_Trianon._La_Maison_du_Meunier_(titel_op_object),_RP-F-F16634.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Hameau de la Reine",
+   "width": 5516,
+   "height": 4124,
+   "asset_set": "remake_1214"
+  },
+  {
+   "file": "rh_003.jpg",
+   "title": "File:La Maison du Seigneur, Trianon 256 Trianon La Maison du Seigneur (titel op object), RP-F-F16633.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Maison_du_Seigneur,_Trianon_256_Trianon_La_Maison_du_Seigneur_(titel_op_object),_RP-F-F16633.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Hameau de la Reine",
+   "width": 5538,
+   "height": 3966,
+   "asset_set": "remake_1214"
+  },
+  {
+   "file": "rh_007.jpg",
+   "title": "File:Hameau de la reine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hameau_de_la_reine.jpg",
+   "license": "CC0",
+   "artist": "Jonaseckerbom",
+   "query": "Hameau de la Reine",
+   "width": 4608,
+   "height": 2112,
+   "asset_set": "remake_1214"
+  },
+  {
+   "file": "rh_017.jpg",
+   "title": "File:La promenade de Napol\u00e9on au Hameau - Louis Gadbois.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_promenade_de_Napol\u00e9on_au_Hameau_-_Louis_Gadbois.jpg",
+   "license": "Public domain",
+   "artist": "\nLouis Gadbois",
+   "query": "Hameau de la Reine",
+   "width": 2500,
+   "height": 1525,
+   "asset_set": "remake_1214"
+  }
+ ]
+}
