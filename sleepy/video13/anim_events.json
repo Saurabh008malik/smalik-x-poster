@@ -1,0 +1,117 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/gw/anim/title.mp4"
+ },
+ {
+  "t": 796.62,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch02.mp4"
+ },
+ {
+  "t": 1503.824,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch03.mp4"
+ },
+ {
+  "t": 1580.743178459043,
+  "secs": 20.0,
+  "path": "/home/claude/gw/anim/map1.mp4"
+ },
+ {
+  "t": 2036.2410090510948,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_bullets.mp4"
+ },
+ {
+  "t": 2248.7293333333337,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch04.mp4"
+ },
+ {
+  "t": 2563.734009402915,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_coat.mp4"
+ },
+ {
+  "t": 2980.472,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch05.mp4"
+ },
+ {
+  "t": 3687.918666666667,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch06.mp4"
+ },
+ {
+  "t": 3997.3184297813937,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_martha.mp4"
+ },
+ {
+  "t": 4425.456,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch07.mp4"
+ },
+ {
+  "t": 5068.248875605483,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_paine.mp4"
+ },
+ {
+  "t": 5139.564,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch08.mp4"
+ },
+ {
+  "t": 5453.758360830425,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_victory.mp4"
+ },
+ {
+  "t": 5929.658666666667,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch09.mp4"
+ },
+ {
+  "t": 6307.332294533803,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_starve.mp4"
+ },
+ {
+  "t": 6714.201333333334,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch10.mp4"
+ },
+ {
+  "t": 6811.644176564803,
+  "secs": 20.0,
+  "path": "/home/claude/gw/anim/map2.mp4"
+ },
+ {
+  "t": 7272.043294509579,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_spect.mp4"
+ },
+ {
+  "t": 7357.7636904350065,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_farewell.mp4"
+ },
+ {
+  "t": 7476.600000000001,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch11.mp4"
+ },
+ {
+  "t": 8224.049333333334,
+  "secs": 7.0,
+  "path": "/home/claude/gw/anim/ch12.mp4"
+ },
+ {
+  "t": 8774.507462032254,
+  "secs": 12.0,
+  "path": "/home/claude/gw/anim/q_well.mp4"
+ }
+]
