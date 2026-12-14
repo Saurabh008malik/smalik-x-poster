@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-13)
+# What performed best on this page (last 14 days, updated 2026-12-14)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗧𝗲𝘀𝘁 𝗰𝗿𝗶𝗰𝗸𝗲𝘁 𝗺𝗲𝗶𝗻 𝟭𝟬,𝟬𝟬𝟬 𝗿𝘂𝗻 – 𝘀𝗮𝗯𝘀𝗲 𝗽𝗲𝗵𝗹𝗲! 🧱 | 2026-11-29-evening
-- [text] score 0.0 | 𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 🏏 | 2026-11-29-flash-2100
-- [reel] score 0.0 | 𝗦𝗥𝗜 𝗟𝗔𝗡𝗞𝗔 𝗔 𝗞𝗘 𝗡𝗔𝗔𝗠 𝗥𝗜𝗦𝗜𝗡𝗚 𝗦𝗧𝗔𝗥𝗦 𝗞𝗜 𝗧𝗜𝗧𝗟𝗘! 🏆 | 2026-11-29-flash-2230
+- [card] score 0.0 | 𝗧𝗔𝗡𝗜𝗦𝗛𝗔 𝗦𝗜𝗡𝗚𝗛 𝟴𝟱 𝗢𝗙𝗙 𝟱𝟲! 🔥🇮🇳 | 2026-11-30-evening
+- [reel] score 0.0 | 𝟭𝟰𝟬 𝗞𝗔 𝗢𝗣𝗘𝗡𝗜𝗡𝗚 𝗦𝗧𝗔𝗡𝗗! 🤯🔥 | 2026-11-30-evening-reel
+- [card] score 0.0 | 𝗝𝗔𝗜𝗦𝗪𝗔𝗟 𝗔𝗨𝗧, 𝗥𝗔𝗛𝗨𝗟 𝗧𝗔𝗜𝗡𝗔𝗧! 🏏🇮🇳 | 2026-11-30-flash-0900
 
 ## Average score by format
 
-- reel: 0.2 over 64 posts
-- text: 0.0 over 6 posts
-- card: 0.0 over 84 posts
+- reel: 0.2 over 63 posts
+- card: 0.0 over 83 posts
+- text: 0.0 over 5 posts
