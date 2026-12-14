@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Nine thousand soldiers vanished in one night",
+ "text": "August, seventeen seventy-six. After a defeat on Long Island, Washington's army was trapped on Brooklyn Heights, with the British in front and the wide East River behind. So he decided to take the whole army across the river in one night, without the enemy noticing. Fishermen and sailors from Marblehead, Massachusetts, rowed boatload after boatload with muffled oars, hour after hour. By dawn, not everyone was across. Then a thick fog settled over the river. Under its cover, the last boats crossed. When the fog lifted, the British found the American lines empty. Some nine thousand men had slipped away.",
+ "images": [
+  "/home/claude/gw/shorts/imgt/l1c_003.jpg",
+  "/home/claude/gw/shorts/imgt/l1c_005.jpg",
+  "/home/claude/gw/shorts/imgt/l1c_014.jpg",
+  "/home/claude/gw/shorts/imgt/l1c_002.jpg",
+  "/home/claude/gw/shorts/imgt/l1c_001.jpg"
+ ],
+ "long_title": "George Washington: The Quiet Farmer Who Crossed the Delaware",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "l1c_003.jpg",
+   "title": "File:View of the Narrows between Long Island & Staaten Island with our fleet at anchor & Lord Howe coming in-taken from the height above the Waterg. Place Staaten Island. 12th July 1776 (NYPL Hades-1847065-ps spn 319).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Narrows_between_Long_Island_&_Staaten_Island_with_our_fleet_at_anchor_&_Lord_Howe_coming_in-taken_from_the_height_above_the_Waterg._Place_Staaten_Island._12th_July_1776_(NYPL_Hades-1847065-ps_spn_319).jpg",
+   "license": "Public domain",
+   "artist": "Scan by NYPL",
+   "query": "Battle of Long Island",
+   "width": 5655,
+   "height": 3467,
+   "asset_set": "washington_shorts_c2"
+  },
+  {
+   "file": "l1c_014.jpg",
+   "title": "File:Battle of Long Island, Retreat of the Americans under Gen. Stirling acorss Gowanus Creek (NYPL b12610187-423824).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Long_Island,_Retreat_of_the_Americans_under_Gen._Stirling_acorss_Gowanus_Creek_(NYPL_b12610187-423824).jpg",
+   "license": "Public domain",
+   "artist": "Scan by NYPL",
+   "query": "Battle of Long Island",
+   "width": 2894,
+   "height": 2376,
+   "asset_set": "washington_shorts_c2"
+  },
+  {
+   "file": "l1c_002.jpg",
+   "title": "File:E. N. E. view of the west end of the sound, taken from a height on Long Island near to Hell Gate. 9th Septr. 1776 (NYPL Hades-1847067-4024018).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:E._N._E._view_of_the_west_end_of_the_sound,_taken_from_a_height_on_Long_Island_near_to_Hell_Gate._9th_Septr._1776_(NYPL_Hades-1847067-4024018).jpg",
+   "license": "Public domain",
+   "artist": "Scan by NYPL",
+   "query": "Battle of Long Island",
+   "width": 5658,
+   "height": 3481,
+   "asset_set": "washington_shorts_c2"
+  },
+  {
+   "file": "l1c_001.jpg",
+   "title": "File:A view of New York in 1775 (NYPL Hades-1783197-1650635).tiff",
+   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_New_York_in_1775_(NYPL_Hades-1783197-1650635).tiff",
+   "license": "Public domain",
+   "artist": "Scan by NYPL",
+   "query": "Battle of Long Island",
+   "width": 7230,
+   "height": 5428,
+   "asset_set": "washington_shorts_c2"
+  },
+  {
+   "file": "l1c_005.jpg",
+   "title": "File:Lord Stirling at the battle of Long Island (NYPL b13512822-424384).tiff",
+   "page": "https://commons.wikimedia.org/wiki/File:Lord_Stirling_at_the_battle_of_Long_Island_(NYPL_b13512822-424384).tiff",
+   "license": "Public domain",
+   "artist": "Scan by NYPL",
+   "query": "Battle of Long Island",
+   "width": 4370,
+   "height": 3616,
+   "asset_set": "washington_shorts_c2"
+  }
+ ]
+}

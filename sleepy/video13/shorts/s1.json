@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "A storm hit halfway across the Delaware",
+ "text": "On Christmas night, seventeen seventy-six, about two thousand four hundred American soldiers gathered at McConkey's Ferry on the Delaware River. The plan was to cross in the dark and attack the Hessian garrison at Trenton at dawn. Then, around eleven at night, a storm swept down the valley: snow, then sleet, then hail. Chunks of ice knocked against the long Durham boats, and Colonel Henry Knox's big voice boomed over the water. Washington had hoped to be across by midnight. The last cannon reached the far shore around three in the morning. He thought about turning back. He went on. At about eight in the morning, his columns came into Trenton from two sides at once.",
+ "images": [
+  "/home/claude/gw/shorts/imgt/t1c_000.jpg",
+  "/home/claude/gw/shorts/imgt/t1h_017.jpg",
+  "/home/claude/gw/shorts/imgt/t1c_007.jpg",
+  "/home/claude/gw/shorts/imgt/t1c_008.jpg"
+ ],
+ "long_title": "George Washington: The Quiet Farmer Who Crossed the Delaware",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "t1c_000.jpg",
+   "title": "File:Battle-trenton-sketch-rochambeau.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle-trenton-sketch-rochambeau.jpg",
+   "license": "Public domain",
+   "artist": "Andreas Wiederholt (b. 1752?)",
+   "query": "Battle of Trenton",
+   "width": 4454,
+   "height": 2886,
+   "asset_set": "washington_shorts_c1"
+  },
+  {
+   "file": "t1h_017.jpg",
+   "title": "File:Col. Rahl from Trumbull's Battle of Trenton (NYPL b12349149-em5598).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col._Rahl_from_Trumbull's_Battle_of_Trenton_(NYPL_b12349149-em5598).jpg",
+   "license": "Public domain",
+   "artist": "Scan by NYPL",
+   "query": "Capture of the Hessians at Trenton Trumbull",
+   "width": 2761,
+   "height": 3630,
+   "asset_set": "washington_shorts_c1"
+  },
+  {
+   "file": "t1c_008.jpg",
+   "title": "File:Battle of Trenton by Charles McBarron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Trenton_by_Charles_McBarron.jpg",
+   "license": "Public domain",
+   "artist": "Published by U.S. Government Printing Office; painting by Hugh Charles McBarron, Jr. (1902-1992)",
+   "query": "Battle of Trenton",
+   "width": 1931,
+   "height": 1407,
+   "asset_set": "washington_shorts_c1"
+  },
+  {
+   "file": "t1c_007.jpg",
+   "title": "File:Merry Christmas, 1776. DA Poster 21-37.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Merry_Christmas,_1776._DA_Poster_21-37.jpg",
+   "license": "Public domain",
+   "artist": "H. Charles McBarron, Jr.",
+   "query": "Battle of Trenton",
+   "width": 2200,
+   "height": 1362,
+   "asset_set": "washington_shorts_c1"
+  }
+ ]
+}

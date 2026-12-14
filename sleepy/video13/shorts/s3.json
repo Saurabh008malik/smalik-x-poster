@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "The drill master who needed help swearing",
+ "text": "February, seventeen seventy-eight. Into the frozen camp at Valley Forge rode a stranger: Friedrich Wilhelm von Steuben, a former Prussian officer who spoke very little English. Washington gave him a chance. Steuben began by drilling a single company of soldiers himself, out in the open, in front of everyone: how to march together, how to load and fire quickly, how to use the bayonet. When his English failed him, he was said to swear loudly in German and French, and then ask an aide to swear at them in English for him. The soldiers laughed, and loved him for it. Those men taught others, and by spring the whole army could march and fight as one.",
+ "images": [
+  "/home/claude/gw/shorts/imgt/b2s_000.jpg",
+  "/home/claude/gw/shorts/imgt/b2s_004.jpg",
+  "/home/claude/gw/shorts/imgt/b2d_008.jpg",
+  "/home/claude/gw/shorts/imgt/b2s_005.jpg"
+ ],
+ "long_title": "George Washington: The Quiet Farmer Who Crossed the Delaware",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "b2s_000.jpg",
+   "title": "File:Die Helden der Revolution - gest. von F. Girsch, N.Y. LCCN95501838.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Die_Helden_der_Revolution_-_gest._von_F._Girsch,_N.Y._LCCN95501838.jpg",
+   "license": "Public domain",
+   "artist": "Girsch, Frederick, 1821-1895, artist",
+   "query": "Friedrich Wilhelm von Steuben portrait",
+   "width": 10063,
+   "height": 7617,
+   "asset_set": "washington_shorts_b2"
+  },
+  {
+   "file": "b2s_004.jpg",
+   "title": "File:Friedrich Wilhelm von Steuben by Ralph Earl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_von_Steuben_by_Ralph_Earl.jpg",
+   "license": "Public domain",
+   "artist": "Ralph Earl",
+   "query": "Friedrich Wilhelm von Steuben portrait",
+   "width": 2499,
+   "height": 3000,
+   "asset_set": "washington_shorts_b2"
+  },
+  {
+   "file": "b2d_008.jpg",
+   "title": "File:Baron Steuben drilling troops at Valley Forge by E A Abbey.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Baron_Steuben_drilling_troops_at_Valley_Forge_by_E_A_Abbey.png",
+   "license": "Public domain",
+   "artist": "Edwin Austin Abbey",
+   "query": "Steuben drilling troops Valley Forge",
+   "width": 4000,
+   "height": 2000,
+   "asset_set": "washington_shorts_b2"
+  },
+  {
+   "file": "b2s_005.jpg",
+   "title": "File:Ohio arch\u00e6ological and historical quarterly (1887) (14591285210).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ohio_arch\u00e6ological_and_historical_quarterly_(1887)_(14591285210).jpg",
+   "license": "No restrictions",
+   "artist": "Internet Archive Book Images",
+   "query": "Friedrich Wilhelm von Steuben portrait",
+   "width": 2480,
+   "height": 1912,
+   "asset_set": "washington_shorts_b2"
+  }
+ ]
+}
