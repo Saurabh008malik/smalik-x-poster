@@ -1,0 +1,14 @@
+{
+  "caption": "Myth: Pay in 4 isn't really debt. 🙅\nTruth: it's a loan. Adobe forecasts a record $21.3 billion of online holiday spending on buy now, pay later this season.\nSmall payments are easy to lose track of when four or five plans overlap.\nHave you ever had too many installment plans running at once?",
+  "first_comment": "How many payment plans are you running right now, honestly? 👇",
+  "sources": [
+    "https://business.adobe.com/assets/resources/holiday-shopping-report/2026/pdf/2026-adobe-digital-insights-holiday-forecast.pdf",
+    "https://www.forbes.com/sites/shelleykohan/2026/11/25/buy-now-pay-later-holiday-spending-to-reach-record-21-billion/",
+    "pattern: new test (myth-buster)"
+  ],
+  "instagram": {
+    "first_comment": "Pay in 4 is a loan. Do you track yours? @paychecktruths"
+  },
+  "video": "2026-12-14-03.mp4",
+  "publish_at": "2026-12-14T18:00:00+00:00"
+}
