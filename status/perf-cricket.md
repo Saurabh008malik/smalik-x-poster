@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-14)
+# What performed best on this page (last 14 days, updated 2026-12-15)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,9 +13,9 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗧𝗔𝗡𝗜𝗦𝗛𝗔 𝗦𝗜𝗡𝗚𝗛 𝟴𝟱 𝗢𝗙𝗙 𝟱𝟲! 🔥🇮🇳 | 2026-11-30-evening
-- [reel] score 0.0 | 𝟭𝟰𝟬 𝗞𝗔 𝗢𝗣𝗘𝗡𝗜𝗡𝗚 𝗦𝗧𝗔𝗡𝗗! 🤯🔥 | 2026-11-30-evening-reel
-- [card] score 0.0 | 𝗗𝗔𝗬 𝟱 𝗞𝗔 𝗜𝗡𝗧𝗭𝗔𝗔𝗥! 🌦️🇮🇳 | 2026-11-30-flash-2100
+- [card] score 0.0 | 𝗞𝗔𝗧𝗢-𝗦𝗧𝗔𝗙𝗙𝗢𝗥𝗗 𝟰/𝟭𝟵! 🔥 | 2026-12-01-evening
+- [reel] score 0.0 | 𝗖𝗔𝗣𝗧𝗔𝗜𝗡 𝗥𝗘𝗧𝗜𝗥𝗘𝗗 𝗢𝗨𝗧! 😳🔥 | 2026-12-01-evening-reel
+- [card] score 0.0 | 𝗕𝗔𝗔𝗥𝗜𝗦𝗛 𝗡𝗘 𝗕𝗔𝗖𝗛𝗔𝗬𝗔 𝗧𝗘𝗦𝗧! 🌧️🇮🇳 | 2026-12-01-flash-0900
 
 ## Average score by format
 
