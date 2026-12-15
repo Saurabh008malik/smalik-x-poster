@@ -1,0 +1,21 @@
+{
+  "caption": "10.8 million. 📊\nThat's how many credit-reporting complaints the CFPB logged from January 2025 to June 2026, nearly 90% of all 12.2 million complaints.\nThe bureau says it will add identity checks and notices to dispute with the credit bureau first.\nHave you ever filed a complaint about your report?",
+  "first_comment": "Did the bureau fix it the first time? 👇",
+  "sources": [
+    "https://bankingjournal.aba.com/2026/12/cfpb-reports-sharp-rise-in-credit-reporting-complaints-outlines-changes/",
+    "pattern: The math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Check your reports free at AnnualCreditReport.com. More at @creditscoretruths."
+  },
+  "card": {
+    "big": "10.8M",
+    "kicker": "NEWS",
+    "headline": "Credit-report complaints were <em>nearly 90%</em> of all",
+    "sub": "CFPB: 12.2M complaints, Jan 2025 to Jun 2026",
+    "theme": "blue",
+    "source": "Source: CFPB via ABA Banking Journal"
+  },
+  "video": "2026-12-16-07.mp4",
+  "publish_at": "2026-12-17T01:00:00+00:00"
+}

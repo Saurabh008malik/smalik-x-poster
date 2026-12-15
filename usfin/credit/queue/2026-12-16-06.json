@@ -1,0 +1,21 @@
+{
+  "caption": "Found an error on your credit report? Dispute it in two places. ✅\nSend it to the credit bureau and to the company that supplied the info. That company generally has 30 days to investigate.\nKeep copies of everything you send.\nHave you ever disputed something?",
+  "first_comment": "What was the error you found on your report? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+    "pattern: If X happens, say this"
+  ],
+  "instagram": {
+    "first_comment": "Save this for when you need it. @creditscoretruths"
+  },
+  "card": {
+    "big": "30 days",
+    "kicker": "CREDIT HABIT",
+    "headline": "Dispute errors with the <em>bureau</em> and the lender",
+    "sub": "Lenders generally have 30 days to respond",
+    "theme": "green",
+    "source": "Source: CFPB"
+  },
+  "image": "2026-12-16-06.jpg",
+  "publish_at": "2026-12-16T16:00:00+00:00"
+}

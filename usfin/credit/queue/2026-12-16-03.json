@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: a fraud alert is permanent. ❌\nAn initial fraud alert lasts one year, then you can renew it. A credit freeze lasts until you lift it.\nBoth are free. Check which one fits your situation.\nWhich one have you used?",
+  "first_comment": "Do you know if your credit is frozen right now? 👇",
+  "sources": [
+    "https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts",
+    "pattern: Myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Fraud alert = 1 year. Freeze = until you lift it. Follow @creditscoretruths."
+  },
+  "card": {
+    "big": "1 year",
+    "kicker": "TRUE OR FALSE?",
+    "headline": "A fraud alert <em>expires</em>, a freeze doesn't",
+    "sub": "Both are free. Freeze lasts until you lift it.",
+    "theme": "gold",
+    "source": "Source: FTC"
+  },
+  "video": "2026-12-16-03.mp4",
+  "publish_at": "2026-12-16T18:00:00+00:00"
+}

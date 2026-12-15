@@ -1,0 +1,21 @@
+{
+  "caption": "47% of BNPL users say they paid late in the past year. 😬\nThat was 34% in 2024 and 41% in 2025.\nMost were only a week or so late, but each lender reports differently, so a small slip isn't always harmless.\nWhich plan do you keep losing track of?",
+  "first_comment": "Be honest: how many BNPL plans are open on your phone right now? 👇",
+  "sources": [
+    "https://www.lendingtree.com/personal/buy-now-pay-later-loan-statistics/",
+    "pattern: Then vs Now"
+  ],
+  "instagram": {
+    "first_comment": "Count your open BNPL plans today. Follow @creditscoretruths for daily credit truths."
+  },
+  "card": {
+    "big": "47%",
+    "kicker": "DEBT REALITY",
+    "headline": "BNPL users who paid <em>late</em> last year",
+    "sub": "Up from 34% in 2024",
+    "theme": "red",
+    "source": "Source: LendingTree, Mar 2026"
+  },
+  "video": "2026-12-16-01.mp4",
+  "publish_at": "2026-12-16T15:00:00+00:00"
+}

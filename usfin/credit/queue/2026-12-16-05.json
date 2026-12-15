@@ -1,0 +1,21 @@
+{
+  "caption": "3 in 4 holiday shoppers plan to use a credit card. 🎁\nBut 1 in 4 card users expect they won't be able to pay in full and on time.\nThat's NerdWallet's survey, so it's an expectation, not a result.\nWhat's your plan for the January statement?",
+  "first_comment": "Will you pay the full statement balance in January? 👇",
+  "sources": [
+    "https://cbsaustin.com/news/nation-world/report-38-of-buy-now-pay-later-holiday-shoppers-expect-to-fall-short-on-payments-credit-cards",
+    "pattern: Paycheck relatability"
+  ],
+  "instagram": {
+    "first_comment": "Send this to whoever you're shopping with. @creditscoretruths"
+  },
+  "card": {
+    "big": "3 in 4",
+    "kicker": "CARD TRAP",
+    "headline": "Holiday shoppers plan to use a <em>credit card</em>",
+    "sub": "1 in 4 card users expect to miss a full payment",
+    "theme": "red",
+    "source": "Source: NerdWallet"
+  },
+  "video": "2026-12-16-05.mp4",
+  "publish_at": "2026-12-16T22:00:00+00:00"
+}
