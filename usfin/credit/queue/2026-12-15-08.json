@@ -1,0 +1,21 @@
+{
+  "caption": "More auto loans are going to lower-score borrowers. 📈\n\nExperian says 14.3% of Q3 2026 auto loans went to borrowers scoring 600 or below, up from 13.2% a year earlier.\n\nIt matters because the lowest band paid an average 21.54% on used cars vs 6.36% at the top.\n\nHave car costs changed your budget this year?",
+  "first_comment": "Has your car payment gone up this year? 👇",
+  "sources": [
+    "https://www.wdbo.com/news/same-car-same-loan/CYRRT7LYHA3S5FRQPRTFEFIQGY/",
+    "pattern: then vs now"
+  ],
+  "instagram": {
+    "first_comment": "Car payments feeling heavier? 👇"
+  },
+  "card": {
+    "big": "14.3%",
+    "kicker": "NEWS",
+    "headline": "Auto loans to <em>sub-600</em> borrowers keep rising",
+    "sub": "Up from 13.2% a year ago",
+    "theme": "blue",
+    "source": "Source: Experian Q3 2026"
+  },
+  "image": "2026-12-15-08.jpg",
+  "publish_at": "2026-12-15T18:00:00+00:00"
+}

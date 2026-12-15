@@ -1,0 +1,21 @@
+{
+  "caption": "Same car. Same loan size. $13,400 more in interest. 🚗\n\nOn a $28,358 used-car loan over 60 months, a borrower scoring 500 or below pays about $18,200 in interest. A borrower at 781+ pays about $4,800.\n\nThat's roughly 24 car payments, just from the score band.\n\nHas a rate quote ever surprised you at the dealership?",
+  "first_comment": "What APR were you quoted on your last car loan? 👇",
+  "sources": [
+    "https://www.wdbo.com/news/same-car-same-loan/CYRRT7LYHA3S5FRQPRTFEFIQGY/",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Did your last auto quote surprise you? Follow @creditscoretruths for more real numbers. 👇"
+  },
+  "card": {
+    "big": "$13,400",
+    "kicker": "DEBT REALITY",
+    "headline": "Extra <em>interest</em> on the same used-car loan",
+    "sub": "Lowest score band vs top band",
+    "theme": "red",
+    "source": "Source: Experian Q3 2026 / Kikoff"
+  },
+  "video": "2026-12-15-01.mp4",
+  "publish_at": "2026-12-15T15:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Americans paid about $160 billion in credit card interest in 2024. 💳\n\nThe same year, cardholders earned nearly $47.5 billion in rewards (CFPB figures).\n\nSo for every $1 in rewards, roughly $3.40 went to interest. Rewards feel nice, but they only win if the balance gets paid in full.\n\nDo you pay in full or carry a balance?",
+  "first_comment": "Do you pay your card in full each month? 👇",
+  "sources": [
+    "https://www.consumerfinancemonitor.com/2026/12/07/trumps-10-credit-card-interest-rate-cap-a-political-promise-that-could-leave-millions-of-consumers-without-credit-cards-and-rewards/",
+    "pattern: then vs now / cost reveal"
+  ],
+  "instagram": {
+    "first_comment": "Rewards or interest, which is bigger for you? 👇"
+  },
+  "card": {
+    "big": "$160B",
+    "kicker": "DEBT REALITY",
+    "headline": "Card interest paid in 2024, vs <em>$47.5B</em> in rewards",
+    "sub": "About $3.40 interest per $1 reward",
+    "theme": "red",
+    "source": "Source: CFPB, via Ballard Spahr"
+  },
+  "video": "2026-12-15-05.mp4",
+  "publish_at": "2026-12-15T22:00:00+00:00"
+}

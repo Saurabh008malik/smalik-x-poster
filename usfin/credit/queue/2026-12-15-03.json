@@ -1,0 +1,22 @@
+{
+  "caption": "On-time Buy Now, Pay Later payments will NOT build your FICO score, at least not yet. 🚫\n\nAs of November 2026, myFICO says none of the three bureaus feed BNPL accounts into FICO Scores. Some BNPL shows on reports, but it usually doesn't change the score lenders pull.\n\nGood to pay on time anyway. Just don't count on it as credit building.\n\nHave you ever used BNPL to build credit?",
+  "first_comment": "Have you used BNPL to try to build credit? 👇",
+  "sources": [
+    "https://www.creditsaint.com/resources/credit-scores/buy-now-pay-later-credit-score/",
+    "https://www.moneyunder30.com/buy-now-pay-later-credit-score-2026/",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Did you think BNPL builds credit? Be honest. 👇"
+  },
+  "card": {
+    "big": "0",
+    "kicker": "CREDIT MYTH",
+    "headline": "On-time BNPL <em>doesn't</em> build your FICO yet",
+    "sub": "Per myFICO, as of Nov 2026",
+    "theme": "gold",
+    "source": "Source: myFICO"
+  },
+  "video": "2026-12-15-03.mp4",
+  "publish_at": "2026-12-15T18:00:00+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "caption": "Mortgage credit scores just got cheaper for lenders. 🏠\n\nTransUnion and Experian now price VantageScore 4.0 at $0.99 per score, and Equifax at $1. FICO is holding its mortgage score bundle at $10 for lenders in its preferred program.\n\nWhat it means: more competition over the scores lenders pull. Your own quote still depends on your lender.\n\nDid you know which score your lender pulled?",
+  "first_comment": "Do you know which score your mortgage lender used? 👇",
+  "sources": [
+    "https://www.experianplc.com/newsroom/press-releases/2026/experian-announces--0-99-pricing-for-vantagescore-4-0-to-acceler",
+    "https://www.housingwire.com/articles/fico-holds-10-mortgage-score-pricing/",
+    "pattern: news explainer"
+  ],
+  "instagram": {
+    "first_comment": "Which score did your lender pull? Tell us below. 👇"
+  },
+  "card": {
+    "big": "$0.99",
+    "kicker": "NEWS",
+    "headline": "VantageScore 4.0 now costs lenders <em>under $1</em>",
+    "sub": "FICO's mortgage bundle: $10",
+    "theme": "blue",
+    "source": "Source: Experian, HousingWire"
+  },
+  "image": "2026-12-15-02.jpg",
+  "publish_at": "2026-12-15T12:00:00+00:00"
+}

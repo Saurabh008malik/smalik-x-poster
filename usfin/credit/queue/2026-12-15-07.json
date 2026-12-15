@@ -1,0 +1,22 @@
+{
+  "caption": "A 10% credit card rate cap is still only a proposal. 📋\n\nNothing has changed on your statement. A Vanderbilt study estimates a cap could save about $100B a year in interest, while other analysts warn about less credit and fewer rewards. Those estimates are disputed.\n\nUntil anything passes, your current APR is what counts.\n\nWould you trade rewards for lower rates?",
+  "first_comment": "Rewards or lower rates, which would you pick? 👇",
+  "sources": [
+    "https://www.consumerfinancemonitor.com/2026/12/07/trumps-10-credit-card-interest-rate-cap-a-political-promise-that-could-leave-millions-of-consumers-without-credit-cards-and-rewards/",
+    "https://pymnts.com/credit-cards/2026/banks-lobby-to-prevent-10-percent-cap-on-credit-card-interest",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Lower rates or rewards? Tell us. 👇"
+  },
+  "card": {
+    "big": "10%",
+    "kicker": "NEWS",
+    "headline": "A card rate cap is <em>still just</em> a proposal",
+    "sub": "Your APR hasn't changed yet",
+    "theme": "blue",
+    "source": "Source: Ballard Spahr, PYMNTS"
+  },
+  "video": "2026-12-15-07.mp4",
+  "publish_at": "2026-12-16T01:00:00+00:00"
+}
