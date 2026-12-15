@@ -38,7 +38,11 @@ for job in cfg.get("commons", []):
             else:
                 params = {"action": "query", "format": "json", "generator": "search", "gsrsearch": q, "gsrnamespace": 6, "gsrlimit": 50,
                           "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": cfg.get("thumb", 1400), **cont}
-            j = get(api, params=params).json()
+            for _try in range(5):
+                j = get(api, params=params).json()
+                if "error" in j or ("query" not in j and "continue" not in j and not pages):
+                    print("WARN commons", cat or q, str(j)[:300]); time.sleep(20 * (_try + 1)); continue
+                break
             pages.update(j.get("query", {}).get("pages", {}))
             if "continue" in j: cont = j["continue"]
             else: break
