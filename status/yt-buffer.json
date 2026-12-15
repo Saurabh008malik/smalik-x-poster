@@ -525,11 +525,23 @@
    "channel": "lamplight",
    "slot": "2026-12-26",
    "title": "Solomon for Sleep: Wisdom, the Temple and a Time for Everything",
-   "status": "made-in-progress",
+   "status": "ready-cloud",
    "work_branch": "work-lamplight-solomon",
    "repo_folder": "lamplight/v12",
    "started": "2026-12-15",
-   "playlist": "Bible Stories for Sleep"
+   "playlist": "Bible Stories for Sleep",
+   "backup_branch": "backup-lamplight-solomon",
+   "drive_folder": "YouTube 2-week buffer/Lamplight Scripture/2026-12-26 Solomon for Sleep: Wisdom, the Temple and a Time for Everything",
+   "drive_folder_id": "1W17uPo9xLTT9VHGzWsJKb9Tiv2mVpVmN",
+   "duration": "3:03:28",
+   "schedule_utc": "2026-12-26T00:00:00Z",
+   "shorts": [
+    "lamplight-60",
+    "lamplight-61",
+    "lamplight-62",
+    "lamplight-63"
+   ],
+   "finished": "2026-12-15"
   }
  ],
  "updated": "2026-12-15",
