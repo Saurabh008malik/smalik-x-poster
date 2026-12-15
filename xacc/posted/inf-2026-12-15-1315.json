@@ -1,0 +1,13 @@
+{
+ "text": "𝗖𝗛𝗜𝗣𝗦: Neuralwatt says smarter GPU power use could double AI inference capacity\n→ Software trims GPU power every 100 ms, within latency limits\n→ Trial with a US utility: 23.3% less power (company figure)\n→ $7M seed led by Blue Bear Capital",
+ "image": "inf-2026-12-15-1315.png",
+ "created_at": "2026-12-15T18:34:52+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2132907286444274098",
+ "posted_at": "2026-12-15T18:35:03.624539+00:00",
+ "confirmed_live": true
+}
