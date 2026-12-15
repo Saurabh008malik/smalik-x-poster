@@ -1,0 +1,70 @@
+{
+ "hook": "Why did a queen cross Arabia?",
+ "title": "The Queen of Sheba Visits Solomon: Not Even Half Was Told Me (1 Kings 10)",
+ "tags": [
+  "queen of sheba",
+  "king solomon",
+  "1 kings 10",
+  "sheba",
+  "bible story"
+ ],
+ "text": "Far to the south, in Sheba, the land of frankincense, a queen heard of King Solomon's wisdom. So she set out for Jerusalem with a very great caravan, camels carrying spices, gold and precious stones. She came to test him with hard questions, and she talked with him about all that was in her heart. Solomon answered all her questions. When she had seen it all, she said, I didn't believe the words until I came and my eyes had seen it. Behold, not even half was told me! Then she turned, and went home to her own land.",
+ "source": "solomon s3",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp12/simg/s3_qe_026.jpg",
+  "/home/claude/lamp12/simg/s3_qe_030.jpg",
+  "/home/claude/lamp12/simg/s3_ks_024.jpg",
+  "/home/claude/lamp12/simg/s3_qe_028.jpg"
+ ],
+ "long_title": "Solomon for Sleep: Wisdom, the Temple and a Time for Everything",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s3_qe_026.jpg",
+   "title": "File:Salomo ontvangt de koningin van Seba, RP-P-OB-16.180.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomo_ontvangt_de_koningin_van_Seba,_RP-P-OB-16.180.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Queen of Sheba engraving",
+   "width": 7734,
+   "height": 5206,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s3_qe_030.jpg",
+   "title": "File:Koningin van Seba brengt Salomo geschenken, RP-P-OB-42.618.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koningin_van_Seba_brengt_Salomo_geschenken,_RP-P-OB-42.618.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Queen of Sheba engraving",
+   "width": 6154,
+   "height": 4562,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s3_ks_024.jpg",
+   "title": "File:Salomo ontvangt de koningin van Seba De Koningin van Scheba komt om Salomon te sien. (titel op object), RP-P-OB-67.894.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomo_ontvangt_de_koningin_van_Seba_De_Koningin_van_Scheba_komt_om_Salomon_te_sien._(titel_op_object),_RP-P-OB-67.894.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Koningin van Scheba Salomo prent",
+   "width": 6574,
+   "height": 5544,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s3_qe_028.jpg",
+   "title": "File:Salomo ontvangt de koningin van Seba Geschiedenis van Salomo (serietitel) Theatrum biblicum (..) (serietitel), RP-P-OB-9363.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomo_ontvangt_de_koningin_van_Seba_Geschiedenis_van_Salomo_(serietitel)_Theatrum_biblicum_(..)_(serietitel),_RP-P-OB-9363.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Queen of Sheba engraving",
+   "width": 6520,
+   "height": 5102,
+   "asset_set": "sol_shorts"
+  }
+ ]
+}

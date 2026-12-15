@@ -1,0 +1,81 @@
+{
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "hook": "Under His Wings",
+ "title": "Under His Wings: Ruth in the Barley Field (Ruth 2)",
+ "source": "ruth ch3",
+ "text": "A poor foreigner was gleaning at the edge of a barley field. When she asked the owner why he was so kind to her, he answered. Boaz answered her, I have been told all about what you have done for your mother-in-law since the death of your husband, and how you have left your father, your mother, and the land of your birth, and have come to a people that you didn't know before. May the Lord repay your work, and a full reward be given to you from the Lord, the God of Israel, under whose wings you have come to take refuge.",
+ "images": [
+  "/home/claude/lamp12/simg/lamplight-40_rg_016.jpg",
+  "/home/claude/lamp12/simg/lamplight-40_gl_029.jpg",
+  "/home/claude/lamp12/simg/lamplight-40_rg_021.jpg",
+  "/home/claude/lamp12/simg/lamplight-40_rb_014.jpg",
+  "/home/claude/lamp12/simg/lamplight-40_gl_036.jpg"
+ ],
+ "tags": [
+  "book of ruth",
+  "ruth and boaz",
+  "ruth 2:12",
+  "barley harvest"
+ ],
+ "image_sources": [
+  {
+   "file": "lamplight-40_rg_016.jpg",
+   "title": "File:Boaz ontmoet Ruth bij de oogst van gerst, RP-P-OB-4511P(R).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boaz_ontmoet_Ruth_bij_de_oogst_van_gerst,_RP-P-OB-4511P(R).jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Ruth gleaning",
+   "width": 4400,
+   "height": 3158,
+   "asset_set": "remake_1215"
+  },
+  {
+   "file": "lamplight-40_gl_029.jpg",
+   "title": "File:Jean-François Millet - Gleaners - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-François_Millet_-_Gleaners_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Jean-François Millet",
+   "query": "gleaners painting",
+   "width": 5357,
+   "height": 4009,
+   "asset_set": "remake_1215"
+  },
+  {
+   "file": "lamplight-40_rg_021.jpg",
+   "title": "File:Ruth verzamelt aren op de akker van Boaz, RP-P-2019-3286.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruth_verzamelt_aren_op_de_akker_van_Boaz,_RP-P-2019-3286.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Ruth gleaning",
+   "width": 3896,
+   "height": 6002,
+   "asset_set": "remake_1215"
+  },
+  {
+   "file": "lamplight-40_rb_014.jpg",
+   "title": "File:Schnorr von Carolsfeld - Ruth und Boas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schnorr_von_Carolsfeld_-_Ruth_und_Boas.jpg",
+   "license": "Public domain",
+   "artist": "Julius Schnorr von Carolsfeld",
+   "query": "Ruth Boaz painting",
+   "width": 2294,
+   "height": 1947,
+   "asset_set": "remake_1215"
+  },
+  {
+   "file": "lamplight-40_gl_036.jpg",
+   "title": "File:Jules Adolphe Aimé Louis Breton, The Gleaners, 1854. National Gallery of Ireland.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jules_Adolphe_Aimé_Louis_Breton,_The_Gleaners,_1854._National_Gallery_of_Ireland.jpg",
+   "license": "Public domain",
+   "artist": "Jules Breton",
+   "query": "gleaners painting",
+   "width": 3000,
+   "height": 2013,
+   "asset_set": "remake_1215"
+  }
+ ],
+ "channel": "lamplight",
+ "long_title": "Ruth and Esther: Two Women of Quiet Courage"
+}

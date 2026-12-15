@@ -1,0 +1,82 @@
+{
+ "hook": "A temple built without one hammer heard?",
+ "title": "No Hammer Was Heard: How Solomon's Temple Was Built (1 Kings 6:7)",
+ "tags": [
+  "solomons temple",
+  "first temple",
+  "1 kings 6",
+  "king solomon",
+  "bible history"
+ ],
+ "text": "Solomon's temple in Jerusalem took seven years to build. Cedar from the mountains of Lebanon, great stones from the hills, gold on the walls. But the book of First Kings records a strange and peaceful detail. The stones were prepared at the quarry, before they were brought to the site. And no hammer or ax or any tool of iron was heard in the house while it was under construction. Block by block, it rose in near silence. Inside, the cedar walls were carved with cherubim, palm trees and open flowers, like a garden. A house of prayer, built quietly.",
+ "source": "solomon s2",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp12/simg/s2_tp_046.jpg",
+  "/home/claude/lamp12/simg/s2_sq_038.jpg",
+  "/home/claude/lamp12/simg/s2_sm_034.jpg",
+  "/home/claude/lamp12/simg/s2_tp_042.jpg",
+  "/home/claude/lamp12/simg/s2_tp_039.jpg"
+ ],
+ "long_title": "Solomon for Sleep: Wisdom, the Temple and a Time for Everything",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s2_tp_046.jpg",
+   "title": "File:Salomo laat de tempel bouwen Geschiedenis van Salomo (serietitel) Theatrum biblicum (..) (serietitel), RP-P-1904-3538.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomo_laat_de_tempel_bouwen_Geschiedenis_van_Salomo_(serietitel)_Theatrum_biblicum_(..)_(serietitel),_RP-P-1904-3538.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Temple Solomon Salomo tempel prent",
+   "width": 6568,
+   "height": 5368,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s2_sq_038.jpg",
+   "title": "File:Abraham Teerlink - Gezicht op een steengroeve te Bellevillé - DM-878-175 - Dordrechts Museum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abraham_Teerlink_-_Gezicht_op_een_steengroeve_te_Bellevillé_-_DM-878-175_-_Dordrechts_Museum.jpg",
+   "license": "Public domain",
+   "artist": "Abraham Teerlink",
+   "query": "stone quarry painting 19th century",
+   "width": 2574,
+   "height": 1977,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s2_sm_034.jpg",
+   "title": "File:Meister des Vergilius Vaticanus 002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Meister_des_Vergilius_Vaticanus_002.jpg",
+   "license": "Public domain",
+   "artist": "\nMeister des Vergilius Vaticanus",
+   "query": "stonemasons medieval building painting",
+   "width": 2024,
+   "height": 1937,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s2_tp_042.jpg",
+   "title": "File:Bouw van de tempel van Salomo, RP-P-1896-A-19368-2974.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bouw_van_de_tempel_van_Salomo,_RP-P-1896-A-19368-2974.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Temple Solomon Salomo tempel prent",
+   "width": 7830,
+   "height": 3508,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s2_tp_039.jpg",
+   "title": "File:Gezicht op de binnenplaats van de Tempel van Salomo A view of the inside of the Court of the Priests in Salomons Temple (..) (titel op object), RP-P-1932-443.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_binnenplaats_van_de_Tempel_van_Salomo_A_view_of_the_inside_of_the_Court_of_the_Priests_in_Salomons_Temple_(..)_(titel_op_object),_RP-P-1932-443.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Temple Solomon Salomo tempel prent",
+   "width": 8176,
+   "height": 5040,
+   "asset_set": "sol_shorts"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "hook": "Solomon's name is on a psalm about sleep",
+ "title": "He Gives Sleep to His Loved Ones (Psalm 127)",
+ "tags": [
+  "psalm 127",
+  "bible verse for sleep",
+  "king solomon",
+  "unless the lord builds the house",
+  "psalms"
+ ],
+ "text": "Psalm one hundred twenty-seven is one of the songs pilgrims sang on the road to Jerusalem, and its heading gives it Solomon's name. The king remembered for building the temple speaks about building. Unless the Lord builds the house, they labor in vain who build it. It is vain for you to rise up early, to stay up late, eating the bread of toil, for he gives sleep to his loved ones. And here is a lovely detail. As a baby, Solomon was given a second name, Jedidiah, beloved of the Lord. The word for loved ones in this psalm comes from the same Hebrew root. Rest is a gift.",
+ "source": "solomon s4",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp12/simg/s4_il_062.jpg",
+  "/home/claude/lamp12/simg/s4_nm_033.jpg",
+  "/home/claude/lamp12/simg/s4_ak_021.jpg",
+  "/home/claude/lamp12/simg/s4_ai_000.jpg",
+  "/home/claude/lamp12/simg/s4_ht_005.jpg"
+ ],
+ "long_title": "Solomon for Sleep: Wisdom, the Temple and a Time for Everything",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s4_il_062.jpg",
+   "title": "File:Konstantin Dydyshko - Evening Bells.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Konstantin_Dydyshko_-_Evening_Bells.jpg",
+   "license": "Public domain",
+   "artist": "Konstantin Vikent'evic Dydysko",
+   "query": "Isaac Levitan evening river",
+   "width": 6550,
+   "height": 5047,
+   "asset_set": "psalms3"
+  },
+  {
+   "file": "s4_nm_033.jpg",
+   "title": "File:Alphonse Osbert - Solitude.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alphonse_Osbert_-_Solitude.jpg",
+   "license": "Public domain",
+   "artist": "Alphonse Osbert",
+   "query": "night sky moon landscape painting",
+   "width": 6679,
+   "height": 4336,
+   "asset_set": "sol6"
+  },
+  {
+   "file": "s4_ak_021.jpg",
+   "title": "File:0843Ha. Kuindzhi A.I. Elbrus. Moonlit Night, 1890-1895.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0843Ha._Kuindzhi_A.I._Elbrus._Moonlit_Night,_1890-1895.jpg",
+   "license": "Public domain",
+   "artist": "Arkhip Kuindzhi",
+   "query": "Arkhip Kuindzhi moonlit night",
+   "width": 3677,
+   "height": 2429,
+   "asset_set": "psalms3"
+  },
+  {
+   "file": "s4_ai_000.jpg",
+   "title": "File:Aivasovsky Ivan Constantinovich The Harbor At Odessa On The Black Sea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aivasovsky_Ivan_Constantinovich_The_Harbor_At_Odessa_On_The_Black_Sea.jpg",
+   "license": "Public domain",
+   "artist": "Ivan Aivazovsky",
+   "query": "Ivan Aivazovsky moonlit night sea",
+   "width": 2632,
+   "height": 1600,
+   "asset_set": "psalms3"
+  },
+  {
+   "file": "s4_ht_005.jpg",
+   "title": "File:Hans Thoma 16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Thoma_16.jpg",
+   "license": "Public domain",
+   "artist": "Hans Thoma",
+   "query": "Hans Thoma landscape",
+   "width": 7196,
+   "height": 5814,
+   "asset_set": "psalms4"
+  }
+ ]
+}

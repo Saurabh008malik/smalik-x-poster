@@ -1,0 +1,82 @@
+{
+ "hook": "One baby, two mothers, and a sword",
+ "title": "The Judgment of Solomon: Two Mothers and One Baby (1 Kings 3)",
+ "tags": [
+  "judgment of solomon",
+  "king solomon",
+  "wisdom of solomon",
+  "1 kings 3",
+  "bible story"
+ ],
+ "text": "Two women stood before King Solomon with one living baby between them. Each had given birth, three days apart, and in the night one baby had died. Now both said the living child was theirs, and there were no witnesses. So the young king said, Bring me a sword. Divide the living child in two, and give half to each. One woman cried out, Oh, my lord, give her the living child, and in no way kill him! The other said, He shall be neither mine nor yours. Divide him. And Solomon said, Give her the living child, and definitely do not kill him. She is his mother. All Israel heard of it, and saw the wisdom of God in him.",
+ "source": "solomon s1",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp12/simg/s1_jg_012.jpg",
+  "/home/claude/lamp12/simg/s1_us_002.jpg",
+  "/home/claude/lamp12/simg/s1_us_008.jpg",
+  "/home/claude/lamp12/simg/s1_us_005.jpg",
+  "/home/claude/lamp12/simg/s1_jg_019.jpg"
+ ],
+ "long_title": "Solomon for Sleep: Wisdom, the Temple and a Time for Everything",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s1_jg_012.jpg",
+   "title": "File:Le Jugement de Salomon - 1649 - Nicolas Poussin - Louvre - INV 7277 ; MR 2316 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Jugement_de_Salomon_-_1649_-_Nicolas_Poussin_-_Louvre_-_INV_7277_;_MR_2316_(2).jpg",
+   "license": "Public domain",
+   "artist": "Nicolas Poussin",
+   "query": "jugement de Salomon",
+   "width": 6000,
+   "height": 4020,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s1_us_002.jpg",
+   "title": "File:Conrad Schnitt - Das Urteil Salomos, Inv. 1531.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conrad_Schnitt_-_Das_Urteil_Salomos,_Inv._1531.jpg",
+   "license": "Public domain",
+   "artist": "Creator:Konrad Schnitt",
+   "query": "Urteil Salomos",
+   "width": 4852,
+   "height": 6415,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s1_us_008.jpg",
+   "title": "File:Attributed to Lucas Cranach the Elder (1472-1553) - The Judgement of Solomon - RCIN 406032 - Royal Collection.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Attributed_to_Lucas_Cranach_the_Elder_(1472-1553)_-_The_Judgement_of_Solomon_-_RCIN_406032_-_Royal_Collection.jpg",
+   "license": "Public domain",
+   "artist": "Lucas Cranach the Elder and workshop",
+   "query": "Urteil Salomos",
+   "width": 2000,
+   "height": 1536,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s1_us_005.jpg",
+   "title": "File:Hans Süß von Kulmbach - Das Urteil des Salomo (Getty Center).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Süß_von_Kulmbach_-_Das_Urteil_des_Salomo_(Getty_Center).jpg",
+   "license": "Public domain",
+   "artist": "Hans von Kulmbach",
+   "query": "Urteil Salomos",
+   "width": 3714,
+   "height": 3690,
+   "asset_set": "sol_shorts"
+  },
+  {
+   "file": "s1_jg_019.jpg",
+   "title": "File:Tapisserie \"Le jugement de Salomon\" 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tapisserie_\"Le_jugement_de_Salomon\"_03.jpg",
+   "license": "Public domain",
+   "artist": "Paralacre",
+   "query": "jugement de Salomon",
+   "width": 4320,
+   "height": 3240,
+   "asset_set": "sol_shorts"
+  }
+ ]
+}
