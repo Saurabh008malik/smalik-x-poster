@@ -15,10 +15,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [card] score 0.0 | 𝗞𝗔𝗧𝗢-𝗦𝗧𝗔𝗙𝗙𝗢𝗥𝗗 𝟰/𝟭𝟵! 🔥 | 2026-12-01-evening
 - [reel] score 0.0 | 𝗖𝗔𝗣𝗧𝗔𝗜𝗡 𝗥𝗘𝗧𝗜𝗥𝗘𝗗 𝗢𝗨𝗧! 😳🔥 | 2026-12-01-evening-reel
-- [card] score 0.0 | 𝗕𝗔𝗔𝗥𝗜𝗦𝗛 𝗡𝗘 𝗕𝗔𝗖𝗛𝗔𝗬𝗔 𝗧𝗘𝗦𝗧! 🌧️🇮🇳 | 2026-12-01-flash-0900
+- [card] score 0.0 | 𝗝𝗔𝗡𝗦𝗘𝗡 𝗡𝗘 𝗜𝗣𝗟 𝗦𝗘 𝗥𝗘𝗧𝗜𝗥𝗘𝗠𝗘𝗡𝗧 𝗟𝗜𝗬𝗔! 😳 | 2026-12-01-flash-2100
 
 ## Average score by format
 
 - reel: 0.2 over 63 posts
-- card: 0.0 over 83 posts
+- card: 0.0 over 84 posts
 - text: 0.0 over 5 posts
