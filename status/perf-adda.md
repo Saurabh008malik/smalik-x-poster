@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗖𝗼𝗺𝗺𝗲𝗻𝘁𝘀 𝗺𝗲𝗶𝗻 𝗳𝗮𝗹𝘁𝘂 𝗯𝗮𝗮𝘁 𝗿𝗼𝗸𝗻𝗲 𝗸𝗮 𝘁𝗮𝗿𝗶𝗸𝗮 🛡️ | 2026-12-02-01
-- [reel] score 0.0 | 𝗗𝗮𝘆 𝟭𝟵: 𝗖𝗼𝗺𝗺𝗲𝗻𝘁𝘀 𝘀𝗲 𝗻𝗲𝘅𝘁 𝘃𝗶𝗱𝗲𝗼 𝗸𝗮 𝗶𝗱𝗲𝗮 𝗻𝗶𝗸𝗮𝗮𝗹𝗼 💡 | 2026-12-02-02
 - [card] score 0.0 | 𝗖𝗵𝗮𝗽𝘁𝗲𝗿𝘀 𝗹𝗮𝗴𝗮𝗻𝗲 𝗸𝗲 𝟰 𝗿𝘂𝗹𝗲𝘀, 𝘃𝗮𝗿𝗻𝗮 𝗸𝗮𝗺 𝗻𝗮𝗵𝗶 𝗸𝗮𝗿𝘁𝗲 📑 | 2026-12-03-01
+- [reel] score 0.0 | 𝗗𝗮𝘆 𝟮𝟬: 𝗣𝗶𝗻𝗻𝗲𝗱 𝗰𝗼𝗺𝗺𝗲𝗻𝘁 𝗹𝗮𝗴𝗮𝗼 📌 | 2026-12-03-02
+- [reel] score 0.0 | 𝗦𝗵𝗼𝗿𝘁𝘀 𝗺𝗲𝗶𝗻 𝗴𝗮𝗮𝗻𝗮 𝗸𝗶𝘁𝗻𝗮 𝗰𝗵𝗮𝗹𝘁𝗮 𝗵𝗮𝗶? 🎵 | 2026-12-03-03
 
 ## Average score by format
 
-- reel: 0.6 over 33 posts
+- reel: 0.5 over 33 posts
 - card: 0.0 over 10 posts
