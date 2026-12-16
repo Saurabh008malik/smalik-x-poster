@@ -15,7 +15,7 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [card] score 0.0 | 𝗦𝗔𝗥𝗙𝗔𝗥𝗔𝗭 𝗞𝗔 𝟭𝟯 𝗚𝗘𝗡𝗗 𝗠𝗘𝗜𝗡 𝗙𝗜𝗙𝗧𝗬! 🔥 | 2026-12-02-evening
 - [reel] score 0.0 | 𝟭𝟯 𝗚𝗘𝗡𝗗, 𝟱𝟮 𝗥𝗨𝗡! 😳🔥 | 2026-12-02-evening-reel
-- [card] score 0.0 | 𝗪𝗛𝗘𝗘𝗟𝗖𝗛𝗔𝗜𝗥 𝗖𝗥𝗜𝗖𝗞𝗘𝗧 𝗞𝗔 𝗡𝗔𝗬𝗔 𝗞𝗔𝗗𝗔𝗠! ♿🏏 | 2026-12-02-flash-0900
+- [card] score 0.0 | 𝗧𝟮𝟬 𝗞𝗔 𝗡𝗔𝗬𝗔 𝗪𝗢𝗥𝗟𝗗 𝗥𝗘𝗖𝗢𝗥𝗗! 🔥 | 2026-12-02-flash-2100
 
 ## Average score by format
 
