@@ -1,0 +1,13 @@
+{
+  "caption": "Student loan wage garnishment is paused, for now. 🎓\nThe Education Department stopped it in January 2026 and hasn't set a restart date, though news reports say it could return.\nIf you're in default, contacting your loan servicer now is better than waiting for a notice.\nAre you sure you know your loan's status?",
+  "first_comment": "Have you checked your loan status on studentaid.gov lately? 👇",
+  "sources": [
+    "https://www.forbes.com/sites/adamminsky/2026/12/16/11-million-student-loan-borrowers-in-danger-as-education-department-hedges-on-wage-garnishment/",
+    "pattern: Reassurance list"
+  ],
+  "instagram": {
+    "first_comment": "Share with someone with student loans. @paychecktruths"
+  },
+  "image": "2026-12-17-08.jpg",
+  "publish_at": "2026-12-17T18:00:00+00:00"
+}
