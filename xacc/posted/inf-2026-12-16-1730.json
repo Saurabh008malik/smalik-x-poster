@@ -1,0 +1,13 @@
+{
+ "text": "𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: Google unveils Gemini Titanium, a cybersecurity model\n→ 5 outside researchers found 100+ unknown critical bugs in 48 hours (per Google)\n→ Restricted access for approved security groups; no price\n→ Not planned as a mainstream Gemini model",
+ "image": "inf-2026-12-16-1730.png",
+ "created_at": "2026-12-16T22:39:42+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2133331296180945060",
+ "posted_at": "2026-12-16T22:39:55.446239+00:00",
+ "confirmed_live": true
+}
