@@ -7,15 +7,15 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [reel] score 1.0 | Gas fell about 15% in a month. ⛽ | likes 1, comments 0, shares 0, saves 0, views - | 2026-12-04-01
 - [card] score 0.0 | Signs you're doing better than you think: ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-08
+- [reel] score 0.0 | 58%. 🎄 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-07
 - [card] score 0.0 | If a bill goes up, try this 3-step script. 📞 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-06
 - [reel] score 0.0 | $186 a month. 🚗 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-05
-- [text] score 0.0 | Confession time. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-04
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | Layoff announcements are way down from a year ago. 📉 | 2026-12-01-07
 - [reel] score 0.0 | The 3.6% Social Security raise for 2027 sounds big. 💸 | 2026-12-02-01
 - [card] score 0.0 | Credit card debt just hit a record $1.29 trillion. 💳 | 2026-12-02-02
+- [reel] score 0.0 | Myth: layoffs keep setting new records. 📉 | 2026-12-02-03
 
 ## Average score by format
 
