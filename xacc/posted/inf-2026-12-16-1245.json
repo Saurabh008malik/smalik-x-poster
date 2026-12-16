@@ -1,0 +1,13 @@
+{
+ "text": "𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: Anthropic and Arm expand a standard for AI agents to run devices\n→ Arm helped scale it from single devices to fleets\n→ Reaches low-power chips; Infineon, NXP, Universal Robots, AWS join\n→ Research preview; open source planned",
+ "image": "inf-2026-12-16-1245.png",
+ "created_at": "2026-12-16T18:05:02+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.anthropic.com/news/model-hardware-standard-arm"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2133262162223075639",
+ "posted_at": "2026-12-16T18:05:12.631438+00:00",
+ "confirmed_live": true
+}
