@@ -1868,9 +1868,14 @@
     ],
     "hook": "But if not",
     "source": "daniel ch5",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-07"
+    "remade": "2026-12-07",
+    "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions | Bible Stories for Sleep",
+    "video_id": "EgcGp3LUfIc",
+    "posted_at": "2026-12-16T01:36:52+00:00",
+    "long_url": "https://youtu.be/S74uiT-KpWI",
+    "comment_done": true
   },
   {
     "id": "lamplight-34",
@@ -2248,9 +2253,14 @@
     ],
     "hook": "blacking",
     "source": "dickens ch03",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-07"
+    "remade": "2026-12-07",
+    "long_title": "Charles Dickens and the Story of A Christmas Carol | Biography for Sleep",
+    "video_id": "LF1FtHcbVM4",
+    "posted_at": "2026-12-16T01:36:58+00:00",
+    "long_url": "https://youtu.be/vxKCRzAq-A0",
+    "comment_done": true
   },
   {
     "id": "sleepy-36",
