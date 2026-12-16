@@ -19,5 +19,5 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Average score by format
 
-- reel: 0.5 over 33 posts
+- reel: 0.6 over 33 posts
 - card: 0.0 over 10 posts
