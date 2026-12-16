@@ -1,0 +1,22 @@
+{
+  "caption": "$19.1 trillion. 📊\nThat's total US household debt in Q3, per the New York Fed.\n5.0% of it was in some stage of delinquency, up 0.3 points from Q2.\nCollections stayed near historic lows.\nDoes that match what you see around you?",
+  "first_comment": "What feels heaviest right now: cards, car, or rent? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "https://bankingjournal.aba.com/2026/11/new-york-fed-total-household-debt-reached-19-1t-in-q3/",
+    "pattern: Story in one number"
+  ],
+  "instagram": {
+    "first_comment": "$19.1T household debt, 5.0% delinquent. Follow @creditscoretruths."
+  },
+  "card": {
+    "big": "$19.1T",
+    "kicker": "DEBT REALITY",
+    "headline": "US household debt, <em>one number</em>",
+    "sub": "5.0% in some stage of delinquency",
+    "theme": "blue",
+    "source": "Source: NY Fed"
+  },
+  "video": "2026-12-17-07.mp4",
+  "publish_at": "2026-12-18T01:00:00+00:00"
+}

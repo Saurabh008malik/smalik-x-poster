@@ -1,0 +1,21 @@
+{
+  "caption": "$1,000 on a card at 24% APR. 😳\nIf that balance just sits there for a year, that's roughly $240 in interest. That is simple math, and real bills vary with compounding and payments.\nNew-card offers averaged 24.00% at LendingTree in December.\nWould you send this to someone carrying a balance?",
+  "first_comment": "What would you do with $240? 👇",
+  "sources": [
+    "https://www.lendingtree.com/credit-cards/study/average-credit-card-interest-rate-in-america/",
+    "pattern: What it really costs"
+  ],
+  "instagram": {
+    "first_comment": "$1,000 at 24% is about $240 a year. Follow @creditscoretruths."
+  },
+  "card": {
+    "big": "$240",
+    "kicker": "DEBT REALITY",
+    "headline": "What <em>$1,000</em> on a 24% card costs a year",
+    "sub": "If the balance just sits there",
+    "theme": "red",
+    "source": "Source: LendingTree"
+  },
+  "video": "2026-12-17-05.mp4",
+  "publish_at": "2026-12-17T22:00:00+00:00"
+}

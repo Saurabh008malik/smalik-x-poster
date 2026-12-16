@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | More auto loans are going to lower-score borrowers. 📈 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-08
-- [reel] score 0.0 | A 10% credit card rate cap is still only a proposal. 📋 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-07
-- [card] score 0.0 | Free credit report check, takes 10 minutes. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-06
-- [reel] score 0.0 | Americans paid about $160 billion in credit card interest in 2024. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-05
-- [text] score 0.0 | Confession time. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-15-04
+- [card] score 0.0 | A payment plan isn't the same as a plan. 💡 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-08
+- [card] score 0.0 | Found an error on your credit report? Dispute it in two places. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-06
+- [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-04
+- [reel] score 0.0 | Myth: a fraud alert is permanent. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-03
+- [card] score 0.0 | People 60+ reported losing about $3 billion to fraud in 2025. 🚨 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-02
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 38 points. | 2026-12-02-01
-- [card] score 0.0 | The average rate on cards that actually carry a balance: 22.36%. | 2026-12-02-02
-- [reel] score 0.0 | Freezing your credit costs $0. | 2026-12-02-03
+- [reel] score 0.0 | $3,000 on a card at 22.36% APR. | 2026-12-02-05
+- [reel] score 0.0 | 66% of Gen Z uses buy now, pay later. | 2026-12-02-07
+- [reel] score 0.0 | 47% of buy-now-pay-later users say they paid a plan late in the past year. | 2026-12-03-01
 
 ## Average score by format
 
 - card: 0.0 over 30 posts
-- reel: 0.0 over 41 posts
 - text: 0.0 over 11 posts
+- reel: 0.0 over 41 posts

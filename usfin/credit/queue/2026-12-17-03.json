@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: paid late once, and it's gone after a month. ❌\nA late payment can stay on your report for 7 years, though its impact fades over time.\nThe best fix is not missing the next one.\nWhat's your system for due dates?",
+  "first_comment": "Do you use autopay or reminders? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/faq/negative-reasons/how-long-negative-information-remain-on-credit-report",
+    "pattern: Myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "7 years on the report. Impact fades. Follow @creditscoretruths."
+  },
+  "card": {
+    "big": "7 years",
+    "kicker": "CREDIT MYTH",
+    "headline": "A late payment can <em>linger</em> 7 years",
+    "sub": "Its impact fades as it ages",
+    "theme": "red",
+    "source": "Source: myFICO"
+  },
+  "video": "2026-12-17-03.mp4",
+  "publish_at": "2026-12-17T18:00:00+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "caption": "$100 million. 💥\nEquifax agreed to settle over a 2022 coding problem that may have pushed some scores more than 20 points too low. Equifax denies the allegations.\nClaims close Dec. 28, and you only qualify if you got a notice.\nDid one land in your spam folder?",
+  "first_comment": "Did you get an Equifax settlement notice? 👇",
+  "sources": [
+    "https://fortune.com/2026/12/15/equifax-credit-score-settlement-who-qualifies-how-to-get-paid/",
+    "https://www.cnbc.com/select/equifax-100-million-settlement/",
+    "pattern: Big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Claims close Dec. 28. Check your spam folder. Follow @creditscoretruths."
+  },
+  "card": {
+    "big": "$100M",
+    "kicker": "NEWS",
+    "headline": "Equifax <em>settlement</em> claims close Dec. 28",
+    "sub": "Est. $95–$280 each if you got a notice",
+    "theme": "blue",
+    "source": "Source: Fortune"
+  },
+  "video": "2026-12-17-01.mp4",
+  "publish_at": "2026-12-17T15:00:00+00:00"
+}

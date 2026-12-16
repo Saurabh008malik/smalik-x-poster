@@ -1,0 +1,22 @@
+{
+  "caption": "A score can be wrong. 🧾\nThe Equifax case covers March 17 to April 8, 2022, when plaintiffs say data sent to lenders was miscalculated.\nApplying for credit that spring isn't enough on its own. You need a notice and a claim ID.\nHave you ever found a mistake on your reports?",
+  "first_comment": "Have you checked all three reports this year? 👇",
+  "sources": [
+    "https://fortune.com/2026/12/15/equifax-credit-score-settlement-who-qualifies-how-to-get-paid/",
+    "https://www.cnbc.com/select/equifax-100-million-settlement/",
+    "pattern: Reassurance / news explainer"
+  ],
+  "instagram": {
+    "first_comment": "Check the claim ID on your notice. Follow @creditscoretruths."
+  },
+  "card": {
+    "big": "4M",
+    "kicker": "NEWS",
+    "headline": "About <em>4 million</em> people may be covered",
+    "sub": "Final approval hearing: Jan. 22, 2027",
+    "theme": "blue",
+    "source": "Source: Fortune"
+  },
+  "image": "2026-12-17-02.jpg",
+  "publish_at": "2026-12-17T12:00:00+00:00"
+}

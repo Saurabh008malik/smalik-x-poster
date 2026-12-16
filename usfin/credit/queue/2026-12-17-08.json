@@ -1,0 +1,22 @@
+{
+  "caption": "Lenders pay for your mortgage credit score. 🏠\nFICO is holding its mortgage score price at $10 for lenders in its Preferred Program for 2027. A lender group wants the Jan. 1 change delayed to April 1.\nNo word yet on a delay.\nDid you know lenders pay for your score?",
+  "first_comment": "Did you know lenders pay for your score? 👇",
+  "sources": [
+    "https://www.housingwire.com/articles/fico-preferred-program-analyst-reaction/",
+    "https://www.housingwire.com/articles/lenders-urge-fico-delay-new-credit-score-pricing/",
+    "pattern: News explainer"
+  ],
+  "instagram": {
+    "first_comment": "Lenders pay for scores. Follow @creditscoretruths."
+  },
+  "card": {
+    "big": "$10",
+    "kicker": "NEWS",
+    "headline": "FICO holds its <em>mortgage</em> score price for 2027",
+    "sub": "Lenders ask to delay the Jan. 1 change",
+    "theme": "blue",
+    "source": "Source: HousingWire"
+  },
+  "image": "2026-12-17-08.jpg",
+  "publish_at": "2026-12-17T18:00:00+00:00"
+}
