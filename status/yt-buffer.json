@@ -548,13 +548,24 @@
   {
    "channel": "sleepy",
    "slot": "2026-12-30",
-   "title": "Henry VIII (sleep biography)",
-   "status": "made-in-progress",
+   "title": "Henry VIII: The Golden Prince and His Six Queens",
+   "status": "ready-cloud",
    "work_branch": "work-sleepy-henry",
    "repo_folder": "sleepy/video14",
    "started": "2026-12-16",
    "playlist": "Kings & Queens for Sleep",
-   "topic_source": "Notion blueprint topic bank months 2-3 (Henry VIII, 172K elsewhere); Kings & Queens not used since Elizabeth I (12 Dec), no vidIQ"
+   "topic_source": "Notion blueprint topic bank months 2-3 (Henry VIII, 172K elsewhere); Kings & Queens not used since Elizabeth I (12 Dec), no vidIQ",
+   "backup_branch": "backup-sleepy-henry",
+   "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2026-12-30 Henry VIII: The Golden Prince and His Six Queens",
+   "drive_folder_id": "15VwxSAGO9c3pMvzGPbZu-2QvCs5IRaQg",
+   "duration": "2:17:01",
+   "schedule_utc": "2026-12-30T00:00:00Z",
+   "shorts": [
+    "sleepy-61",
+    "sleepy-62",
+    "sleepy-63"
+   ],
+   "finished": "2026-12-16"
   }
  ],
  "updated": "2026-12-16",

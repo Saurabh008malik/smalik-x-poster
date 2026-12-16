@@ -1,0 +1,112 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/hn/anim/title.mp4"
+ },
+ {
+  "t": 759.612,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch02.mp4"
+ },
+ {
+  "t": 1383.6870644193982,
+  "secs": 12.0,
+  "path": "/home/claude/hn/anim/q_mountjoy.mp4"
+ },
+ {
+  "t": 1457.9146666666666,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch03.mp4"
+ },
+ {
+  "t": 1771.0374829562593,
+  "secs": 12.0,
+  "path": "/home/claude/hn/anim/q_pastime.mp4"
+ },
+ {
+  "t": 2101.0386666666664,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch04.mp4"
+ },
+ {
+  "t": 2147.4834458107157,
+  "secs": 12.0,
+  "path": "/home/claude/hn/anim/q_noblest.mp4"
+ },
+ {
+  "t": 2758.181333333333,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch05.mp4"
+ },
+ {
+  "t": 3071.28880306777,
+  "secs": 20.0,
+  "path": "/home/claude/hn/anim/map1.mp4"
+ },
+ {
+  "t": 3436.0706666666665,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch06.mp4"
+ },
+ {
+  "t": 3727.050010173229,
+  "secs": 12.0,
+  "path": "/home/claude/hn/anim/q_levit.mp4"
+ },
+ {
+  "t": 4111.514666666666,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch07.mp4"
+ },
+ {
+  "t": 4283.8669928334575,
+  "secs": 12.0,
+  "path": "/home/claude/hn/anim/q_wolsey.mp4"
+ },
+ {
+  "t": 4798.0599999999995,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch08.mp4"
+ },
+ {
+  "t": 5064.6478337958015,
+  "secs": 12.0,
+  "path": "/home/claude/hn/anim/q_more.mp4"
+ },
+ {
+  "t": 5472.082666666666,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch09.mp4"
+ },
+ {
+  "t": 5523.953666851872,
+  "secs": 12.0,
+  "path": "/home/claude/hn/anim/q_jane.mp4"
+ },
+ {
+  "t": 6124.0199999999995,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch10.mp4"
+ },
+ {
+  "t": 6601.518801851851,
+  "secs": 20.0,
+  "path": "/home/claude/hn/anim/map2.mp4"
+ },
+ {
+  "t": 6821.381333333333,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch11.mp4"
+ },
+ {
+  "t": 7465.921333333333,
+  "secs": 7.0,
+  "path": "/home/claude/hn/anim/ch12.mp4"
+ },
+ {
+  "t": 7703.675483476373,
+  "secs": 12.0,
+  "path": "/home/claude/hn/anim/q_jewel.mp4"
+ }
+]

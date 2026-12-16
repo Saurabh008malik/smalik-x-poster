@@ -212,5 +212,12 @@
     "go_live": "2026-12-26T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 For everything there is a season, and he gives sleep to his loved ones. Which of Solomon's sayings has stayed with you the longest? And which Bible story should Lamplight Scripture tell next?",
     "done": false
+  },
+  {
+    "channel": "sleepy",
+    "title_contains": "Henry VIII: The Golden Prince",
+    "go_live": "2026-12-30T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 Henry the Eighth was born beside the river at Greenwich and loved music all his life; some songs from his court still carry his name. Which of his six queens would you like to hear more about? And who should The Sleepy Biographer tell next?",
+    "done": false
   }
 ]

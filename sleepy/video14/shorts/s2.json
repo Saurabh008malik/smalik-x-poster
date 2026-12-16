@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "A fountain here poured free wine",
+ "text": "In June, fifteen twenty, near Calais, two young kings met in an open field. Henry the Eighth of England and Francis the First of France each wanted to be the most magnificent prince in Europe. The English built a palace for the meeting, with walls of timber and painted canvas made to look like stone, and glass windows that glittered in the sun. In front of it stood a fountain running with red wine, and anyone could drink from it. Thousands of tents, many woven with real gold thread, covered the fields. For more than two weeks there were jousts, feasts and music. People called it the Field of the Cloth of Gold. Within a couple of years, the two kings were at war again.",
+ "images": [
+  "/home/claude/hn/shorts/imgt/s2f_010.jpg",
+  "/home/claude/hn/shorts/imgt/h7p_013.jpg",
+  "/home/claude/hn/shorts/imgt/s2f_011.jpg",
+  "/home/claude/hn/shorts/imgt/s2f_008.jpg"
+ ],
+ "long_title": "Henry VIII: The Golden Prince and His Six Queens",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s2f_010.jpg",
+   "title": "File:Portret van Frans I van Valois-Angoul\u00eame, RP-P-1976-275.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Frans_I_van_Valois-Angoul\u00eame,_RP-P-1976-275.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Francis I king of France portrait Titian",
+   "width": 3576,
+   "height": 4400,
+   "asset_set": "henry_shorts_a"
+  },
+  {
+   "file": "h7p_013.jpg",
+   "title": "File:Hans Holbein, the Younger, Around 1497-1543 - Portrait of Henry VIII of England - Google Art ProjectFXD.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger,_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_ProjectFXD.jpg",
+   "license": "Public domain",
+   "artist": "Hans Holbein the Younger",
+   "query": "Henry VIII Holbein portrait",
+   "width": 2994,
+   "height": 4203,
+   "asset_set": "hen7"
+  },
+  {
+   "file": "s2f_011.jpg",
+   "title": "File:Kopie nach Tiziano Vecellio, gen. Tizian - K\u00f6nig Franz I. von Frankreich - 2524 - Bavarian State Painting Collections.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kopie_nach_Tiziano_Vecellio,_gen._Tizian_-_K\u00f6nig_Franz_I._von_Frankreich_-_2524_-_Bavarian_State_Painting_Collections.jpg",
+   "license": "Public domain",
+   "artist": "After Titian",
+   "query": "Francis I king of France portrait Titian",
+   "width": 2241,
+   "height": 3000,
+   "asset_set": "henry_shorts_a"
+  },
+  {
+   "file": "s2f_008.jpg",
+   "title": "File:Francis I, King of Fran(ce) - Titian, pixt ; J. Heath, sculpt. LCCN2009631300.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Francis_I,_King_of_Fran(ce)_-_Titian,_pixt_;_J._Heath,_sculpt._LCCN2009631300.jpg",
+   "license": "Public domain",
+   "artist": "Heath, James, 1757-1834, engraver; Titian, approximately 1488-1576.",
+   "query": "Francis I king of France portrait Titian",
+   "width": 4840,
+   "height": 6029,
+   "asset_set": "henry_shorts_a"
+  }
+ ]
+}

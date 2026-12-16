@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "He watched his favourite ship sink",
+ "text": "In July, fifteen forty-five, a French fleet sailed into the Solent, off Portsmouth. King Henry the Eighth rode down to watch his navy meet it. That afternoon he stood at Southsea Castle, a fort he had built himself. Out on the water was the Mary Rose, the warship he had loved since the first years of his reign, now more than thirty years old, and heavy with guns. As she turned, she heeled over in the wind. Water poured in through her open gun ports, and within minutes she sank, in full view of the king. Most of the men on board were lost. She lay on the seabed for more than four hundred years, until she was raised in nineteen eighty-two.",
+ "images": [
+  "/home/claude/hn/shorts/imgt/s1m_000.jpg",
+  "/home/claude/hn/shorts/imgt/s3h_006.jpg",
+  "/home/claude/hn/shorts/imgt/s5p_000.jpg",
+  "/home/claude/hn/shorts/imgt/s5p_003.jpg",
+  "/home/claude/hn/shorts/imgt/s5p_004.jpg"
+ ],
+ "long_title": "Henry VIII: The Golden Prince and His Six Queens",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s1m_000.jpg",
+   "title": "File:AnthonyRoll-2 Mary Rose.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AnthonyRoll-2_Mary_Rose.jpg",
+   "license": "Public domain",
+   "artist": "Own scan. Photo by Gerry Bye. Original by Anthony Anthony.",
+   "query": "Mary Rose Anthony Roll",
+   "width": 4013,
+   "height": 2757,
+   "asset_set": "henry_shorts_a"
+  },
+  {
+   "file": "s3h_006.jpg",
+   "title": "File:Hans Holbein il Giovane, Enrico VIII, 1540. Galleria Barberini Roma -FG.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_il_Giovane,_Enrico_VIII,_1540._Galleria_Barberini_Roma_-FG.jpg",
+   "license": "CC0",
+   "artist": "Fabrizio Garrisi",
+   "query": "Henry VIII 1540 portrait",
+   "width": 3792,
+   "height": 4240,
+   "asset_set": "henry_shorts_b"
+  },
+  {
+   "file": "s5p_000.jpg",
+   "title": "File:Dominic Serres - Foudroyant and P\u00e9gase entering Portsmouth Harbour, 1782 - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Serres_-_Foudroyant_and_P\u00e9gase_entering_Portsmouth_Harbour,_1782_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Dominic Serres",
+   "query": "Portsmouth harbour 18th century painting",
+   "width": 4725,
+   "height": 3210,
+   "asset_set": "henry_shorts_c"
+  },
+  {
+   "file": "s5p_003.jpg",
+   "title": "File:A panorama of Portsmouth Harbour with men-o'-war and other shipping 2020 CKS 18361 0005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_panorama_of_Portsmouth_Harbour_with_men-o'-war_and_other_shipping_2020_CKS_18361_0005.jpg",
+   "license": "Public domain",
+   "artist": "Thomas Elliott",
+   "query": "Portsmouth harbour 18th century painting",
+   "width": 2262,
+   "height": 1460,
+   "asset_set": "henry_shorts_c"
+  },
+  {
+   "file": "s5p_004.jpg",
+   "title": "File:H.M.S. Woolwich under tow, 1795 2020 CKS 18361 0005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H.M.S._Woolwich_under_tow,_1795_2020_CKS_18361_0005.jpg",
+   "license": "Public domain",
+   "artist": "Thomas Elliott",
+   "query": "Portsmouth harbour 18th century painting",
+   "width": 2250,
+   "height": 1452,
+   "asset_set": "henry_shorts_c"
+  }
+ ]
+}

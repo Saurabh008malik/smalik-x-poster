@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Why are Henry's love letters in the Vatican?",
+ "text": "In the late fifteen twenties, King Henry the Eighth fell deeply in love with Anne Boleyn. Henry did not much enjoy writing letters, but he wrote to her again and again, some in French and some in English. He complained when she did not answer. He sent her venison from his hunting. On some letters he drew a little heart between his initials and hers. Seventeen of those letters survive today. And of all places, they are kept in the Vatican Library in Rome, home of the Pope who would not grant Henry the annulment he wanted. Nobody is quite sure how they got there.",
+ "images": [
+  "/home/claude/hn/shorts/imgt/s4a_010.jpg",
+  "/home/claude/hn/shorts/imgt/s4h_011.jpg",
+  "/home/claude/hn/shorts/imgt/s4a_009.jpg",
+  "/home/claude/hn/shorts/imgt/s4h_012.jpg",
+  "/home/claude/hn/shorts/imgt/s4a_008.jpg"
+ ],
+ "long_title": "Henry VIII: The Golden Prince and His Six Queens",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s4a_010.jpg",
+   "title": "File:Anne Boleyn from NPG.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anne_Boleyn_from_NPG.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "query": "Anne Boleyn portrait National Portrait Gallery",
+   "width": 2400,
+   "height": 3141,
+   "asset_set": "henry_shorts_b"
+  },
+  {
+   "file": "s4h_011.jpg",
+   "title": "File:Hever Castle in the County of Kent, from Edward Hasted's, The History and Topographical Survey of the County of Kent, vols. 1-3 MET DP-12696-051.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hever_Castle_in_the_County_of_Kent,_from_Edward_Hasted's,_The_History_and_Topographical_Survey_of_the_County_of_Kent,_vols._1-3_MET_DP-12696-051.jpg",
+   "license": "CC0",
+   "artist": "Richard Bernard Godfrey",
+   "query": "Hever Castle engraving",
+   "width": 3787,
+   "height": 2427,
+   "asset_set": "henry_shorts_b"
+  },
+  {
+   "file": "s4a_009.jpg",
+   "title": "File:Anne boleyn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anne_boleyn.jpg",
+   "license": "Public domain",
+   "artist": "\nUnknownUnknown , English",
+   "query": "Anne Boleyn portrait National Portrait Gallery",
+   "width": 2401,
+   "height": 3150,
+   "asset_set": "henry_shorts_b"
+  },
+  {
+   "file": "s4h_012.jpg",
+   "title": "File:Illustrated biography; or, Memoirs of the great and the good of all nations and all times; comprising sketches of eminent statesmen, philosophers, heroes, artists, reformers, philanthropists, (14759234956).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illustrated_biography;_or,_Memoirs_of_the_great_and_the_good_of_all_nations_and_all_times;_comprising_sketches_of_eminent_statesmen,_philosophers,_heroes,_artists,_reformers,_philanthropists,_(14759234956).jpg",
+   "license": "No restrictions",
+   "artist": "Savage, Charles C., 1820-1907",
+   "query": "Hever Castle engraving",
+   "width": 3614,
+   "height": 2144,
+   "asset_set": "henry_shorts_b"
+  },
+  {
+   "file": "s4a_008.jpg",
+   "title": "File:Wenceslas Hollar - Anne Boleyn cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Anne_Boleyn_cropped.jpg",
+   "license": "Public domain",
+   "artist": "Wenceslaus Hollar",
+   "query": "Anne Boleyn portrait National Portrait Gallery",
+   "width": 2499,
+   "height": 2512,
+   "asset_set": "henry_shorts_b"
+  }
+ ]
+}
