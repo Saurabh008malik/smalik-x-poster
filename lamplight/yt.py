@@ -215,7 +215,8 @@ def publish_one(it, token, queue=None):
     title = it["title"]
     if it["kind"] == "short" and "#shorts" not in title.lower():
         title = (title[:88] + " #Shorts").strip()
-    desc, comment = yt_promo.prepare(CHANNEL, it, queue or [it])
+    desc, _ = yt_promo.prepare(CHANNEL, it, queue or [it])
+    comment = it.get("comment") or ""
     body = {
         "snippet": {"title": title, "description": desc, "tags": it.get("tags", []),
                     "categoryId": it.get("category", "27"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
@@ -248,11 +249,48 @@ def publish_one(it, token, queue=None):
     return vid, notes
 
 
+def promo_comment_pending(q):
+    """Long videos that are now public, are the week's pick, and still need the weekly product comment.
+    YouTube refuses comments on private (scheduled) videos, so this waits until the video goes public."""
+    out = []
+    for it in q:
+        if not (it.get("done") and it.get("video_id") and it.get("kind") == "long") or it.get("promo_comment"):
+            continue
+        when = it.get("schedule_at") or it.get("posted_at")
+        if not when:
+            continue
+        t = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+        if t <= now() <= t + dt.timedelta(days=4) and yt_promo.is_weekly_pick(it, q) and (it.get("promo_tries", 0) < 6):
+            out.append(it)
+    return out
+
+
+def post_promo_comments(q, token):
+    h = {"Authorization": f"Bearer {token}"}
+    for it in promo_comment_pending(q):
+        text = yt_promo.comment_line(CHANNEL, it.get("schedule_at") or it.get("posted_at"))
+        try:
+            c = requests.post(f"{API}/commentThreads", params={"part": "snippet"}, headers={**h, "Content-Type": "application/json"},
+                              data=json.dumps({"snippet": {"videoId": it["video_id"], "topLevelComment": {"snippet": {"textOriginal": text}}}}),
+                              timeout=60)
+            ok = c.status_code in (200, 201)
+        except requests.RequestException:
+            ok = False
+        it["promo_tries"] = it.get("promo_tries", 0) + 1
+        if ok:
+            it["promo_comment"] = True
+        summary(f"{'✅' if ok else '❌'} {it['id']}: weekly product comment {'posted' if ok else 'failed'}")
+
+
 def publish():
     q = load()
     due = [it for it in q if is_due(it)][:MAX_PER_RUN]
-    if not due:
+    if not due and not promo_comment_pending(q):
         summary("Nothing due right now.")
+        return
+    if not due:
+        post_promo_comments(q, hook("token")["token"])
+        save(q)
         return
     token = None
     for it in due:
@@ -263,7 +301,6 @@ def publish():
                 summary(f"Posting to **{j['channel']}**")
             vid, notes = publish_one(it, token, q)
             it["promo_desc"] = it.get("kind") == "long"
-            it["promo_comment"] = yt_promo.PRODUCTS[CHANNEL]["name"] in yt_promo.prepare(CHANNEL, it, q)[1]
             it["done"], it["video_id"], it["url"] = True, vid, f"https://youtu.be/{vid}"
             it["posted_at"] = now().isoformat(timespec="seconds")
             summary(f"✅ **{it['title']}** → https://youtu.be/{vid} ({', '.join(notes)})")
@@ -277,7 +314,7 @@ def publish():
 
 def promo_backfill():
     """One-time + safe to re-run: adds the own-product line to long videos already uploaded (if missing),
-    and the weekly product comment on long videos that are still scheduled. Approved by Saurabh 17 Dec 2026."""
+    descriptions only (the weekly product comment is posted by publish once the video is public). Approved 17 Dec 2026."""
     q = load()
     j = hook("token")
     h = {"Authorization": f"Bearer {j['token']}"}
@@ -305,17 +342,6 @@ def promo_backfill():
                         continue
                 it["promo_desc"] = True
                 summary(f"✅ {it['id']}: product line in description")
-            still_scheduled = it.get("schedule_at") and it["schedule_at"] > now().isoformat()
-            if still_scheduled and not it.get("promo_comment") and yt_promo.is_weekly_pick(it, q):
-                text = yt_promo.comment_line(CHANNEL, it["schedule_at"])
-                c = requests.post(f"{API}/commentThreads", params={"part": "snippet"}, headers={**h, "Content-Type": "application/json"},
-                                  data=json.dumps({"snippet": {"videoId": it["video_id"], "topLevelComment": {"snippet": {"textOriginal": text}}}}),
-                                  timeout=60)
-                if c.status_code in (200, 201):
-                    it["promo_comment"] = True
-                    summary(f"✅ {it['id']}: weekly product comment posted")
-                else:
-                    summary(f"❌ {it['id']}: comment failed ({c.status_code})")
         except requests.RequestException as e:
             summary(f"❌ {it['id']}: {e}")
         save(q)
@@ -325,6 +351,7 @@ def promo_backfill():
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "due":
-        print(sum(1 for it in load() if is_due(it)))
+        q = load()
+        print(sum(1 for it in q if is_due(it)) + len(promo_comment_pending(q)))
     else:
         {"whoami": whoami, "publish": publish, "promo-backfill": promo_backfill, "tokentest": tokentest, "uploadtest": uploadtest}[cmd]()
