@@ -370,7 +370,9 @@
     "video_id": "L0Jx9sYfkys",
     "posted_at": "2026-12-03T01:45:20+00:00",
     "long_url": "https://youtu.be/dPbUTW_jKpo",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "dPbUTW_jKpo"
   },
   {
     "id": "lamplight-13",
@@ -610,7 +612,9 @@
     "video_id": "nBIz3EUyzGE",
     "posted_at": "2026-12-02T01:58:44+00:00",
     "long_url": "https://youtu.be/Ct3CDo4hROU",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "Ct3CDo4hROU"
   },
   {
     "id": "lamplight-21",
@@ -640,7 +644,9 @@
     "video_id": "zHGFD6fbQkU",
     "posted_at": "2026-12-04T01:38:19+00:00",
     "long_url": "https://youtu.be/Ct3CDo4hROU",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "Ct3CDo4hROU"
   },
   {
     "id": "lamplight-22",
@@ -670,7 +676,9 @@
     "video_id": "hU-hJ6vsqik",
     "posted_at": "2026-12-05T02:09:40+00:00",
     "long_url": "https://youtu.be/Ct3CDo4hROU",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "Ct3CDo4hROU"
   },
   {
     "id": "lamplight-23",
@@ -700,7 +708,9 @@
     "video_id": "wpGzh1Ggk5Q",
     "posted_at": "2026-12-06T02:09:58+00:00",
     "long_url": "https://youtu.be/Ct3CDo4hROU",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "Ct3CDo4hROU"
   },
   {
     "id": "lamplight-24",
@@ -1331,7 +1341,9 @@
     "video_id": "uGQuqtXW-7I",
     "posted_at": "2026-12-02T01:58:49+00:00",
     "long_url": "https://youtu.be/7Ndj1EozRC0",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "7Ndj1EozRC0"
   },
   {
     "id": "lamplight-25",
@@ -1488,7 +1500,9 @@
     "video_id": "K0-JVBwfM-Q",
     "posted_at": "2026-12-03T01:45:34+00:00",
     "long_url": "https://youtu.be/E_GCDAMON5Q",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "E_GCDAMON5Q"
   },
   {
     "id": "sleepy-23",
@@ -1520,7 +1534,9 @@
     "video_id": "uTnc4NLl-58",
     "posted_at": "2026-12-04T01:38:27+00:00",
     "long_url": "https://youtu.be/E_GCDAMON5Q",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "E_GCDAMON5Q"
   },
   {
     "id": "sleepy-24",
@@ -1552,7 +1568,9 @@
     "video_id": "0Tw_dHtehA8",
     "posted_at": "2026-12-05T01:40:28+00:00",
     "long_url": "https://youtu.be/E_GCDAMON5Q",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "E_GCDAMON5Q"
   },
   {
     "id": "sleepy-25",
@@ -1583,7 +1601,9 @@
     "video_id": "pA-p2hIaeEk",
     "posted_at": "2026-12-06T01:39:41+00:00",
     "long_url": "https://youtu.be/E_GCDAMON5Q",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "E_GCDAMON5Q"
   },
   {
     "id": "lamplight-29",
