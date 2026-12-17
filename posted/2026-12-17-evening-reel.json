@@ -1,0 +1,22 @@
+{
+  "text": "",
+  "created_at": "2026-12-17T14:17:29+00:00",
+  "platforms": [
+    "facebook"
+  ],
+  "facebook": {
+    "caption": "𝟯𝟬 𝗥𝗨𝗡 𝟮 𝗢𝗩𝗘𝗥 𝗠𝗘𝗜𝗡! 🔥🏏\n\n👉 Heat ka Power Surge: 30 runs, 2 over\n👉 Chase 158/5, 4 gend pehle khatam\n👉 Hurricanes 157/8 pe ruke\n\nKya Power Surge ne match palat diya? Aapki raay?\n\n#CricketKiBaat #BBL #Cricket",
+    "first_comment": "Aisi hi daily cricket updates ke liye Cricket Ki Baat ko Follow karo 🔔",
+    "video": "2026-12-17-evening-reel.mp4"
+  },
+  "instagram": {
+    "first_comment": "Roz ke cricket reels ke liye follow karo @realcricketkibaat 🏏"
+  },
+  "sources": [
+    "https://www.crictracker.com/cricket-news/marnus-labuschagne-shines-as-brisbane-heat-beat-hobart-hurricanes-by-five-wickets-7497/",
+    "pattern: last-over drama"
+  ],
+  "posted_at": "2026-12-17T19:50:25.557814+05:30",
+  "facebook_url": "https://www.facebook.com/reel/2449991582418352",
+  "instagram_error": "Instagram reel upload failed 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+}

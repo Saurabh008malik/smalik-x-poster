@@ -15,10 +15,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [card] score 0.0 | 𝗔𝗡𝗗𝗛𝗥𝗔 𝗙𝗜𝗡𝗔𝗟 𝗦𝗘 𝗦𝗜𝗥𝗙 𝗘𝗞 𝗝𝗘𝗘𝗧 𝗗𝗨𝗥! 🏏🔥 | 2026-12-03-evening
 - [reel] score 0.0 | 𝗛𝗘𝗠𝗔𝗡𝗧𝗛 𝟲𝟴 𝗢𝗙𝗙 𝟯𝟲! 🔥 | 2026-12-03-evening-reel
-- [card] score 0.0 | 𝗦𝗧𝗢𝗞𝗘𝗦 𝗡𝗘 𝗞𝗛𝗔𝗜 𝗦𝗔𝗡𝗗𝗣𝗔𝗣𝗘𝗥 𝗣𝗘 𝗕𝗔𝗔𝗧! 🏏 | 2026-12-03-flash-0900
+- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗔 𝗔𝗟𝗠𝗢𝗦𝗧 𝗧𝗛𝗘𝗥𝗘! 🇮🇳🔥 | 2026-12-03-flash-2100
 
 ## Average score by format
 
-- reel: 0.1 over 63 posts
-- card: 0.0 over 84 posts
+- reel: 0.1 over 62 posts
+- card: 0.0 over 82 posts
 - text: 0.0 over 5 posts
