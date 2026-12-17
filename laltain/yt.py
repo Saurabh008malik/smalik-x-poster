@@ -246,8 +246,31 @@ def publish_one(it, token):
     return vid, notes
 
 
+def unschedule_due(it):
+    return it.get("done") and it.get("unschedule") and it.get("video_id") and not it.get("unscheduled")
+
+
+def unschedule(q):
+    """Keeps a replaced video private: drops its scheduled go-live time. Reversible in Studio; never deletes."""
+    items = [it for it in q if unschedule_due(it)]
+    if not items:
+        return
+    h = {"Authorization": f"Bearer {hook('token')['token']}", "Content-Type": "application/json"}
+    for it in items:
+        body = {"id": it["video_id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+                                                 "containsSyntheticMedia": True, "embeddable": True}}
+        r = requests.put(f"{API}/videos", params={"part": "status"}, headers=h, data=json.dumps(body), timeout=60)
+        if r.status_code == 200:
+            it["unscheduled"] = now().isoformat(timespec="seconds")
+            summary(f"🔒 {it['id']}: {it['video_id']} kept private, scheduled go-live removed")
+        else:
+            summary(f"❌ unschedule {it['id']}: {r.status_code} {r.text[:200]}")
+    save(q)
+
+
 def publish():
     q = load()
+    unschedule(q)
     due = [it for it in q if is_due(it)][:MAX_PER_RUN]
     if not due:
         summary("Nothing due right now.")
@@ -276,7 +299,7 @@ def go_live(it):
 
 
 def comment_due(it):
-    return (it.get("done") and it.get("comment") and it.get("schedule_at") and not it.get("comment_done")
+    return (it.get("done") and it.get("comment") and it.get("schedule_at") and not it.get("comment_done") and not it.get("unschedule")
             and it.get("comment_attempts", 0) < 8 and go_live(it) + dt.timedelta(minutes=COMMENT_DELAY_MIN) <= now())
 
 
@@ -318,6 +341,6 @@ def comments():
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "due":
-        print(sum(1 for it in load() if is_due(it) or comment_due(it)))
+        print(sum(1 for it in load() if is_due(it) or comment_due(it) or unschedule_due(it)))
     else:
         {"whoami": whoami, "publish": publish, "comments": comments, "tokentest": tokentest, "uploadtest": uploadtest}[cmd]()
