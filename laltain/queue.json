@@ -55,7 +55,8 @@
     "video_id": "9BIfDPWz8tM",
     "url": "https://youtu.be/9BIfDPWz8tM",
     "posted_at": "2026-12-17T05:22:55+00:00",
-    "unschedule": true
+    "unschedule": true,
+    "unscheduled": "2026-12-17T05:48:36+00:00"
   },
   {
     "kind": "short",
@@ -106,6 +107,10 @@
     "parts_branch": "laltain-media-ep002",
     "video": "ep002.mp4",
     "thumbnail": "ep002.jpg",
-    "sha256": "744951c8964ba17618279515f4c351c51c6d88fb0f767304e741a0bf0282492a"
+    "sha256": "744951c8964ba17618279515f4c351c51c6d88fb0f767304e741a0bf0282492a",
+    "done": true,
+    "video_id": "_3SAucnG6Xw",
+    "url": "https://youtu.be/_3SAucnG6Xw",
+    "posted_at": "2026-12-17T05:49:03+00:00"
   }
 ]
