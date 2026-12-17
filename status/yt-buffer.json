@@ -573,12 +573,24 @@
    "channel": "lamplight",
    "slot": "2026-12-30",
    "title": "Jacob for Sleep: The Ladder, the Wrestling and the Road Home",
-   "status": "made-in-progress",
+   "status": "ready-cloud",
    "work_branch": "work-lamplight-jacob",
    "repo_folder": "lamplight/v13",
    "started": "2026-12-17",
    "playlist": "Bible Stories for Sleep",
-   "topic_source": "Genesis 24-35 (Jacob) not yet on the channel (Genesis video ends with Abraham, Joseph starts at Genesis 37); New Year fit (a new name, the road home); no vidIQ"
+   "topic_source": "Genesis 24-35 (Jacob) not yet on the channel (Genesis video ends with Abraham, Joseph starts at Genesis 37); New Year fit (a new name, the road home); no vidIQ",
+   "backup_branch": "backup-lamplight-jacob",
+   "drive_folder": "YouTube 2-week buffer/Lamplight Scripture/2026-12-30 Jacob for Sleep: The Ladder, the Wrestling and the Road Home",
+   "drive_folder_id": "1Waem1h1wkfU2FmXs8GzDi36IrWrx68Qm",
+   "duration": "2:53:41",
+   "schedule_utc": "2026-12-30T00:00:00Z",
+   "shorts": [
+    "lamplight-64",
+    "lamplight-65",
+    "lamplight-66",
+    "lamplight-67"
+   ],
+   "finished": "2026-12-17"
   }
  ],
  "updated": "2026-12-17",

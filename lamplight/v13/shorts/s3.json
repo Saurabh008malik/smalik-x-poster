@@ -1,0 +1,82 @@
+{
+ "hook": "He wrestled a stranger until the sun rose",
+ "title": "Jacob Wrestles at the River: A New Name, Israel (Genesis 32)",
+ "tags": [
+  "jacob wrestling",
+  "jacob wrestles with god",
+  "israel name",
+  "genesis 32",
+  "bible story"
+ ],
+ "text": "On the night before he met the brother he had wronged, Jacob sent his family across the river Jabbok and stayed behind alone. Out of the dark, a man seized him, and they wrestled until the breaking of the day. When the stranger could not win, he touched Jacob's hip and put it out of joint. Let me go, he said, for the day breaks. Jacob said, I won't let you go unless you bless me. What is your name? Jacob. Then he said, Your name will no longer be Jacob, but Israel. Jacob called the place Peniel, for I have seen God face to face. The sun rose on him, and he limped.",
+ "source": "jacob s3",
+ "channel": "lamplight",
+ "images": [
+  "/home/claude/lamp13/simg/s3_ja_052.jpg",
+  "/home/claude/lamp13/simg/s3_ja_054.jpg",
+  "/home/claude/lamp13/simg/s3_ja_055.jpg",
+  "/home/claude/lamp13/simg/s3_ja_058.jpg",
+  "/home/claude/lamp13/simg/s3_ja_059.jpg"
+ ],
+ "long_title": "Jacob for Sleep: The Ladder, the Wrestling and the Road Home",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s3_ja_052.jpg",
+   "title": "File:Jakob worstelt met de engel Arcadische landschappen (serietitel), RP-P-OB-61.044.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakob_worstelt_met_de_engel_Arcadische_landschappen_(serietitel),_RP-P-OB-61.044.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob angel engraving wrestling",
+   "width": 6346,
+   "height": 4310,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s3_ja_054.jpg",
+   "title": "File:Jakob worstelt met de engel Geschiedenis van Jakob (serietitel), RP-P-1911-449.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakob_worstelt_met_de_engel_Geschiedenis_van_Jakob_(serietitel),_RP-P-1911-449.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob angel engraving wrestling",
+   "width": 5678,
+   "height": 3896,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s3_ja_055.jpg",
+   "title": "File:Jakob worstelt met de engel Sed Quum reliquus esset Iahakob, solus quidam luctatus est cumeo (..) (titel op object) Royaalbijbel (serietitel), RP-P-1908-3798.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakob_worstelt_met_de_engel_Sed_Quum_reliquus_esset_Iahakob,_solus_quidam_luctatus_est_cumeo_(..)_(titel_op_object)_Royaalbijbel_(serietitel),_RP-P-1908-3798.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob angel engraving wrestling",
+   "width": 5574,
+   "height": 4532,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s3_ja_058.jpg",
+   "title": "File:Jakob in gevecht met de engel, RP-P-OB-5448.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakob_in_gevecht_met_de_engel,_RP-P-OB-5448.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob angel engraving wrestling",
+   "width": 3798,
+   "height": 5326,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s3_ja_059.jpg",
+   "title": "File:Landschap met Jacob worstelend met de engel, RP-P-OB-17.944.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landschap_met_Jacob_worstelend_met_de_engel,_RP-P-OB-17.944.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob angel engraving wrestling",
+   "width": 3674,
+   "height": 2994,
+   "asset_set": "jac_shorts"
+  }
+ ]
+}

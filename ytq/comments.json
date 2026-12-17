@@ -219,5 +219,12 @@
     "go_live": "2026-12-30T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 Henry the Eighth was born beside the river at Greenwich and loved music all his life; some songs from his court still carry his name. Which of his six queens would you like to hear more about? And who should The Sleepy Biographer tell next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "Jacob for Sleep",
+    "go_live": "2026-12-30T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 I am with you, and will keep you, wherever you go. Which part of Jacob's story stays with you: the stairway at Bethel, the seven years for Rachel, the night at the river, or Esau running to meet him? And which Bible story should Lamplight Scripture tell next?",
+    "done": false
   }
 ]
