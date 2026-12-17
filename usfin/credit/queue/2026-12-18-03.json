@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: your income is part of your credit score. ❌\nIt isn't. FICO's five factors are payment history (35%), amounts owed (30%), length of history (15%), new credit (10%) and credit mix (10%).\nA high earner who pays late can score lower than a lower earner who never does.\nDid you think income counted?",
+  "first_comment": "Which of the five factors surprised you most? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+    "pattern: myth-buster / nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Which factor surprised you? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "35%",
+    "kicker": "CREDIT MYTH",
+    "headline": "Income is <em>not</em> in your FICO Score",
+    "sub": "Payment history is 35%, amounts owed 30%",
+    "theme": "red",
+    "source": "Source: myFICO"
+  },
+  "video": "2026-12-18-03.mp4",
+  "publish_at": "2026-12-18T18:00:00+00:00"
+}

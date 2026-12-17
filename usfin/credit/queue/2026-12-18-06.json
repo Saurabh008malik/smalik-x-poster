@@ -1,0 +1,21 @@
+{
+  "caption": "A credit freeze is free. ✅\nIt stays on until YOU lift it, and it blocks most new accounts opened in your name. You place it with each of the three bureaus: Equifax, Experian and TransUnion.\nSave this for the next data-breach email.\nHave you frozen yours?",
+  "first_comment": "Is your credit frozen right now? 👇",
+  "sources": [
+    "https://www.consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts",
+    "pattern: save-worthy checklist"
+  ],
+  "instagram": {
+    "first_comment": "Frozen or not yet? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "$0",
+    "kicker": "CREDIT HABIT",
+    "headline": "A credit freeze is <em>free</em> and lasts until you lift it",
+    "sub": "Do it at all three bureaus",
+    "theme": "green",
+    "source": "Source: FTC"
+  },
+  "image": "2026-12-18-06.jpg",
+  "publish_at": "2026-12-18T16:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "0.25%. 📈\nThat's how much the Fed raised rates on Dec. 9, its second hike of 2026.\nCredit card APRs are usually variable, so balances can get a little costlier to carry.\nDid you notice a change on your statement?",
+  "first_comment": "Is your card APR fixed or variable? Check your agreement 👇",
+  "sources": [
+    "https://finance.yahoo.com/economy/articles/fewer-americans-expect-rely-credit-140000094.html",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Seen your APR move? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "0.25%",
+    "kicker": "NEWS",
+    "headline": "The Fed's hike makes <em>card balances</em> costlier",
+    "sub": "Second rate hike of 2026",
+    "theme": "blue",
+    "source": "Source: NerdWallet / Fed"
+  },
+  "video": "2026-12-18-07.mp4",
+  "publish_at": "2026-12-19T01:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Subprime borrowers are where the stress shows. ⚠️\nVantageScore says 90 to 119 day late payments in that group rose to 2.80% in October, from 2.71% a year earlier. The average VantageScore 4.0 held at 701.\nOne month of data, not a verdict on anyone.\nDoes your budget have room for a surprise bill?",
+  "first_comment": "How many months of bills could you cover if income stopped? 👇",
+  "sources": [
+    "https://newslink.mba.org/cmf-newslinks/2026/december/mba-commercial-multifamily-newslink-thursday-dec-3-2026/vantagescore-consumer-credit-demand-increases-but-subprime-borrowers-face-growing-repayment-pressure/",
+    "pattern: news explainer"
+  ],
+  "instagram": {
+    "first_comment": "Do you have a cushion? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "2.80%",
+    "kicker": "DEBT REALITY",
+    "headline": "Late-stage delinquencies <em>inch up</em> in subprime",
+    "sub": "Average VantageScore stayed at 701",
+    "theme": "gold",
+    "source": "Source: VantageScore CreditGauge"
+  },
+  "image": "2026-12-18-08.jpg",
+  "publish_at": "2026-12-18T18:00:00+00:00"
+}

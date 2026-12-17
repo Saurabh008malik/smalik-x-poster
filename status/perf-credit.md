@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | A payment plan isn't the same as a plan. 💡 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-08
-- [reel] score 0.0 | 10.8 million. 📊 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-07
-- [card] score 0.0 | Found an error on your credit report? Dispute it in two places. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-06
-- [reel] score 0.0 | 3 in 4 holiday shoppers plan to use a credit card. 🎁 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-05
-- [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-04
+- [card] score 0.0 | Lenders pay for your mortgage credit score. 🏠 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-08
+- [card] score 0.0 | Small habit, big difference. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-06
+- [text] score 0.0 | Be honest. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-04
+- [reel] score 0.0 | Myth: paid late once, and it's gone after a month. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-03
+- [card] score 0.0 | A score can be wrong. 🧾 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-02
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 47% of buy-now-pay-later users say they paid a plan late in the past year. | 2026-12-03-01
-- [card] score 0.0 | Your credit card delinquency rate is falling, not rising. | 2026-12-03-02
-- [reel] score 0.0 | Hard inquiries don't haunt you forever. | 2026-12-03-03
+- [reel] score 0.0 | Someone can take out student loans in your name without you knowing. | 2026-12-03-05
+- [reel] score 0.0 | $4.39 trillion. | 2026-12-03-07
+- [reel] score 0.0 | $15.9 billion. That's what Americans reported losing to scams in 2025 — a record. 😳 | 2026-12-04-01
 
 ## Average score by format
 
 - card: 0.0 over 30 posts
-- reel: 0.0 over 41 posts
 - text: 0.0 over 11 posts
+- reel: 0.0 over 41 posts

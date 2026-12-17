@@ -1,0 +1,20 @@
+{
+  "caption": "$2,000 on a card at 20% APR, paying $100 a month. 😳\nThat's about 25 months to clear it and roughly $453 in interest (example math, no new purchases).\nSame balance, $200 a month: much shorter. Check your own APR and statement.\nWhat would you do with that interest money instead?",
+  "first_comment": "What's your card's APR right now? Look it up and tell us 👇",
+  "sources": [
+    "pattern: what it really costs / math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Know your APR? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "$453",
+    "kicker": "CARD TRAP",
+    "headline": "Interest on a <em>$2,000</em> holiday balance at 20% APR",
+    "sub": "Paying $100 a month: about 25 months",
+    "theme": "red",
+    "source": "Example math, not advice"
+  },
+  "video": "2026-12-18-05.mp4",
+  "publish_at": "2026-12-18T22:00:00+00:00"
+}

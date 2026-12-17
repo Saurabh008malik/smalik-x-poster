@@ -1,0 +1,21 @@
+{
+  "caption": "36% of Americans expect to lean on credit for some December expenses. 🎄\nThat's down from 41% in November, per NerdWallet's December survey of 2,082 adults.\nThe Fed also raised rates a quarter point on Dec. 9, so card balances cost a bit more to carry.\nAre you paying cash this season, or spreading it out?",
+  "first_comment": "What's the one holiday cost you didn't plan for? 👇",
+  "sources": [
+    "https://finance.yahoo.com/economy/articles/fewer-americans-expect-rely-credit-140000094.html",
+    "pattern: news explainer"
+  ],
+  "instagram": {
+    "first_comment": "Cash, card or a mix this season? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "36%",
+    "kicker": "NEWS",
+    "headline": "Fewer people plan to <em>rely on credit</em> this December",
+    "sub": "Down from 41% in November",
+    "theme": "blue",
+    "source": "Source: NerdWallet survey"
+  },
+  "image": "2026-12-18-02.jpg",
+  "publish_at": "2026-12-18T12:00:00+00:00"
+}
