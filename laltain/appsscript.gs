@@ -6,10 +6,13 @@
 //  2. Services (+) -> YouTube Data API v3 -> Add.
 //  3. Run makeKey once (Allow access when Google asks). It makes a private random key inside this script.
 //  4. Deploy -> New deployment -> Web app -> Execute as: Me, Who has access: Anyone -> Deploy.
-//  5. Run showHookUrl. Copy the line it logs into the GitHub secret LALTAIN_HOOK.
+//  5. Put the web app URL in WEBAPP_URL below, then run showHookUrl. Copy the line it logs into the GitHub secret LALTAIN_HOOK.
 // The key never leaves this script except in that one line you copy yourself.
 
 const CHANNEL_MATCH = 'laltain';
+// Web app address from Deploy -> Manage deployments (not secret; the key is). getService().getUrl() gives the
+// test (/dev) address of the editor copy, which GitHub cannot reach, so it is written here.
+const WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbzNRLSoD9xqz5l1k4Mo5TX9XLJ3Yd4WS2GY8yxNdKKFrdx0AgM_zQYyX-zW1MYzWJZHUQ/exec';
 
 function key_() {
   return PropertiesService.getScriptProperties().getProperty('HOOK_KEY') || '';
@@ -25,7 +28,7 @@ function makeKey() {
 }
 
 function showHookUrl() {
-  const url = (ScriptApp.getService().getUrl() || '').replace(/\/dev$/, '/exec');  // GitHub needs the /exec address
+  const url = WEBAPP_URL;  // the deployed web app address (Deploy -> Manage deployments -> Web app URL)
   if (!url) { Logger.log('Deploy the web app first (Deploy -> New deployment -> Web app).'); return; }
   Logger.log(url + '?k=' + key_());
 }
