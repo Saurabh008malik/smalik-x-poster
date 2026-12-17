@@ -11,9 +11,60 @@
  "text": "Twenty years earlier, Esau had sworn to kill his brother Jacob for stealing his blessing. Now Esau was coming down the road with four hundred men. Jacob went ahead of his family and bowed to the ground seven times. And then Esau ran. He did not draw a sword. He ran to meet him, embraced him, fell on his neck, and kissed him, and they wept. Jacob tried to give him great flocks as a gift. Esau said, I have enough, my brother. And Jacob answered, I have seen your face, as one sees the face of God, and you were pleased with me.",
  "source": "jacob s4",
  "channel": "lamplight",
- "images": [],
+ "images": [
+  "/home/claude/lamp13/simg/s4_me_071.jpg",
+  "/home/claude/lamp13/simg/s4_me_066.jpg",
+  "/home/claude/lamp13/simg/s4_me_067.jpg",
+  "/home/claude/lamp13/simg/s4_ve_061.jpg"
+ ],
  "long_title": "Jacob for Sleep: The Ladder, the Wrestling and the Road Home",
  "voice": "am_michael",
  "speed": 0.74,
- "lang": "en-us"
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s4_me_071.jpg",
+   "title": "File:Wenceslas Hollar - Meeting of Jacob and Esau (State 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Meeting_of_Jacob_and_Esau_(State_2).jpg",
+   "license": "Public domain",
+   "artist": "Wenceslaus Hollar",
+   "query": "Jacob Esau meeting engraving",
+   "width": 4454,
+   "height": 3271,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s4_me_066.jpg",
+   "title": "File:Verzoening van Jakob en Esau Geschiedenis van Jakob (serietitel), RP-P-1890-A-15575.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Verzoening_van_Jakob_en_Esau_Geschiedenis_van_Jakob_(serietitel),_RP-P-1890-A-15575.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob Esau meeting engraving",
+   "width": 5538,
+   "height": 3938,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s4_me_067.jpg",
+   "title": "File:De verzoening tussen Jakob en Esau, RP-P-OB-75.877.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:De_verzoening_tussen_Jakob_en_Esau,_RP-P-OB-75.877.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob Esau meeting engraving",
+   "width": 5054,
+   "height": 6104,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s4_ve_061.jpg",
+   "title": "File:Carel van Savoy - zugeschrieben - Vers\u00f6hnung von Esau und Jakob, KdZ 1129.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carel_van_Savoy_-_zugeschrieben_-_Vers\u00f6hnung_von_Esau_und_Jakob,_KdZ_1129.jpg",
+   "license": "Public domain",
+   "artist": "Carel van Savoyen",
+   "query": "Vers\u00f6hnung Jakob Esau",
+   "width": 4000,
+   "height": 2723,
+   "asset_set": "jac_shorts"
+  }
+ ]
 }

@@ -11,9 +11,60 @@
  "text": "Jacob was running for his life. He had deceived his blind father and stolen his brother's blessing, and now he walked north alone, with nothing but a staff. When the sun set, there was no inn and no tent. So he took a stone for a pillow and lay down on the hillside. And he dreamed of a stairway set on the earth, its top reaching to heaven, and the angels of God going up and coming down on it. Then the Lord said, I am with you, and will keep you, wherever you go. Jacob woke and said, Surely the Lord is in this place, and I didn't know it. He named the place Bethel, the house of God.",
  "source": "jacob s1",
  "channel": "lamplight",
- "images": [],
+ "images": [
+  "/home/claude/lamp13/simg/s1_jt_000.jpg",
+  "/home/claude/lamp13/simg/s1_jt_004.jpg",
+  "/home/claude/lamp13/simg/s1_jt_008.jpg",
+  "/home/claude/lamp13/simg/s1_jd_019.jpg"
+ ],
  "long_title": "Jacob for Sleep: The Ladder, the Wrestling and the Road Home",
  "voice": "am_michael",
  "speed": 0.74,
- "lang": "en-us"
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s1_jt_000.jpg",
+   "title": "File:El sue\u00f1o de Jacob, by Jos\u00e9 de Ribera, from Prado in Google Earth.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_sue\u00f1o_de_Jacob,_by_Jos\u00e9_de_Ribera,_from_Prado_in_Google_Earth.jpg",
+   "license": "Public domain",
+   "artist": "Jusepe de Ribera",
+   "query": "Jakobs Traum Gem\u00e4lde",
+   "width": 30000,
+   "height": 22691,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s1_jt_004.jpg",
+   "title": "File:El sue\u00f1o de Jacob, by Jos\u00e9 de Ribera, from Prado in Google Earth-x1-y1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_sue\u00f1o_de_Jacob,_by_Jos\u00e9_de_Ribera,_from_Prado_in_Google_Earth-x1-y1.jpg",
+   "license": "Public domain",
+   "artist": "Jusepe de Ribera",
+   "query": "Jakobs Traum Gem\u00e4lde",
+   "width": 22608,
+   "height": 29952,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s1_jt_008.jpg",
+   "title": "File:Oronzo Tiso - The Dream of Jacob.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Oronzo_Tiso_-_The_Dream_of_Jacob.png",
+   "license": "Public domain",
+   "artist": "\nOronzo Tiso",
+   "query": "Jakobs Traum Gem\u00e4lde",
+   "width": 4000,
+   "height": 6029,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s1_jd_019.jpg",
+   "title": "File:021.Jacob's Dream.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:021.Jacob's_Dream.jpg",
+   "license": "Public domain",
+   "artist": "Gustave Dor\u00e9",
+   "query": "Jacob's dream engraving",
+   "width": 2315,
+   "height": 2873,
+   "asset_set": "jac_shorts"
+  }
+ ]
 }

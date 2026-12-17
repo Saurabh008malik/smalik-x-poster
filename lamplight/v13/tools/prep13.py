@@ -13,9 +13,9 @@ for d in SETS:
     for s in json.load(open(p)):
         k = s['file'][:-4]
         src.setdefault(k, (d, s)); src[f'{d}:{k}'] = (d, s)
-AUTO = ('tj_000','tj_001','tj_002','tj_005','tj_006','tj_007','tj_008','tj_009','tj_010','te_','tr_027','tr_028','tc_','ti_','er_','eb_040','eb_042','eb_043','is_064','is_065','is_066','jr_055','jr_056','jr_058','jk_034','jk_037','jk_042','sj_','hr_005','rl_047','jac6:je_','bm_','dr_')
-PTRIM = ('rt_','hb_','hr_','jw_0')
-STEREO = ('rt_028','rt_031','rt_035')
+AUTO = ('tj_000','tj_001','tj_002','tj_005','tj_006','tj_007','tj_008','tj_009','tj_010','te_','tr_027','tr_028','tc_','ti_','er_','eb_040','eb_042','eb_043','is_064','is_065','is_066','jr_055','jr_056','jr_058','jk_034','jk_037','jk_042','sj_','hr_005','rl_047','jac6:je_','bm_003')
+PTRIM = ('rt_','hb_','hr_','jw_0','zq_','bm_007')
+STEREO = ('rt_028','rt_031','rt_035','zq_011')
 C = {
 1: "rw_000 rw_003 rw_004 rw_005 rw_006 rw_007 rw_008 rw_009 rw_010 rw_014 er_015 er_016 er_017 er_018 er_019 er_020 er_022 er_024 tr_027 tr_028 tr_029 sol9:cc_000 sol9:cc_001 jj_026 hb_010 rw_001",
 2: "hb_006 hb_008 jac6:je_019 eb_040 eb_042 eb_044 eb_046 eb_047 eb_049 te_025 tj_007 tj_018 jac6:ep_026 jac6:ep_031 jac6:ep_032 jac6:ep_033 bt_013 cj_038 am_025 am_029 cj_040 tc_060 ab_056",
@@ -60,6 +60,9 @@ for n, s in C.items():
         if fn in lst: print('dup in chapter', n, k); continue
         lst.append(fn); used[key] = (d, meta)
     ch[str(n)] = lst; print(n, len(lst), flush=True)
+DROP={'jac5_bt_013.jpg','jac2_jl_017.jpg','jac2_jk_043.jpg','jac4_je_019.jpg','jac4_je_023.jpg','jac6_je_017.jpg','jac6_je_018.jpg','jac6_je_019.jpg','psalms3_cj_043.jpg','psalms3_vg_013.jpg','jac7_bm_007.jpg'}
+ch={k:[f for f in v if f not in DROP] for k,v in ch.items()}
+used={k:v for k,v in used.items() if k+'.jpg' not in DROP}
 json.dump(ch, open(B+'/ch_imgs.json', 'w'), indent=1)
 sources = [dict(m, file=k+'.jpg', asset_set=d) for k, (d, m) in sorted(used.items())]
 json.dump(sources, open(B+'/img/sources.json', 'w'), indent=1); json.dump(sources, open(B+'/image_sources.json', 'w'), indent=1)

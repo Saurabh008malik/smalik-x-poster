@@ -11,9 +11,72 @@
  "text": "At a well outside Haran, a tired traveler watched a young shepherdess come down with her father's sheep. Her name was Rachel. Jacob rolled the heavy stone from the well's mouth by himself, watered her flock, kissed her, and wept. He had no money for a bride price, only his work. So he told her father, I will serve you seven years for Rachel. And the Bible says something beautiful. Jacob served seven years for Rachel, and they seemed to him but a few days, for the love he had for her. Seven springs of lambing, seven summers of heat, seven winters of frost, and all of it felt like a few days.",
  "source": "jacob s2",
  "channel": "lamplight",
- "images": [],
+ "images": [
+  "/home/claude/lamp13/simg/s2_jr_027.jpg",
+  "/home/claude/lamp13/simg/s2_jr_030.jpg",
+  "/home/claude/lamp13/simg/s2_re_034.jpg",
+  "/home/claude/lamp13/simg/s2_re_036.jpg",
+  "/home/claude/lamp13/simg/s2_jr_026.jpg"
+ ],
  "long_title": "Jacob for Sleep: The Ladder, the Wrestling and the Road Home",
  "voice": "am_michael",
  "speed": 0.74,
- "lang": "en-us"
+ "lang": "en-us",
+ "image_sources": [
+  {
+   "file": "s2_jr_027.jpg",
+   "title": "File:Heimbach-Die Begnung von Jakob und Rahel-WUS03221.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Heimbach-Die_Begnung_von_Jakob_und_Rahel-WUS03221.jpg",
+   "license": "Public domain",
+   "artist": "Wolfgang Heimbach",
+   "query": "Jakob und Rahel Gem\u00e4lde",
+   "width": 4424,
+   "height": 3177,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s2_jr_030.jpg",
+   "title": "File:Heimbach-Die Begnung von Jakob und Rahel-WUS03222.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Heimbach-Die_Begnung_von_Jakob_und_Rahel-WUS03222.jpg",
+   "license": "Public domain",
+   "artist": "Wolfgang Heimbach",
+   "query": "Jakob und Rahel Gem\u00e4lde",
+   "width": 4000,
+   "height": 6000,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s2_re_034.jpg",
+   "title": "File:Jakob kust Rachel bij de bron, RP-P-1893-A-17754.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakob_kust_Rachel_bij_de_bron,_RP-P-1893-A-17754.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob Rachel engraving",
+   "width": 5956,
+   "height": 4692,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s2_re_036.jpg",
+   "title": "File:Jakob ontmoet Rachel Royaalbijbel (serietitel), RP-P-OB-103.304.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakob_ontmoet_Rachel_Royaalbijbel_(serietitel),_RP-P-OB-103.304.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Jacob Rachel engraving",
+   "width": 5820,
+   "height": 4770,
+   "asset_set": "jac_shorts"
+  },
+  {
+   "file": "s2_jr_026.jpg",
+   "title": "File:Wenceslas Hollar - Jacob and Rachel (State 2) 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Jacob_and_Rachel_(State_2)_2.jpg",
+   "license": "Public domain",
+   "artist": "Wenceslaus Hollar",
+   "query": "Jakob und Rahel Gem\u00e4lde",
+   "width": 4752,
+   "height": 3872,
+   "asset_set": "jac_shorts"
+  }
+ ]
 }
