@@ -44,11 +44,21 @@ Reels: headline max ~55 characters, sub max ~60 characters, about 8–14 seconds
 - NO engagement bait (Meta reduces reach for it): never write "comment YES", "type 1 if", "tag a friend", "share if you agree", "like if", "answer in the comments". End with one genuine, specific question instead.
 - Vary hooks and themes across the day; never two items with the same structure back to back.
 
+## 3c. Own-product promo day (approved by Saurabh 17 Dec 2026, policy first) — PAGE_SLUG credit ONLY
+The pages closing and fineprint never run a promo; skip this section for them.
+PROMO DATES for credit (TARGET_DATE): the 8th and 22nd of every month (2026-12-22, 2027-01-08, 2027-01-22, 2027-02-08, …). On any other date this section does not apply.
+On a promo date ONLY ONE item changes, and the day still has exactly 8 items (the promo replaces REEL C, never adds volume):
+- **REEL C becomes the promo reel** for our own guide: "Credit Score Playbook + Tracker". The reel must still teach one useful, verified credit idea (e.g. what utilization really means, how to read your report, when a hard inquiry stops mattering). Never promise a score jump or a result.
+- Caption: 2–3 lines on the idea, then one plain line like "I put the full checklist and a tracker into a short playbook. The link is in the first comment." End with a genuine question. On 2026-12-22 use the New Year angle ("set one credit goal for 2027").
+- `first_comment` (Facebook): one short line + the link, exactly `https://saurabhspark07.gumroad.com/l/tcgjpk`, saying it is our own guide (e.g. "The playbook I mentioned (my own guide, one-time price): https://saurabhspark07.gumroad.com/l/tcgjpk").
+- `instagram_first_comment`: no link (not clickable on Instagram): "The playbook link is in our bio 👆".
+- That first_comment is the ONLY place a link may appear, on promo dates only. Every other item keeps rule 4 (no links). No engagement bait, no fake urgency, no "limited time". Never say it fixes or repairs credit.
+
 ## 4. Rules
 - ORIGINAL wording. Never copy another page's post; no screenshots of tweets.
 - Non-partisan. No attacking parties, politicians, companies or groups. Talk about prices, rules and habits.
 - NO investment, legal, tax or medical advice: never tell people to buy/sell a stock/crypto, never "guaranteed" anything. General education only, and say "check your own situation / a professional" where it matters. Never promise credit repair or guaranteed score gains.
-- No links anywhere. Max 1–2 hashtags, only if natural. Emojis: a few, tasteful.
+- No links anywhere (only exception: the Facebook first_comment of the promo reel on a promo date, section 3c). Max 1–2 hashtags, only if natural. Emojis: a few, tasteful.
 - Never mention "Pradeep Raj".
 
 ## 5. Write `/tmp/posts.json`

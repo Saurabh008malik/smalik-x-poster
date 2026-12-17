@@ -13,6 +13,9 @@ queue.json item:
   "comment": "first comment text", "playlist": "<playlist title>" (optional), "category": "27", "done": false}
 Policy built in: the 'altered or synthetic content' flag is ALWAYS on (AI voice), never made-for-kids, one item per slot.
 """
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parent.parent / "promo"))
+import yt_promo  # own-product lines (17 Dec 2026)
 import datetime as dt
 import json
 import os
@@ -193,7 +196,10 @@ def delete_branch(name):
         subprocess.run(["git", "push", "-q", "origin", "--delete", name], check=False)
 
 
-def publish_one(it, token):
+CHANNEL = "lamplight"
+
+
+def publish_one(it, token, queue=None):
     h = {"Authorization": f"Bearer {token}"}
     work = HERE / "work" / it["id"]
     work.mkdir(parents=True, exist_ok=True)
@@ -209,8 +215,9 @@ def publish_one(it, token):
     title = it["title"]
     if it["kind"] == "short" and "#shorts" not in title.lower():
         title = (title[:88] + " #Shorts").strip()
+    desc, comment = yt_promo.prepare(CHANNEL, it, queue or [it])
     body = {
-        "snippet": {"title": title, "description": it["description"], "tags": it.get("tags", []),
+        "snippet": {"title": title, "description": desc, "tags": it.get("tags", []),
                     "categoryId": it.get("category", "27"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": True, "embeddable": True},
@@ -227,9 +234,9 @@ def publish_one(it, token):
         notes.append("thumbnail " + ("set" if t.status_code == 200 else f"NOT set ({t.status_code}: verify the channel at youtube.com/verify)"))
     if it.get("playlist"):
         notes.append("playlist " + add_to_playlist(h, vid, it["playlist"]))
-    if it.get("comment"):
+    if comment:
         c = requests.post(f"{API}/commentThreads", params={"part": "snippet"}, headers={**h, "Content-Type": "application/json"},
-                          data=json.dumps({"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": it["comment"]}}}}), timeout=60)
+                          data=json.dumps({"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": comment}}}}), timeout=60)
         notes.append("first comment " + ("posted" if c.status_code in (200, 201) else f"FAILED {c.status_code}"))
     for fn in files:
         (work / fn).unlink(missing_ok=True)
@@ -254,7 +261,9 @@ def publish():
                 j = hook("token")
                 token = j["token"]
                 summary(f"Posting to **{j['channel']}**")
-            vid, notes = publish_one(it, token)
+            vid, notes = publish_one(it, token, q)
+            it["promo_desc"] = it.get("kind") == "long"
+            it["promo_comment"] = yt_promo.PRODUCTS[CHANNEL]["name"] in yt_promo.prepare(CHANNEL, it, q)[1]
             it["done"], it["video_id"], it["url"] = True, vid, f"https://youtu.be/{vid}"
             it["posted_at"] = now().isoformat(timespec="seconds")
             summary(f"✅ **{it['title']}** → https://youtu.be/{vid} ({', '.join(notes)})")
@@ -266,9 +275,56 @@ def publish():
     save(q)
 
 
+def promo_backfill():
+    """One-time + safe to re-run: adds the own-product line to long videos already uploaded (if missing),
+    and the weekly product comment on long videos that are still scheduled. Approved by Saurabh 17 Dec 2026."""
+    q = load()
+    j = hook("token")
+    h = {"Authorization": f"Bearer {j['token']}"}
+    summary(f"Promo lines for **{j['channel']}**")
+    for it in q:
+        if not it.get("done") or not it.get("video_id") or it.get("kind") != "long":
+            continue
+        try:
+            if not it.get("promo_desc"):
+                r = requests.get(f"{API}/videos", params={"part": "snippet", "id": it["video_id"]}, headers=h, timeout=60)
+                items = r.json().get("items", []) if r.status_code == 200 else []
+                if not items:
+                    summary(f"⚠️ {it['id']}: video not found ({r.status_code})")
+                    continue
+                sn = items[0]["snippet"]
+                new_desc = yt_promo.with_footer(CHANNEL, sn.get("description", ""), it.get("schedule_at") or it.get("publish_after"))
+                if new_desc != sn.get("description", ""):
+                    body = {"id": it["video_id"], "snippet": {k: sn[k] for k in ("title", "tags", "categoryId", "defaultLanguage",
+                                                                                 "defaultAudioLanguage") if k in sn}}
+                    body["snippet"]["description"] = new_desc
+                    u = requests.put(f"{API}/videos", params={"part": "snippet"}, json=body,
+                                     headers={**h, "Content-Type": "application/json"}, timeout=60)
+                    if u.status_code != 200:
+                        summary(f"❌ {it['id']}: description not updated ({u.status_code}) {u.text[:200]}")
+                        continue
+                it["promo_desc"] = True
+                summary(f"✅ {it['id']}: product line in description")
+            still_scheduled = it.get("schedule_at") and it["schedule_at"] > now().isoformat()
+            if still_scheduled and not it.get("promo_comment") and yt_promo.is_weekly_pick(it, q):
+                text = yt_promo.comment_line(CHANNEL, it["schedule_at"])
+                c = requests.post(f"{API}/commentThreads", params={"part": "snippet"}, headers={**h, "Content-Type": "application/json"},
+                                  data=json.dumps({"snippet": {"videoId": it["video_id"], "topLevelComment": {"snippet": {"textOriginal": text}}}}),
+                                  timeout=60)
+                if c.status_code in (200, 201):
+                    it["promo_comment"] = True
+                    summary(f"✅ {it['id']}: weekly product comment posted")
+                else:
+                    summary(f"❌ {it['id']}: comment failed ({c.status_code})")
+        except requests.RequestException as e:
+            summary(f"❌ {it['id']}: {e}")
+        save(q)
+    save(q)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "due":
         print(sum(1 for it in load() if is_due(it)))
     else:
-        {"whoami": whoami, "publish": publish, "tokentest": tokentest, "uploadtest": uploadtest}[cmd]()
+        {"whoami": whoami, "publish": publish, "promo-backfill": promo_backfill, "tokentest": tokentest, "uploadtest": uploadtest}[cmd]()

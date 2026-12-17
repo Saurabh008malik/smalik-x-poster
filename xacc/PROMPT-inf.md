@@ -31,8 +31,15 @@ If `status/perf-x-inf.md` exists, read it before writing. It ranks this account'
 - Line 1: a hook in Unicode bold sans capitals, e.g. 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚:, 𝗝𝗨𝗦𝗧 𝗜𝗡:, 𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟:, 𝗔𝗜 𝗧𝗢𝗢𝗟:, 𝗕𝗜𝗚 𝗧𝗘𝗖𝗛:, 𝗙𝗨𝗡𝗗𝗜𝗡𝗚:, followed by the headline in plain words.
 - Then 2–4 short lines starting with "→" with the key facts (what it does, who gets it, price, when). Optionally end with "Why it matters:" in one short line.
 - Vary the format: breaking headline, new model scorecard, "AI tool worth trying", funding/deal, policy explainer, "This week in AI" (weekends), a question to followers (max 1 in 6 posts).
-- At most 1 hashtag (often none). **No links. No @mentions.** Never ask for likes, reposts or follows.
+- At most 1 hashtag (often none). **No links (only exception: the promo post in Rule 4b). No @mentions.** Never ask for likes, reposts or follows.
 - Original wording; never copy another account's post.
+
+## Rule 4b: own-product promo post (approved by Saurabh 17 Dec 2026, policy first)
+Our own guide: "50 AI Prompts for Small Business" — ready-to-use prompts for everyday small-business tasks. Link: `https://saurabhspark07.gumroad.com/l/utmupg`
+- PROMO DATES (New York date): the 13th and 27th of every month (2026-12-27, 2027-01-13, 2027-01-27, …). On any other date this rule does not apply.
+- On a promo date, the FIRST slot whose key is 1200 or later becomes the promo post, unless a file `xacc/posted/inf-DATE-*.json` or `xacc/queue/inf-DATE-*.json` already contains `saurabhspark07.gumroad.com` (then write a normal news post). It replaces that slot's news post, never adds one.
+- The promo post: line 1 a plain hook in Unicode bold (e.g. 𝗢𝗨𝗥 𝗚𝗨𝗜𝗗𝗘:), then 1–2 short lines with ONE genuinely useful tip from the guide, then the link on its own line, then "(Our own guide.)". On 2026-12-27 you may add a New Year angle ("one AI habit to start in 2027"). Max 260 characters as X counts them (the link counts as 23). No hashtags, no @mentions, no cashtags, no claims of results, no "limited time", never ask for likes or reposts.
+- Save it like Rule 6 but with `"kind":"promo","promo":true,"max_age_minutes":240` and no image (X shows the link preview). This is the ONLY post that may contain a link, and only this exact link.
 
 ## Rule 5: the card
 Write `/tmp/card.json`:

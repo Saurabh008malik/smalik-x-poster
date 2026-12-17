@@ -83,4 +83,13 @@ Also make ONE short animated Reel for the Facebook Page (not for X). Same brand 
  "instagram":{"first_comment":"<different Hinglish one-liner that mentions @realcricketkibaat>"},
  "sources":["<url>"]}
 ```
+
+## 6b. Own-product promo (approved by Saurabh 17 Dec 2026, policy first) — reel ONLY, never X
+Our own product: "Cricket Fan Tracker" (a printable tracker for following matches, series and players).
+- PROMO DATES: the EVENING slot of 2026-12-21 (Christmas gift angle: "a small gift for the cricket fan in your family"), then once a month on the EVENING slot of the 10th. If the 10th's evening story is a big India match result, move it to the 11th, then the 12th. Before using it, grep `posted/` and `queue/` for `gumroad.com/l/dsgon` in files of the same month; if one exists, there is no promo this slot. On every other slot this section does not apply.
+- On a promo slot the reel still covers the day's cricket story as usual (news first, nothing missed). Only the reel's Facebook caption gets one extra plain Hinglish line before the hashtags, e.g. "Match follow karne ke liye maine ek simple Cricket Fan Tracker banaya hai — link first comment mein."
+- The reel's `facebook.first_comment` becomes one short line + exactly `https://saurabhspark07.gumroad.com/l/dsgon`, saying it is our own printable (e.g. "Mera Cricket Fan Tracker (printable, one-time price): https://saurabhspark07.gumroad.com/l/dsgon").
+- The reel's `instagram.first_comment`: no link (not clickable on Instagram): "Tracker ka link bio mein hai 👆 @realcricketkibaat".
+- The X tweet and the main card post stay EXACTLY as normal: no product, no link (X @Smalik_wc is cricket news only). This first_comment is the only place a link may appear.
+
 The same card/reel and caption are also published to Instagram (@realcricketkibaat) automatically. Do NOT run poster.py, git, or post anything yourself — the workflow does that after you finish.

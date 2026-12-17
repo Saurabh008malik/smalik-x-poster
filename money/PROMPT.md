@@ -46,11 +46,20 @@ Reels: headline max ~55 characters, sub max ~60 characters, about 8–14 seconds
 - NO engagement bait (Meta reduces reach for it): never write "comment YES", "type 1 if", "tag a friend", "share if you agree", "like if", "answer in the comments". End with one genuine, specific question instead.
 - Vary hooks and themes across the day; never two items with the same structure back to back.
 
+## 3c. Own-product promo day (approved by Saurabh 17 Dec 2026, policy first)
+PROMO DATES for this page (TARGET_DATE): the 1st and 15th of every month, EXCEPT 1 January, which moves to 29 December (New Year budget reset). So: 2026-12-29, 2027-01-15, 2027-02-01, 2027-02-15, 2027-03-01, 2027-03-15 and so on. On any other date this section does not apply and the page has no promo at all.
+On a promo date ONLY ONE item changes, and the day still has exactly 8 items (the promo replaces REEL C, never adds volume):
+- **REEL C becomes the promo reel** for our own printable: "Paycheck-to-Paycheck Budget Planner". The reel itself must still teach one useful, verified budgeting idea (e.g. a simple paycheck split, a bills-first order, a 10-minute weekly money check). It never claims results ("get out of debt fast", "save $X guaranteed").
+- Caption: 2–3 lines on the idea, then one plain line like "I made a simple printable planner for this. The link is in the first comment." End with a genuine question as usual. On 29 December use the New Year angle ("a calm money reset for January").
+- `first_comment` (Facebook): one short line + the link, exactly `https://saurabhspark07.gumroad.com/l/hnihfd`, saying it is our own printable (e.g. "The planner I mentioned (my own printable, one-time price): https://saurabhspark07.gumroad.com/l/hnihfd").
+- `instagram_first_comment`: no link (not clickable on Instagram): "The planner link is in our bio 👆".
+- That first_comment is the ONLY place a link may appear, on promo dates only. Every other item keeps rule 4 (no links). No engagement bait, no fake urgency, no "limited time".
+
 ## 4. Rules
 - ORIGINAL wording. Never copy another page's or person's post; no screenshots of tweets. Use ideas, not their text.
 - Non-partisan. No attacking parties, politicians or groups. Talk about prices, wages and habits.
 - NO investment advice: never tell people to buy/sell a stock, ETF, crypto or "guaranteed returns". No medical or legal advice. General education only.
-- No links anywhere. No hashtags needed (max 1–2 if natural). Emojis: a few, tasteful.
+- No links anywhere (only exception: the Facebook first_comment of the promo reel on a promo date, section 3c). No hashtags needed (max 1–2 if natural). Emojis: a few, tasteful.
 - Never mention "Pradeep Raj".
 
 ## 5. Write `/tmp/posts.json`

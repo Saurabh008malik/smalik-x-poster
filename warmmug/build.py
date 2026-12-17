@@ -14,6 +14,9 @@ from pathlib import Path
 
 import requests
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "promo"))
+import yt_promo  # own-product line + weekly product comment (17 Dec 2026)
+
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
 WORK = HERE / "work"
@@ -191,7 +194,8 @@ def main():
                  "morning": ["morning coffee music", "chillhop"], "ocean": ["ocean sounds", "sleep music"]}[theme]
     meta = {
         "title": title[:100],
-        "description": DESCRIPTION.format(hook=hook, notes=(entry["notes"] if entry else ""), tracklist="\n".join(lines)),
+        "description": yt_promo.with_footer("warmmug", DESCRIPTION.format(hook=hook, notes=(entry["notes"] if entry else ""),
+                                                                           tracklist="\n".join(lines)), dt.date.today()),
         "tags": BASE_TAGS + mood_tags,
         "theme": theme,
         "minutes": round(total / 60, 1),
@@ -200,6 +204,8 @@ def main():
         "comment": FIRST_COMMENTS[int(dt.date.today().strftime("%j")) % len(FIRST_COMMENTS)].format(
             first=chosen[0]["name"], mins=round(total / 60)),
     }
+    if dt.date.today().weekday() < 3:  # mixes come about every 5 days: Mon-Wed builds carry the product mention, about once a week
+        meta["comment"] += "\n\n" + yt_promo.comment_line("warmmug", dt.date.today())
     (OUT / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
     print(f"Built '{title}' - {meta['minutes']} min, {len(chosen)} tracks, theme {theme}")
 

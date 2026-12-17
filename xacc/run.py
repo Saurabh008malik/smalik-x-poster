@@ -18,6 +18,7 @@ import json
 import os
 import pathlib
 import random
+import re
 import sys
 import time
 
@@ -194,7 +195,9 @@ def post(acct, date, key):
     age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(d["created_at"])).total_seconds() / 60
     if age > d.get("max_age_minutes", 120):
         raise SystemExit(f"Too old to post ({age:.0f} min) - never post stale news")
-    if "http://" in d["text"] or "https://" in d["text"] or "www." in d["text"]:
+    links = re.findall(r"https?://\S+|www\.\S+", d["text"])
+    # only exception (approved 17 Dec 2026): a promo post may link to our own Gumroad store, nothing else
+    if links and not (d.get("promo") is True and all(u.startswith("https://saurabhspark07.gumroad.com/") for u in links)):
         raise SystemExit("Post contains a link - links are not allowed (cost and reach)")
     d["text"] = one_cashtag(d["text"])
     payload = {"text": d["text"]}

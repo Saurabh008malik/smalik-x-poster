@@ -30,8 +30,15 @@ If `status/perf-x-wsp.md` exists, read it before writing. It ranks this account'
 - Line 1: a hook in Unicode bold sans capitals, e.g. 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚:, 𝗝𝗨𝗦𝗧 𝗜𝗡:, 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦:, 𝗧𝗛𝗘 𝗙𝗘𝗗:, 𝗠𝗔𝗥𝗞𝗘𝗧 𝗖𝗟𝗢𝗦𝗘:, followed by the headline in plain words.
 - Then 1–3 short lines with the key numbers; use a cashtag for ONE stock only (e.g. $NVDA). X rejects posts with 2 or more cashtags, so write other tickers as plain text (AAPL, TSLA).
 - Vary the format between posts: breaking headline, earnings scorecard, "stocks hitting new highs/lows" list, data release, chart-style comparison, morning "what to watch today", closing bell wrap, a question to followers (max 1 in 6 posts).
-- At most 1 hashtag (often none). **No links. No @mentions.** Never ask for likes, reposts or follows.
+- At most 1 hashtag (often none). **No links (only exception: the promo post in Rule 4b). No @mentions.** Never ask for likes, reposts or follows.
 - Original wording; never copy another account's post.
+
+## Rule 4b: own-product promo post (approved by Saurabh 17 Dec 2026, policy first)
+Our own guide: "Read the Market in 15 Minutes a Day" — a short daily routine for following market news without the noise (education only, not financial advice). Link: `https://saurabhspark07.gumroad.com/l/ijecyk`
+- PROMO DATES (New York date): the 6th and 20th of every month (2026-12-20, 2027-01-06, 2027-01-20, …). On any other date this rule does not apply.
+- On a promo date, the FIRST slot whose key is 1200 or later becomes the promo post, unless a file `xacc/posted/wsp-DATE-*.json` or `xacc/queue/wsp-DATE-*.json` already contains `saurabhspark07.gumroad.com` (then write a normal news post). It replaces that slot's news post, never adds one.
+- The promo post: line 1 a plain hook in Unicode bold (e.g. 𝗢𝗨𝗥 𝗚𝗨𝗜𝗗𝗘:), then 1–2 short lines with ONE genuinely useful tip from the guide, then the link on its own line, then "(Our own guide.)". On 2026-12-20 you may add a gift angle ("a small gift for someone who wants to understand the markets"). Add "Not financial advice." after the link line. Max 260 characters as X counts them (the link counts as 23). No hashtags, no @mentions, no cashtags, no claims of results, no "limited time", never ask for likes or reposts.
+- Save it like Rule 6 but with `"kind":"promo","promo":true,"max_age_minutes":240` and no image (X shows the link preview). This is the ONLY post that may contain a link, and only this exact link.
 
 ## Rule 5: the card
 Write `/tmp/card.json`:
