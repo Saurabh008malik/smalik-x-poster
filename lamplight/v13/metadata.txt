@@ -1,0 +1,62 @@
+TITLE
+Jacob for Sleep: The Ladder, the Wrestling and the Road Home | Bible Stories for Sleep
+
+DESCRIPTION
+Settle in, dim the lights, and spend a long, slow evening with Jacob, retold calmly for sleep. A girl at a well who watered ten thirsty camels. Twin brothers and a bowl of red lentil stew. Isaac digging the old wells again until he found room. A blessing stolen in a dark tent. A young man running from home who slept with a stone for a pillow and saw a stairway to heaven: I am with you, and will keep you, wherever you go. Rachel at the well, and seven years that seemed like a few days. Leah, the sister who was not chosen, and was seen. Twenty years of frost and heat, and sleep that fled from his eyes. A heap of stones in the hills of Gilead: the Lord watch between me and you. A long night of wrestling at the river Jabbok, and a new name, Israel. A brother who ran to meet him. And the road home to Bethel, Bethlehem and Hebron. The story is told in plain words, with the key passages read from the World English Bible.
+
+🌙 Best with a low volume and the screen dimmed. You can let it play through the night.
+
+CHAPTERS
+0:00 Welcome, and a Girl at the Well
+13:56 Two Brothers and a Bowl of Red Stew
+26:34 Isaac Digs the Wells Again
+40:10 The Blessing in the Dark Tent
+56:19 A Stone for a Pillow, a Stairway to Heaven
+1:09:46 Rachel at the Well, and Seven Years Like a Few Days
+1:23:26 Leah, Rachel, and a House Full of Children
+1:36:37 Twenty Years Among the Flocks
+1:50:02 The Heap of Witness in the Hills of Gilead
+2:05:14 The Night at the River Jabbok
+2:21:11 Esau Runs to Meet Him
+2:36:18 Back to Bethel, and the Road Home
+
+ABOUT THIS VIDEO
+The narration is AI-generated (an open-source text-to-speech voice) and is disclosed as altered or synthetic content. The script was written for this channel and checked against the biblical text and standard reference sources. Background notes (Haran and its ruins, Beersheba, Bethel and the village of Beitin, the river Jabbok, today the Zarqa, Gilead and its balm, Shechem and Jacob's Well, Rachel's Tomb near Bethlehem, the cave of Machpelah at Hebron, Victorian Mizpah jewelry, and the 1841 hymn Nearer, My God, to Thee by Sarah Flower Adams) follow standard reference sources, and uncertain places are named as uncertain. One rabbinic legend about Leah is told and labelled as a legend. Hard passages, such as the stolen blessing and the events at Shechem, are described honestly and gently. Imagined scenes are framed as imagined. Nothing is invented and no sermon is added. The maps show approximate places and simplified routes.
+
+SCRIPTURE
+Scripture quotations are from the World English Bible (public domain), with Yahweh rendered "the Lord", read aloud. Passages read: Genesis 24:12-20, 63-67; 25:21-34; 26:2-5, 18-25; 27:1-4, 18-38; 28:10-22; 29:1-35; 30:22-30; 31:3, 17-24, 38-49, 55; 32:1-2, 9-12, 22-31; 33:1-4, 8-11, 17-20; 35:6-7, 9-12, 16-20, 27-29; 48:15-16; Numbers 6:24-26.
+
+IMAGES
+Public-domain paintings, engravings, drawings and early photographs from Wikimedia Commons and museum collections (the Rijksmuseum, the Library of Congress Matson and Photochrom collections, the Metropolitan Museum of Art, the Jewish Museum in New York and others), including works by Rembrandt, William Blake, Eugène Delacroix, James Tissot, Gustave Doré, Paolo Veronese, Ferdinand Bol, Guercino, Benjamin West, Bartholomeus Breenbergh, Hendrick ter Brugghen, Jacob Jordaens, Govert Flinck, Arent de Gelder, Claude Lorrain, Jean-Baptiste Camille Corot, Jan Victors, Wenceslaus Hollar, Julius Schnorr von Carolsfeld, David Roberts, Caspar David Friedrich, Vincent van Gogh, Thomas Cole, Anton Mauve, Jean-François Millet, Arkhip Kuindzhi and the American Colony Photo Department. Full list of file pages on request in the comments.
+
+This video is for rest and reflection. It is not medical advice. If you have trouble sleeping regularly, please talk to a doctor.
+
+Subscribe to Lamplight Scripture for calm Bible stories for sleep.
+
+#JacobsLadder #BibleStoriesForSleep #Genesis #SleepStory #ScriptureForSleep
+
+TAGS (comma separated)
+jacob, jacobs ladder, jacob and esau, jacob and rachel, jacob wrestling with god, bible stories for sleep, jacob for sleep, book of genesis, genesis for sleep, israel name, bethel, bible sleep stories, fall asleep to the bible, scripture for sleep, christian sleep stories, calm bible reading, lamplight scripture
+
+FIRST COMMENT (posted automatically 60 minutes after it goes public via ytq/comments.json; pin it by hand)
+Welcome, and goodnight. 🌙 I am with you, and will keep you, wherever you go. Which part of Jacob's story stays with you: the stairway at Bethel, the seven years for Rachel, the night at the river, or Esau running to meet him? And which Bible story should Lamplight Scripture tell next?
+
+PLAYLIST
+Bible Stories for Sleep
+
+THUMBNAILS
+thumbnail.jpg (A: Jacob for Sleep) and thumbnail_b.jpg (B: Jacob's Ladder) for Test & compare (both in the GitHub repo folder lamplight/v13)
+
+UPLOAD CHECKLIST (YouTube Studio)
+1. Upload video.mp4 (join the parts on branch backup-lamplight-jacob), set the thumbnail to thumbnail.jpg (add thumbnail_b.jpg in Test & compare if available).
+2. Visibility: schedule for Wed 30 Dec 2026 05:30 IST (= Tue 29 Dec 2026 7:00 pm New York = 2026-12-30T00:00:00Z).
+3. Audience: No, it's not made for kids.
+4. Altered content: Yes (AI-generated voice).
+5. Category: Education. Language: English.
+6. Playlist: Bible Stories for Sleep.
+7. First comment posts automatically; pin it.
+
+SLOT
+lamplight 2026-12-30 05:30 IST (2026-12-30T00:00:00Z)
+
+Length: 2:53:40
