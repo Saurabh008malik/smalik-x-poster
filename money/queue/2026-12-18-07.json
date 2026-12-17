@@ -1,0 +1,14 @@
+{
+  "caption": "12 days. 🔒\nThat's how long Principal Financial's 401(k) customers were locked out or limited after an outage that began in early December. Access was restored this week.\nIt's a reminder that your money lives on someone else's system.\nDo you know where your retirement statements are saved?",
+  "first_comment": "When did you last look at your 401(k) statement? 👇",
+  "sources": [
+    "https://finance.yahoo.com/personal-finance/investing/article/principal-financial-customers-can-access-their-401ks-again-after-12-day-outage-170658973.html",
+    "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+    "pattern: number hook"
+  ],
+  "instagram": {
+    "first_comment": "Do you have a copy of your latest statement? @paychecktruths 👇"
+  },
+  "video": "2026-12-18-07.mp4",
+  "publish_at": "2026-12-19T01:00:00+00:00"
+}

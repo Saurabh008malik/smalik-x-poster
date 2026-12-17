@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | A tight month isn't a character flaw. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-08
-- [reel] score 0.0 | -0.7%. 💸 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-07
-- [card] score 0.0 | If your rate goes up, try this. 📞 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-06
-- [reel] score 0.0 | $408. 🛒 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-05
-- [text] score 0.0 | Confession time. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-04
+- [card] score 0.0 | Student loan wage garnishment is paused, for now. 🎓 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-08
+- [card] score 0.0 | Sort your bills in 10 minutes. 📝 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-06
+- [text] score 0.0 | Confession time. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-04
+- [reel] score 0.0 | Myth: Dec 15 is your last day to sign up for ACA health insurance. 🙅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-03
+- [card] score 0.0 | Retail sales were flat in November. 🛒 But gas is hiding the real story. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-02
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | Job-changers got 4.8% more pay. Job-stayers got 3.0%. 💼 | 2026-12-03-01
-- [card] score 0.0 | $48.6 billion. That's what Americans spent online in five days. 🛒 | 2026-12-03-02
-- [reel] score 0.0 | Myth: nobody's hiring. 🔍 | 2026-12-03-03
+- [reel] score 0.0 | Cyber Monday's best electronics deals hit 32% off. 📺 | 2026-12-03-05
+- [reel] score 0.0 | $1.10 billion. 💳 | 2026-12-03-07
+- [reel] score 0.0 | Gas fell about 15% in a month. ⛽ | 2026-12-04-01
 
 ## Average score by format
 
 - card: 0.0 over 30 posts
-- reel: 0.0 over 41 posts
 - text: 0.0 over 11 posts
+- reel: 0.0 over 41 posts
