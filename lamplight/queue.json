@@ -252,7 +252,9 @@
     "video_id": "LIgZQbIbd90",
     "url": "https://youtu.be/LIgZQbIbd90",
     "posted_at": "2026-12-03T10:41:46+00:00",
-    "promo_desc": true
+    "promo_desc": true,
+    "promo_tries": 1,
+    "promo_comment": true
   },
   {
     "id": "parables",
