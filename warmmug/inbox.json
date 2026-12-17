@@ -537,12 +537,154 @@
   "name": "Snowglobe Celesta",
   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/e2bf17be-24ed-4f36-9e39-567ae12709ec.mp3",
   "source": "vidIQ music (royalty-free)",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "mix": "fireside-holiday"
  },
  {
   "name": "Ember Glow Rhodes",
   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/5171198e-2791-42e1-a417-6df63d6edfae.mp3",
   "source": "vidIQ music (royalty-free)",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Fireside Rhodes Glow",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/6e8bf5e8-7d7f-48a3-b010-005c4057645a.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Cocoa Window Celesta",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/834f0a6f-ac16-4ea0-846a-271288ba3b18.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Muted Trumpet by the Fire",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/41eac074-cac5-4ce2-89db-9e91a43112f9.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "December Night Nylon",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/1f74f3e5-9e26-478d-9215-9bce8ab2367a.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Lamplight Wrapping Sax",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/f7b18a44-cfac-41b7-b648-a1c5d3fa3737.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Cabin Snowfall Harp",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/50651783-9ff6-427b-aaa6-4d0a8395dfeb.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Candlelit Kitchen Clarinet",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/8df77ac0-f12c-4b8f-bd77-1e3261307a8f.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "String Lights Kalimba",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/3d365777-c036-431c-ac95-f08733c7c7c5.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Holiday Morning Flugelhorn",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/a57b0651-3d8b-464d-a836-f080d90fedb9.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Fading Embers Lullaby",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/055d42d7-bdf1-4241-aff4-75c9504669bc.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "fireside-holiday"
+ },
+ {
+  "name": "Last Night of the Year Piano",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/9170e01e-8aa5-4ef4-b832-ef16ce52bf60.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Desk Lamp Journal Rhodes",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/378048cd-c7fb-4d2b-acb7-8a73c1941856.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Rooftop Fireworks Sax",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/2aeeb918-7518-4554-a3d7-6c4bb906002e.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Starry Fresh Start Kalimba",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/dc303bc8-94a7-4266-a736-3f23f0988813.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Tidy Room Nylon",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/33656de6-8486-449d-8b5a-d7054fef6eb7.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Midnight Train Vibraphone",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/cfcdfedb-9453-4efd-ab27-81a70fbbb28c.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Old Photos Trumpet",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/bd55a991-b6de-480d-a9c4-21d15d102cfc.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Snowy Street Harp",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/4f5f828b-2b1a-48bf-8de0-b6829a0cdeb7.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Gentle Goals Flute",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/0d31fe69-576f-4a02-85c5-d4bc01e1e035.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
+ },
+ {
+  "name": "Windowsill Candle Clarinet",
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/4e864dc9-0e31-4132-ad0d-bb3c3134a363.mp3",
+  "source": "vidIQ music (royalty-free)",
+  "added": "2026-12-17",
+  "mix": "year-end-quiet"
  }
 ]
