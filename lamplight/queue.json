@@ -38,7 +38,8 @@
     "attempts": 0,
     "video_id": "S74uiT-KpWI",
     "url": "https://youtu.be/S74uiT-KpWI",
-    "posted_at": "2026-11-26T18:09:39+00:00"
+    "posted_at": "2026-11-26T18:09:39+00:00",
+    "promo_desc": true
   },
   {
     "id": "ruth-esther",
@@ -79,7 +80,8 @@
     "attempts": 0,
     "video_id": "hXCAfrkJnsY",
     "url": "https://youtu.be/hXCAfrkJnsY",
-    "posted_at": "2026-11-26T18:11:11+00:00"
+    "posted_at": "2026-11-26T18:11:11+00:00",
+    "promo_desc": true
   },
   {
     "id": "david",
@@ -120,7 +122,8 @@
     "attempts": 0,
     "video_id": "jeLfxY9kcGE",
     "url": "https://youtu.be/jeLfxY9kcGE",
-    "posted_at": "2026-11-26T19:14:17+00:00"
+    "posted_at": "2026-11-26T19:14:17+00:00",
+    "promo_desc": true
   },
   {
     "id": "nativity",
@@ -162,7 +165,8 @@
     "done": true,
     "video_id": "qhyRXECr3XU",
     "url": "https://youtu.be/qhyRXECr3XU",
-    "posted_at": "2026-11-30T03:37:00+00:00"
+    "posted_at": "2026-11-30T03:37:00+00:00",
+    "promo_desc": true
   },
   {
     "id": "elijah",
@@ -204,7 +208,8 @@
     "done": true,
     "video_id": "PeMZ_B16JsA",
     "url": "https://youtu.be/PeMZ_B16JsA",
-    "posted_at": "2026-12-01T12:18:56+00:00"
+    "posted_at": "2026-12-01T12:18:56+00:00",
+    "promo_desc": true
   },
   {
     "id": "psalms",
@@ -246,7 +251,8 @@
     "done": true,
     "video_id": "LIgZQbIbd90",
     "url": "https://youtu.be/LIgZQbIbd90",
-    "posted_at": "2026-12-03T10:41:46+00:00"
+    "posted_at": "2026-12-03T10:41:46+00:00",
+    "promo_desc": true
   },
   {
     "id": "parables",
@@ -288,7 +294,8 @@
     "done": true,
     "video_id": "hZnglj_9oUY",
     "url": "https://youtu.be/hZnglj_9oUY",
-    "posted_at": "2026-12-08T11:29:05+00:00"
+    "posted_at": "2026-12-08T11:29:05+00:00",
+    "promo_desc": true
   },
   {
     "id": "isaiah",
@@ -330,7 +337,8 @@
     "done": true,
     "video_id": "3ygFrqaJNeA",
     "url": "https://youtu.be/3ygFrqaJNeA",
-    "posted_at": "2026-12-10T11:26:10+00:00"
+    "posted_at": "2026-12-10T11:26:10+00:00",
+    "promo_desc": true
   },
   {
     "id": "solomon",
@@ -371,6 +379,7 @@
     "done": true,
     "video_id": "sZsh9Wq_Esw",
     "url": "https://youtu.be/sZsh9Wq_Esw",
-    "posted_at": "2026-12-15T11:12:14+00:00"
+    "posted_at": "2026-12-15T11:12:14+00:00",
+    "promo_desc": true
   }
 ]
