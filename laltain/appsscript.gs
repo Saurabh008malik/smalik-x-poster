@@ -25,7 +25,7 @@ function makeKey() {
 }
 
 function showHookUrl() {
-  const url = ScriptApp.getService().getUrl();
+  const url = (ScriptApp.getService().getUrl() || '').replace(/\/dev$/, '/exec');  // GitHub needs the /exec address
   if (!url) { Logger.log('Deploy the web app first (Deploy -> New deployment -> Web app).'); return; }
   Logger.log(url + '?k=' + key_());
 }

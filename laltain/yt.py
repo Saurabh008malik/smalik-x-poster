@@ -64,8 +64,9 @@ def hook(action):
     try:
         j = r.json()
     except ValueError:
+        hint = " The LALTAIN_HOOK address ends in /dev: it must end in /exec." if "/dev?" in os.environ["LALTAIN_HOOK"] else ""
         raise SystemExit(f"Apps Script did not answer properly ({r.status_code}). Is the web app deployed with "
-                         f"access 'Anyone'? Reply: {r.text[:200]}")
+                         f"access 'Anyone'?{hint} Reply: {r.text[:200]}")
     if not j.get("ok"):
         raise SystemExit(f"Apps Script says: {j.get('error')}")
     return j
