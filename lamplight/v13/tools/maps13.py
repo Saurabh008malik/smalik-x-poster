@@ -9,7 +9,7 @@ def m1(out,secs=20):
         stops,(33.4,41.0,30.4,37.9),rivers=[COAST,JORDAN,GALILEE,DEADSEA,EUPH,BALIKH],secs=secs,
         label_side={'Beersheba':'l','Bethel':'l','Damascus':'r','Haran':'r'})
 def m2(out,secs=20):
-    stops=[('Gilead (Mizpah)',35.85,32.35),('Mahanaim',35.7,32.22),('Penuel (Jabbok)',35.66,32.17),('Succoth',35.6,32.2),('Shechem',35.28,32.21),('Bethel',35.24,31.93),('Bethlehem',35.2,31.7),('Hebron',35.1,31.53)]
+    stops=[('Gilead (Mizpah)',35.85,32.35),('Penuel, at the Jabbok',35.66,32.17),('Shechem',35.28,32.21),('Bethel',35.24,31.93),('Bethlehem',35.2,31.7),('Hebron',35.1,31.53)]
     return anim.journey_map(out,'The Road Home','From the hills of Gilead to Hebron. Several places are uncertain; route simplified.',
-        stops,(34.3,36.6,31.0,32.9),rivers=[COAST,JORDAN,GALILEE,DEADSEA,JABBOK],secs=secs,
-        label_side={'Gilead (Mizpah)':'r','Mahanaim':'r','Penuel (Jabbok)':'r','Succoth':'l','Shechem':'l','Bethel':'l','Bethlehem':'l','Hebron':'l'})
+        stops,(34.5,36.4,31.3,32.6),rivers=[JORDAN,GALILEE,DEADSEA,JABBOK],secs=secs,
+        label_side={'Gilead (Mizpah)':'r','Penuel, at the Jabbok':'r','Shechem':'l','Bethel':'l','Bethlehem':'l','Hebron':'l'})
