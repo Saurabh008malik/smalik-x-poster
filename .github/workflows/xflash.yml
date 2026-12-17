@@ -234,3 +234,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/threads.yml/dispatches" -f ref=main -f 'inputs[mode]=post' || true
+
+      # Laltain Kahaniyan: GitHub often skips its own :15/:45 cron, so uploads and first comments came late. Kick it from here too.
+      - name: Kick Laltain Kahaniyan uploader
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/laltain-publish.yml/dispatches" -f ref=main -f 'inputs[action]=publish' || true

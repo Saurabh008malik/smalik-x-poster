@@ -110,3 +110,11 @@ jobs:
             else gh api -X POST "repos/$REPO/actions/workflows/xflash.yml/dispatches" -f ref=main -f 'inputs[dry_run]=false'; fi
           fi
           echo "Watchdog finished."
+
+      # Laltain Kahaniyan: GitHub often skips its own cron; kick it so due uploads and first comments go out.
+      - name: Kick Laltain Kahaniyan uploader
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/laltain-publish.yml/dispatches" -f ref=main -f 'inputs[action]=publish' || true
