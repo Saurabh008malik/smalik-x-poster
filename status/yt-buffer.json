@@ -568,9 +568,20 @@
    "finished": "2026-12-16",
    "video_id": "8qbB5kDFWkc",
    "uploaded_by": "cloud uploader (no laptop)"
+  },
+  {
+   "channel": "lamplight",
+   "slot": "2026-12-30",
+   "title": "Jacob for Sleep: The Ladder, the Wrestling and the Road Home",
+   "status": "made-in-progress",
+   "work_branch": "work-lamplight-jacob",
+   "repo_folder": "lamplight/v13",
+   "started": "2026-12-17",
+   "playlist": "Bible Stories for Sleep",
+   "topic_source": "Genesis 24-35 (Jacob) not yet on the channel (Genesis video ends with Abraham, Joseph starts at Genesis 37); New Year fit (a new name, the road home); no vidIQ"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "notes": [
   "2026-11-17: branch backup-newton holds a finished Isaac Newton video (2h29m, made 14 Nov) with no ledger entry or metadata; not used, because it may already be on the channel. Saurabh to confirm before it is scheduled anywhere.",
   "2026-11-18 run: horizon 2 Dec. Covered: sleepy 21 Nov, 25 Nov (Lincoln, made this run); lamplight 21 Nov. Still open: lamplight 25 Nov, sleepy+lamplight 28 Nov and 2 Dec (next runs, earliest first). Shorts: sleepy to 6 Dec, lamplight to 11 Dec (1/day). Warm Mug: plan.json mixes 22 Nov, 27 Nov, 2 Dec each have 12 tagged unused tracks; no untagged unused tracks left, so no mix date after 2 Dec until the monthly free-music task refills on 3 Dec; Short excerpts still plentiful.",
