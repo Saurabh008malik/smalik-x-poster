@@ -1940,9 +1940,14 @@
     ],
     "hook": "Four men in the fire",
     "source": "daniel ch6",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-07"
+    "remade": "2026-12-07",
+    "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions | Bible Stories for Sleep",
+    "video_id": "sjegJXC6tos",
+    "posted_at": "2026-12-17T01:37:15+00:00",
+    "long_url": "https://youtu.be/S74uiT-KpWI",
+    "comment_done": true
   },
   {
     "id": "lamplight-35",
@@ -2326,9 +2331,14 @@
     ],
     "hook": "westminster hall",
     "source": "dickens ch05",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-07"
+    "remade": "2026-12-07",
+    "long_title": "Charles Dickens and the Story of A Christmas Carol | Biography for Sleep",
+    "video_id": "xwV4AjurF0U",
+    "posted_at": "2026-12-17T01:37:26+00:00",
+    "long_url": "https://youtu.be/vxKCRzAq-A0",
+    "comment_done": true
   },
   {
     "id": "sleepy-37",
