@@ -6,16 +6,16 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | A tight month isn't a character flaw. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-08
+- [reel] score 0.0 | -0.7%. 💸 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-07
 - [card] score 0.0 | If your rate goes up, try this. 📞 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-06
 - [reel] score 0.0 | $408. 🛒 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-05
 - [text] score 0.0 | Confession time. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-04
-- [reel] score 0.0 | Myth: prices fell in November. 🙅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-16-03
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | $52,983. 🎄 | 2026-12-02-07
 - [reel] score 0.0 | Job-changers got 4.8% more pay. Job-stayers got 3.0%. 💼 | 2026-12-03-01
 - [card] score 0.0 | $48.6 billion. That's what Americans spent online in five days. 🛒 | 2026-12-03-02
+- [reel] score 0.0 | Myth: nobody's hiring. 🔍 | 2026-12-03-03
 
 ## Average score by format
 
