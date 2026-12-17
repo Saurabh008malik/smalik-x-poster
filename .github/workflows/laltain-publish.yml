@@ -1,0 +1,81 @@
+name: Laltain Kahaniyan - publish due videos, Shorts and first comments
+
+on:
+  schedule:
+    - cron: "15,45 * * * *"      # checks the queue twice an hour; does nothing unless an item or first comment is due
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "publish = post anything due now; whoami = only check which channel is connected"
+        default: "publish"
+        type: choice
+        options: ["publish", "whoami", "tokentest", "uploadtest"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: laltain
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Anything due?
+        id: d
+        run: |
+          pip install -q requests
+          N=$(python laltain/yt.py due)
+          echo "due=$N" >> "$GITHUB_OUTPUT"
+          echo "Items due: $N"
+
+      - name: Check hook
+        if: steps.d.outputs.due != '0' || inputs.action == 'whoami' || inputs.action == 'tokentest' || inputs.action == 'uploadtest'
+        env:
+          LALTAIN_HOOK: ${{ secrets.LALTAIN_HOOK }}
+        run: |
+          if [ -z "$LALTAIN_HOOK" ]; then echo "LALTAIN_HOOK secret is not set yet - finish the Apps Script setup." | tee -a "$GITHUB_STEP_SUMMARY"; exit 1; fi
+
+      - name: Who is connected / token test
+        if: inputs.action == 'whoami' || inputs.action == 'tokentest'
+        env:
+          LALTAIN_HOOK: ${{ secrets.LALTAIN_HOOK }}
+        run: python laltain/yt.py ${{ inputs.action }}
+
+      - name: Upload test (5-second clip, deleted after)
+        if: inputs.action == 'uploadtest'
+        env:
+          LALTAIN_HOOK: ${{ secrets.LALTAIN_HOOK }}
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          python laltain/yt.py uploadtest
+
+      - name: Publish
+        if: steps.d.outputs.due != '0' && inputs.action != 'whoami' && inputs.action != 'tokentest' && inputs.action != 'uploadtest'
+        env:
+          LALTAIN_HOOK: ${{ secrets.LALTAIN_HOOK }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python laltain/yt.py publish
+          python laltain/yt.py comments
+
+      - name: Save queue
+        if: always() && steps.d.outputs.due != '0' && inputs.action != 'whoami' && inputs.action != 'tokentest' && inputs.action != 'uploadtest'
+        run: |
+          git config user.name "laltain-bot"; git config user.email "actions@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
+          git add laltain/queue.json
+          git commit -m "Laltain Kahaniyan: queue update" && for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD || true
