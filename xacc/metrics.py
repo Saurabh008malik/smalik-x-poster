@@ -4,7 +4,7 @@ writes status/perf-x-<acct>.md, a ranked "what worked" file that the post-writin
   python3 xacc/metrics.py wsp|inf|smalik [--force]
 
 wsp, inf  -> tokens from xacc/tokens (same as run.py), posts from xacc/posted/
-smalik    -> @Smalik_wc (cricket only, kept completely separate) - tokens from X_ACCESS_TOKEN / X_ACCESS_TOKEN_SECRET,
+smalik    -> @Smalik_wc (cricket only, kept completely separate) - login via xtoken.py (smk.enc, like poster.py),
              posts from posted/
 Cost control: the file is refreshed at most every MIN_AGE_H hours (owned reads are about $0.001 per post) and only posts
 from the last DAYS days are read (max 100 per call).
@@ -29,9 +29,10 @@ sys.path.insert(0, str(ROOT))
 
 def get_auth(acct):
     if acct == "smalik":
-        from requests_oauthlib import OAuth1
-        return OAuth1(os.environ["X_CONSUMER_KEY"], os.environ["X_CONSUMER_SECRET"],
-                      os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_TOKEN_SECRET"])
+        # 17 Dec 2026: same login as the @Smalik_wc posts (xacc/tokens/smk.enc, falls back to the old secrets)
+        sys.path.insert(0, str(REPO))
+        import xtoken
+        return xtoken.user_auth()
     import run
     return run.auth(acct)
 
