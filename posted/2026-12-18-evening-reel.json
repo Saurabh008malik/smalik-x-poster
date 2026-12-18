@@ -1,0 +1,22 @@
+{
+  "text": "",
+  "created_at": "2026-12-18T14:17:48+00:00",
+  "platforms": [
+    "facebook"
+  ],
+  "facebook": {
+    "caption": "𝟱𝟯 𝗢𝗙𝗙 𝟯𝟰, 𝗠𝗔𝗫𝗪𝗘𝗟𝗟 𝗦𝗘 𝗝𝗘𝗘𝗧! 😳🔥\n\n👉 156 ka target, Stars ne 19.2 over mein hi nipta diya\n👉 Maxwell 53 (34) — Player of the Match\n👉 BBL|16 ke opener mein Strikers 5 wicket se haare\n\nBBL ka sabse bada match-winner aapki nazar mein kaun?\n\n#CricketKiBaat #BBL16 #Cricket",
+    "first_comment": "Cricket ki har badi khabar ke liye Cricket Ki Baat ko Follow karo 🔔",
+    "video": "2026-12-18-evening-reel.mp4"
+  },
+  "instagram": {
+    "first_comment": "Maxwell ka ye chase dekha? Aur reels ke liye follow karo @realcricketkibaat 🔥"
+  },
+  "sources": [
+    "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-stars-vs-adelaide-strikers-5th-match-1545502/match-report",
+    "pattern: player-milestone reel"
+  ],
+  "posted_at": "2026-12-18T19:51:07.987048+05:30",
+  "facebook_url": "https://www.facebook.com/reel/1806743707095810",
+  "instagram_error": "Instagram reel upload failed 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+}
