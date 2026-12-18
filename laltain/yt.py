@@ -268,9 +268,37 @@ def unschedule(q):
     save(q)
 
 
+def thumb_due(it):
+    return it.get("done") and it.get("video_id") and it.get("thumb_main") and not it.get("thumb_set") and it.get("thumb_tries", 0) < 300
+
+
+def thumbs(q):
+    """Sets a custom thumbnail kept on main (thumb_main) once the channel allows it; retried each run until set."""
+    items = [it for it in q if thumb_due(it)]
+    if not items:
+        return
+    h = {"Authorization": f"Bearer {hook('token')['token']}", "Content-Type": "image/jpeg"}
+    for it in items:
+        data = (HERE.parent / it["thumb_main"]).read_bytes()
+        r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": it["video_id"]},
+                          headers=h, data=data, timeout=60)
+        it["thumb_tries"] = it.get("thumb_tries", 0) + 1
+        it["thumb_last"] = f"{now().isoformat(timespec='seconds')} {r.status_code}"
+        if r.status_code == 200:
+            it["thumb_set"] = now().isoformat(timespec="seconds")
+            summary(f"🖼️ {it['id']}: thumbnail set on {it['video_id']}")
+        else:
+            summary(f"⏳ {it['id']}: thumbnail not set yet ({r.status_code}); channel phone check may still be needed")
+    save(q)
+
+
 def publish():
     q = load()
     unschedule(q)
+    try:
+        thumbs(q)
+    except Exception as e:  # never block uploads or comments
+        summary(f"⚠️ thumbnail step skipped: {e}")
     due = [it for it in q if is_due(it)][:MAX_PER_RUN]
     if not due:
         summary("Nothing due right now.")
