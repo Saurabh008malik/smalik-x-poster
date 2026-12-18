@@ -114,7 +114,9 @@
     "video_id": "_3SAucnG6Xw",
     "url": "https://youtu.be/_3SAucnG6Xw",
     "posted_at": "2026-12-17T05:49:03+00:00",
-    "thumb_main": "laltain/thumbs/ep002.jpg"
+    "thumb_main": "laltain/thumbs/ep002.jpg",
+    "thumb_tries": 1,
+    "thumb_last": "2026-12-18T19:17:31+00:00 403"
   },
   {
     "id": "short003",
