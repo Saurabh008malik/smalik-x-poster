@@ -1,0 +1,21 @@
+{
+  "caption": "Two lenders can pull two different scores for the same you.\nOne lender now checks FICO and VantageScore 4.0 and uses the higher.\nMany lenders use just one model, so ask which they use.\n\nHave you ever been surprised by a different number than your app showed?",
+  "first_comment": "Which score does your app show? 👇",
+  "sources": [
+    "https://ffnews.com/news/rate-now-checks-every-borrower-s-credit-two-ways-so-more-people-can-qualify-and--b3a54767",
+    "pattern: nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Which score does your app show? @creditscoretruths"
+  },
+  "card": {
+    "big": "2",
+    "kicker": "SCORE TRUTH",
+    "headline": "Your lender may check a <em>different</em> score",
+    "sub": "Ask which model they use",
+    "theme": "blue",
+    "source": "Source: Rate / FF News"
+  },
+  "image": "2026-12-19-08.jpg",
+  "publish_at": "2026-12-19T18:00:00+00:00"
+}

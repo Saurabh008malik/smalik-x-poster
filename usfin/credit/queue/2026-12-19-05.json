@@ -1,0 +1,21 @@
+{
+  "caption": "$0. 💸\n\nThat's what weekly credit reports from Equifax, Experian and TransUnion cost at AnnualCreditReport.com. It's the only site authorized by federal law for them.\nLook-alike sites may charge fees.\n\nWhat's the most you've seen someone pay for 'credit monitoring'?",
+  "first_comment": "Did you know the weekly reports were free? 👇",
+  "sources": [
+    "https://consumer.ftc.gov/articles/free-credit-reports",
+    "pattern: cost reveal / nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Did you know weekly reports are free? @creditscoretruths"
+  },
+  "card": {
+    "big": "$0",
+    "kicker": "CREDIT HABIT",
+    "headline": "Your weekly credit reports <em>cost nothing</em>",
+    "sub": "Only at AnnualCreditReport.com",
+    "theme": "green",
+    "source": "Source: FTC"
+  },
+  "video": "2026-12-19-05.mp4",
+  "publish_at": "2026-12-19T22:00:00+00:00"
+}

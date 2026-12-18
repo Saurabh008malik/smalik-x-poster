@@ -1,0 +1,21 @@
+{
+  "caption": "The CFPB says credit-reporting complaints were nearly 90% of everything it received from Jan 2025 to June 2026.\nNow it plans two-step identity checks to file one, and notices that point you to dispute with the credit bureau first.\n\nIf you spot an error on your report, the dispute starts with the bureau and the lender.\n\nHave you ever had to dispute something on your report?",
+  "first_comment": "What was the hardest part of a dispute for you? 👇",
+  "sources": [
+    "https://bankingjournal.aba.com/2026/12/cfpb-reports-sharp-rise-in-credit-reporting-complaints-outlines-changes/",
+    "pattern: news explained simply"
+  ],
+  "instagram": {
+    "first_comment": "Ever disputed a report error? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "2-step",
+    "kicker": "NEWS",
+    "headline": "Filing a CFPB complaint will need <em>ID checks</em>",
+    "sub": "Dispute errors with the bureau first",
+    "theme": "blue",
+    "source": "Source: ABA Banking Journal"
+  },
+  "image": "2026-12-19-02.jpg",
+  "publish_at": "2026-12-19T12:00:00+00:00"
+}

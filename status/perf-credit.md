@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | Lenders pay for your mortgage credit score. 🏠 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-08
-- [reel] score 0.0 | $19.1 trillion. 📊 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-07
-- [card] score 0.0 | Small habit, big difference. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-06
-- [reel] score 0.0 | $1,000 on a card at 24% APR. 😳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-05
-- [text] score 0.0 | Be honest. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-17-04
+- [card] score 0.0 | Subprime borrowers are where the stress shows. ⚠️ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-08
+- [card] score 0.0 | A credit freeze is free. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-06
+- [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-04
+- [reel] score 0.0 | Myth: your income is part of your credit score. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-03
+- [card] score 0.0 | 36% of Americans expect to lean on credit for some December expenses. 🎄 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-02
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | $15.9 billion. That's what Americans reported losing to scams in 2025 — a record. 😳 | 2026-12-04-01
-- [card] score 0.0 | Mortgage balances for borrowers with scores under 620 are up 43% since April 2019. 📈 | 2026-12-04-02
-- [reel] score 0.0 | TRUE OR FALSE: checking your own credit score lowers it. | 2026-12-04-03
+- [reel] score 0.0 | $2,563 a month. 🏠 | 2026-12-04-05
+- [reel] score 0.0 | 688. 💳 | 2026-12-04-07
+- [reel] score 0.0 | $1.29 trillion. 💳 | 2026-12-07-01
 
 ## Average score by format
 
 - card: 0.0 over 30 posts
-- reel: 0.0 over 41 posts
 - text: 0.0 over 11 posts
+- reel: 0.0 over 41 posts

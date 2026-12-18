@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: a hard inquiry follows your score for 2 years. ❌\n\nIt stays on your report for up to 2 years, but FICO Scores only count the last 12 months.\nThe score hit is usually small and fades.\n\nDid you avoid applying for something because of this?",
+  "first_comment": "What credit myth did you believe the longest? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/credit-reports/how-long-do-hard-inquiries-stay-on-your-credit-report",
+    "pattern: myth-buster, then-vs-now style"
+  ],
+  "instagram": {
+    "first_comment": "What myth did you believe? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "12 mo",
+    "kicker": "CREDIT MYTH",
+    "headline": "FICO counts a hard inquiry for just <em>a year</em>",
+    "sub": "It shows on your report up to 2 years",
+    "theme": "red",
+    "source": "Source: myFICO"
+  },
+  "video": "2026-12-19-03.mp4",
+  "publish_at": "2026-12-19T18:00:00+00:00"
+}

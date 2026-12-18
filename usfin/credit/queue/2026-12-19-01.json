@@ -1,0 +1,21 @@
+{
+  "caption": "61% 😳\n\nIn one mortgage lender's pilot, VantageScore 4.0 came out higher than FICO on about 61% of credit reports.\nThat's the lender's own data, not a promise for your file.\n\nDo you know which score your lender actually checks?",
+  "first_comment": "Have you ever looked at more than one version of your score? 👇",
+  "sources": [
+    "https://ffnews.com/news/rate-now-checks-every-borrower-s-credit-two-ways-so-more-people-can-qualify-and--b3a54767",
+    "pattern: big number + 'math nobody says out loud'"
+  ],
+  "instagram": {
+    "first_comment": "Which score did your last lender use? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "61%",
+    "kicker": "SCORE TRUTH",
+    "headline": "Another score model <em>ran higher</em>",
+    "sub": "One lender's pilot: VantageScore 4.0 vs FICO",
+    "theme": "blue",
+    "source": "Source: Rate pilot"
+  },
+  "video": "2026-12-19-01.mp4",
+  "publish_at": "2026-12-19T15:00:00+00:00"
+}

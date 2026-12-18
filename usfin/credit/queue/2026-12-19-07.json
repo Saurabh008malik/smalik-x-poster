@@ -1,0 +1,21 @@
+{
+  "caption": "10 years. ⏳\n\nBankruptcies can stay on your credit report up to 10 years. Most other negative items, like late payments and collections, generally 7.\nOlder items matter less over time, and accurate ones can't be wiped on request.\n\nWhich clock surprised you most?",
+  "first_comment": "Which of these did you not know? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-stay-on-my-credit-report-en-323/",
+    "pattern: one fact, one number"
+  ],
+  "instagram": {
+    "first_comment": "Which clock surprised you? @creditscoretruths"
+  },
+  "card": {
+    "big": "10 yrs",
+    "kicker": "SCORE TRUTH",
+    "headline": "Bankruptcy can stay up to <em>10 years</em>",
+    "sub": "Most negatives: generally 7",
+    "theme": "gold",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-19-07.mp4",
+  "publish_at": "2026-12-20T01:00:00+00:00"
+}
