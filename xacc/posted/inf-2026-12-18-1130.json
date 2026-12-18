@@ -1,0 +1,14 @@
+{
+ "text": "𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: Anthropic opens Claude Conjectures, a catalog of AI-made biology ideas\n→ Several hundred ideas, still unconfirmed by experiment\n→ Up to $100M in grants for scientists to test them\n→ Each project: $120K cash plus $100K in Claude credits",
+ "image": "inf-2026-12-18-1130.png",
+ "created_at": "2026-12-18T16:35:01+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.anthropic.com/conjectures",
+  "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2133964288058380378",
+ "posted_at": "2026-12-18T16:35:12.499149+00:00",
+ "confirmed_live": true
+}
