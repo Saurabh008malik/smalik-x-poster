@@ -369,6 +369,6 @@ def comments():
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "due":
-        print(sum(1 for it in load() if is_due(it) or comment_due(it) or unschedule_due(it)))
+        print(sum(1 for it in load() if is_due(it) or comment_due(it) or unschedule_due(it) or thumb_due(it)))
     else:
         {"whoami": whoami, "publish": publish, "comments": comments, "tokentest": tokentest, "uploadtest": uploadtest}[cmd]()
