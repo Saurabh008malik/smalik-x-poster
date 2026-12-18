@@ -1,0 +1,13 @@
+{
+ "text": "𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: Google launches Gemini Helium, built for speed\n→ Matches Gemini Hydrogen's top score with 40%+ fewer output tokens\n→ $1.50 in, $7.50 out per 1M tokens\n→ Gemini app, Search (Pro, Ultra), API\nWhy it matters: cheaper agent work",
+ "image": "inf-2026-12-18-1245.png",
+ "created_at": "2026-12-18T18:05:26+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2133987033915723875",
+ "posted_at": "2026-12-18T18:05:35.504593+00:00",
+ "confirmed_live": true
+}
