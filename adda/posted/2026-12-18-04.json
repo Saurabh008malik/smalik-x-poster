@@ -9,5 +9,8 @@
     "first_comment": "Bonus: title likhne ke baad use thumbnail ke bina padho, kya samajh aata hai? 🧠 @real_creator_adda"
   },
   "video": "2026-12-18-04.mp4",
-  "publish_at": "2026-12-18T17:00:00+00:00"
+  "publish_at": "2026-12-18T17:00:00+00:00",
+  "facebook_url": "https://www.facebook.com/reel/1160166730265774",
+  "instagram_error": "Instagram reel upload failed 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "done_at": "2026-12-18T17:10:46.769403+00:00"
 }
