@@ -1974,9 +1974,14 @@
     ],
     "hook": "Writing on the wall",
     "source": "daniel ch8",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-08"
+    "remade": "2026-12-08",
+    "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions | Bible Stories for Sleep",
+    "video_id": "uOsg8wma4MY",
+    "posted_at": "2026-12-18T01:37:27+00:00",
+    "long_url": "https://youtu.be/S74uiT-KpWI",
+    "comment_done": true
   },
   {
     "id": "lamplight-36",
@@ -2364,7 +2369,12 @@
     ],
     "hook": "gad's hill",
     "source": "dickens ch12",
-    "done": false
+    "done": true,
+    "long_title": "Charles Dickens and the Story of A Christmas Carol | Biography for Sleep",
+    "video_id": "d68MS4rcDCg",
+    "posted_at": "2026-12-18T01:37:56+00:00",
+    "long_url": "https://youtu.be/vxKCRzAq-A0",
+    "comment_done": true
   },
   {
     "id": "sleepy-38",
