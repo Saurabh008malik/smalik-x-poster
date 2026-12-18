@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-17)
+# What performed best on this page (last 14 days, updated 2026-12-18)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,9 +13,9 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗔𝗡𝗗𝗛𝗥𝗔 𝗙𝗜𝗡𝗔𝗟 𝗦𝗘 𝗦𝗜𝗥𝗙 𝗘𝗞 𝗝𝗘𝗘𝗧 𝗗𝗨𝗥! 🏏🔥 | 2026-12-03-evening
-- [reel] score 0.0 | 𝗛𝗘𝗠𝗔𝗡𝗧𝗛 𝟲𝟴 𝗢𝗙𝗙 𝟯𝟲! 🔥 | 2026-12-03-evening-reel
-- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗔 𝗔𝗟𝗠𝗢𝗦𝗧 𝗧𝗛𝗘𝗥𝗘! 🇮🇳🔥 | 2026-12-03-flash-2100
+- [card] score 0.0 | 𝟱𝟳/𝟭 𝗦𝗘 𝟱𝟳/𝟰! 😳🏏 | 2026-12-04-evening
+- [reel] score 0.0 | 𝗗𝗘 𝗞𝗢𝗖𝗞 𝗔𝗨𝗥 𝗕𝗥𝗘𝗩𝗜𝗦, 𝗘𝗞 𝗛𝗜 𝗢𝗩𝗘𝗥! 😳🔥 | 2026-12-04-evening-reel
+- [card] score 0.0 | 𝗜𝗧𝗔𝗟𝗬 𝗞𝗔 𝗣𝗘𝗛𝗟𝗔 𝗢𝗗𝗜! 🇮🇹🏏 | 2026-12-04-flash-0900
 
 ## Average score by format
 
