@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-18T15:20:30.128603+00:00 -->
-# X performance - wsp (last 10 days, 78 posts read)
+<!-- generated_at: 2026-12-18T20:48:49.349016+00:00 -->
+# X performance - wsp (last 10 days, 82 posts read)
 
 Average per post: 4 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -20,10 +20,10 @@ Average per post: 4 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧𝗦 𝗧𝗢𝗗𝗔𝗬: Futures are flat after Thursday's ~3% rout while oil sl...
 
 ## By format (average impressions / interactions per post)
-- other news / text: 77 posts, 4 imp, 0.0 interactions
+- other news / text: 81 posts, 4 imp, 0.0 interactions
 - weekly recap: 1 posts, 0 imp, 0.0 interactions
 - text only: 1 posts, 5 imp, 0.0 interactions
-- with card image: 77 posts, 4 imp, 0.0 interactions
+- with card image: 81 posts, 4 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 20:00: 5 posts, 15 imp, 0.2 interactions
@@ -32,15 +32,15 @@ Average per post: 4 impressions, 0.0 interactions (likes + replies + reposts + q
 - 09:00: 6 posts, 3 imp, 0.0 interactions
 - 14:00: 1 posts, 3 imp, 0.0 interactions
 - 21:00: 1 posts, 3 imp, 0.0 interactions
-- 11:00: 5 posts, 3 imp, 0.0 interactions
+- 11:00: 6 posts, 3 imp, 0.0 interactions
 - 15:00: 10 posts, 3 imp, 0.0 interactions
 - 18:00: 5 posts, 2 imp, 0.0 interactions
-- 13:00: 5 posts, 2 imp, 0.0 interactions
 - 17:00: 4 posts, 2 imp, 0.0 interactions
+- 13:00: 6 posts, 2 imp, 0.0 interactions
 - 16:00: 5 posts, 2 imp, 0.0 interactions
-- 12:00: 5 posts, 2 imp, 0.0 interactions
+- 12:00: 6 posts, 2 imp, 0.0 interactions
 - 22:00: 2 posts, 2 imp, 0.0 interactions
-- 10:00: 9 posts, 1 imp, 0.0 interactions
+- 10:00: 10 posts, 1 imp, 0.0 interactions
 - 08:00: 1 posts, 0 imp, 0.0 interactions
 
 How to use: keep the account's rules, but lean toward the formats, hooks and topics at the top of this file and away from the weakest. Never copy a post; repeat the pattern with new facts. Small samples (under ~5 posts per group) are hints, not proof.
