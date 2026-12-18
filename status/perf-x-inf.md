@@ -1,4 +1,4 @@
-<!-- generated_at: 2026-12-18T05:54:40.751916+00:00 -->
+<!-- generated_at: 2026-12-18T15:20:30.368665+00:00 -->
 # X performance - inf (last 10 days, 33 posts read)
 
 Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
@@ -7,11 +7,11 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 - 13 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: Google unveils Gemini Titanium, a cybersecurity model
 - 8 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗧𝗛𝗜𝗦 𝗪𝗘𝗘𝗞 𝗜𝗡 𝗔𝗜:
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: OpenAI launches GPT-6.3 Astra
+- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗜 𝗧𝗢𝗢𝗟: Claude voice mode can now start tasks
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗣𝗢𝗟𝗜𝗖𝗬: Google pays $1B to settle FTC claims over Gemini and kids
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗙𝗨𝗡𝗗𝗜𝗡𝗚: Ramp raises $3B at a $78B valuation
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗜 𝗧𝗢𝗢𝗟: Claude Duet turns on for Team plans tomorrow
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗜 𝗧𝗢𝗢𝗟: Claude can now build custom widgets for your phone
-- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗙𝗨𝗡𝗗𝗜𝗡𝗚: Karman raises $320M to cool AI data centers
 
 ## Weakest posts - do NOT repeat these angles or formats
 - 0 imp | 0 interactions | 𝗙𝗨𝗡𝗗𝗜𝗡𝗚: Perplexity closes a round at a $35B valuation
@@ -26,8 +26,8 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 ## By hour (account local time, UTC-5h)
 - 17:00: 1 posts, 13 imp, 0.0 interactions
 - 12:00: 1 posts, 5 imp, 0.0 interactions
-- 07:00: 3 posts, 3 imp, 0.0 interactions
 - 13:00: 9 posts, 3 imp, 0.1 interactions
+- 07:00: 3 posts, 3 imp, 0.0 interactions
 - 21:00: 1 posts, 3 imp, 0.0 interactions
 - 22:00: 5 posts, 2 imp, 0.0 interactions
 - 11:00: 3 posts, 1 imp, 0.0 interactions
