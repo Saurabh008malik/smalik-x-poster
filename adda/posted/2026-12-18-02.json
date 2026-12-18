@@ -9,5 +9,8 @@
     "first_comment": "Bonus: TV par abhi bhi purana static banner dikhta hai, isliye dono rakho 📺 @real_creator_adda"
   },
   "video": "2026-12-18-02.mp4",
-  "publish_at": "2026-12-18T14:00:00+00:00"
+  "publish_at": "2026-12-18T14:00:00+00:00",
+  "facebook_url": "https://www.facebook.com/reel/1742886280585816",
+  "instagram_error": "Instagram reel upload failed 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "done_at": "2026-12-18T14:11:07.279903+00:00"
 }
