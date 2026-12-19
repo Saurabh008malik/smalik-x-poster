@@ -5,11 +5,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
+- [card] score 0.0 | Move your due dates to right after payday. 📅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-06
+- [text] score 0.0 | Honest question. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-04
+- [card] score 0.0 | Social Security checks go up 3.6% in January. 💵 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-02
+- [reel] score 0.0 | $218. 🏠 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-01
 - [card] score 0.0 | You don't have to be 'good with money.' 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-08
-- [reel] score 0.0 | 12 days. 🔒 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-07
-- [card] score 0.0 | Set the gift budget before you open the app. 🎁 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-06
-- [reel] score 0.0 | $7.80. ⛽ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-05
-- [text] score 0.0 | Confession time. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-04
 
 ## Weakest — avoid repeating these patterns
 
@@ -19,6 +19,6 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Average score by format
 
-- card: 0.0 over 30 posts
-- reel: 0.0 over 41 posts
-- text: 0.0 over 11 posts
+- card: 0.0 over 32 posts
+- text: 0.0 over 12 posts
+- reel: 0.0 over 42 posts
