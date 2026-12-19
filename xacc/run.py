@@ -110,12 +110,68 @@ FALLBACK = {
 }
 
 
+# 19 Dec 2026: X refuses a post whose text it has seen before (403 duplicate content), so the 4 fixed
+# questions above ran out. Extra questions are built from templates x topics, and a question is never reused:
+# every text ever posted by the account (whole history, not only the last 20) is skipped.
+FALLBACK_TEMPLATES = {
+    "wsp": [
+        ("𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 𝗢𝗙 𝗧𝗛𝗘 𝗗𝗔𝗬", "How are you thinking about {t} right now?", "Drop your take below 👇"),
+        ("𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘", "Bullish or bearish on {t} for the next 3 months?", "Reply with one word 👇"),
+        ("𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡", "What is the one number you check first about {t}?", "Tell us below 👇"),
+        ("𝗣𝗢𝗟𝗟 𝗧𝗜𝗠𝗘", "Is {t} the biggest market story of the month?\n\n→ Yes\n→ No\n→ Too early to say", "Reply 👇"),
+        ("𝗢𝗣𝗘𝗡 𝗙𝗟𝗢𝗢𝗥", "What is the market getting wrong about {t}?", "Best answers get a reply 👇"),
+        ("𝗟𝗢𝗡𝗚 𝗢𝗥 𝗦𝗛𝗢𝗥𝗧", "{T}: would you be adding, holding or trimming this week?", "Reply 👇"),
+    ],
+    "inf": [
+        ("𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 𝗢𝗙 𝗧𝗛𝗘 𝗗𝗔𝗬", "How are you using {t} right now, if at all?", "Drop it below 👇"),
+        ("𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘", "Is {t} overhyped, underhyped or about right?", "Reply with one word 👇"),
+        ("𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡", "What is the one thing you want from {t} in 2027?", "Tell us below 👇"),
+        ("𝗣𝗢𝗟𝗟 𝗧𝗜𝗠𝗘", "Has {t} changed how you work this year?\n\n→ A lot\n→ A little\n→ Not yet", "Reply 👇"),
+        ("𝗢𝗣𝗘𝗡 𝗙𝗟𝗢𝗢𝗥", "What is everyone getting wrong about {t}?", "Best answers get a reply 👇"),
+        ("𝗕𝗘 𝗛𝗢𝗡𝗘𝗦𝗧", "Do you trust {t} with real work yet? Why or why not?", "Reply 👇"),
+    ],
+}
+FALLBACK_TOPICS = {
+    "wsp": ["the Fed", "interest rates", "inflation", "oil prices", "the US dollar", "gold", "bitcoin",
+            "tech stocks", "bank stocks", "small caps", "the S&P 500", "the Nasdaq", "earnings season",
+            "AI stocks", "bond yields", "the housing market", "the job market", "consumer spending",
+            "dividend stocks", "chip stocks", "energy stocks", "IPOs", "the US economy", "holiday sales"],
+    "inf": ["AI coding tools", "AI agents", "AI search", "AI voice assistants", "AI video tools",
+            "AI image tools", "open-source AI models", "AI in schools", "AI at work", "AI chips",
+            "AI regulation", "AI phones", "AI glasses", "AI in healthcare", "AI music tools",
+            "AI customer support", "self-driving cars", "humanoid robots", "AI note takers",
+            "AI translation", "AI in finance", "AI writing tools", "AI browsers", "AI shopping assistants"],
+}
+
+
+def fallback_options(acct):
+    opts = list(FALLBACK[acct])
+    for t in FALLBACK_TOPICS[acct]:
+        for h, q, end in FALLBACK_TEMPLATES[acct]:
+            opts.append(f"{h}\n\n{q.format(t=t, T=t[:1].upper() + t[1:])}\n\n{end}")
+    return opts
+
+
+def used_texts(acct):
+    used = set()
+    for p in POSTED.glob(f"{acct}-*.json"):
+        try:
+            used.add(json.loads(p.read_text(encoding="utf-8")).get("text"))
+        except Exception:
+            pass
+    return used
+
+
+def pick_fallback(acct, avoid=()):
+    used = used_texts(acct) | set(avoid)
+    options = [t for t in fallback_options(acct) if t not in used]
+    return random.choice(options or fallback_options(acct))
+
+
 def fallback(acct, date, key):
-    used = {json.loads(p.read_text()).get("text") for p in sorted(POSTED.glob(f"{acct}-*.json"))[-20:]}
-    options = [t for t in FALLBACK[acct] if t not in used] or FALLBACK[acct]
     Q.mkdir(exist_ok=True)
     (Q / f"{acct}-{date}-{key}.json").write_text(json.dumps({
-        "text": random.choice(options), "kind": "question",
+        "text": pick_fallback(acct), "kind": "question",
         "created_at": dt.datetime.now(dt.timezone.utc).isoformat()}, ensure_ascii=False, indent=1))
     print("Fallback question queued for", acct, date, key)
 
@@ -215,6 +271,15 @@ def post(acct, date, key):
         else:
             print("Image upload failed, posting text only:", up.status_code, up.text[:200])
     r = requests.post(API + "/2/tweets", auth=a, json=payload, timeout=30)
+    tried = [d["text"]]
+    while r.status_code == 403 and "duplicate" in r.text.lower() and len(tried) <= 4:
+        # 19 Dec 2026: X refused the text as a duplicate. Post a fresh question instead so the slot is never empty.
+        print("X says duplicate text, switching to a fresh question:", r.text[:150])
+        d["text"] = pick_fallback(acct, avoid=tried)
+        d["kind"] = "question"
+        d.pop("image", None)
+        tried.append(d["text"])
+        r = requests.post(API + "/2/tweets", auth=a, json={"text": d["text"]}, timeout=30)
     if not r.ok:
         raise SystemExit(f"X post failed {r.status_code}: {r.text[:400]}")
     tid = r.json()["data"]["id"]

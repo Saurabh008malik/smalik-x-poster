@@ -21,9 +21,53 @@ concurrency:
 jobs:
   pins:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 17
     steps:
-      - uses: actions/checkout@v4
+      # 19 Dec 2026: GitHub itself sometimes fails for a few minutes (503 / cannot connect). The checkout is
+      # tried up to 3 times with waits, so a short GitHub hiccup no longer fails the run or skips a post.
+      - id: checkout1
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            igpost.py
+            pinterest
+            status
+            ytq/shorts.json
+            lamplight/queue.json
+            sleepy/queue.json
+            warmmug/published.json
+            warmmug/shorts.json
+            money/posted
+            adda/posted
+            usfin/credit/posted
+          sparse-checkout-cone-mode: false
+      - name: GitHub hiccup - wait, then try the checkout again
+        if: steps.checkout1.outcome == 'failure'
+        run: sleep 120
+      - id: checkout2
+        if: steps.checkout1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            igpost.py
+            pinterest
+            status
+            ytq/shorts.json
+            lamplight/queue.json
+            sleepy/queue.json
+            warmmug/published.json
+            warmmug/shorts.json
+            money/posted
+            adda/posted
+            usfin/credit/posted
+          sparse-checkout-cone-mode: false
+      - name: GitHub still down - wait longer, then a last checkout try
+        if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        run: sleep 240
+      - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        uses: actions/checkout@v4
         with:
           sparse-checkout: |
             igpost.py

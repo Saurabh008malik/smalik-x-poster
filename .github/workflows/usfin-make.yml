@@ -33,7 +33,37 @@ jobs:
       PAGE_ID_CLOSING: ${{ secrets.CLOSING_FB_PAGE_ID }}
       PAGE_ID_FINEPRINT: ${{ secrets.FINEPRINT_FB_PAGE_ID }}
     steps:
-      - uses: actions/checkout@v4
+      # 19 Dec 2026: GitHub itself sometimes fails for a few minutes (503 / cannot connect). The checkout is
+      # tried up to 3 times with waits, so a short GitHub hiccup no longer fails the run or skips a post.
+      - id: checkout1
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+      - name: GitHub hiccup - wait, then try the checkout again
+        if: steps.checkout1.outcome == 'failure'
+        run: sleep 120
+      - id: checkout2
+        if: steps.checkout1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+      - name: GitHub still down - wait longer, then a last checkout try
+        if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        run: sleep 240
+      - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        uses: actions/checkout@v4
         with:
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
