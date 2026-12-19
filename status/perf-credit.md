@@ -6,16 +6,16 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | Subprime borrowers are where the stress shows. ⚠️ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-08
+- [reel] score 0.0 | 0.25%. 📈 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-07
 - [card] score 0.0 | A credit freeze is free. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-06
 - [reel] score 0.0 | $2,000 on a card at 20% APR, paying $100 a month. 😳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-05
 - [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-04
-- [reel] score 0.0 | Myth: your income is part of your credit score. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-03
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 688. 💳 | 2026-12-04-07
 - [reel] score 0.0 | $1.29 trillion. 💳 | 2026-12-07-01
 - [card] score 0.0 | FICO's new mortgage score pricing starts Jan. 1, 2027. 🏠 | 2026-12-07-02
+- [reel] score 0.0 | Myth: you have to pay to see your credit report. ❌ | 2026-12-07-03
 
 ## Average score by format
 
