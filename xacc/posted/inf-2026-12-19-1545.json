@@ -1,0 +1,13 @@
+{
+ "text": "𝗔𝗜 𝗧𝗢𝗢𝗟: Google's EmbeddingGemma for Biomedicine\n→ Free, open; searches medical images, text, cell data\n→ Runs locally; on-device builds under 200 MB\n→ Beat MedSigLIP on 26 of 27 tasks (per Google)",
+ "image": "inf-2026-12-19-1545.png",
+ "created_at": "2026-12-19T21:05:58+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2134394868050940360",
+ "posted_at": "2026-12-19T21:06:10.685702+00:00",
+ "confirmed_live": true
+}
