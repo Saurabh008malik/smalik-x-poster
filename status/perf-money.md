@@ -6,16 +6,16 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | You don't have to be 'good with money.' 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-08
+- [reel] score 0.0 | 12 days. 🔒 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-07
 - [card] score 0.0 | Set the gift budget before you open the app. 🎁 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-06
 - [reel] score 0.0 | $7.80. ⛽ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-05
 - [text] score 0.0 | Confession time. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-04
-- [reel] score 0.0 | Myth: your newborn's $1,000 Trump Account deposit just shows up. 🙅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-18-03
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | Economists expect pay to be up about 3% from a year ago in today's jobs report. 💵 | 2026-12-04-07
 - [reel] score 0.0 | $270 more a month. 🏠 | 2026-12-07-01
 - [card] score 0.0 | Consumer sentiment rose to 55.7 in early December, up from 51.5. 📈 | 2026-12-07-02
+- [reel] score 0.0 | Myth: slower inflation means lower prices. 🛒 | 2026-12-07-03
 
 ## Average score by format
 
