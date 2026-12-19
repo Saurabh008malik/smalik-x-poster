@@ -230,5 +230,12 @@
     "go_live": "2026-12-30T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 I am with you, and will keep you, wherever you go. Which part of Jacob's story stays with you: the stairway at Bethel, the seven years for Rachel, the night at the river, or Esau running to meet him? And which Bible story should Lamplight Scripture tell next?",
     "done": false
+  },
+  {
+    "channel": "sleepy",
+    "title_contains": "Mozart: The Boy Who Heard Music",
+    "go_live": "2027-01-02T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 When Mozart was a small boy he liked to climb up to the keyboard and look for notes that sounded well together, and smile when he found them. Which piece of his music do you love most? And who should The Sleepy Biographer tell next?",
+    "done": false
   }
 ]
