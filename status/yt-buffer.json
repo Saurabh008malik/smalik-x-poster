@@ -598,12 +598,18 @@
    "channel": "sleepy",
    "slot": "2027-01-02",
    "title": "Mozart: The Boy Who Heard Music Everywhere",
-   "status": "made-in-progress",
+   "status": "ready-cloud",
    "work_branch": "work-sleepy-mozart",
    "repo_folder": "sleepy/video15",
    "started": "2026-12-19",
    "playlist": "Artists & Writers for Sleep",
-   "topic_source": "Notion blueprint topic bank months 2-3 (Mozart); composer follow-up to Beethoven (16 Dec), no vidIQ"
+   "topic_source": "Notion blueprint topic bank months 2-3 (Mozart); composer follow-up to Beethoven (16 Dec), no vidIQ",
+   "backup_branch": "backup-sleepy-mozart",
+   "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2027-01-02 Mozart: The Boy Who Heard Music Everywhere",
+   "drive_folder_id": "1jQfhpd4F2KIH1kBSROonOesVkuGsPsWw",
+   "duration": "2:30:47",
+   "schedule_utc": "2027-01-02T00:00:00Z",
+   "finished": "2026-12-19"
   }
  ],
  "updated": "2026-12-19",
