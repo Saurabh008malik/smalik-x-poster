@@ -115,8 +115,8 @@
     "url": "https://youtu.be/_3SAucnG6Xw",
     "posted_at": "2026-12-17T05:49:03+00:00",
     "thumb_main": "laltain/thumbs/ep002.jpg",
-    "thumb_tries": 26,
-    "thumb_last": "2026-12-19T10:03:57+00:00 403"
+    "thumb_tries": 27,
+    "thumb_last": "2026-12-19T10:27:04+00:00 403"
   },
   {
     "id": "short003",
@@ -364,7 +364,11 @@
       "shorts"
     ],
     "comment": "पूरी कहानी \"बाबूजी की साइकिल\" चैनल पर है। आपको इसमें सबसे अच्छा पल कौन-सा लगा?",
-    "category": "1"
+    "category": "1",
+    "done": true,
+    "video_id": "UAMjkvElPIs",
+    "url": "https://youtu.be/UAMjkvElPIs",
+    "posted_at": "2026-12-19T10:27:08+00:00"
   },
   {
     "id": "short013",
