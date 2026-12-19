@@ -1,0 +1,21 @@
+{
+  "caption": "20%. 💳\n\nThat's roughly the average credit card interest rate right now, according to Bankrate.\nA $1,000 balance left alone for a year costs about $200 in interest.\n\nDo you know your own card's APR without looking?",
+  "first_comment": "Do you know your exact APR? 👇",
+  "sources": [
+    "https://www.bankrate.com/credit-cards/zero-interest/best-low-interest-cards/",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Check your APR tonight. Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "20%",
+    "kicker": "NEWS",
+    "headline": "The average card rate, <em>in one number</em>",
+    "sub": "$1,000 unpaid for a year is about $200",
+    "theme": "blue",
+    "source": "Source: Bankrate"
+  },
+  "video": "2026-12-20-07.mp4",
+  "publish_at": "2026-12-21T01:00:00+00:00"
+}

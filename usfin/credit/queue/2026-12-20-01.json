@@ -1,0 +1,21 @@
+{
+  "caption": "139 points. 😳\n\nCredit Karma data: members with student loans who are current have a median score of 683. Those 90+ days behind: 544.\nAbout 1 in 10 borrowers (9.7%) is in that second group.\n\nHas a student loan payment ever hit your score?",
+  "first_comment": "Did you know your servicer's due date before it was late? 👇",
+  "sources": [
+    "https://www.creditkarma.com/insights/i/student-loan-debt-report",
+    "pattern: big number / math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Did a student loan ever move your score? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "139",
+    "kicker": "DEBT REALITY",
+    "headline": "The score gap between <em>current</em> and late student loans",
+    "sub": "Median 683 vs 544 (Credit Karma)",
+    "theme": "red",
+    "source": "Source: Credit Karma"
+  },
+  "video": "2026-12-20-01.mp4",
+  "publish_at": "2026-12-20T15:00:00+00:00"
+}

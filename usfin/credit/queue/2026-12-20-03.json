@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: the federal rule banning medical debt from credit reports is in effect. ❌\n\nA court struck it down in 2025, so it never took effect.\nWhat still applies are the bureaus' own policies: paid medical collections and ones under $500 are off your reports.\n\nHave you ever checked your reports for medical collections?",
+  "first_comment": "Ever found a medical bill on your report? 👇",
+  "sources": [
+    "https://www.recordinglaw.com/data-stories/medical-debt-credit-reports-19-to-5-percent/",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Medical bill on your report? Tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "$500",
+    "kicker": "CREDIT MYTH",
+    "headline": "No federal medical-debt ban. The <em>bureaus'</em> own rule helps",
+    "sub": "Under $500 and paid collections are removed",
+    "theme": "gold",
+    "source": "Source: Urban Institute, bureau announcements"
+  },
+  "video": "2026-12-20-03.mp4",
+  "publish_at": "2026-12-20T18:00:00+00:00"
+}

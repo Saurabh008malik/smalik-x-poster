@@ -1,0 +1,21 @@
+{
+  "caption": "Paying $100 a month on a $3,000 card balance sounds fine. 💳\n\nAt a 20% APR with no new purchases, it takes about 42 months and roughly $1,200 in interest.\nThat's a simple estimate; your card's real terms will differ.\n\nWhat would you do with $1,200 back?",
+  "first_comment": "How long would your balance take at $100 a month? 👇",
+  "sources": [
+    "https://www.bankrate.com/credit-cards/zero-interest/best-low-interest-cards/",
+    "pattern: what it really costs / math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Run your own math and tell us at @creditscoretruths"
+  },
+  "card": {
+    "big": "$1,200",
+    "kicker": "CARD TRAP",
+    "headline": "What a $3,000 balance really costs at <em>$100 a month</em>",
+    "sub": "About 42 months at 20% APR (estimate)",
+    "theme": "red",
+    "source": "Source: our math, Bankrate average APR ~20%"
+  },
+  "video": "2026-12-20-05.mp4",
+  "publish_at": "2026-12-20T22:00:00+00:00"
+}
