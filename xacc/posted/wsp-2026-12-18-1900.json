@@ -1,0 +1,14 @@
+{
+ "text": "𝗪𝗘𝗘𝗞𝗟𝗬 𝗦𝗖𝗢𝗥𝗘𝗖𝗔𝗥𝗗: Nasdaq gains 5.5% this week, the S&P 500 3.3% and the Dow 1.2%, per Bloomingbit.\n\nNasdaq: 24,888 | S&P 500: 7,301 | Dow: 49,575\nMicron: -6.2% Friday despite an earnings beat",
+ "image": "wsp-2026-12-18-1900.png",
+ "created_at": "2026-12-19T00:04:41+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "sources": [
+  "https://en.bloomingbit.io/feed/news/126924",
+  "https://api.finexus.net/api/news/earnings/139699/html"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2134077450468397456",
+ "posted_at": "2026-12-19T00:04:52.516897+00:00",
+ "confirmed_live": true
+}
