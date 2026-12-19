@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "He wrote down forbidden music from memory",
+ "text": "In Holy Week of seventeen seventy, a fourteen-year-old boy sat in the Sistine Chapel in Rome. The Pope's choir sang the Miserere by Gregorio Allegri, music so treasured that the singers were forbidden to copy it or take it away. The boy was Wolfgang Mozart. He went back to his lodgings and wrote the whole piece down from memory. A few days later his father wrote home: we have it already. Wolfgang has written it down. He asked the family to keep it quiet, in case it caused trouble. Instead, it brought the boy nothing but admiration.",
+ "images": [
+  "/home/claude/mz/shorts/imgt/s1a_004.jpg",
+  "/home/claude/mz/shorts/imgt/s1p_001.jpg",
+  "/home/claude/mz/shorts/imgt/s1p_003.jpg",
+  "/home/claude/mz/shorts/imgt/s1r_008.jpg",
+  "/home/claude/mz/shorts/imgt/s1a_005.jpg"
+ ],
+ "long_title": "Mozart: The Boy Who Heard Music Everywhere",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s1a_004.jpg",
+   "title": "File:Miserere a 5.e voci - del secondo tuono - Della Capella Pontificia - Di D. Gregorio Allegri Romano - Il Choro risponda Salmegiando vocalmente nella corda di Gesolreut - btv1b108761243 (01 of 12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miserere_a_5.e_voci_-_del_secondo_tuono_-_Della_Capella_Pontificia_-_Di_D._Gregorio_Allegri_Romano_-_Il_Choro_risponda_Salmegiando_vocalmente_nella_corda_di_Gesolreut_-_btv1b108761243_(01_of_12).jpg",
+   "license": "Public domain",
+   "artist": "\nAllegri, Gregorio (1582-1652). Compositeur",
+   "query": "Gregorio Allegri",
+   "width": 4887,
+   "height": 3747,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s1p_001.jpg",
+   "title": "File:Le cardinal Melchior de Polignac visitant Saint-Pierre de Rome - Giovanni Paolo Panini - Q18573439.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_cardinal_Melchior_de_Polignac_visitant_Saint-Pierre_de_Rome_-_Giovanni_Paolo_Panini_-_Q18573439.jpg",
+   "license": "Public domain",
+   "artist": "Giovanni Paolo Panini",
+   "query": "Panini interior Saint Peter Rome",
+   "width": 5476,
+   "height": 3588,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s1p_003.jpg",
+   "title": "File:Giovanni Paolo Panini, Interior of Saint Peter's, Rome, c. 1754, NGA 50884.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini,_Interior_of_Saint_Peter's,_Rome,_c._1754,_NGA_50884.jpg",
+   "license": "CC0",
+   "artist": "\nGiovanni Paolo Panini",
+   "query": "Panini interior Saint Peter Rome",
+   "width": 4000,
+   "height": 3138,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s1r_008.jpg",
+   "title": "File:1754 Panini Ausfahrt des Duc de Choiseul auf dem Petersplatz Gemäldegalerie Kat.Nr. 80.2 anagoria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1754_Panini_Ausfahrt_des_Duc_de_Choiseul_auf_dem_Petersplatz_Gemäldegalerie_Kat.Nr._80.2_anagoria.jpg",
+   "license": "Public domain",
+   "artist": "Giovanni Paolo Panini",
+   "query": "Rome Piazza San Pietro 18th century painting",
+   "width": 5363,
+   "height": 4384,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s1a_005.jpg",
+   "title": "File:Miserere a 5.e voci - del secondo tuono - Della Capella Pontificia - Di D. Gregorio Allegri Romano - Il Choro risponda Salmegiando vocalmente nella corda di Gesolreut - btv1b108761243 (02 of 12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miserere_a_5.e_voci_-_del_secondo_tuono_-_Della_Capella_Pontificia_-_Di_D._Gregorio_Allegri_Romano_-_Il_Choro_risponda_Salmegiando_vocalmente_nella_corda_di_Gesolreut_-_btv1b108761243_(02_of_12).jpg",
+   "license": "Public domain",
+   "artist": "\nAllegri, Gregorio (1582-1652). Compositeur",
+   "query": "Gregorio Allegri",
+   "width": 4887,
+   "height": 3747,
+   "asset_set": "mozart_shorts_a"
+  }
+ ]
+}

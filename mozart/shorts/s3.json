@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Mozart's pet bird sang his concerto",
+ "text": "On the twenty-seventh of May, seventeen eighty-four, Mozart bought a starling in Vienna, for thirty-four kreuzer. In his notebook of household expenses he wrote down a short tune, from a piano concerto he had just finished, and noted that the bird could sing it. In the starling's version, one note was a little out of place. Mozart wrote two words beside it: that was lovely. He kept the bird for three years. When it died, in June seventeen eighty-seven, he wrote a comic poem in its honour.",
+ "images": [
+  "/home/claude/mz/shorts/imgt/s3n_000.jpg",
+  "/home/claude/mz/shorts/imgt/s3b_003.jpg",
+  "/home/claude/mz/shorts/imgt/s3d_008.jpg",
+  "/home/claude/mz/shorts/imgt/s3c_012.jpg",
+  "/home/claude/mz/shorts/imgt/s3c_009.jpg"
+ ],
+ "long_title": "Mozart: The Boy Who Heard Music Everywhere",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s3n_000.jpg",
+   "title": "File:Johann Andreas Naumann's ... Naturgeschichte der Vögel Deutschlands, nach einigen Erfahrungen entworfen (Taf. 62) (6059392826).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johann_Andreas_Naumann's_..._Naturgeschichte_der_Vögel_Deutschlands,_nach_einigen_Erfahrungen_entworfen_(Taf._62)_(6059392826).jpg",
+   "license": "Public domain",
+   "artist": "Baldamus, A. C. Eduard; Blasius, J. H.; Naumann, Johann Andreas; Naumann, Johann Friedrich; Sturm, Fr.",
+   "query": "common starling Naumann plate",
+   "width": 1948,
+   "height": 3272,
+   "asset_set": "mozart_shorts_b"
+  },
+  {
+   "file": "s3b_003.jpg",
+   "title": "File:Shore-birds-paintings folioQL674S56 v1-2 0106.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shore-birds-paintings_folioQL674S56_v1-2_0106.jpg",
+   "license": "Public domain",
+   "artist": "Frederick John Shore (31 May 1799 – 29 May 1837)",
+   "query": "starling bird painting",
+   "width": 5322,
+   "height": 6788,
+   "asset_set": "mozart_shorts_b"
+  },
+  {
+   "file": "s3d_008.jpg",
+   "title": "File:W00602.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:W00602.jpg",
+   "license": "CC0",
+   "artist": "O.Mustafin",
+   "query": "Vienna Domgasse Figarohaus",
+   "width": 3888,
+   "height": 5184,
+   "asset_set": "mozart_shorts_b"
+  },
+  {
+   "file": "s3c_012.jpg",
+   "title": "File:Joseph Wright of Derby - The Synnot children - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_-_The_Synnot_children_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Joseph Wright of Derby",
+   "query": "18th century bird cage painting",
+   "width": 4986,
+   "height": 5986,
+   "asset_set": "mozart_shorts_b"
+  },
+  {
+   "file": "s3c_009.jpg",
+   "title": "File:François Boucher portrait de madame Baudouin fille du peintre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:François_Boucher_portrait_de_madame_Baudouin_fille_du_peintre.jpg",
+   "license": "Public domain",
+   "artist": "François Boucher",
+   "query": "18th century bird cage painting",
+   "width": 18944,
+   "height": 22168,
+   "asset_set": "mozart_shorts_b"
+  }
+ ]
+}
