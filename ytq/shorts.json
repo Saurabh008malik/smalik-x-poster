@@ -2008,9 +2008,14 @@
     ],
     "hook": "Open window",
     "source": "daniel ch9",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-08"
+    "remade": "2026-12-08",
+    "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions | Bible Stories for Sleep",
+    "video_id": "8x_w8Gepz44",
+    "posted_at": "2026-12-19T01:37:40+00:00",
+    "long_url": "https://youtu.be/S74uiT-KpWI",
+    "comment_done": true
   },
   {
     "id": "sleepy-30",
@@ -2400,9 +2405,14 @@
     ],
     "hook": "let them eat cake",
     "source": "marie ch1",
-    "done": false,
+    "done": true,
     "format": "anim-v3",
-    "remade": "2026-12-08"
+    "remade": "2026-12-08",
+    "long_title": "Marie Antoinette: The Last Queen of Versailles | Biography for Sleep",
+    "video_id": "dZk7YWJywbk",
+    "posted_at": "2026-12-19T01:37:54+00:00",
+    "long_url": "https://youtu.be/p6Pcj3JMjEE",
+    "comment_done": true
   },
   {
     "id": "sleepy-39",
