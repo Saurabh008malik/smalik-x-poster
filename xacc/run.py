@@ -78,13 +78,17 @@ def slot(acct, dry=False):
         tries = len(tries_f.read_text().split()) if tries_f.exists() else 0
         if tries >= 3:
             continue
-        pick = (key, tries_f, tries)
+        pick = (key, tries_f, tries, nowm - sm)
     if pick:
-        key, tries_f, tries = pick
+        key, tries_f, tries, age = pick
         FAILED.mkdir(exist_ok=True)
         with open(tries_f, "a") as f:
             f.write(dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") + "\n")
-        return out(date=date, key=key, skip="no", dry="false", **{"try": tries + 1})
+        # 19 Dec 2026: runs come every 30 min and a slot is open for 45 min, so a slot gets only 1-2 tries.
+        # last=yes when the next run (about 30 min later) would be past the 45 min window, so the
+        # question-post fallback fires now instead of waiting for a 3rd try that never comes.
+        last = "yes" if age + 30 > 45 else "no"
+        return out(date=date, key=key, skip="no", dry="false", last=last, **{"try": tries + 1})
     reason = "account not live yet (no token)" if not CFG[acct].get("go_live") else "every due slot is posted"
     print("Nothing to do:", reason)
     out(date=date, key="", skip="yes", dry="false", **{"try": 0})

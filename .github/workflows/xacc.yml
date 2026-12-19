@@ -3,7 +3,7 @@ name: X accounts - Wall St Pulse + The Inference (fresh news only)
 # Each run fills only the current slot (at most 45 min late) of each account, researched fresh by Claude at that moment; older missed slots are cancelled (rule 30 Nov 2026).
 # Slots, ramp-up (4 -> 8 -> 12 -> 16 posts a day) and time zones: xacc/accounts.json. Rules: xacc/PROMPT-wsp.md, xacc/PROMPT-inf.md.
 # Main triggers: cron-job.org (one job per account, every 30 min). GitHub's own timers below are only a backup.
-# A slot gets up to 3 tries; the 3rd try falls back to a question post so a slot is never empty.
+# A slot gets up to 3 tries; the 3rd try, or the last try inside the 45 min window, falls back to a question post so a slot is never empty.
 on:
   schedule:
     - cron: "17,47 * * * *"
@@ -113,7 +113,7 @@ jobs:
           print(d["text"])
           PY
             echo "have=yes" >> "$GITHUB_OUTPUT"
-          elif [ "${{ steps.s.outputs.try }}" -ge 3 ] && [ "${{ steps.s.outputs.dry }}" = "false" ]; then
+          elif { [ "${{ steps.s.outputs.try }}" -ge 3 ] || [ "${{ steps.s.outputs.last }}" = "yes" ]; } && [ "${{ steps.s.outputs.dry }}" = "false" ]; then
             python3 xacc/run.py fallback ${{ matrix.account }} ${{ steps.s.outputs.date }} ${{ steps.s.outputs.key }} && echo "have=yes" >> "$GITHUB_OUTPUT"
           else echo "No post this try - the next timer tries this slot again."; echo "have=no" >> "$GITHUB_OUTPUT"; fi
 
