@@ -13,12 +13,12 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [text] score 0.0 | 𝗪𝗛𝗔𝗧'𝗦 𝗬𝗢𝗨𝗥 𝗩𝗜𝗘𝗪? 🤔 | 2026-12-05-flash-1500
 - [text] score 0.0 | 𝗗𝗘𝗕𝗔𝗧𝗘 🔥 | 2026-12-05-flash-2100
 - [text] score 0.0 | 𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 🏏 | 2026-12-06-flash-1500
+- [text] score 0.0 | 𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 🏏 | 2026-12-06-flash-2100
 
 ## Average score by format
 
-- reel: 0.2 over 62 posts
-- card: 0.0 over 83 posts
-- text: 0.0 over 5 posts
+- reel: 0.2 over 66 posts
+- card: 0.0 over 88 posts
+- text: 0.0 over 4 posts
