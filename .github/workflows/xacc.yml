@@ -29,7 +29,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        account: ${{ fromJSON(github.event_name == 'workflow_dispatch' && format('["{0}"]', inputs.account) || '["wsp","inf"]') }}
+        # 19 Dec 2026: a wsp timer call also runs inf, so The Inference keeps posting even if its own cron-job.org job stops
+        # (it stopped on 18 Dec). A slot already posted is skipped, so a second call only costs a quick check.
+        account: ${{ fromJSON((github.event_name == 'workflow_dispatch' && inputs.account == 'inf') && '["inf"]' || '["wsp","inf"]') }}
     concurrency:
       group: xacc-${{ matrix.account }}
       cancel-in-progress: false
