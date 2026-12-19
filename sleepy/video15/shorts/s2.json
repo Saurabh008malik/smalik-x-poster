@@ -1,0 +1,85 @@
+{
+ "channel": "sleepy",
+ "hook": "A six-year-old climbed onto the Empress's lap",
+ "text": "In October seventeen sixty-two, a little boy from Salzburg played the clavier for the Empress Maria Theresa at Schonbrunn Palace. He was six years old. When the music ended, he did something no courtier would dare. His father wrote home that Wolferl jumped up on the Empress's lap, put his arms round her neck, and kissed her thoroughly. The Empress, a mother of sixteen, did not mind at all. A few days later the family received a gift: a little court suit in lilac cloth, trimmed with gold braid, made for one of the young archdukes. The boy was Wolfgang Amadeus Mozart.",
+ "images": [
+  "/home/claude/mz/shorts/imgt/s2m_022.jpg",
+  "/home/claude/mz/shorts/imgt/s2s_010.jpg",
+  "/home/claude/mz/shorts/imgt/s2m_019.jpg",
+  "/home/claude/mz/shorts/imgt/s2f_017.jpg",
+  "/home/claude/mz/shorts/imgt/s2s_014.jpg",
+  "/home/claude/mz/shorts/imgt/s2f_016.jpg"
+ ],
+ "long_title": "Mozart: The Boy Who Heard Music Everywhere",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s2m_022.jpg",
+   "title": "File:M C Hagelgans Portrait Maria Theresia 1762.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M_C_Hagelgans_Portrait_Maria_Theresia_1762.jpg",
+   "license": "Public domain",
+   "artist": "Michael Christoph Hagelgans",
+   "query": "Maria Theresa portrait 1760s",
+   "width": 2826,
+   "height": 3719,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s2s_010.jpg",
+   "title": "File:Wedding Supper - Martin van Meytens - Google Cultural Institute.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wedding_Supper_-_Martin_van_Meytens_-_Google_Cultural_Institute.jpg",
+   "license": "Public domain",
+   "artist": "Martin van Meytens",
+   "query": "Schonbrunn Palace 18th century painting",
+   "width": 6632,
+   "height": 8387,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s2m_019.jpg",
+   "title": "File:Maria Josepha of Austria 1762 by Liotard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maria_Josepha_of_Austria_1762_by_Liotard.jpg",
+   "license": "Public domain",
+   "artist": "Jean-Étienne Liotard",
+   "query": "Maria Theresa portrait 1760s",
+   "width": 3504,
+   "height": 4325,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s2f_017.jpg",
+   "title": "File:Emperor Francis Stephen of Lorraine.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Emperor_Francis_Stephen_of_Lorraine.png",
+   "license": "Public domain",
+   "artist": "Unidentified painter",
+   "query": "Emperor Francis I Stephen portrait",
+   "width": 3760,
+   "height": 4816,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s2s_014.jpg",
+   "title": "File:Jean-Étienne Liotard - Maria Theresia im pelzbesetzten Kleid (1743).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Étienne_Liotard_-_Maria_Theresia_im_pelzbesetzten_Kleid_(1743).jpg",
+   "license": "Public domain",
+   "artist": "Jean-Étienne Liotard",
+   "query": "Schonbrunn Palace 18th century painting",
+   "width": 2248,
+   "height": 2803,
+   "asset_set": "mozart_shorts_a"
+  },
+  {
+   "file": "s2f_016.jpg",
+   "title": "File:Festmåltid vid hovet i Wien En grand couvert (Johan Lundberg) - Nationalmuseum - 15746.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Festmåltid_vid_hovet_i_Wien_En_grand_couvert_(Johan_Lundberg)_-_Nationalmuseum_-_15746.tif",
+   "license": "Public domain",
+   "artist": "After Martin van Meytens",
+   "query": "Emperor Francis I Stephen portrait",
+   "width": 3819,
+   "height": 3057,
+   "asset_set": "mozart_shorts_a"
+  }
+ ]
+}
