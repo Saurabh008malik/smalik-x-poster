@@ -1,0 +1,117 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/mz/anim/title.mp4"
+ },
+ {
+  "t": 777.0813333333333,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch02.mp4"
+ },
+ {
+  "t": 1499.384,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch03.mp4"
+ },
+ {
+  "t": 1811.5621349126682,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_lap.mp4"
+ },
+ {
+  "t": 2228.556,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch04.mp4"
+ },
+ {
+  "t": 2535.787045449965,
+  "secs": 20.0,
+  "path": "/home/claude/mz/anim/map1.mp4"
+ },
+ {
+  "t": 2971.405333333333,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch05.mp4"
+ },
+ {
+  "t": 3453.139461364371,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_cat.mp4"
+ },
+ {
+  "t": 3743.228,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch06.mp4"
+ },
+ {
+  "t": 3958.1665957107716,
+  "secs": 20.0,
+  "path": "/home/claude/mz/anim/map2.mp4"
+ },
+ {
+  "t": 4148.7010208225065,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_miserere.mp4"
+ },
+ {
+  "t": 4472.397333333333,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch07.mp4"
+ },
+ {
+  "t": 5234.414666666667,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch08.mp4"
+ },
+ {
+  "t": 5536.181471639155,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_chairs.mp4"
+ },
+ {
+  "t": 5956.037333333334,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch09.mp4"
+ },
+ {
+  "t": 6234.719034172542,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_clavier.mp4"
+ },
+ {
+  "t": 6684.852000000001,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch10.mp4"
+ },
+ {
+  "t": 7192.290009693273,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_haydn.mp4"
+ },
+ {
+  "t": 7425.634666666668,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch11.mp4"
+ },
+ {
+  "t": 7537.785024081117,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_figaro.mp4"
+ },
+ {
+  "t": 7641.452790874526,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_death.mp4"
+ },
+ {
+  "t": 8195.598666666669,
+  "secs": 7.0,
+  "path": "/home/claude/mz/anim/ch12.mp4"
+ },
+ {
+  "t": 8677.0223715847,
+  "secs": 12.0,
+  "path": "/home/claude/mz/anim/q_silent.mp4"
+ }
+]

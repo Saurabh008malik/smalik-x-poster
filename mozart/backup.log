@@ -1,0 +1,52 @@
+fatal: expected 'acknowledgments', received 'packfile'
+warning: push negotiation failed; proceeding anyway with push
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part003 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part004 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part005 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part006 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part000 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part001 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part002 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+remote: 
+remote: Create a pull request for 'backup-sleepy-mozart' on GitHub by visiting:        
+remote:      https://github.com/Saurabh008malik/smalik-x-poster/pull/new/backup-sleepy-mozart        
+remote: 
+pushed 7/30
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part013 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part007 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part008 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part009 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part010 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part011 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part012 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+pushed 14/30
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part017 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part018 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part019 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part020 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part014 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part015 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part016 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+pushed 21/30
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part027 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part021 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part022 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part023 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part024 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part025 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part026 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+pushed 28/30
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part029 is 68.17 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File sleepy_v15/sleepy_v15_mozart.mp4.part028 is 85.83 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+pushed 35/30
+d3d29fe28054b96328248581488962defe949911141636d1c150770464d280e0  sleepy_v15_mozart.mp4
