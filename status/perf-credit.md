@@ -6,10 +6,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | Two lenders can pull two different scores for the same you. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-08
+- [reel] score 0.0 | 10 years. ⏳ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-07
 - [card] score 0.0 | Shopping for a car loan or mortgage? | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-06
 - [reel] score 0.0 | $0. 💸 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-05
 - [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-04
-- [reel] score 0.0 | Myth: a hard inquiry follows your score for 2 years. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-03
 
 ## Weakest — avoid repeating these patterns
 
@@ -20,5 +20,5 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Average score by format
 
 - card: 0.0 over 33 posts
-- reel: 0.0 over 44 posts
+- reel: 0.0 over 45 posts
 - text: 0.0 over 12 posts
