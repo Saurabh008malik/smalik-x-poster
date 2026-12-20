@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-20T05:40:15.702746+00:00 -->
-# X performance - wsp (last 10 days, 96 posts read)
+<!-- generated_at: 2026-12-20T14:46:14.764145+00:00 -->
+# X performance - wsp (last 10 days, 98 posts read)
 
 Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -20,20 +20,20 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧𝗦 𝗧𝗢𝗗𝗔𝗬: Futures are flat after Thursday's ~3% rout while oil sl...
 
 ## By format (average impressions / interactions per post)
-- other news / text: 89 posts, 3 imp, 0.0 interactions
+- other news / text: 91 posts, 3 imp, 0.0 interactions
 - weekly recap: 3 posts, 1 imp, 0.0 interactions
 - question / poll: 4 posts, 0 imp, 0.0 interactions
-- with card image: 91 posts, 3 imp, 0.0 interactions
+- with card image: 93 posts, 3 imp, 0.0 interactions
 - text only: 5 posts, 1 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 20:00: 5 posts, 15 imp, 0.2 interactions
 - 19:00: 8 posts, 8 imp, 0.0 interactions
-- 07:00: 8 posts, 4 imp, 0.0 interactions
-- 09:00: 7 posts, 3 imp, 0.0 interactions
+- 07:00: 9 posts, 3 imp, 0.0 interactions
 - 21:00: 1 posts, 3 imp, 0.0 interactions
+- 09:00: 8 posts, 3 imp, 0.0 interactions
 - 15:00: 11 posts, 3 imp, 0.0 interactions
-- 18:00: 6 posts, 2 imp, 0.0 interactions
+- 18:00: 6 posts, 3 imp, 0.0 interactions
 - 11:00: 7 posts, 2 imp, 0.0 interactions
 - 13:00: 6 posts, 2 imp, 0.0 interactions
 - 17:00: 5 posts, 2 imp, 0.0 interactions
