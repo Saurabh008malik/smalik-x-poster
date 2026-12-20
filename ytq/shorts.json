@@ -2167,8 +2167,13 @@
     ],
     "hook": "Where You Go, I Will Go",
     "source": "ruth ch2",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Ruth and Esther: Two Women of Quiet Courage | Bible Stories for Sleep",
+    "video_id": "Wmgds8k9KDg",
+    "posted_at": "2026-12-20T01:37:36+00:00",
+    "long_url": "https://youtu.be/hXCAfrkJnsY",
+    "comment_done": true
   },
   {
     "id": "lamplight-38",
@@ -2438,8 +2443,13 @@
     ],
     "hook": "rhine handover",
     "source": "marie ch3",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Marie Antoinette: The Last Queen of Versailles | Biography for Sleep",
+    "video_id": "92wwdHPxoWc",
+    "posted_at": "2026-12-20T01:37:47+00:00",
+    "long_url": "https://youtu.be/p6Pcj3JMjEE",
+    "comment_done": true
   },
   {
     "id": "sleepy-40",
