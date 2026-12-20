@@ -1,0 +1,21 @@
+{
+  "caption": "$4.39 trillion. 💳\nThat's the record amount of unused credit-card limit in the US, per New York Fed data. Limits total $5.67T; balances are $1.28T (up 4.2% from a year ago).\nMore room doesn't mean more cushion if the rate is 20%+.\nDo you treat your limit as your budget?",
+  "first_comment": "Do you treat your limit as your budget? 👇",
+  "sources": [
+    "https://wolfstreet.com/2026/12/01/credit-card-delinquencies-balances-debt-to-income-payment-volume-credit-limits-in-q3-2026-americans-and-their-plastic/",
+    "pattern: one number story"
+  ],
+  "instagram": {
+    "first_comment": "Limit = budget, or not? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "$4.39T",
+    "kicker": "DEBT REALITY",
+    "headline": "Unused card limits hit a <em>record</em>",
+    "sub": "Balances: $1.28T, up 4.2% in a year",
+    "theme": "blue",
+    "source": "Source: NY Fed via Wolf Street"
+  },
+  "video": "2026-12-21-07.mp4",
+  "publish_at": "2026-12-22T01:00:00+00:00"
+}

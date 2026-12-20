@@ -1,0 +1,21 @@
+{
+  "caption": "2.83%. 📉\nThat's the share of bank-issued credit card balances 30+ days late in Q3 2026, per Fed data. It's the lowest since Q2 2023 and down from 2.95% a year earlier.\nStill, 'lowest in 3 years' isn't 'low' for the person who is behind.\nWhat would help you most right now: a lower rate or a lower balance?",
+  "first_comment": "Which feels heavier for you right now: the rate or the balance? 👇",
+  "sources": [
+    "https://wolfstreet.com/2026/12/01/credit-card-delinquencies-balances-debt-to-income-payment-volume-credit-limits-in-q3-2026-americans-and-their-plastic/",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Rate or balance, which weighs more on you? Tell us 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "2.83%",
+    "kicker": "NEWS",
+    "headline": "Late card payments hit a <em>3-year low</em>",
+    "sub": "30+ days late, Q3 2026 (Fed data)",
+    "theme": "blue",
+    "source": "Source: Federal Reserve via Wolf Street"
+  },
+  "video": "2026-12-21-01.mp4",
+  "publish_at": "2026-12-21T15:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Americans owed less on cards in October. 📉\nThe Fed says revolving credit, mostly credit cards, fell about $2.9 billion, its third drop in four months, while total consumer credit still rose 1.4%.\nFewer new balances is a good sign, but it says nothing about what you personally owe.\nIs your own balance going up or down this month?",
+  "first_comment": "Is your balance trending up or down this month? 👇",
+  "sources": [
+    "https://www.federalreserve.gov/releases/g19/20261207/g19.pdf",
+    "https://www.acainternational.org/news/consumer-credit-rises-1-4-in-october-as-revolving-debt-falls/"
+  ],
+  "instagram": {
+    "first_comment": "Balance up or down this month? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "-$2.9B",
+    "kicker": "NEWS",
+    "headline": "Card debt <em>dipped</em> in October",
+    "sub": "Third decline in four months",
+    "theme": "blue",
+    "source": "Source: Federal Reserve G.19"
+  },
+  "image": "2026-12-21-08.jpg",
+  "publish_at": "2026-12-21T18:00:00+00:00"
+}

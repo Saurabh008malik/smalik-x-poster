@@ -1,0 +1,22 @@
+{
+  "caption": "Myth: closing a card wipes out its history. ❌\nA card closed in good standing usually stays on your reports for up to 10 years, and its on-time history keeps counting while it's there.\nThe real risks of closing: less available credit (higher utilization) and, eventually, a shorter average age.\nHave you ever closed a card? Would you do it again?",
+  "first_comment": "Ever closed a card you later wished you'd kept? 👇",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/when-are-closed-accounts-deleted",
+    "https://www.transunion.com/blog/credit-advice/how-long-do-closed-accounts-stay-on-credit-report",
+    "pattern: myth-buster / nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Ever closed a card and regretted it? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "10 yrs",
+    "kicker": "CREDIT MYTH",
+    "headline": "Closing a card doesn't <em>erase</em> its history",
+    "sub": "In good standing, it usually stays up to 10 years",
+    "theme": "red",
+    "source": "Source: Experian, TransUnion"
+  },
+  "video": "2026-12-21-03.mp4",
+  "publish_at": "2026-12-21T18:00:00+00:00"
+}

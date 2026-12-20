@@ -1,0 +1,21 @@
+{
+  "caption": "Same $1,500 balance. Two very different pictures. 👀\nOn a $10,000 limit, that's 15% utilization. On a $3,000 limit, it's 50%.\nScoring models look at how much of your limit you use, and many guides suggest staying under about 30%.\nWhich one looks more like your cards?",
+  "first_comment": "Which of those two looks more like your cards? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+    "pattern: then-vs-now / two-column compare"
+  ],
+  "instagram": {
+    "first_comment": "Is your utilization closer to 15% or 50%? 👇 @creditscoretruths"
+  },
+  "card": {
+    "big": "15% vs 50%",
+    "kicker": "SCORE TRUTH",
+    "headline": "Same $1,500 owed. Two <em>very different</em> scores",
+    "sub": "$10,000 limit vs $3,000 limit",
+    "theme": "gold",
+    "source": "Source: FICO; math: balance ÷ limit"
+  },
+  "video": "2026-12-21-05.mp4",
+  "publish_at": "2026-12-21T22:00:00+00:00"
+}

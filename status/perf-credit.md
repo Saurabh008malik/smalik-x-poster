@@ -5,11 +5,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
+- [card] score 0.0 | Small habit, big payoff: set autopay for at least the minimum on every card and loan. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-06
+- [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-04
+- [card] score 0.0 | FICO's new mortgage score pricing is set for Jan. 1. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-02
+- [reel] score 0.0 | 139 points. 😳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-01
 - [card] score 0.0 | Two lenders can pull two different scores for the same you. | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-08
-- [reel] score 0.0 | 10 years. ⏳ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-07
-- [card] score 0.0 | Shopping for a car loan or mortgage? | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-06
-- [reel] score 0.0 | $0. 💸 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-05
-- [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-04
 
 ## Weakest — avoid repeating these patterns
 
@@ -19,6 +19,6 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Average score by format
 
-- card: 0.0 over 33 posts
-- reel: 0.0 over 45 posts
-- text: 0.0 over 12 posts
+- card: 0.0 over 35 posts
+- text: 0.0 over 13 posts
+- reel: 0.0 over 46 posts
