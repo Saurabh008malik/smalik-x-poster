@@ -236,6 +236,19 @@ def whoami(acct):
     print(r.status_code, r.json().get("data", {}).get("username") if r.ok else r.text[:300])
 
 
+def timeline(acct):
+    """19 Dec 2026 check: what X itself lists on the account's profile (latest 10 posts)."""
+    import requests
+    me = requests.get(API + "/2/users/me", auth=auth(acct), timeout=30)
+    print("me:", me.status_code, me.text[:200])
+    uid = me.json()["data"]["id"]
+    r = requests.get(f"{API}/2/users/{uid}/tweets", auth=auth(acct), timeout=30,
+                     params={"max_results": 10, "tweet.fields": "created_at,public_metrics"})
+    print("timeline:", r.status_code)
+    for t in r.json().get("data", []):
+        print(t["created_at"], t["id"], t.get("public_metrics", {}).get("impression_count"), t["text"][:50].replace("\n", " "))
+
+
 def one_cashtag(text):
     """X rejects posts with more than one $CASHTAG (403). Keep the first, drop the $ from the rest."""
     import re
@@ -312,3 +325,5 @@ if __name__ == "__main__":
         auth_finish(acct, sys.argv[3])
     elif cmd == "whoami":
         whoami(acct)
+    elif cmd == "timeline":
+        timeline(acct)

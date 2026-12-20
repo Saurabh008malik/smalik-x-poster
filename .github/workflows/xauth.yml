@@ -13,7 +13,7 @@ on:
       step:
         description: "start = get the link, finish = save the PIN, check = test the saved token"
         type: choice
-        options: ["start", "finish", "check"]
+        options: ["start", "finish", "check", "timeline"]
       pin:
         description: "PIN from X (only for step = finish)"
         default: ""
@@ -50,9 +50,10 @@ jobs:
             start) python3 xacc/run.py auth-start ${{ inputs.account }} ;;
             finish) echo "::add-mask::$PIN"; python3 xacc/run.py auth-finish ${{ inputs.account }} "$PIN" && python3 xacc/run.py whoami ${{ inputs.account }} ;;
             check) python3 xacc/run.py whoami ${{ inputs.account }} ;;
+            timeline) python3 xacc/run.py timeline ${{ inputs.account }} ;;
           esac
       - name: Save
-        if: inputs.step != 'check'
+        if: inputs.step != 'check' && inputs.step != 'timeline'
         run: |
           git config user.name "xacc-bot"; git config user.email "actions@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
