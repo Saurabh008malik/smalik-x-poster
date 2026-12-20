@@ -1,0 +1,14 @@
+{
+  "caption": "$787 a month. 🚗\nThat's the average new-car payment in Q3, a record, per Edmunds. Over a year it adds up to $9,444.\nAnd 21.2% of new-car buyers pay $1,000 or more a month.\nWould you rather have the car or the $9,444?",
+  "first_comment": "What's your monthly car payment, roughly? No judgment. 👇",
+  "sources": [
+    "https://www.edmunds.com/car-news/2027-car-market-trends-report.html",
+    "https://www.nerdwallet.com/auto-loans/learn/car-market-prices",
+    "pattern: paycheck relatability / cost reveal"
+  ],
+  "instagram": {
+    "first_comment": "Send this to someone shopping for a car. What's your payment? @paychecktruths"
+  },
+  "video": "2026-12-21-05.mp4",
+  "publish_at": "2026-12-21T22:00:00+00:00"
+}
