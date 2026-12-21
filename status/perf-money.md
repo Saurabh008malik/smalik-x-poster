@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | The Fed raised rates again. 🏦 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-08
-- [reel] score 0.0 | -0.7%. 🧾 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-07
-- [card] score 0.0 | The 2027 401(k) limit is $25,500. 📅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-06
-- [reel] score 0.0 | $23 a month. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-05
-- [text] score 0.0 | Honest question. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-04
+- [card] score 0.0 | You're not bad with money. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-08
+- [card] score 0.0 | The 10-minute Sunday money check. 🗓️ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-06
+- [text] score 0.0 | Confession. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-04
+- [reel] score 0.0 | Myth: Americans are paying their debts down. 🙅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-03
+- [card] score 0.0 | Medicare Part B goes up $6.50 a month in 2027. 🏥 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-02
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | $270 more a month. 🏠 | 2026-12-07-01
-- [card] score 0.0 | Consumer sentiment rose to 55.7 in early December, up from 51.5. 📈 | 2026-12-07-02
-- [reel] score 0.0 | Myth: slower inflation means lower prices. 🛒 | 2026-12-07-03
+- [reel] score 0.0 | A $5,000 card balance costs about $82 a month. 💳 | 2026-12-07-05
+- [reel] score 0.0 | The U.S. lost 6,000 jobs in November. 💼 | 2026-12-07-07
+- [reel] score 0.0 | Prices are up 22% in five years. 📈 | 2026-12-08-01
 
 ## Average score by format
 
 - card: 0.0 over 36 posts
-- reel: 0.0 over 49 posts
 - text: 0.0 over 13 posts
+- reel: 0.0 over 49 posts

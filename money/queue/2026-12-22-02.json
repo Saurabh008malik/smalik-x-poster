@@ -1,0 +1,13 @@
+{
+  "caption": "Dec. 31 is the deadline. 🎓 Federal student loan borrowers who sign up for autopay by then get a 1-point interest rate cut through June 30, 2028.\nOn a $100,000 balance on the standard plan, that's roughly $1,500 in interest saved, per CNBC.\nIt only covers Direct Loans, and you need to be in good standing. Private loans and older FFEL loans don't qualify.\nAre you already on autopay, or did this slip past you?",
+  "first_comment": "If you have federal loans, which servicer are you with? Curious how easy the autopay sign-up was. 👇",
+  "sources": [
+    "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+    "pattern: Reassurance/deadline news with one number"
+  ],
+  "instagram": {
+    "first_comment": "10 days left for the 1-point autopay cut. Did you lock it in? @paychecktruths"
+  },
+  "image": "2026-12-22-02.jpg",
+  "publish_at": "2026-12-22T12:00:00+00:00"
+}
