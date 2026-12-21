@@ -739,6 +739,8 @@
   "ckb/2026-12-20-flash-2230.json",
   "ckb/2026-12-20-morning-reel.json",
   "ckb/2026-12-20-morning.json",
+  "ckb/2026-12-21-evening-reel.json",
+  "ckb/2026-12-21-evening.json",
   "ckb/2026-12-21-flash-0730.json",
   "ckb/2026-12-21-flash-0900.json",
   "ckb/2026-12-21-flash-1030.json",
@@ -1510,6 +1512,7 @@
   "paycheck/2026-12-20-06.json",
   "paycheck/2026-12-20-07.json",
   "paycheck/2026-12-20-08.json",
+  "paycheck/2026-12-21-01.json",
   "paycheck/2026-12-21-02.json",
   "paycheck/2026-12-21-04.json"
  ],
