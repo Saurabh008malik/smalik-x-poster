@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-21T06:18:12.963679+00:00 -->
-# X performance - inf (last 10 days, 56 posts read)
+<!-- generated_at: 2026-12-21T18:12:28.066979+00:00 -->
+# X performance - inf (last 10 days, 58 posts read)
 
 Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -7,7 +7,7 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 13 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: Google unveils Gemini Titanium, a cybersecurity model
 - 8 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗧𝗛𝗜𝗦 𝗪𝗘𝗘𝗞 𝗜𝗡 𝗔𝗜:
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗡𝗘𝗪 𝗠𝗢𝗗𝗘𝗟: OpenAI launches GPT-6.3 Astra
-- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗧𝗛𝗜𝗦 𝗪𝗘𝗘𝗞 𝗜𝗡 𝗔𝗜:
+- 6 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗧𝗛𝗜𝗦 𝗪𝗘𝗘𝗞 𝗜𝗡 𝗔𝗜:
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗜 𝗧𝗢𝗢𝗟: Claude Sonnet 4.6 leaves the Claude Code model list today
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗜 𝗧𝗢𝗢𝗟: Claude voice mode can now start tasks
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗣𝗢𝗟𝗜𝗖𝗬: Google pays $1B to settle FTC claims over Gemini and kids
@@ -20,24 +20,24 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗣𝗢𝗟𝗜𝗖𝗬: Sen. Hawley is introducing the "No AI Chips to China Act"
 
 ## By format (average impressions / interactions per post)
-- news with → bullets: 45 posts, 2 imp, 0.0 interactions
-- question / poll: 11 posts, 0 imp, 0.0 interactions
-- with card image: 45 posts, 2 imp, 0.0 interactions
-- text only: 11 posts, 0 imp, 0.0 interactions
+- news with → bullets: 42 posts, 2 imp, 0.0 interactions
+- question / poll: 16 posts, 0 imp, 0.0 interactions
+- with card image: 42 posts, 2 imp, 0.0 interactions
+- text only: 16 posts, 0 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 17:00: 3 posts, 5 imp, 0.0 interactions
-- 07:00: 4 posts, 4 imp, 0.0 interactions
+- 07:00: 3 posts, 4 imp, 0.0 interactions
 - 12:00: 2 posts, 4 imp, 0.0 interactions
 - 22:00: 4 posts, 3 imp, 0.0 interactions
 - 21:00: 2 posts, 3 imp, 0.0 interactions
 - 13:00: 12 posts, 3 imp, 0.1 interactions
 - 10:00: 9 posts, 1 imp, 0.0 interactions
-- 11:00: 6 posts, 1 imp, 0.0 interactions
 - 09:00: 1 posts, 1 imp, 0.0 interactions
+- 11:00: 8 posts, 1 imp, 0.0 interactions
 - 20:00: 2 posts, 0 imp, 0.0 interactions
 - 16:00: 2 posts, 0 imp, 0.0 interactions
-- 08:00: 6 posts, 0 imp, 0.0 interactions
+- 08:00: 7 posts, 0 imp, 0.0 interactions
 - 14:00: 2 posts, 0 imp, 0.0 interactions
 - 23:00: 1 posts, 0 imp, 0.0 interactions
 
