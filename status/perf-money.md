@@ -6,10 +6,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | The Fed raised rates again. 🏦 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-08
+- [reel] score 0.0 | -0.7%. 🧾 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-07
 - [card] score 0.0 | The 2027 401(k) limit is $25,500. 📅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-06
 - [reel] score 0.0 | $23 a month. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-05
 - [text] score 0.0 | Honest question. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-04
-- [reel] score 0.0 | Myth: gas got cheaper, so inflation is over. 🙅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-03
 
 ## Weakest — avoid repeating these patterns
 
@@ -20,5 +20,5 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Average score by format
 
 - card: 0.0 over 36 posts
-- reel: 0.0 over 48 posts
+- reel: 0.0 over 49 posts
 - text: 0.0 over 13 posts
