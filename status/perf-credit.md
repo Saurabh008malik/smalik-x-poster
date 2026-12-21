@@ -6,10 +6,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Top performers — repeat these patterns (hook style, topic, format)
 
 - [card] score 0.0 | A credit score is a snapshot of your habits, not a verdict on you. 🌱 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-08
+- [reel] score 0.0 | 20%. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-07
 - [card] score 0.0 | Small habit, big payoff: set autopay for at least the minimum on every card and loan. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-06
 - [reel] score 0.0 | Paying $100 a month on a $3,000 card balance sounds fine. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-05
 - [text] score 0.0 | Honest question. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-04
-- [reel] score 0.0 | Myth: the federal rule banning medical debt from credit reports is in effect. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-03
 
 ## Weakest — avoid repeating these patterns
 
@@ -20,5 +20,5 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 ## Average score by format
 
 - card: 0.0 over 36 posts
-- reel: 0.0 over 48 posts
+- reel: 0.0 over 49 posts
 - text: 0.0 over 13 posts
