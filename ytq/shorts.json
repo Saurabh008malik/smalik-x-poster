@@ -2199,8 +2199,13 @@
     ],
     "hook": "For Such a Time as This",
     "source": "esther ch10",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Ruth and Esther: Two Women of Quiet Courage | Bible Stories for Sleep",
+    "video_id": "yAkSDdvcKnc",
+    "posted_at": "2026-12-21T01:36:57+00:00",
+    "long_url": "https://youtu.be/hXCAfrkJnsY",
+    "comment_done": true
   },
   {
     "id": "lamplight-39",
@@ -2475,8 +2480,13 @@
     ],
     "hook": "queen's hamlet",
     "source": "marie ch6",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Marie Antoinette: The Last Queen of Versailles | Biography for Sleep",
+    "video_id": "idSGIl3o9ls",
+    "posted_at": "2026-12-21T01:37:11+00:00",
+    "long_url": "https://youtu.be/p6Pcj3JMjEE",
+    "comment_done": true
   },
   {
     "id": "sleepy-41",
