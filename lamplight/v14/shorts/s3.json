@@ -17,7 +17,7 @@
  "lang": "en-us",
  "images": [
   "/home/claude/lamp14/simg/s3_bp_010.jpg",
-  "/home/claude/lamp14/simg/s3_jp_026.jpg",
+  "/home/claude/lamp14/simg/s3_jp_028.jpg",
   "/home/claude/lamp14/simg/s3_jp_029.jpg",
   "/home/claude/lamp14/simg/s3_bp_004.jpg"
  ],
@@ -34,14 +34,14 @@
    "asset_set": "acts_shorts"
   },
   {
-   "file": "s3_jp_026.jpg",
-   "title": "File:Philip Galle after Jan van der Straet, The Jailer about to Kill Himself, Converted by Saint Paul, NGA 54327.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Philip_Galle_after_Jan_van_der_Straet,_The_Jailer_about_to_Kill_Himself,_Converted_by_Saint_Paul,_NGA_54327.jpg",
+   "file": "s3_jp_028.jpg",
+   "title": "File:Studies for 'The Conversion of the Jailer before Saint Paul and Silas' MET DT200976.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Studies_for_'The_Conversion_of_the_Jailer_before_Saint_Paul_and_Silas'_MET_DT200976.jpg",
    "license": "CC0",
-   "artist": "\nPhilip Galle after Jan van der Straet",
+   "artist": "Nicolas de Plattemontagne",
    "query": "jailer of Philippi",
-   "width": 4000,
-   "height": 3093,
+   "width": 3811,
+   "height": 2660,
    "asset_set": "acts_shorts"
   },
   {
