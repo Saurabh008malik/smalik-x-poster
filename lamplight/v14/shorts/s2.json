@@ -1,0 +1,82 @@
+{
+ "hook": "Who was reading on the desert road?",
+ "title": "The Stranger on the Desert Road to Gaza (Acts 8)",
+ "tags": [
+  "philip and the ethiopian",
+  "ethiopian eunuch",
+  "acts 8",
+  "book of isaiah",
+  "bible story"
+ ],
+ "text": "On an empty desert road, a man sat in his carriage, reading aloud. He looked after all the treasure of the queen of the Ethiopians, and he was going home from Jerusalem, a journey of many weeks. The scroll was the prophet Isaiah, and he could not understand it. Then a stranger ran up beside the wheels. Do you understand what you are reading? asked Philip. How can I, the man said, unless someone explains it to me? And he made room for him to sit. Further on they came to some water. Behold, here is water, he said. What is keeping me from being baptized? So the carriage stopped. And he went on his way rejoicing.",
+ "source": "acts s2",
+ "channel": "lamplight",
+ "long_title": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp14/simg/s2_be_012.jpg",
+  "/home/claude/lamp14/simg/s2_be_014.jpg",
+  "/home/claude/lamp14/simg/s2_be_025.jpg",
+  "/home/claude/lamp14/simg/s2_be_021.jpg",
+  "/home/claude/lamp14/simg/s2_be_018.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s2_be_012.jpg",
+   "title": "File:Landscape with the baptism of the eunuch, Herman van Swanevelt, 1630s, oil on canvas, 98.1 by 130.2 cm, Rijksmuseum Amsterdam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landscape_with_the_baptism_of_the_eunuch,_Herman_van_Swanevelt,_1630s,_oil_on_canvas,_98.1_by_130.2_cm,_Rijksmuseum_Amsterdam.jpg",
+   "license": "Public domain",
+   "artist": "Herman van Swanevelt",
+   "query": "Baptism of the Eunuch",
+   "width": 7540,
+   "height": 5668,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s2_be_014.jpg",
+   "title": "File:The Baptism of the Eunuch, Pieter Lastman, 1615 to 1620, oil on panel, 63.5 by 98.8 cm, Fondation Custodia, Paris.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Baptism_of_the_Eunuch,_Pieter_Lastman,_1615_to_1620,_oil_on_panel,_63.5_by_98.8_cm,_Fondation_Custodia,_Paris.jpg",
+   "license": "Public domain",
+   "artist": "Pieter Lastman",
+   "query": "Baptism of the Eunuch",
+   "width": 5534,
+   "height": 3496,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s2_be_025.jpg",
+   "title": "File:The Baptism of the Eunuch by Jacob de Wet I, 1632,.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Baptism_of_the_Eunuch_by_Jacob_de_Wet_I,_1632,.jpg",
+   "license": "Public domain",
+   "artist": "Jacob de Wet I",
+   "query": "Baptism of the Eunuch",
+   "width": 2494,
+   "height": 1936,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s2_be_021.jpg",
+   "title": "File:Monogrammist IS - Doop van de kamerling - RMCC s120 - Museum Catharijneconvent.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Monogrammist_IS_-_Doop_van_de_kamerling_-_RMCC_s120_-_Museum_Catharijneconvent.tif",
+   "license": "Public domain",
+   "artist": "Monogrammist IS",
+   "query": "Baptism of the Eunuch",
+   "width": 3377,
+   "height": 3891,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s2_be_018.jpg",
+   "title": "File:The Baptism of The Eunuch MET DP814583.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Baptism_of_The_Eunuch_MET_DP814583.jpg",
+   "license": "CC0",
+   "artist": "Rembrandt",
+   "query": "Baptism of the Eunuch",
+   "width": 3585,
+   "height": 3072,
+   "asset_set": "acts_shorts"
+  }
+ ]
+}

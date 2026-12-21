@@ -12,18 +12,20 @@ def at(n,needle):
 A=B+'/anim/'
 ev=[dict(t=0.0,secs=24.0,path=A+'title.mp4')]
 for n in range(2,13): ev.append(dict(t=starts[n],secs=7.0,path=A+f'ch{n:02d}.mp4'))
-ev+=[dict(t=at(5,'The road climbed into the hill country'),secs=20.0,path=A+'map1.mp4'),
-dict(t=at(11,'Jacob traveled slowly, to a place in the Jordan valley'),secs=20.0,path=A+'map2.mp4'),
-dict(t=at(3,'I have always loved that word. Room.'),secs=12.0,path=A+'q3.mp4'),
-dict(t=at(5,'Wherever you go. Jacob had thought'),secs=12.0,path=A+'q5.mp4'),
-dict(t=at(5,'I did not know it. Perhaps that'),secs=12.0,path=A+'q5b.mp4'),
-dict(t=at(6,'Let us linger there. Seven years'),secs=12.0,path=A+'q6.mp4'),
-dict(t=at(7,'It is as if she had stopped waiting'),secs=12.0,path=A+'q7.mp4'),
-dict(t=at(9,'It is the voice of every shepherd'),secs=12.0,path=A+'q9.mp4'),
-dict(t=at(9,'Those words have had a strange'),secs=12.0,path=A+'q9b.mp4'),
-dict(t=at(10,'There is something very moving in that'),secs=12.0,path=A+'q10.mp4'),
-dict(t=at(11,'Perhaps there is a little caution'),secs=12.0,path=A+'q11.mp4'),
-dict(t=at(12,'The God who has fed me all my life long to this day. The Hebrew'),secs=12.0,path=A+'q12.mp4')]
+ev+=[dict(t=at(8,'They crossed over to the mainland'),secs=20.0,path=A+'map1.mp4'),
+dict(t=at(11,'It was late in the summer now'),secs=20.0,path=A+'map2.mp4'),
+dict(t=at(1,'It isn\'t for you to know times or seasons. Perhaps'),secs=12.0,path=A+'q1.mp4'),
+dict(t=at(2,'Your young men will see visions, your old men will dream dreams. It is'),secs=12.0,path=A+'q2.mp4'),
+dict(t=at(3,'Leave them alone. If it is only'),secs=12.0,path=A+'q3.mp4'),
+dict(t=at(4,'Here is water. What is keeping me from being baptized? Perhaps'),secs=12.0,path=A+'q4.mp4'),
+dict(t=at(6,'While he was still speaking, the Holy Spirit'),secs=12.0,path=A+'q6.mp4'),
+dict(t=at(8,'And then Paul tried to tell them about God'),secs=12.0,path=A+'q8.mp4'),
+dict(t=at(9,'They were praying and singing hymns. And the prisoners'),secs=12.0,path=A+'q9.mp4'),
+dict(t=at(10,'He is not far from each one of us. In him'),secs=12.0,path=A+'q10.mp4'),
+dict(t=at(10,'Don\'t be afraid. I am with you. I have many'),secs=12.0,path=A+'q10b.mp4'),
+dict(t=at(11,'Cheer up. It is a wonderfully'),secs=12.0,path=A+'q11.mp4'),
+dict(t=at(12,'First he must be a murderer'),secs=12.0,path=A+'q12.mp4'),
+dict(t=at(12,'Thank you for traveling'),secs=12.0,path=A+'q12b.mp4')]
 ev.sort(key=lambda e:e['t'])
 for a,b in zip(ev,ev[1:]): assert a['t']+a['secs']<b['t'],(a,b)
 json.dump(ev,open(B+'/anim_events.json','w'),indent=1)

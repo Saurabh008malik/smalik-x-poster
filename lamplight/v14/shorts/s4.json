@@ -1,0 +1,82 @@
+{
+ "hook": "Fourteen nights lost in a storm",
+ "title": "Four Anchors and a Wish for Daylight (Acts 27)",
+ "tags": [
+  "paul shipwreck",
+  "shipwreck on malta",
+  "acts 27",
+  "storm at sea bible",
+  "bible story"
+ ],
+ "text": "For many days they had seen no sun and no stars. Two hundred and seventy-six people were on one ship, and the storm was driving them across the open sea. On the fourteenth night, at about midnight, the sailors felt that land was near. They were afraid of the rocks. So they let go four anchors from the stern, and wished for daylight. Just before dawn a prisoner named Paul spoke up. He took bread, and gave thanks to God in front of them all, and began to eat. Then they all cheered up, and ate too. When morning came the ship broke apart on a sandbar. But every one of them came safely to land.",
+ "source": "acts s4",
+ "channel": "lamplight",
+ "long_title": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp14/simg/s4_lb_031.jpg",
+  "/home/claude/lamp14/simg/s4_vv_043.jpg",
+  "/home/claude/lamp14/simg/s4_vv_048.jpg",
+  "/home/claude/lamp14/simg/s4_vv_046.jpg",
+  "/home/claude/lamp14/simg/s4_lb_037.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s4_lb_031.jpg",
+   "title": "File:Ludolf Bakhuizen - Ships in Distress off a Rocky Coast - WGA01128.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludolf_Bakhuizen_-_Ships_in_Distress_off_a_Rocky_Coast_-_WGA01128.jpg",
+   "license": "Public domain",
+   "artist": "Ludolf Bakhuizen",
+   "query": "Ludolf Bakhuizen storm ships",
+   "width": 15918,
+   "height": 10823,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s4_vv_043.jpg",
+   "title": "File:A Mediterranean Brigantine Drifting Onto a Rocky Coast in a Storm RMG BHC0906.tiff",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Mediterranean_Brigantine_Drifting_Onto_a_Rocky_Coast_in_a_Storm_RMG_BHC0906.tiff",
+   "license": "Public domain",
+   "artist": "Willem van de Velde the Younger",
+   "query": "Willem van de Velde ship storm",
+   "width": 7200,
+   "height": 6033,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s4_vv_048.jpg",
+   "title": "File:A small Dutch ship riding out a storm RMG BHC0898.tiff",
+   "page": "https://commons.wikimedia.org/wiki/File:A_small_Dutch_ship_riding_out_a_storm_RMG_BHC0898.tiff",
+   "license": "Public domain",
+   "artist": "Willem van de Velde the Younger",
+   "query": "Willem van de Velde ship storm",
+   "width": 6060,
+   "height": 7200,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s4_vv_046.jpg",
+   "title": "File:Two English Ships Wrecked in a Storm on a Rocky Coast RMG BHC0907.tiff",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_English_Ships_Wrecked_in_a_Storm_on_a_Rocky_Coast_RMG_BHC0907.tiff",
+   "license": "Public domain",
+   "artist": "Willem van de Velde the Younger",
+   "query": "Willem van de Velde ship storm",
+   "width": 7200,
+   "height": 4952,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s4_lb_037.jpg",
+   "title": "File:1690 Bakhuizen St\u00fcrmische See an bergiger K\u00fcste anagoria.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:1690_Bakhuizen_St\u00fcrmische_See_an_bergiger_K\u00fcste_anagoria.JPG",
+   "license": "Public domain",
+   "artist": "Ludolf Bakhuizen",
+   "query": "Ludolf Bakhuizen storm ships",
+   "width": 4752,
+   "height": 3168,
+   "asset_set": "acts_shorts"
+  }
+ ]
+}

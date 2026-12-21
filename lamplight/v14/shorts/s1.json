@@ -1,0 +1,82 @@
+{
+ "hook": "She left Peter standing at the door",
+ "title": "Rhoda Left Peter at the Door (Acts 12)",
+ "tags": [
+  "rhoda bible",
+  "peter in prison",
+  "acts 12",
+  "angel frees peter",
+  "bible story"
+ ],
+ "text": "Peter was asleep between two soldiers, bound with two chains. It was the night before the king meant to bring him out to the people. Then a light shone in the cell, and an angel woke him, and the chains fell off his hands. They walked past the first guard, and the second. The iron gate to the city opened for them by itself. Alone in the dark street, Peter went to a house where his friends were praying for him. He knocked. A girl named Rhoda knew his voice, and she was so happy that she forgot to open the door. She ran to tell the others. They said, You are crazy. And Peter stood outside, and kept on knocking.",
+ "source": "acts s1",
+ "channel": "lamplight",
+ "long_title": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp14/simg/s1_bp_001.jpg",
+  "/home/claude/lamp14/simg/s1_bp_000.jpg",
+  "/home/claude/lamp14/simg/s1_bp_008.jpg",
+  "/home/claude/lamp14/simg/s1_bp_003.jpg",
+  "/home/claude/lamp14/simg/s1_bp_002.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s1_bp_001.jpg",
+   "title": "File:Hendrik ter Brugghen The Liberation of Saint Peter - Detail.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Hendrik_ter_Brugghen_The_Liberation_of_Saint_Peter_-_Detail.tif",
+   "license": "Public domain",
+   "artist": "Hendrick ter Brugghen",
+   "query": "Befreiung Petri Gem\u00e4lde",
+   "width": 5424,
+   "height": 3616,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s1_bp_000.jpg",
+   "title": "File:Hendrick van Steenwyck the Younger - The Liberation of St Peter - B2017.2 - Yale Center for British Art.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hendrick_van_Steenwyck_the_Younger_-_The_Liberation_of_St_Peter_-_B2017.2_-_Yale_Center_for_British_Art.jpg",
+   "license": "Public domain",
+   "artist": "Hendrik van Steenwijk II",
+   "query": "Befreiung Petri Gem\u00e4lde",
+   "width": 6006,
+   "height": 5033,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s1_bp_008.jpg",
+   "title": "File:Giovanni Domenico Ferretti (1692 - 1768) - Die Befreiung Petri - KFMV.248 - Gem\u00e4ldegalerie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Ferretti_(1692_-_1768)_-_Die_Befreiung_Petri_-_KFMV.248_-_Gem\u00e4ldegalerie.jpg",
+   "license": "Public domain",
+   "artist": "Giovanni Domenico Ferretti",
+   "query": "Befreiung Petri Gem\u00e4lde",
+   "width": 1610,
+   "height": 2596,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s1_bp_003.jpg",
+   "title": "File:Hendrick van Steenwyck the Younger (Antwerp c. 1580 - The Hague^ 1649) - The Liberation of St Peter - RCIN 403041 - Royal Collection.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hendrick_van_Steenwyck_the_Younger_(Antwerp_c._1580_-_The_Hague^_1649)_-_The_Liberation_of_St_Peter_-_RCIN_403041_-_Royal_Collection.jpg",
+   "license": "Public domain",
+   "artist": "Hendrik van Steenwijk II",
+   "query": "Befreiung Petri Gem\u00e4lde",
+   "width": 2250,
+   "height": 1628,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s1_bp_002.jpg",
+   "title": "File:Jan Pynas - Bevrijding van St. Peter (Rembrandthuis).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_Pynas_-_Bevrijding_van_St._Peter_(Rembrandthuis).jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Jan Pynas",
+   "query": "Befreiung Petri Gem\u00e4lde",
+   "width": 2399,
+   "height": 3000,
+   "asset_set": "acts_shorts"
+  }
+ ]
+}

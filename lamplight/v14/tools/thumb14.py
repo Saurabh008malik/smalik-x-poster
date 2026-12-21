@@ -60,5 +60,5 @@ def make(portrait, out, l1, l2, sub, sz1=150, sz2=150, box=660, **kw):
     im.save(out, quality=92)
 if __name__ == '__main__':
     B='/home/claude/lamp14'
-    make(B+'/img/jac2_jw_026.jpg', B+'/thumbnail.jpg', 'Jacob', 'for Sleep', 'The ladder, the river, the road home', sz1=150, sz2=124, box=620, crop_top=0.05, zoom=1.0, focus_x=0.5)
-    make(B+'/img/jac2_jl_007.jpg', B+'/thumbnail_b.jpg', "Jacob's", 'Ladder', 'and the long road home, for sleep', sz1=140, sz2=140, box=620, crop_top=0.1, zoom=1.0, focus_x=0.5)
+    make(B+'/img/acts13_pw_000.jpg', B+'/thumbnail.jpg', 'Acts', 'for Sleep', 'Peter, Paul and the road to Rome', sz1=170, sz2=124, box=700, crop_top=0.0, zoom=1.0, focus_x=0.72)
+    make(B+'/img/psalms3_ai_004.jpg', B+'/thumbnail_b.jpg', '14 Nights', 'at Sea', 'the voyage of Paul, for sleep', sz1=132, sz2=132, box=700, crop_top=0.3, zoom=1.0, focus_x=0.45)

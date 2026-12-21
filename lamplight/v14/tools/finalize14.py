@@ -15,13 +15,13 @@ tags=[t.strip() for t in re.search(r'^TAGS \(comma separated\)\n(.*?)\n\n',txt,r
 comment=re.search(r'^FIRST COMMENT[^\n]*\n(.*?)\n\n',txt,re.S|re.M).group(1).strip()
 assert len(title)<=100 and len(desc)<5000
 now=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-q=json.load(open(R+'/lamplight/queue.json')); q=[i for i in q if i['id']!='jacob']
-q.append(dict(id='jacob',kind='long',publish_after=now,schedule_at='2026-12-30T00:00:00Z',parts_branch='backup-lamplight-acts',parts_dir='lamplight_v14',
+q=json.load(open(R+'/lamplight/queue.json')); q=[i for i in q if i['id']!='acts']
+q.append(dict(id='acts',kind='long',publish_after=now,schedule_at='2027-01-02T00:00:00Z',parts_branch='backup-lamplight-acts',parts_dir='lamplight_v14',
   sha256=sha,video='lamplight_v14_acts.mp4',thumbnail='thumbnail.jpg',thumbnail_main='lamplight/v14/thumbnail.jpg',title=title,description=desc,tags=tags,
   playlist='Bible Stories for Sleep',category='27',done=False))
 json.dump(q,open(R+'/lamplight/queue.json','w'),indent=2,ensure_ascii=False)
 c=json.load(open(R+'/ytq/comments.json'))
-if not any(i.get('title_contains')=='Jacob for Sleep' for i in c):
-    c.append(dict(channel='lamplight',title_contains='Jacob for Sleep',go_live='2026-12-30T00:00:00Z',text=comment,done=False))
+if not any(i.get('title_contains')=='The Book of Acts for Sleep' for i in c):
+    c.append(dict(channel='lamplight',title_contains='The Book of Acts for Sleep',go_live='2027-01-02T00:00:00Z',text=comment,done=False))
 json.dump(c,open(R+'/ytq/comments.json','w'),indent=2,ensure_ascii=False)
 print('ok',title)

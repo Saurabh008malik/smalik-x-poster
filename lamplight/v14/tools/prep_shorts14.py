@@ -1,32 +1,18 @@
 import json, sys
-sys.path.insert(0,'/home/claude/lamp14/tools')
-from autocrop import crop
-from PIL import Image
-Image.MAX_IMAGE_PIXELS=None
-A='/home/claude/assets'; B='/home/claude/lamp14'
-used=set(x['title'] for x in json.load(open(B+'/image_sources.json')))
-S={'s1':['jac_shorts:jt_000','jac_shorts:jt_004','jac_shorts:jt_008','jac_shorts:jd_019',],
-   's2':['jac_shorts:jr_027','jac_shorts:jr_030','jac_shorts:re_034','jac_shorts:re_036','jac_shorts:jr_026'],
-   's3':['jac_shorts:ja_052','jac_shorts:ja_054','jac_shorts:ja_055','jac_shorts:ja_058','jac_shorts:ja_059'],
-   's4':['jac_shorts:me_071','jac_shorts:me_066','jac_shorts:me_067','jac_shorts:ve_061']}
-ENG=('ja_','re_','me_','jd_','jr_026','ve_061')
-srcs={}
-for d in ('jac_shorts','psalms3'):
-    for x in json.load(open(f'{A}/{d}/sources.json')): srcs[f'{d}:{x["file"][:-4]}']=(d,x)
+from PIL import Image, PngImagePlugin
+PngImagePlugin.MAX_TEXT_CHUNK=100*1024*1024; Image.MAX_IMAGE_PIXELS=None
+A='/home/claude/assets/acts_shorts'; B='/home/claude/lamp14'
+used={x['title'].rsplit('.',1)[0] for x in json.load(open(B+'/image_sources.json'))}
+src={x['file'][:-4]:x for x in json.load(open(A+'/sources.json'))}
+S={'s1':'bp_001 bp_000 bp_008 bp_003 bp_002','s2':'be_012 be_014 be_025 be_021% be_018%','s3':'bp_010 jp_026% jp_029 bp_004','s4':'lb_031 vv_043 vv_048 vv_046 lb_037'}
 for s,ks in S.items():
     sp=json.load(open(f'{B}/shorts/{s}.json')); imgs=[]; isrc=[]
-    for k in ks:
-        d,x=srcs[k]; assert x['title'] not in used,k
-        base=x['file'][:-4]; src=f'{A}/{d}/img/{x["file"]}'; dst=f'{B}/simg/{s}_{base}.jpg'
-        if base in ('re_034','ja_052','ja_059','me_066'):
-            im=Image.open(src).convert('RGB'); w,h=im.size; im=im.crop((int(.04*w),int(.04*h),int(.96*w),int(.96*h)))
-        elif base.startswith(ENG):
-            crop(src,dst); im=Image.open(dst).convert('RGB')
-            from PIL import ImageEnhance
-            im=ImageEnhance.Contrast(im).enhance(0.85)
-        else: im=Image.open(src).convert('RGB')
-        if max(im.size)>4000: im.thumbnail((4000,4000))
+    for tok in ks.split():
+        k=tok.rstrip('%'); x=src[k]; assert x['title'].rsplit('.',1)[0] not in used,k
+        im=Image.open(f'{A}/img/{k}.jpg').convert('RGB'); w,h=im.size
+        t={'be_021':.12,'bp_011':.2}.get(k,.05)
+        if '%' in tok: im=im.crop((int(t*w),int(t*h),int((1-t)*w),int((1-t)*h)))
+        if max(im.size)>3600: im.thumbnail((3600,3600),Image.LANCZOS)
         if im.height>2.2*im.width: im=im.crop((0,0,im.width,int(2.2*im.width)))
-        im.save(dst,quality=93); print(s,base,im.size)
-        imgs.append(dst); isrc.append(dict(x,file=f'{s}_{base}.jpg',asset_set=d))
+        dst=f'{B}/simg/{s}_{k}.jpg'; im.save(dst,quality=93); print(s,k,im.size,x['title'][:80]); imgs.append(dst); isrc.append(dict(x,file=f'{s}_{k}.jpg',asset_set='acts_shorts'))
     sp['images']=imgs; sp['image_sources']=isrc; json.dump(sp,open(f'{B}/shorts/{s}.json','w'),indent=1)
