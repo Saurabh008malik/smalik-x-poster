@@ -237,5 +237,12 @@
     "go_live": "2027-01-02T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 When Mozart was a small boy he liked to climb up to the keyboard and look for notes that sounded well together, and smile when he found them. Which piece of his music do you love most? And who should The Sleepy Biographer tell next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "The Book of Acts for Sleep",
+    "go_live": "2027-01-02T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 So many doors open in this story: a prison gate, a house by the river, a rented room in Rome. Which moment stays with you: the light on the Damascus road, Rhoda leaving Peter at the door, the song at midnight, or the fire on the shore of Malta? And which Bible story should Lamplight Scripture tell next?",
+    "done": false
   }
 ]

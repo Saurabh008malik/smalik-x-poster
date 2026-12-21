@@ -1,0 +1,70 @@
+{
+ "hook": "Why did no prisoner run away?",
+ "title": "The Midnight Song in the Prison at Philippi (Acts 16)",
+ "tags": [
+  "paul and silas",
+  "paul and silas in prison",
+  "acts 16",
+  "philippian jailer",
+  "bible story"
+ ],
+ "text": "Paul and Silas had been beaten, and locked in the inner prison, with their feet in the stocks. At about midnight they were praying and singing hymns, and the other prisoners were listening. Suddenly there was an earthquake. Every door flew open, and every chain came loose. The jailer woke, and was sure that everyone had escaped, and that all was lost. Then a voice called out of the dark. Don't harm yourself, for we are all here. He called for lights, and came in trembling. That same hour of the night he took them home, and washed their wounds, and set food in front of them.",
+ "source": "acts s3",
+ "channel": "lamplight",
+ "long_title": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp14/simg/s3_bp_010.jpg",
+  "/home/claude/lamp14/simg/s3_jp_026.jpg",
+  "/home/claude/lamp14/simg/s3_jp_029.jpg",
+  "/home/claude/lamp14/simg/s3_bp_004.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s3_bp_010.jpg",
+   "title": "File:Hendrick van Steenwijck d. J. - Befreiung Petri - GG 723 - Kunsthistorisches Museum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hendrick_van_Steenwijck_d._J._-_Befreiung_Petri_-_GG_723_-_Kunsthistorisches_Museum.jpg",
+   "license": "Public domain",
+   "artist": "Hendrik van Steenwijk II",
+   "query": "Befreiung Petri Gem\u00e4lde",
+   "width": 1506,
+   "height": 1167,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s3_jp_026.jpg",
+   "title": "File:Philip Galle after Jan van der Straet, The Jailer about to Kill Himself, Converted by Saint Paul, NGA 54327.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philip_Galle_after_Jan_van_der_Straet,_The_Jailer_about_to_Kill_Himself,_Converted_by_Saint_Paul,_NGA_54327.jpg",
+   "license": "CC0",
+   "artist": "\nPhilip Galle after Jan van der Straet",
+   "query": "jailer of Philippi",
+   "width": 4000,
+   "height": 3093,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s3_jp_029.jpg",
+   "title": "File:Scenes from the life of St. Paul and their religious lessons (1909) (14595202559).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scenes_from_the_life_of_St._Paul_and_their_religious_lessons_(1909)_(14595202559).jpg",
+   "license": "No restrictions",
+   "artist": "Howson, J. S. (John Saul), 1816-1885",
+   "query": "jailer of Philippi",
+   "width": 2032,
+   "height": 3200,
+   "asset_set": "acts_shorts"
+  },
+  {
+   "file": "s3_bp_004.jpg",
+   "title": "File:Hendrick van Steenwyck the Younger (Antwerp c. 1580 - The Hague^ 1649) - The Liberation of St Peter - RCIN 402602 - Royal Collection.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hendrick_van_Steenwyck_the_Younger_(Antwerp_c._1580_-_The_Hague^_1649)_-_The_Liberation_of_St_Peter_-_RCIN_402602_-_Royal_Collection.jpg",
+   "license": "Public domain",
+   "artist": "Hendrik van Steenwijk II",
+   "query": "Befreiung Petri Gem\u00e4lde",
+   "width": 2226,
+   "height": 1650,
+   "asset_set": "acts_shorts"
+  }
+ ]
+}

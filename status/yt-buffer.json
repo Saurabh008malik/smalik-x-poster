@@ -622,12 +622,16 @@
    "channel": "lamplight",
    "slot": "2027-01-02",
    "title": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome",
-   "status": "made-in-progress",
+   "status": "ready-cloud",
    "work_branch": "work-lamplight-acts",
    "repo_folder": "lamplight/v14",
    "started": "2026-12-21",
    "playlist": "Bible Stories for Sleep",
-   "topic_source": "Acts not yet on the channel (20 Dec idea), no vidIQ"
+   "topic_source": "Acts not yet on the channel (20 Dec idea), no vidIQ",
+   "backup_branch": "backup-lamplight-acts",
+   "duration": "3:06:40",
+   "schedule_utc": "2027-01-02T00:00:00Z",
+   "finished": "2026-12-21"
   }
  ],
  "updated": "2026-12-21",
