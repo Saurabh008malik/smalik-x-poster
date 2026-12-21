@@ -1,15 +1,15 @@
-# What performed best on this page (last 14 days, updated 2026-12-20)
+# What performed best on this page (last 14 days, updated 2026-12-21)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
+- [card] score 0.0 | The Fed raised rates again. 🏦 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-08
 - [card] score 0.0 | The 2027 401(k) limit is $25,500. 📅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-06
+- [reel] score 0.0 | $23 a month. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-05
 - [text] score 0.0 | Honest question. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-04
-- [card] score 0.0 | The economy lost 6,000 jobs in November. 📉 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-02
-- [reel] score 0.0 | $249. 🏠 That's how much more a $400,000 mortgage costs per month at today's 7.15% rate than at last year's 6.2 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-01
-- [card] score 0.0 | Signs you're doing better than you think. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-19-08
+- [reel] score 0.0 | Myth: gas got cheaper, so inflation is over. 🙅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-20-03
 
 ## Weakest — avoid repeating these patterns
 
@@ -19,6 +19,6 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Average score by format
 
-- card: 0.0 over 35 posts
+- card: 0.0 over 36 posts
+- reel: 0.0 over 48 posts
 - text: 0.0 over 13 posts
-- reel: 0.0 over 46 posts
