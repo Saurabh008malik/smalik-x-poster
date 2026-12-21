@@ -1,0 +1,14 @@
+{
+ "text": "𝗕𝗜𝗚 𝗧𝗘𝗖𝗛: OpenAI opens Voyager, early access to unreleased models\n→ First model: GPT-Ada, for select firms and labs\n→ Partners named: AMD, Epic Games, Shopify\n→ Via Codex and API; not in ChatGPT, no price published",
+ "image": "inf-2026-12-21-1130.png",
+ "created_at": "2026-12-21T16:34:27+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+  "https://www.testingcatalog.com/openai-launches-voyager-program-with-new-gpt-ada-model/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2135051302380138657",
+ "posted_at": "2026-12-21T16:34:36.910587+00:00",
+ "confirmed_live": true
+}
