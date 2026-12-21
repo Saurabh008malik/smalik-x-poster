@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-20T20:18:08.595461+00:00 -->
-# X performance - inf (last 10 days, 54 posts read)
+<!-- generated_at: 2026-12-21T06:18:12.963679+00:00 -->
+# X performance - inf (last 10 days, 56 posts read)
 
 Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -20,23 +20,23 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗣𝗢𝗟𝗜𝗖𝗬: Sen. Hawley is introducing the "No AI Chips to China Act"
 
 ## By format (average impressions / interactions per post)
-- news with → bullets: 45 posts, 3 imp, 0.0 interactions
-- question / poll: 9 posts, 0 imp, 0.0 interactions
-- with card image: 45 posts, 3 imp, 0.0 interactions
-- text only: 9 posts, 0 imp, 0.0 interactions
+- news with → bullets: 45 posts, 2 imp, 0.0 interactions
+- question / poll: 11 posts, 0 imp, 0.0 interactions
+- with card image: 45 posts, 2 imp, 0.0 interactions
+- text only: 11 posts, 0 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
-- 17:00: 2 posts, 7 imp, 0.0 interactions
+- 17:00: 3 posts, 5 imp, 0.0 interactions
 - 07:00: 4 posts, 4 imp, 0.0 interactions
-- 22:00: 5 posts, 3 imp, 0.0 interactions
+- 12:00: 2 posts, 4 imp, 0.0 interactions
+- 22:00: 4 posts, 3 imp, 0.0 interactions
 - 21:00: 2 posts, 3 imp, 0.0 interactions
 - 13:00: 12 posts, 3 imp, 0.1 interactions
-- 12:00: 2 posts, 2 imp, 0.0 interactions
 - 10:00: 9 posts, 1 imp, 0.0 interactions
 - 11:00: 6 posts, 1 imp, 0.0 interactions
-- 20:00: 1 posts, 1 imp, 0.0 interactions
-- 16:00: 1 posts, 1 imp, 0.0 interactions
 - 09:00: 1 posts, 1 imp, 0.0 interactions
+- 20:00: 2 posts, 0 imp, 0.0 interactions
+- 16:00: 2 posts, 0 imp, 0.0 interactions
 - 08:00: 6 posts, 0 imp, 0.0 interactions
 - 14:00: 2 posts, 0 imp, 0.0 interactions
 - 23:00: 1 posts, 0 imp, 0.0 interactions
