@@ -1,0 +1,21 @@
+{
+  "caption": "Cash advance APR: 28.78%. 💳\nThat is the average at banks for personal cards, versus 19.49% for regular purchases (Curinos data, Dec 2026).\nAnd cash advances usually start charging interest right away, so check your card's terms.\nDid you know your card had a separate cash advance rate?",
+  "first_comment": "Have you ever looked up the cash advance APR on your own card? 👇",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/research/current-credit-card-interest-rate/",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Go check yours today — it's in your card terms. @creditscoretruths"
+  },
+  "card": {
+    "big": "28.78%",
+    "kicker": "CARD TRAP",
+    "headline": "The average <em>cash advance</em> rate at banks",
+    "sub": "vs 19.49% for regular purchases",
+    "theme": "red",
+    "source": "Source: Experian / Curinos, Dec 2026"
+  },
+  "image": "2026-12-22-02.jpg",
+  "publish_at": "2026-12-22T12:00:00+00:00"
+}

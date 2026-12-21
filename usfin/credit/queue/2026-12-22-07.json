@@ -1,0 +1,21 @@
+{
+  "caption": "4 points. 🏦\nThe average personal card APR is 19.49% at banks versus 15.37% at credit unions (Curinos, Dec 2026).\nOn a $3,000 balance that gap is roughly $120 a year in interest, before any paydown.\nWould you move a card for a lower rate?",
+  "first_comment": "Have you ever compared a credit union card to your bank's? 👇",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/research/current-credit-card-interest-rate/",
+    "pattern: then vs now / side by side"
+  ],
+  "instagram": {
+    "first_comment": "Compare before you apply. @creditscoretruths"
+  },
+  "card": {
+    "big": "4 pts",
+    "kicker": "DEBT REALITY",
+    "headline": "Credit union cards average a <em>lower</em> APR",
+    "sub": "15.37% vs 19.49% at banks",
+    "theme": "blue",
+    "source": "Source: Experian / Curinos, Dec 2026"
+  },
+  "video": "2026-12-22-07.mp4",
+  "publish_at": "2026-12-23T01:00:00+00:00"
+}

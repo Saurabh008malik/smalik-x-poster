@@ -1,0 +1,22 @@
+{
+  "caption": "10.8 million. 😳\nThat is how many credit-reporting complaints the CFPB logged from Jan 2025 to June 2026 — about 9 in 10 of ALL complaints it got.\nMost were aimed at the big three bureaus.\nHave you ever found something wrong on your own report?",
+  "first_comment": "What was the strangest thing you ever found on a credit report? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/data-research/research-reports/annual-report-of-consumer-and-credit-reporting-complaints-an-analysis-of-complaint-responses-by-equifax-experian-transunion/",
+    "https://www.consumerfinancemonitor.com/2026/12/17/cfpb-releases-annual-analysis-of-consumer-credit-reporting-complaints/",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Tell us the oddest thing you've seen on a report. @creditscoretruths"
+  },
+  "card": {
+    "big": "10.8M",
+    "kicker": "NEWS",
+    "headline": "Credit-report <em>complaints</em> to the CFPB in 18 months",
+    "sub": "About 9 in 10 of all complaints it received",
+    "theme": "blue",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-22-01.mp4",
+  "publish_at": "2026-12-22T15:00:00+00:00"
+}
