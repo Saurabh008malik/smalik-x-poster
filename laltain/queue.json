@@ -115,8 +115,8 @@
     "url": "https://youtu.be/_3SAucnG6Xw",
     "posted_at": "2026-12-17T05:49:03+00:00",
     "thumb_main": "laltain/thumbs/ep002.jpg",
-    "thumb_tries": 177,
-    "thumb_last": "2026-12-22T08:33:58+00:00 403",
+    "thumb_tries": 178,
+    "thumb_last": "2026-12-22T09:04:02+00:00 403",
     "comment_done": true,
     "comment_posted_at": "2026-12-20T15:34:12+00:00"
   },
@@ -662,7 +662,11 @@
       "shorts"
     ],
     "comment": "सर्दियों में आपके घर में सबसे पहले कौन स्वेटर बुनना शुरू करता था?",
-    "category": "1"
+    "category": "1",
+    "done": true,
+    "video_id": "fkfXFhFmrpw",
+    "url": "https://youtu.be/fkfXFhFmrpw",
+    "posted_at": "2026-12-22T09:04:11+00:00"
   },
   {
     "id": "short021",
