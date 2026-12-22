@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-21)
+# What performed best on this page (last 14 days, updated 2026-12-22)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,9 +13,9 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗕𝗔𝗥𝗢𝗗𝗔 𝗡𝗘 𝗝𝗘𝗘𝗧𝗔 𝗦𝗠𝗔𝗧 2026! 🏆🔥 | 2026-12-07-evening
-- [reel] score 0.0 | 67* 𝗔𝗨𝗥 2 𝗪𝗜𝗖𝗞𝗘𝗧! 😳🏆 | 2026-12-07-evening-reel
-- [card] score 0.0 | 𝗡𝗔𝗜𝗠 𝗞𝗔 𝗣𝗘𝗛𝗟𝗔 𝗢𝗗𝗜 𝗦𝗘𝗡𝗧𝗨𝗥𝗬! 💯🇧🇩 | 2026-12-07-flash-2100
+- [card] score 0.0 | 𝗜𝗧𝗔𝗟𝗬 𝗦𝗜𝗥𝗙 𝟭𝟭𝟮 𝗠𝗘𝗜𝗡 𝗦𝗔𝗔𝗙! 🇳🇦🔥 | 2026-12-08-evening
+- [reel] score 0.0 | 𝟭𝟭𝟮 𝗣𝗔𝗥 𝗜𝗧𝗔𝗟𝗬 𝗢𝗨𝗧! 🇳🇦🏏 | 2026-12-08-evening-reel
+- [card] score 0.0 | 𝗜𝗣𝗟 𝗔𝗨𝗖𝗧𝗜𝗢𝗡 𝗦𝗜𝗥𝗙 𝟴 𝗗𝗜𝗡 𝗗𝗨𝗥! 🔨🏏 | 2026-12-08-flash-0900
 
 ## Average score by format
 
