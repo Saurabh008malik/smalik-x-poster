@@ -13,11 +13,11 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 𝗘𝗻𝗱 𝘀𝗰𝗿𝗲𝗲𝗻 𝗹𝗮𝗴𝗮𝗻𝗮 𝗵𝗮𝗶 𝘁𝗼 𝘆𝗲 𝟯 𝗰𝗵𝗲𝗲𝘇𝗲𝗻 𝗽𝗵𝗶𝗿 𝗺𝗮𝘁 𝗯𝗵𝗼𝗼𝗹𝗼 🎬 | 2026-12-08-02
-- [reel] score 0.0 | 𝗘𝗸 𝘁𝗮𝗿𝗲𝗲𝗸 𝗰𝗵𝗼𝗼𝗸 𝗴𝗮𝘆𝗲 𝘁𝗼 𝗸𝗮𝗺𝗮𝗶 𝗿𝘂𝗸 𝘀𝗮𝗸𝘁𝗶 𝗵𝗮𝗶 ⏰ | 2026-12-08-03
 - [card] score 0.0 | 𝗣𝗹𝗮𝘆𝗹𝗶𝘀𝘁 𝗯𝗮𝗻𝗮𝗻𝗮 𝗮𝘂𝗿 𝗵𝗼𝗺𝗲𝗽𝗮𝗴𝗲 𝗽𝗮𝗿 𝗹𝗮𝗴𝗮𝗻𝗮, 𝟰 𝘀𝘁𝗲𝗽 𝗺𝗲𝗶𝗻 📂 | 2026-12-09-01
+- [reel] score 0.0 | 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 𝗦𝘁𝘂𝗱𝗶𝗼 𝗸𝗵𝘂𝗱 𝘃𝗶𝗱𝗲𝗼 𝗶𝗱𝗲𝗮 𝗱𝗲𝘁𝗮 𝗵𝗮𝗶 💡 | 2026-12-09-02
+- [reel] score 0.0 | 𝗩𝗶𝗲𝘄 𝗰𝗼𝘂𝗻𝘁 𝗺𝗲𝗶𝗻 𝗯𝗮𝗱𝗮𝗹𝗮𝘄, 𝗸𝗮𝗺𝗮𝗶 𝗺𝗲𝗶𝗻 𝗻𝗮𝗵𝗶 📺 | 2026-12-09-03
 
 ## Average score by format
 
-- reel: 0.4 over 38 posts
-- card: 0.0 over 12 posts
+- reel: 0.4 over 39 posts
+- card: 0.0 over 13 posts
