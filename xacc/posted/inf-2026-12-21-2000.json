@@ -1,0 +1,15 @@
+{
+ "text": "𝗣𝗢𝗟𝗜𝗖𝗬: House passes AI chip export controls 331-0\n→ Bundles the AI OVERWATCH, Chip Security and MATCH Acts\n→ Senate passed it unanimously Sunday; now goes to Trump\n→ Unclear if he will sign, per NBC News",
+ "image": "inf-2026-12-21-2000.png",
+ "created_at": "2026-12-22T01:04:30+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+  "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+  "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2135179665320939621",
+ "posted_at": "2026-12-22T01:04:40.995656+00:00",
+ "confirmed_live": true
+}
