@@ -89,7 +89,7 @@ jobs:
           # promo once a week, on Sunday (approved plan 17 Dec 2026: max 1 promo per 10 posts, replaces a normal reel)
           if [ "$(TZ=Asia/Kolkata date +%u)" = "7" ]; then PROMO=yes; else PROMO=no; fi
           SKIP=no
-          if [ "$MODE" = "make" ] && [ "$DRY" = "false" ] && ls adda/posted/$DATE-* adda/queue/$DATE-* >/dev/null 2>&1; then SKIP=yes; echo "Already made for $DATE."; fi
+          if [ "$MODE" = "make" ] && [ "$DRY" = "false" ] && [ -n "$(ls adda/posted/$DATE-* adda/queue/$DATE-* 2>/dev/null)" ]; then SKIP=yes; echo "Already made for $DATE."; fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"; echo "dry=$DRY" >> "$GITHUB_OUTPUT"; echo "date=$DATE" >> "$GITHUB_OUTPUT"
           echo "promo=$PROMO" >> "$GITHUB_OUTPUT"; echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
           echo "Mode=$MODE Dry=$DRY Date=$DATE Promo=$PROMO Skip=$SKIP"
