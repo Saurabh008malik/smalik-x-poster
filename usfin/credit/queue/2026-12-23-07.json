@@ -1,0 +1,21 @@
+{
+  "caption": "5.0% of all U.S. household debt is in some stage of delinquency. 📊\n\nThat is up 0.3 percentage points from the last quarter, per the New York Fed.\nIt is not a collapse, but it is a quiet rise.\n\nHow tight does your monthly budget feel right now?",
+  "first_comment": "What bill would you cut first if money got tight? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "pattern: today's story in one number"
+  ],
+  "instagram": {
+    "first_comment": "What would you cut first? @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "5.0%",
+    "kicker": "DEBT REALITY",
+    "headline": "Debt in <em>some stage</em> of delinquency",
+    "sub": "Up 0.3 points in one quarter",
+    "theme": "blue",
+    "source": "Source: New York Fed"
+  },
+  "video": "2026-12-23-07.mp4",
+  "publish_at": "2026-12-24T01:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "caption": "Myth: you must carry a balance to build credit. ❌\n\nYou don't. Paying the full statement balance on time builds the same history, and you skip the interest.\nCarrying a balance only adds interest.\n\nWho told you to keep a balance, and did you believe them?",
+  "first_comment": "Who gave you this advice first? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/",
+    "pattern: myth buster / nobody tells you"
+  ],
+  "instagram": {
+    "first_comment": "Who told you this one? @creditscoretruths 👇"
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "Carrying a balance <em>does not</em> build credit",
+    "sub": "Pay in full on time: same history, no interest",
+    "theme": "red",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-23-03.mp4",
+  "publish_at": "2026-12-23T18:00:00+00:00"
+}

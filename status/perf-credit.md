@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | Americans owed less on cards in October. 📉 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-08
-- [reel] score 0.0 | $4.39 trillion. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-07
-- [card] score 0.0 | Small habit, big difference. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-06
-- [reel] score 0.0 | Same $1,500 balance. Two very different pictures. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-05
-- [text] score 0.0 | Confession time. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-04
+- [card] score 0.0 | Boring beats clever. ✅ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-08
+- [card] score 0.0 | A balance alert beats good intentions. 🔔 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-06
+- [text] score 0.0 | Confession time. 👀 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-04
+- [reel] score 0.0 | Myth: checking your own credit score lowers it. ❌ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-03
+- [card] score 0.0 | Cash advance APR: 28.78%. 💳 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-02
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | $35.2 billion. 📉 | 2026-12-08-01
-- [text] score 0.0 | Quick question, no judgment. 👀 | 2026-12-08-04
-- [card] score 0.0 | Pay the statement balance, not just the minimum. ✅ | 2026-12-08-06
+- [reel] score 0.0 | 7 years. 🗓️ | 2026-12-09-01
+- [reel] score 0.0 | You don't have one credit score. 🤯 | 2026-12-09-03
+- [text] score 0.0 | Honest question. 👀 | 2026-12-09-04
 
 ## Average score by format
 
-- card: 0.0 over 36 posts
-- reel: 0.0 over 49 posts
+- card: 0.0 over 38 posts
 - text: 0.0 over 13 posts
+- reel: 0.0 over 50 posts

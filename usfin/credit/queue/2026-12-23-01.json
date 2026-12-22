@@ -1,0 +1,21 @@
+{
+  "caption": "Americans now owe $1.285 trillion on credit cards. 💳\n\nThat is the New York Fed's latest number, up $22 billion in one quarter.\nBehind it are millions of ordinary balances, not one big number.\n\nWhat part of your card bill surprised you most this year?",
+  "first_comment": "What is the one card balance you most want gone by spring? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Which balance do you want gone first? Tell us here, @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "$1.285T",
+    "kicker": "DEBT REALITY",
+    "headline": "Credit card debt hit a <em>new record</em>",
+    "sub": "Up $22 billion in a single quarter",
+    "theme": "red",
+    "source": "Source: New York Fed"
+  },
+  "video": "2026-12-23-01.mp4",
+  "publish_at": "2026-12-23T15:00:00+00:00"
+}

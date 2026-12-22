@@ -1,0 +1,20 @@
+{
+  "caption": "A $5,000 balance at 20% APR costs about $83 a month in interest. 😳\n\nThat is roughly $1,000 a year if the balance just sits there.\nThe math nobody says out loud: interest is calculated on the whole balance, every month.\n\nWould you rather pay down interest or build savings first?",
+  "first_comment": "Do you know the APR on your main card right now? 👇",
+  "sources": [
+    "pattern: math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Do you know your APR? @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "$83",
+    "kicker": "CARD TRAP",
+    "headline": "What a <em>$5,000</em> balance costs each month at 20% APR",
+    "sub": "About $1,000 a year if it just sits",
+    "theme": "red",
+    "source": "Math: $5,000 × 20% ÷ 12"
+  },
+  "video": "2026-12-23-05.mp4",
+  "publish_at": "2026-12-23T22:00:00+00:00"
+}
