@@ -2231,8 +2231,13 @@
     ],
     "hook": "The Night the King Could Not Sleep",
     "source": "esther ch11",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Ruth and Esther: Two Women of Quiet Courage | Bible Stories for Sleep",
+    "video_id": "ICCxoOWl6MY",
+    "posted_at": "2026-12-22T01:37:01+00:00",
+    "long_url": "https://youtu.be/hXCAfrkJnsY",
+    "comment_done": true
   },
   {
     "id": "lamplight-40",
@@ -2512,8 +2517,13 @@
     ],
     "hook": "diamond necklace",
     "source": "marie ch9",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "Marie Antoinette: The Last Queen of Versailles | Biography for Sleep",
+    "video_id": "oUMqg3kcZrs",
+    "posted_at": "2026-12-22T01:37:08+00:00",
+    "long_url": "https://youtu.be/p6Pcj3JMjEE",
+    "comment_done": true
   },
   {
     "id": "lamplight-41",
