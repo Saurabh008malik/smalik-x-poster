@@ -5,20 +5,20 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Top performers — repeat these patterns (hook style, topic, format)
 
-- [card] score 0.0 | You're not bad with money. 💛 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-08
-- [reel] score 0.0 | 66%. 🎁 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-07
-- [card] score 0.0 | The 10-minute Sunday money check. 🗓️ | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-06
-- [reel] score 0.0 | $787 a month. 🚗 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-05
-- [text] score 0.0 | Confession. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-21-04
+- [card] score 0.0 | The IRS set the 2027 standard deduction. 🧾 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-08
+- [card] score 0.0 | The 2-day-after-payday rule. 📅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-06
+- [text] score 0.0 | Honest question. 💬 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-04
+- [reel] score 0.0 | Myth: every credit card charges about the same. 🙅 | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-03
+- [card] score 0.0 | Dec. 31 is the deadline. 🎓 Federal student loan borrowers who sign up for autopay by then get a 1-point intere | likes 0, comments 0, shares 0, saves 0, views - | 2026-12-22-02
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | Prices are up 22% in five years. 📈 | 2026-12-08-01
-- [text] score 0.0 | Quick question, no judgment. 👀 | 2026-12-08-04
-- [card] score 0.0 | Check your utility bill before the cold hits. 📝 | 2026-12-08-06
+- [reel] score 0.0 | $25,500. 💼 That's the most you can put into a 401(k) in 2027, up $1,000 from $24,500 this year, per the IRS. | 2026-12-09-01
+- [reel] score 0.0 | Myth: if you hit the 37% bracket, all your income is taxed at 37%. 🧾 | 2026-12-09-03
+- [text] score 0.0 | Honest question, no judgment. 👀 | 2026-12-09-04
 
 ## Average score by format
 
-- card: 0.0 over 36 posts
-- reel: 0.0 over 49 posts
+- card: 0.0 over 38 posts
 - text: 0.0 over 13 posts
+- reel: 0.0 over 50 posts
