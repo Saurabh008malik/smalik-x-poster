@@ -1,0 +1,14 @@
+{
+ "text": "𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: The Mercor cyberattack, in short\n→ AI data supplier hit in late November\n→ Google and Anthropic reportedly paused work, per Forbes\n→ Mercor: contained in 24 hours, most projects to resume\n→ What data was taken: not disclosed",
+ "image": "inf-2026-12-23-1630.png",
+ "created_at": "2026-12-23T22:04:04+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "https://aiweekly.co/alerts/mercor-hack-not-china-row-drove-googles-pause-forbes"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2135859043348475979",
+ "posted_at": "2026-12-23T22:04:17.324707+00:00",
+ "confirmed_live": true
+}
