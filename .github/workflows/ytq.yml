@@ -115,7 +115,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           # ffmpeg + headless Chrome for the new animated Short top (27 Nov 2026); if this fails, Shorts upload unchanged
-          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null) || echo "::warning::animated top tools not installed - Shorts upload unchanged"
+          (bash tools/get_ffmpeg.sh && pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null) || echo "::warning::animated top tools not installed - Shorts upload unchanged"
           python ytq/ytq.py run
 
       - name: Save queue

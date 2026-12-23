@@ -97,8 +97,9 @@ jobs:
       - name: Install tools and fonts
         if: steps.s.outputs.skip == 'no'
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-inter fonts-noto-color-emoji >/dev/null
+          bash tools/apt_fast.sh
+          sudo timeout -k 10 120 apt-get update -qq || true
+          sudo timeout -k 10 150 apt-get install -y -qq fonts-inter fonts-noto-color-emoji >/dev/null || true
           pip install -q requests playwright
           python -m playwright install --with-deps chromium >/dev/null
 

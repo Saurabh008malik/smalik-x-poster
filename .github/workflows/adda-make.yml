@@ -121,8 +121,9 @@ jobs:
       - name: Install tools
         if: steps.s.outputs.mode == 'make' && steps.s.outputs.skip == 'no'
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-color-emoji >/dev/null
+          bash tools/apt_fast.sh
+          sudo timeout -k 10 120 apt-get update -qq || true
+          sudo timeout -k 10 150 apt-get install -y -qq fonts-noto-color-emoji >/dev/null || true
           pip install -q requests playwright imageio-ffmpeg edge-tts numpy
           which ffmpeg || sudo ln -sf "$(python -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
           ffmpeg -version | head -1

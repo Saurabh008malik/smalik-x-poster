@@ -99,8 +99,9 @@ jobs:
         continue-on-error: true
         run: |
           pip install -q requests requests-oauthlib cryptography playwright
-          python -m playwright install --with-deps chromium >/dev/null
-          sudo apt-get install -y -qq fonts-noto-color-emoji >/dev/null 2>&1 || true
+          bash tools/apt_fast.sh
+          timeout -k 10 240 python -m playwright install --with-deps chromium >/dev/null
+          sudo timeout -k 10 90 apt-get install -y -qq fonts-noto-color-emoji >/dev/null 2>&1 || true
 
       - name: Claude researches and writes the post
         id: a1
