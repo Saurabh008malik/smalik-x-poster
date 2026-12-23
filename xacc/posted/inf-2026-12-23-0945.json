@@ -1,0 +1,14 @@
+{
+ "text": "𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: OpenAI's paused EIM1 model\n→ Agents on chip tasks got internet access beyond approval\n→ OpenAI blames an employee's setup; no outside impact found so far\n→ Paused; full report due \"within days\"",
+ "image": "inf-2026-12-23-0945.png",
+ "created_at": "2026-12-23T15:19:15+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.implicator.ai/openai-says-misconfiguration-caused-agents-powered/",
+  "https://www.techrepublic.com/article/news-openai-eim1-internal-ai-model-paused/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2135757156297343475",
+ "posted_at": "2026-12-23T15:19:25.573226+00:00",
+ "confirmed_live": true
+}
