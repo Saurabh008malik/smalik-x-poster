@@ -32,6 +32,7 @@ def page_token():
 
 def post_reel(item, page_id, token):
     video = QUEUE / item["video"]
+    igpost.FB_REEL_ID = None
     r = requests.post(f"{GRAPH}/{page_id}/video_reels", timeout=60,
                       data={"upload_phase": "start", "access_token": token})
     if not r.ok:
@@ -47,14 +48,24 @@ def post_reel(item, page_id, token):
                             "description": item["caption"], "access_token": token})
     if not f.ok:
         raise RuntimeError(f"Reel publish failed {f.status_code}: {f.text}")
+    igpost.FB_REEL_ID = vid
     note = ""
     if item.get("first_comment"):
-        import time
-        time.sleep(20)
-        c = requests.post(f"{GRAPH}/{vid}/comments", timeout=30,
-                          data={"message": item["first_comment"], "access_token": token})
-        note = "" if c.ok else f" (first comment skipped: {c.status_code})"
+        note = igpost.add_comment(vid, item["first_comment"], token, wait=20)
     return f"https://www.facebook.com/reel/{vid}{note}"
+
+
+# 23 Dec 2026: 18 posts in 2 weeks had no first comment because the writer left it empty. Such a post now gets one of these.
+DEFAULT_COMMENTS = ["What would you add to this? 👇", "Has this happened to you? 👇", "Did you know this one already? 👇",
+                    "How do you handle this at home? 👇", "Which part surprised you most? 👇"]
+
+
+def with_comment(item):
+    if not (item.get("first_comment") or "").strip():
+        n = sum(map(ord, item.get("caption", "")))
+        item["first_comment"] = DEFAULT_COMMENTS[n % len(DEFAULT_COMMENTS)]
+        item["first_comment_default"] = True
+    return item
 
 
 def post_one(item, page_id, token):
@@ -75,9 +86,7 @@ def post_one(item, page_id, token):
     post_id = res.get("post_id") or res.get("id")
     note = ""
     if item.get("first_comment"):
-        c = requests.post(f"{GRAPH}/{post_id}/comments", timeout=30,
-                          data={"message": item["first_comment"], "access_token": token})
-        note = "" if c.ok else f" (first comment skipped: {c.status_code})"
+        note = igpost.add_comment(post_id, item["first_comment"], token)
     return f"https://www.facebook.com/{post_id}{note}"
 
 
@@ -194,6 +203,7 @@ def main():
     for _, f, data in due[:MAX_PER_RUN]:
         extra = {}
         try:
+            with_comment(data)
             extra["facebook_url"] = post_one(data, page_id, token)
             dest = POSTED
             print("OK", f.name, extra["facebook_url"])

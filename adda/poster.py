@@ -55,6 +55,7 @@ def page_token():
 
 def post_reel(item, page_id, token):
     video = QUEUE / item["video"]
+    igpost.FB_REEL_ID = None
     r = requests.post(f"{GRAPH}/{page_id}/video_reels", timeout=60,
                       data={"upload_phase": "start", "access_token": token})
     if not r.ok:
@@ -70,13 +71,10 @@ def post_reel(item, page_id, token):
                             "description": item["caption"], "access_token": token})
     if not f.ok:
         raise RuntimeError(f"Reel publish failed {f.status_code}: {f.text}")
+    igpost.FB_REEL_ID = vid
     note = ""
     if item.get("first_comment"):
-        import time
-        time.sleep(20)
-        c = requests.post(f"{GRAPH}/{vid}/comments", timeout=30,
-                          data={"message": item["first_comment"], "access_token": token})
-        note = "" if c.ok else f" (first comment skipped: {c.status_code})"
+        note = igpost.add_comment(vid, item["first_comment"], token, wait=20)
     return f"https://www.facebook.com/reel/{vid}{note}"
 
 
@@ -98,9 +96,7 @@ def post_one(item, page_id, token):
     post_id = res.get("post_id") or res.get("id")
     note = ""
     if item.get("first_comment"):
-        c = requests.post(f"{GRAPH}/{post_id}/comments", timeout=30,
-                          data={"message": item["first_comment"], "access_token": token})
-        note = "" if c.ok else f" (first comment skipped: {c.status_code})"
+        note = igpost.add_comment(post_id, item["first_comment"], token)
     return f"https://www.facebook.com/{post_id}{note}"
 
 
