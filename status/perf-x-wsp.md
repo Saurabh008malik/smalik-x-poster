@@ -1,23 +1,23 @@
-<!-- generated_at: 2026-12-22T12:05:17.777826+00:00 -->
+<!-- generated_at: 2026-12-23T11:49:20.711827+00:00 -->
 # X performance - wsp (last 10 days, 100 posts read)
 
 Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
 ## Best posts (by impressions) - REPEAT these patterns: topic type, hook, format, length
 - 27 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗗𝗔𝗧𝗔 𝗧𝗢𝗠𝗢𝗥𝗥𝗢𝗪: November PPI lands at 8:30 a.m. ET, with forecasts poin...
-- 20 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗙𝗧𝗘𝗥 𝗛𝗢𝗨𝗥𝗦: $TRMB rises almost 2% after Trimble announces a $2.2B sal...
+- 22 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗙𝗧𝗘𝗥 𝗛𝗢𝗨𝗥𝗦: $TRMB rises almost 2% after Trimble announces a $2.2B sal...
 - 18 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗙𝗧𝗘𝗥 𝗛𝗢𝗨𝗥𝗦: $LEN falls about 8% after Lennar misses Q4 estimates, per...
 - 17 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗬𝗘𝗔𝗥 𝗧𝗢 𝗗𝗔𝗧𝗘: The Dow is still slightly down for 2026 even after Wedne...
 - 12 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Altria and Japan Tobacco raise their bid for UK-listed Imper...
 - 12 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗗𝗔𝗧𝗔: Producer prices fell 0.1% in November as gasoline sank, per the ...
 - 10 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦 𝗧𝗢𝗗𝗔𝗬: $JBL reports fiscal Q1 before the open, per Earnings W...
-- 8 imp | 1 likes, 0 replies, 0 reposts, 0 saves | 12.5% | card | 𝗙𝗨𝗧𝗨𝗥𝗘𝗦: Stock futures edge up Monday evening after Oracle's beat, per...
+- 9 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: $RIVN jumps about 10% Monday on autonomy optimism and a broad...
 
 ## Weakest posts - do NOT repeat these angles or formats
+- 0 imp | 0 interactions | 𝗪𝗘𝗘𝗞 𝗔𝗛𝗘𝗔𝗗: Micron ($MU) reports fiscal Q1 Thursday, Dec. 17, after th...
 - 0 imp | 0 interactions | 𝗢𝗥𝗔𝗖𝗟𝗘: $ORCL jumps about 9% in morning trading after Monday's beat, p...
 - 0 imp | 0 interactions | 𝗢𝗥𝗔𝗖𝗟𝗘 𝗕𝗘𝗔𝗧𝗦: $ORCL tops Q2 estimates and rises about 4% after hours, ...
 - 0 imp | 0 interactions | 𝗚𝗟𝗢𝗕𝗔𝗟 𝗠𝗔𝗥𝗞𝗘𝗧𝗦: Asia rallies Monday ahead of Oracle's report after the...
-- 0 imp | 0 interactions | 𝗪𝗔𝗧𝗖𝗛 𝗧𝗢𝗠𝗢𝗥𝗥𝗢𝗪: Anthropic's first IPO lock-up release hits Tuesday, pe...
 
 ## By format (average impressions / interactions per post)
 - other news / text: 91 posts, 3 imp, 0.0 interactions
@@ -29,18 +29,18 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 ## By hour (account local time, UTC-5h)
 - 20:00: 4 posts, 12 imp, 0.2 interactions
 - 19:00: 8 posts, 7 imp, 0.0 interactions
-- 21:00: 1 posts, 5 imp, 0.0 interactions
-- 07:00: 8 posts, 4 imp, 0.0 interactions
+- 21:00: 1 posts, 6 imp, 0.0 interactions
+- 07:00: 9 posts, 4 imp, 0.0 interactions
+- 22:00: 4 posts, 3 imp, 0.0 interactions
 - 15:00: 12 posts, 3 imp, 0.0 interactions
 - 09:00: 8 posts, 3 imp, 0.0 interactions
-- 22:00: 4 posts, 3 imp, 0.0 interactions
 - 18:00: 6 posts, 2 imp, 0.0 interactions
-- 17:00: 5 posts, 2 imp, 0.0 interactions
 - 13:00: 6 posts, 2 imp, 0.0 interactions
+- 17:00: 5 posts, 2 imp, 0.0 interactions
+- 10:00: 11 posts, 2 imp, 0.0 interactions
 - 12:00: 6 posts, 2 imp, 0.0 interactions
 - 14:00: 2 posts, 2 imp, 0.0 interactions
 - 11:00: 8 posts, 1 imp, 0.0 interactions
-- 10:00: 12 posts, 1 imp, 0.0 interactions
 - 08:00: 2 posts, 1 imp, 0.0 interactions
 - 16:00: 8 posts, 1 imp, 0.0 interactions
 
