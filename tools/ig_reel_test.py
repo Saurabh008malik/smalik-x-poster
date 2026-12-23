@@ -11,15 +11,4 @@ import igpost  # noqa: E402
 
 page, token = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
 igpost._publish = lambda *a, **k: "READY (not published)"   # nothing goes public
-import time  # noqa: E402
-
-src = pathlib.Path(sys.argv[1])
-clean = igpost.clean_reel(src)
-for n in range(4):
-    for name, path in (("original", src), ("clean copy", clean)):
-        t = time.strftime("%H:%M:%S")
-        try:
-            print(t, name, "->", igpost._post_ig_reel_once(page, token, path, "test") if path else "not made", flush=True)
-        except (RuntimeError, requests.RequestException) as e:
-            print(t, name, "-> REFUSED:", str(e).replace(token, "***")[:300], flush=True)
-        time.sleep(10)
+print(igpost.post_ig_reel(page, token, pathlib.Path(sys.argv[1]), "test"))   # the real posting code, retries included

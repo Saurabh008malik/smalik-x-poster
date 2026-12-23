@@ -26,7 +26,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       # 19 Dec 2026: GitHub itself sometimes fails for a few minutes (503 / cannot connect). The checkout is
       # tried up to 3 times with waits, so a short GitHub hiccup no longer fails the run or skips a post.

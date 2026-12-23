@@ -98,22 +98,24 @@ def post_ig_image(page_id, token, image_path, caption, first_comment=None):
     return _publish(ig_id, cont, token, first_comment)
 
 
+IG_REEL_TRIES = 8
+
+
 def post_ig_reel(page_id, token, video_path, caption, first_comment=None):
-    """Instagram sometimes rejects a reel upload with a one-off processing error: try up to 3 times, then hand Instagram
-    the link of the same reel on our own Facebook Page instead of the file (23 Dec 2026)."""
+    """Instagram's upload server refuses good files at random (23 Dec 2026: 4 of 10 test uploads of the same reel, and
+    all 3 quick tries at 7:52 PM). Nothing is posted on a refusal, so try up to 8 times over about 8 minutes, then hand
+    Instagram the link of the same reel on our own Facebook Page instead of the file."""
     last = None
-    path = video_path
-    for attempt in range(3):
+    for attempt in range(IG_REEL_TRIES):
         try:
-            return _post_ig_reel_once(page_id, token, path, caption, first_comment)
+            return _post_ig_reel_once(page_id, token, video_path, caption, first_comment)
         except RuntimeError as e:
             last = e
             if "upload failed" not in str(e) and "processing failed" not in str(e).lower():
                 raise
             print(f"Instagram reel try {attempt + 1} failed: {str(e)[:200]}")
-            if attempt == 0:   # the same file is refused again and again (17, 18 and 23 Dec 2026): send a freshly made copy
-                path = clean_reel(video_path) or video_path
-            time.sleep(20 * (attempt + 1))
+            if attempt + 1 < IG_REEL_TRIES:
+                time.sleep(min(60, 20 * (attempt + 1)))
     url = _fb_reel_url(token)
     if not url:
         raise last
@@ -124,33 +126,6 @@ def post_ig_reel(page_id, token, video_path, caption, first_comment=None):
                                    "share_to_feed": "true", "access_token": token}), "Instagram reel container (link)")
     _wait_ready(c["id"], token, tries=60)
     return _publish(ig_id, c["id"], token, first_comment)
-
-
-def clean_reel(video_path):
-    """A fresh copy of the reel in the exact form Meta asks for: normal colour range, 30 fps, 48 kHz sound, no edit list,
-    index at the front. Returns None when ffmpeg can't be had (then the original file is tried again)."""
-    import os as _os
-    import pathlib as _pl
-    import shutil
-    import subprocess
-    import tempfile
-    try:
-        if not shutil.which("ffmpeg"):
-            subprocess.run(["bash", str(_pl.Path(__file__).parent / "tools" / "get_ffmpeg.sh")], timeout=420)
-        exe = shutil.which("ffmpeg")
-        if not exe:
-            return None
-        out = _pl.Path(tempfile.mkdtemp()) / _pl.Path(video_path).name
-        subprocess.run([exe, "-y", "-loglevel", "error", "-i", str(video_path),
-                        "-vf", "scale=1080:1920:in_range=auto:out_range=tv,format=yuv420p,fps=30",
-                        "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-bf", "0", "-g", "60",
-                        "-flags", "+cgop", "-color_range", "tv", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
-                        "-map_metadata", "-1", "-use_editlist", "0", "-movflags", "+faststart", str(out)],
-                       check=True, timeout=300)
-        return out if _os.path.getsize(out) > 50000 else None
-    except (subprocess.SubprocessError, OSError) as e:
-        print("Clean copy of the reel not made:", type(e).__name__)
-        return None
 
 
 def _fb_reel_url(token):
