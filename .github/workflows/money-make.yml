@@ -79,7 +79,7 @@ jobs:
           echo "dry=$DRY" >> "$GITHUB_OUTPUT"; echo "target=$TARGET" >> "$GITHUB_OUTPUT"
           SKIP=no
           if [ "$DRY" = "false" ] && [ "$HAVE_PAGE" != "true" ]; then SKIP=yes; echo "Money page not connected yet - skipping."; fi
-          if ls money/posted/$TARGET-* money/queue/$TARGET-* >/dev/null 2>&1 && [ "$DRY" = "false" ]; then SKIP=yes; echo "Already made for $TARGET."; fi
+          if [ -n "$(ls money/posted/$TARGET-* money/queue/$TARGET-* 2>/dev/null)" ] && [ "$DRY" = "false" ]; then SKIP=yes; echo "Already made for $TARGET."; fi
           echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
@@ -179,7 +179,7 @@ jobs:
           git diff --cached --quiet || (git commit -m "Money page: posts for ${{ steps.s.outputs.target }}" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)
 
       - name: Start Creator Adda's daily make (reliable trigger via this 6 AM job)
-        if: always() && steps.s.outputs.dry == 'false'
+        if: "!cancelled() && steps.s.outputs.dry == 'false'"
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -187,7 +187,7 @@ jobs:
             -f ref=main -f 'inputs[mode]=make' -f 'inputs[dry_run]=false' || echo "Could not start Creator Adda"
 
       - name: Start the US finance pages' daily make (Credit Score Truths, Closing Costs, Fine Print Facts)
-        if: always() && steps.s.outputs.dry == 'false'
+        if: "!cancelled() && steps.s.outputs.dry == 'false'"
         env:
           GH_TOKEN: ${{ github.token }}
           HAVE_CREDIT: ${{ secrets.CREDIT_FB_PAGE_ID != '' }}
@@ -203,7 +203,7 @@ jobs:
           done
 
       - name: Start Warm Mug Radio's planned mix (only on dates listed in warmmug/plan.json)
-        if: always() && steps.s.outputs.dry == 'false'
+        if: "!cancelled() && steps.s.outputs.dry == 'false'"
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

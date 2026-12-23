@@ -86,7 +86,7 @@ jobs:
           VAR="PAGE_ID_$(echo "$SLUG" | tr a-z A-Z)"
           SKIP=no
           if [ "$DRY" = "false" ] && [ -z "${!VAR}" ]; then SKIP=yes; echo "$SLUG page not connected yet - skipping."; fi
-          if ls usfin/$SLUG/posted/$TARGET-* usfin/$SLUG/queue/$TARGET-* >/dev/null 2>&1 && [ "$DRY" = "false" ]; then SKIP=yes; echo "Already made for $TARGET."; fi
+          if [ -n "$(ls usfin/$SLUG/posted/$TARGET-* usfin/$SLUG/queue/$TARGET-* 2>/dev/null)" ] && [ "$DRY" = "false" ]; then SKIP=yes; echo "Already made for $TARGET."; fi
           echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5

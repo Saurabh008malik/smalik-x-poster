@@ -92,7 +92,9 @@ jobs:
             [ "$TRIES" -ge "$2" ] && { echo "$1 already tried $TRIES times today - stopping."; return 0; }
             return 1
           }
-          have_posts () { ls $1/posted/$2-* $1/queue/$2-* >/dev/null 2>&1; }
+          # 23 Dec 2026: "ls a b" says "failed" when only ONE of the two is empty, so this used to answer "no posts" for every page
+          # until its first post was out, and made the day's posts a second time (wasted Claude usage).
+          have_posts () { [ -n "$(ls $1/posted/$2-* $1/queue/$2-* 2>/dev/null)" ]; }
 
           # Paycheck Truths
           if [ "$MAKE" = "yes" ] && [ "$HAVE_MONEY" = "true" ] && ! have_posts money "$US_TARGET"; then
