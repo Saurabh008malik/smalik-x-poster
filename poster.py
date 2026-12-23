@@ -27,6 +27,7 @@ import sys
 import requests
 from requests_oauthlib import OAuth1
 
+import fbplan
 import igpost
 
 DELAY_MINUTES = 0
@@ -323,7 +324,11 @@ def post_item(item, data):
                 print("✅ X:", results["x_url"])
             except Exception as e:
                 errors["x_error"] = str(e); print("❌ X:", e)
-    if "facebook" in platforms:
+    if "facebook" in platforms and not fbplan.on_facebook("cricket", item.name, fb_video):
+        igpost.FB_REEL_ID = None   # no Facebook copy of this one: never use the previous reel's video by mistake
+        notes["facebook_skipped"] = fbplan.SKIP_NOTE
+        print("⏭️  Facebook left out:", fbplan.SKIP_NOTE)
+    elif "facebook" in platforms:
         try:
             results["facebook_url"] = post_facebook(fb, QUEUE)
             print("✅ Facebook:", results["facebook_url"])

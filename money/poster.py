@@ -14,12 +14,14 @@ import sys
 import requests
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+import fbplan  # noqa: E402
 import igpost  # noqa: E402
 
 GRAPH = "https://graph.facebook.com/v26.0"
 ROOT = pathlib.Path(__file__).parent
 QUEUE, POSTED, FAILED = ROOT / "queue", ROOT / "posted", ROOT / "failed"
 MAX_PER_RUN = 2
+PLAN_PAGE = "money"   # this Page's name in fbplan.json
 
 
 def page_token():
@@ -210,9 +212,14 @@ def main():
         extra = {}
         try:
             with_comment(data)
-            extra["facebook_url"] = post_one(data, page_id, token)
+            if fbplan.on_facebook(PLAN_PAGE, f.name, data.get("video")):
+                extra["facebook_url"] = post_one(data, page_id, token)
+                print("OK", f.name, extra["facebook_url"])
+            else:
+                igpost.FB_REEL_ID = None   # no Facebook copy of this one: never use the previous reel's video by mistake
+                extra["facebook_skipped"] = fbplan.SKIP_NOTE
+                print("Facebook left out:", f.name, "-", fbplan.SKIP_NOTE)
             dest = POSTED
-            print("OK", f.name, extra["facebook_url"])
             if (data.get("image") or data.get("video")) and (data.get("instagram") or {}).get("skip") is not True:
                 if not data.get("video") and (ig_images_blocked() or not igpost.image_budget_ok(POSTED)):
                     extra["instagram_error"] = "paused: Instagram blocked image posts (2207051); or the 2-images-a-day Instagram cap reached; reels still post"

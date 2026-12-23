@@ -113,7 +113,7 @@ def run(dry=False, first=False):
                 print(f"[{a['key']}] first-post test already done")
                 continue
             files = [f for f in sorted(d.glob("*.json"))
-                     if (lambda i: parse_time(i) and (i.get("facebook_url") or i.get("x_url")))(json.loads(f.read_text()))]
+                     if (lambda i: parse_time(i) and (i.get("facebook_url") or i.get("x_url") or i.get("facebook_skipped")))(json.loads(f.read_text()))]
             if not files:
                 continue
             f = files[-1]
@@ -146,7 +146,7 @@ def run(dry=False, first=False):
                 continue
             item = json.loads(f.read_text())
             t = parse_time(item)
-            if not t or not (item.get("facebook_url") or item.get("x_url")):
+            if not t or not (item.get("facebook_url") or item.get("x_url") or item.get("facebook_skipped")):
                 continue
             if now - t > dt.timedelta(hours=MAX_AGE_H):
                 done.add(key)            # too old: never posted late, never revisited

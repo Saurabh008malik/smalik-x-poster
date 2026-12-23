@@ -89,6 +89,9 @@ jobs:
 
       - name: Work out the slot (only the current slot; missed older slots are cancelled)
         id: s
+        env:   # only to ask X whether any paid credit is left
+          X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
+          X_CONSUMER_SECRET: ${{ secrets.X_CONSUMER_SECRET }}
         run: |
           DATE=$(TZ=Asia/Kolkata date +%Y-%m-%d)
           NOWM=$(( 10#$(TZ=Asia/Kolkata date +%H)*60 + 10#$(TZ=Asia/Kolkata date +%M) ))
@@ -116,6 +119,13 @@ jobs:
               [ $(( NOWM - S + 30 )) -gt 45 ] && LAST=yes || LAST=no
             done
           fi
+          # 23 Dec 2026: most flashes now go to X only. If X's paid credit is finished they have nowhere to go, so do not spend Claude
+          # usage on them. 1330 and 2230 still go to Instagram and are made anyway.
+          case "$KEY" in ""|1330|2230) ;; *)
+            if ! python3 fbplan.py cricket "flash-$KEY" && [ "$(python3 tools/xcredits.py)" = "out" ]; then
+              echo "::warning::X API credits are finished - slot $KEY cancelled. Top up at console.x.com, posting restarts by itself."; KEY=""
+            fi ;;
+          esac
           if [ -z "$KEY" ]; then SKIP=yes; echo "Every slot due so far is already posted (or used its tries). Nothing to do."; else
             SKIP=no; mkdir -p failed; echo "$(date -u +%FT%TZ)" >> "failed/$DATE-flash-$KEY.tries"; fi
           echo "last=${LAST:-no}" >> "$GITHUB_OUTPUT"
@@ -237,8 +247,10 @@ jobs:
           # (reels reach non-followers; images barely do). X keeps its card. Any problem = stays an image post.
           case "${{ steps.s.outputs.key }}" in
             1200|1330|1800|2230)
-              bash tools/get_ffmpeg.sh || true
-              if [ -f /tmp/card.json ]; then python3 tools/flash_reel.py "queue/${{ steps.s.outputs.date }}-flash-${{ steps.s.outputs.key }}.json" /tmp/card.json || true; fi ;;
+              # 23 Dec 2026: the 1200 and 1800 reels were only for Facebook, which now gets 2 reels a day (fbplan.json) - no need to render them
+              NEED=yes; case "${{ steps.s.outputs.key }}" in 1200|1800) python3 fbplan.py cricket "flash-${{ steps.s.outputs.key }}" || NEED=no ;; esac
+              [ "$NEED" = "yes" ] && { bash tools/get_ffmpeg.sh || true; }
+              if [ "$NEED" = "yes" ] && [ -f /tmp/card.json ]; then python3 tools/flash_reel.py "queue/${{ steps.s.outputs.date }}-flash-${{ steps.s.outputs.key }}.json" /tmp/card.json || true; fi ;;
           esac
 
       - name: Dry run - keep as draft

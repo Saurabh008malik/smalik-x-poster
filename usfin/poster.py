@@ -27,6 +27,7 @@ def use(slug):
         return False
     os.environ["MONEY_FB_PAGE_ID"], os.environ["MONEY_FB_PAGE_TOKEN"] = pid, tok
     base = HERE / slug
+    mp.PLAN_PAGE = slug
     mp.ROOT, mp.QUEUE, mp.POSTED, mp.FAILED = base, base / "queue", base / "posted", base / "failed"
     return True
 

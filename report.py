@@ -86,7 +86,7 @@ def platform_status(d, kind):
     fb_comment_wanted = bool(fb.get("first_comment") or d.get("first_comment"))
     s = {}
     fu = d.get("facebook_url") or ""
-    s["fb"] = OK if fu else (BAD if d.get("facebook_error") or "facebook" in d.get("platforms", ["facebook"]) else NA)
+    s["fb"] = OK if fu else NA if d.get("facebook_skipped") else (BAD if d.get("facebook_error") or "facebook" in d.get("platforms", ["facebook"]) else NA)
     s["fbc"] = NA if not fb_comment_wanted or not fu else (BAD if "comment skipped" in fu else OK)
     posted = dt.datetime.fromisoformat(d.get("done_at") or d.get("posted_at") or NOW.isoformat())
     iu = d.get("instagram_url") or ""

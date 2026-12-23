@@ -1,0 +1,55 @@
+{
+  "_note": "Facebook plan for the four automated Pages. Approved by Saurabh 23 Dec 2026: reels only, 2 a day on each Page. Only Facebook is limited here: Instagram, X, Threads and YouTube post exactly as before. WAY BACK: set mode to \"all\" and every item goes to Facebook again, as before 23 Dec 2026. To change how many reels a Page gets, change its list. Why 2: Meta's own creator guide says a few reels a week when starting and up to 2-3 a day once established. Look at the result again on 6 Jan 2027.",
+  "mode": "reels",
+  "since": "2026-12-23",
+  "pages": {
+    "cricket": {
+      "slots": [
+        "morning-reel",
+        "evening-reel"
+      ],
+      "times": "8:45 AM and 7:45 PM IST",
+      "tz_offset_minutes": 330,
+      "at": [
+        "08:41",
+        "19:41"
+      ]
+    },
+    "adda": {
+      "slots": [
+        "02",
+        "04"
+      ],
+      "times": "7:30 PM and 10:30 PM IST (the two voice reels; the promo reel is 04)",
+      "tz_offset_minutes": 330,
+      "at": [
+        "19:30",
+        "22:30"
+      ]
+    },
+    "money": {
+      "slots": [
+        "01",
+        "05"
+      ],
+      "times": "10 AM and 5 PM New York (the promo reel is 05)",
+      "tz_offset_minutes": -300,
+      "at": [
+        "10:00",
+        "17:00"
+      ]
+    },
+    "credit": {
+      "slots": [
+        "01",
+        "05"
+      ],
+      "times": "10 AM and 5 PM New York (the promo reel is 05)",
+      "tz_offset_minutes": -300,
+      "at": [
+        "10:00",
+        "17:00"
+      ]
+    }
+  }
+}

@@ -14,12 +14,14 @@ import sys
 import requests
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+import fbplan  # noqa: E402
 import igpost  # noqa: E402
 
 GRAPH = "https://graph.facebook.com/v26.0"
 ROOT = pathlib.Path(__file__).parent
 QUEUE, POSTED, FAILED = ROOT / "queue", ROOT / "posted", ROOT / "failed"
 MAX_PER_RUN = 2
+PLAN_PAGE = "adda"   # this Page's name in fbplan.json
 
 
 DEFAULT_PAGE_ID = "61594820314272"  # Creator Adda Facebook Page (public id, not a secret)
@@ -195,9 +197,14 @@ def main():
     for _, f, data in due[:MAX_PER_RUN]:
         extra = {}
         try:
-            extra["facebook_url"] = post_one(data, page_id, token)
+            if fbplan.on_facebook(PLAN_PAGE, f.name, data.get("video")):
+                extra["facebook_url"] = post_one(data, page_id, token)
+                print("OK", f.name, extra["facebook_url"])
+            else:
+                igpost.FB_REEL_ID = None   # no Facebook copy of this one: never use the previous reel's video by mistake
+                extra["facebook_skipped"] = fbplan.SKIP_NOTE
+                print("Facebook left out:", f.name, "-", fbplan.SKIP_NOTE)
             dest = POSTED
-            print("OK", f.name, extra["facebook_url"])
             if (data.get("image") or data.get("video")) and (data.get("instagram") or {}).get("skip") is not True:
                 try:
                     extra["instagram_url"] = post_instagram(data, QUEUE, page_id, token)
