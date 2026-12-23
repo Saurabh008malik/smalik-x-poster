@@ -248,5 +248,12 @@
     "go_live": "2027-01-02T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 So many doors open in this story: a prison gate, a house by the river, a rented room in Rome. Which moment stays with you: the light on the Damascus road, Rhoda leaving Peter at the door, the song at midnight, or the fire on the shore of Malta? And which Bible story should Lamplight Scripture tell next?",
     "done": false
+  },
+  {
+    "channel": "sleepy",
+    "title_contains": "Galileo: The Man Who Looked Up",
+    "go_live": "2027-01-06T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 On the night of 7 January 1610, Galileo saw three little stars beside Jupiter, and kept looking, night after night, until he understood they were moons. Have you ever seen Jupiter's moons yourself, even through binoculars? And who should The Sleepy Biographer tell next?",
+    "done": false
   }
 ]
