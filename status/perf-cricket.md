@@ -15,10 +15,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [card] score 0.0 | 𝗜𝗧𝗔𝗟𝗬 𝗞𝗔 𝗝𝗔𝗟𝗪𝗔! 🇮🇹🔥 | 2026-12-09-evening
 - [reel] score 0.0 | 𝗦𝗠𝗨𝗧𝗦 𝗞𝗔 𝗗𝗔𝗕𝗔𝗔𝗡𝗚! 🇮🇹🏏 | 2026-12-09-evening-reel
-- [card] score 0.0 | 𝗣𝗘𝗥𝗧𝗛 𝗧𝗘𝗦𝗧: 𝗖𝗨𝗠𝗠𝗜𝗡𝗦 𝗡𝗘 𝗕𝗔𝗧𝗧𝗜𝗡𝗚 𝗟𝗜! 🏏🇦🇺 | 2026-12-09-flash-0900
+- [card] score 0.0 | 𝗛𝗘𝗡𝗥𝗬 𝗞𝗢 𝗖𝗛𝗢𝗧! 🏏🇳🇿 | 2026-12-09-flash-2100
 
 ## Average score by format
 
-- reel: 0.3 over 74 posts
-- card: 0.0 over 98 posts
+- reel: 0.3 over 73 posts
+- card: 0.0 over 99 posts
 - text: 0.0 over 1 posts
