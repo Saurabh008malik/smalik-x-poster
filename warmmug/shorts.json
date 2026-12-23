@@ -582,6 +582,8 @@
     "url": "https://youtu.be/7QBlj1fgo3w",
     "track": "Radiator Tea Clarinet",
     "track_url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/c3bbbbf0-acaf-4594-849d-836302cf802a.wav",
-    "start": 10
+    "start": 10,
+    "related_done": true,
+    "related_video_id": "TCCDJxhxN5I"
   }
 ]
