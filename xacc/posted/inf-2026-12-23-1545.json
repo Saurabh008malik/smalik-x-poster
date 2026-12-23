@@ -1,0 +1,14 @@
+{
+ "text": "𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: AI-driven attacks on US unemployment systems\n→ At least 17 states hit, per an AP source\n→ Kansas, Maryland, Missouri declared emergencies\n→ Kansas: no sign claims were altered; no restore date yet",
+ "image": "inf-2026-12-23-1545.png",
+ "created_at": "2026-12-23T21:19:40+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack",
+  "https://www.kctv5.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2135847854430175526",
+ "posted_at": "2026-12-23T21:19:49.706186+00:00",
+ "confirmed_live": true
+}
