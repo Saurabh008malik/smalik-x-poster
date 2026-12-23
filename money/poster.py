@@ -124,6 +124,12 @@ def check():
     page_id, token = page_token()
     r = requests.get(f"{GRAPH}/{page_id}", params={"fields": "id,name,instagram_business_account{id,username}", "access_token": token}, timeout=30)
     print("Page:", r.status_code, r.text[:200])
+    for f in sorted(POSTED.glob("*.json"), reverse=True):   # does Instagram's plan B (video link of our Facebook reel) work?
+        u = str(json.loads(f.read_text()).get("facebook_url") or "")
+        if "/reel/" in u:
+            igpost.FB_REEL_ID = u.split("/reel/")[1].split()[0].strip("/")
+            print("Plan B video link for Instagram reels:", "available" if igpost._fb_reel_url(token) else "NOT available", f.name)
+            break
     raw = os.environ["MONEY_FB_PAGE_TOKEN"]
     d = requests.get(f"{GRAPH}/debug_token", params={"input_token": raw, "access_token": raw}, timeout=30).json().get("data", {})
     status = ROOT.parent / "status"
