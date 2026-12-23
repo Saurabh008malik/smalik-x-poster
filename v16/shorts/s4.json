@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "His daughter said his penance prayers for him",
+ "text": "In sixteen thirty-three, Galileo was sentenced in Rome. Part of the sentence was to recite the seven penitential psalms, once a week, for three years. Near Florence, in a poor convent on the hill of Arcetri, his eldest daughter heard the news. She was Sister Maria Celeste. She offered to take those weekly prayers on herself, so that her old father would not have to, and she said them for him. More than a hundred of her letters to him survive, warm and gentle and full of care. His letters to her have been lost.",
+ "images": [
+  "/home/claude/gal/shorts/imgt/s4d_006.jpg",
+  "/home/claude/gal/shorts/imgt/s4f_007.jpg",
+  "/home/claude/gal/shorts/imgt/g6s_007.jpg",
+  "/home/claude/gal/shorts/imgt/g10f_020.jpg"
+ ],
+ "long_title": "Galileo: The Man Who Looked Up at the Stars",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s4d_006.jpg",
+   "title": "File:Galileo, his life and work (1903) (14764246884).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Galileo,_his_life_and_work_(1903)_(14764246884).jpg",
+   "license": "No restrictions",
+   "artist": "Internet Archive Book Images",
+   "query": "Galileo daughter",
+   "width": 1594,
+   "height": 2030,
+   "asset_set": "galileo_shorts_c"
+  },
+  {
+   "file": "s4f_007.jpg",
+   "title": "File:Thomas Patch - A Panoramic View of Florence from Bellosguardo - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Patch_-_A_Panoramic_View_of_Florence_from_Bellosguardo_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "\nThomas Patch (1725 - 1782) \u2013 Artist (British) Born in Exeter. Died in Florence. Details on Google Art Project",
+   "query": "Florence view from Bellosguardo painting",
+   "width": 4011,
+   "height": 2385,
+   "asset_set": "galileo_shorts_b"
+  },
+  {
+   "file": "g6s_007.jpg",
+   "title": "File:Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
+   "license": "Public domain",
+   "artist": "Justus Sustermans",
+   "query": "Galileo Sustermans",
+   "width": 2500,
+   "height": 3176,
+   "asset_set": "gal6"
+  },
+  {
+   "file": "g10f_020.jpg",
+   "title": "File:Full moon partially obscured by atmosphere.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Full_moon_partially_obscured_by_atmosphere.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "query": "full moon photograph",
+   "width": 3064,
+   "height": 2043,
+   "asset_set": "gal10"
+  }
+ ]
+}

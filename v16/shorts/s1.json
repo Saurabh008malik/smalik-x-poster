@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "What were the 'stars' beside Jupiter?",
+ "text": "On the seventh of January, sixteen ten, Galileo pointed his new telescope at Jupiter. Beside the planet he saw three little stars, in a neat straight line. The next night they had moved. On the tenth, one had vanished. Night after night he drew them, a circle and a few small dots. By the thirteenth there were four, and he understood. They were not stars at all. They were moons, circling Jupiter, as our Moon circles the Earth. For the first time, someone had seen things in the sky that clearly did not go around us.",
+ "images": [
+  "/home/claude/gal/shorts/imgt/s1v_000.jpg",
+  "/home/claude/gal/shorts/imgt/s1v_002.jpg",
+  "/home/claude/gal/shorts/imgt/g10c_032.jpg",
+  "/home/claude/gal/shorts/imgt/s1v_001.jpg",
+  "/home/claude/gal/shorts/imgt/g10j_023.jpg"
+ ],
+ "long_title": "Galileo: The Man Who Looked Up at the Stars",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s1v_000.jpg",
+   "title": "File:Jupiter (2024-009).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Jupiter_(2024-009).png",
+   "license": "Public domain",
+   "artist": "Science NASA, ESA, STScI, Amy Simon (NASA-GSFC)",
+   "query": "Jupiter Galilean moons Voyager",
+   "width": 2625,
+   "height": 1311,
+   "asset_set": "galileo_shorts_a"
+  },
+  {
+   "file": "s1v_002.jpg",
+   "title": "File:Jupiter System Montage - GPN-2000-000451.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jupiter_System_Montage_-_GPN-2000-000451.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "query": "Jupiter Galilean moons Voyager",
+   "width": 2081,
+   "height": 1654,
+   "asset_set": "galileo_shorts_a"
+  },
+  {
+   "file": "g10c_032.jpg",
+   "title": "File:Jupiter as Cassini saw it, 2000-12-29 (processed by Stefano Ivan Stinga).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jupiter_as_Cassini_saw_it,_2000-12-29_(processed_by_Stefano_Ivan_Stinga).jpg",
+   "license": "Public domain",
+   "artist": "Image: NASA/JPL-Caltech/Space Science Institute. Processing: Stefano Ivan Stinga",
+   "query": "Jupiter Cassini",
+   "width": 2400,
+   "height": 2700,
+   "asset_set": "gal10"
+  },
+  {
+   "file": "s1v_001.jpg",
+   "title": "File:Voyager 1 Image of Ganymede (9467445126).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_Image_of_Ganymede_(9467445126).jpg",
+   "license": "No restrictions",
+   "artist": "NASA on The Commons",
+   "query": "Jupiter Galilean moons Voyager",
+   "width": 2406,
+   "height": 3009,
+   "asset_set": "galileo_shorts_a"
+  },
+  {
+   "file": "g10j_023.jpg",
+   "title": "File:JUNO - PIA13746.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JUNO_-_PIA13746.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL",
+   "query": "Jupiter Juno",
+   "width": 4800,
+   "height": 4000,
+   "asset_set": "gal10"
+  }
+ ]
+}

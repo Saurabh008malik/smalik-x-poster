@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "What is the Milky Way really made of?",
+ "text": "For thousands of years, people looked up at the pale river of light that crosses the night sky, and wondered what it was. Some thought it was a mist, high in the air. In the winter of sixteen oh nine, Galileo turned his telescope toward it, and the mist fell apart into stars. Countless stars, so faint and so close together that to the naked eye they blur into a soft glow. Even in the little cluster of the Pleiades, where most people see six or seven stars, he found and drew dozens more. With one patient look, an old mystery was solved.",
+ "images": [
+  "/home/claude/gal/shorts/imgt/s3m_002.jpg",
+  "/home/claude/gal/shorts/imgt/s3m_001.jpg",
+  "/home/claude/gal/shorts/imgt/g10p_066.jpg",
+  "/home/claude/gal/shorts/imgt/s3o_005.jpg",
+  "/home/claude/gal/shorts/imgt/s3m_004.jpg"
+ ],
+ "long_title": "Galileo: The Man Who Looked Up at the Stars",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s3m_002.jpg",
+   "title": "File:Milky Way rises over Cascade-Siskiyou National Monument (53302419572).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milky_Way_rises_over_Cascade-Siskiyou_National_Monument_(53302419572).jpg",
+   "license": "Public domain",
+   "artist": "BLM Oregon &amp; Washington",
+   "query": "Milky Way photograph night sky public domain",
+   "width": 8256,
+   "height": 5504,
+   "asset_set": "galileo_shorts_b"
+  },
+  {
+   "file": "s3m_001.jpg",
+   "title": "File:Milky Way, Jupiter, and night sky over Queen Valley (50836084491).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milky_Way,_Jupiter,_and_night_sky_over_Queen_Valley_(50836084491).jpg",
+   "license": "Public domain",
+   "artist": "Joshua Tree National Park",
+   "query": "Milky Way photograph night sky public domain",
+   "width": 8256,
+   "height": 5504,
+   "asset_set": "galileo_shorts_b"
+  },
+  {
+   "file": "g10p_066.jpg",
+   "title": "File:Pleiades large.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pleiades_large.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, AURA/Caltech, Palomar Observatory\n\nThe science team consists of: D. Soderblom and E. Nelan (STScI), F. Benedi",
+   "query": "Pleiades",
+   "width": 4877,
+   "height": 3515,
+   "asset_set": "gal10"
+  },
+  {
+   "file": "s3o_005.jpg",
+   "title": "File:Trouvelot - The Great Nebula of Orion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_Great_Nebula_of_Orion.jpg",
+   "license": "Public domain",
+   "artist": "\u00c9tienne L\u00e9opold Trouvelot",
+   "query": "Orion nebula Trouvelot",
+   "width": 23060,
+   "height": 17073,
+   "asset_set": "galileo_shorts_b"
+  },
+  {
+   "file": "s3m_004.jpg",
+   "title": "File:Milky Way rising over the Cascade-Siskiyou National Monument (51043068533).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milky_Way_rising_over_the_Cascade-Siskiyou_National_Monument_(51043068533).jpg",
+   "license": "Public domain",
+   "artist": "BLM Oregon &amp; Washington",
+   "query": "Milky Way photograph night sky public domain",
+   "width": 8256,
+   "height": 5504,
+   "asset_set": "galileo_shorts_b"
+  }
+ ]
+}
