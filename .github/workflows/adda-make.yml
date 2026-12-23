@@ -25,6 +25,7 @@ on:
 permissions:
   contents: write
   id-token: write
+  actions: write   # to start the publisher
 
 concurrency:
   group: adda
@@ -46,6 +47,9 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          # 23 Dec 2026: always the newest main. Without this a run that waited for another run used an old copy of the
+          # repo, did not see the post that had just gone out, and posted it a second time.
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -60,6 +64,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -72,6 +77,7 @@ jobs:
       - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -202,7 +208,7 @@ jobs:
           mv adda/queue/${{ steps.s.outputs.date }}-* adda/drafts/
 
       - name: Publish anything due now
-        if: (steps.s.outputs.mode == 'make' && steps.s.outputs.skip == 'no' && steps.s.outputs.dry == 'false') || steps.s.outputs.mode == 'publish'
+        if: steps.s.outputs.mode == 'publish'   # 23 Dec 2026: after a make, the hourly publisher does it (both at once posted reels twice)
         run: |
           pip install -q requests
           python adda/poster.py
@@ -220,4 +226,11 @@ jobs:
             DIRS="adda/queue adda/drafts adda/posted adda/failed status"
           fi
           for d in $DIRS; do [ -e "$d" ] && git add -A "$d" || true; done
-          git diff --cached --quiet || (git commit -m "Creator Adda: ${{ steps.s.outputs.mode }} ${{ steps.s.outputs.date }}" && for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)
+          git diff --cached --quiet || (git commit -m "Creator Adda: ${{ steps.s.outputs.mode }} ${{ steps.s.outputs.date }}" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)
+
+      - name: Start the publisher (posts anything already due)
+        if: steps.s.outputs.mode == 'make' && steps.s.outputs.skip == 'no' && steps.s.outputs.dry == 'false'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/money-publish.yml/dispatches" -f ref=main -f 'inputs[mode]=post' || true

@@ -34,9 +34,13 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          # 23 Dec 2026: always the newest main. Without this a run that waited for another run used an old copy of the
+          # repo, did not see the post that had just gone out, and posted it a second time.
+          ref: main
           # the repo holds GBs of research files; Threads only needs these (keeps the run to seconds)
           sparse-checkout: |
             igpost.py
+            tools/gitpull.sh
             threads
             status
             posted
@@ -52,9 +56,11 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          ref: main
           # the repo holds GBs of research files; Threads only needs these (keeps the run to seconds)
           sparse-checkout: |
             igpost.py
+            tools/gitpull.sh
             threads
             status
             posted
@@ -68,9 +74,11 @@ jobs:
       - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
         uses: actions/checkout@v4
         with:
+          ref: main
           # the repo holds GBs of research files; Threads only needs these (keeps the run to seconds)
           sparse-checkout: |
             igpost.py
+            tools/gitpull.sh
             threads
             status
             posted
@@ -102,4 +110,4 @@ jobs:
         run: |
           git config user.name "threads-bot"; git config user.email "bot@users.noreply.github.com"
           git add status/threads_done.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -qm "threads ledger" && git pull -q --rebase && git push -q)
+          git diff --cached --quiet || (git commit -qm "threads ledger" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push -q origin HEAD:main && break || sleep 5; done; git diff --quiet origin/main HEAD)

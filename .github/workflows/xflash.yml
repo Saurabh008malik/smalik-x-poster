@@ -49,6 +49,9 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          # 23 Dec 2026: always the newest main. Without this a run that waited for another run used an old copy of the
+          # repo, did not see the post that had just gone out, and posted it a second time.
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -63,6 +66,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -75,6 +79,7 @@ jobs:
       - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -101,11 +106,19 @@ jobs:
               [ -f "queue/$DATE-flash-$K.json" ] && continue
               T=$(cat "failed/$DATE-flash-$K.tries" 2>/dev/null | wc -l)
               [ "$T" -ge 3 ] && continue
+              if [ "$T" -ge 1 ]; then   # two timers can call within minutes: never try the same slot twice within 20 minutes
+                PREV=$(date -u -d "$(tail -1 "failed/$DATE-flash-$K.tries")" +%s 2>/dev/null || echo 0)
+                [ $(( $(date -u +%s) - PREV )) -lt 1200 ] && continue
+              fi
               KEY=$K; TRY=$((T+1))
+              # 23 Dec 2026: timers come every 30 min and a slot is open for 45, so there is never a 3rd try. LAST = the next
+              # run would be too late, so this one may use the fan question if Claude finds no verified fresh news.
+              [ $(( NOWM - S + 30 )) -gt 45 ] && LAST=yes || LAST=no
             done
           fi
-          if [ -z "$KEY" ]; then SKIP=yes; echo "Every slot due so far is already posted (or used its 3 tries). Nothing to do."; else
+          if [ -z "$KEY" ]; then SKIP=yes; echo "Every slot due so far is already posted (or used its tries). Nothing to do."; else
             SKIP=no; mkdir -p failed; echo "$(date -u +%FT%TZ)" >> "failed/$DATE-flash-$KEY.tries"; fi
+          echo "last=${LAST:-no}" >> "$GITHUB_OUTPUT"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"; echo "key=$KEY" >> "$GITHUB_OUTPUT"; echo "dry=$DRY" >> "$GITHUB_OUTPUT"
           echo "skip=$SKIP" >> "$GITHUB_OUTPUT"; echo "try=$TRY" >> "$GITHUB_OUTPUT"
           echo "Date=$DATE Slot=$KEY Try=$TRY Dry=$DRY Skip=$SKIP"
@@ -186,9 +199,12 @@ jobs:
         run: |
           F="queue/${{ steps.s.outputs.date }}-flash-${{ steps.s.outputs.key }}.json"
           if [ -f "$F" ] && python -c "import json;d=json.load(open('$F'));assert d['text'].strip()"; then echo "have=yes" >> "$GITHUB_OUTPUT"
-          elif [ "${{ steps.s.outputs.try }}" -ge 3 ] && [ "${{ steps.s.outputs.dry }}" = "false" ]; then
-            echo "Third try and still no verified fresh news: posting a fan-question tweet (not news) so the slot is not empty."
-            python3 reserve/fan_tweet.py "${{ steps.s.outputs.date }}" "${{ steps.s.outputs.key }}" && echo "have=yes" >> "$GITHUB_OUTPUT"
+          elif [ "${{ steps.a1.outcome }}" != "success" ] && [ "${{ steps.a2.outcome }}" != "success" ]; then
+            # rule 30 Nov 2026: when Claude itself is down (usage limit, outage) the slot is cancelled, not filled
+            echo "::warning::Claude was not available - no post this try."; echo "have=no" >> "$GITHUB_OUTPUT"
+          elif { [ "${{ steps.s.outputs.try }}" -ge 3 ] || [ "${{ steps.s.outputs.last }}" = "yes" ]; } && [ "${{ steps.s.outputs.dry }}" = "false" ]; then
+            echo "Last try and still no verified fresh news: posting a fan-question tweet (not news) so the slot is not empty."
+            if python3 reserve/fan_tweet.py "${{ steps.s.outputs.date }}" "${{ steps.s.outputs.key }}"; then echo "have=yes" >> "$GITHUB_OUTPUT"; else echo "have=no" >> "$GITHUB_OUTPUT"; fi
           else echo "No fresh tweet this try - the backup timer or the watchdog will try this slot again."; echo "have=no" >> "$GITHUB_OUTPUT"; fi
 
       - name: Make sure every file the post needs exists (missing card = text post, never a missed slot)
@@ -255,7 +271,7 @@ jobs:
           for q in queue/*-flash-*; do [ -e "$q" ] && git rm -q --cached "$q" 2>/dev/null; [ -e "$q" ] && rm -f "$q"; done
           git diff --cached --quiet && exit 0
           git commit -m "X flash ${{ steps.s.outputs.date }} ${{ steps.s.outputs.key }}"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break || sleep 5; done; git diff --quiet origin/main HEAD
+          for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 5; done; git diff --quiet origin/main HEAD
 
       # Threads mirror: GitHub did not fire its own hourly cron or a workflow_run trigger, so kick it from here (this workflow runs every ~30 min)
       - name: Kick Threads mirror
@@ -264,6 +280,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/threads.yml/dispatches" -f ref=main -f 'inputs[mode]=post' || true
+
+      - name: Kick the watchdog
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/kick_watchdog.sh
 
       # Laltain Kahaniyan: GitHub often skips its own :15/:45 cron, so uploads and first comments came late. Kick it from here too.
       - name: Kick Laltain Kahaniyan uploader

@@ -3,14 +3,15 @@ name: Watchdog - make sure every page has today's posts
 # Safety net. The 6 AM IST job normally starts every page's daily "make". If any page still has no
 # posts for its next day (job never started, or Claude failed), this restarts that page's make.
 # Also restarts the cricket / X morning and evening posts and the X news flashes if they never went out.
-# It does nothing when everything is fine. Runs hourly from 7:20 AM to 11:20 PM IST.
+# It does nothing when everything is fine. Runs about every 30 minutes, day and night
+# (started by the YouTube helper and X flash runs, see tools/kick_watchdog.sh; GitHub's own timer below is only a backup).
 on:
   schedule:
     - cron: "50 1-17 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # to save status/health.md
   actions: write
 
 concurrency:
@@ -36,6 +37,9 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          # 23 Dec 2026: always the newest main. Without this a run that waited for another run used an old copy of the
+          # repo, did not see the post that had just gone out, and posted it a second time.
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -50,6 +54,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -62,6 +67,7 @@ jobs:
       - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -70,6 +76,9 @@ jobs:
             !/research/assets/
       - name: Restart any page that has no posts for its next day
         run: |
+          # 23 Dec 2026: only 2:00-15:59 UTC (7:30 AM - 9:30 PM IST). The US date turns at 16:00/17:00 UTC, and the next day's posts
+          # are made by the 6 AM job, not in the evening.
+          UH=$((10#$(date -u +%H))); MAKE=no; [ "$UH" -ge 2 ] && [ "$UH" -le 15 ] && MAKE=yes
           US_TARGET=$(TZ=America/New_York date -d '+12 hours' +%F)
           IST_TODAY=$(TZ=Asia/Kolkata date +%F)
           TODAY_UTC=$(date -u +%F)
@@ -86,19 +95,19 @@ jobs:
           have_posts () { ls $1/posted/$2-* $1/queue/$2-* >/dev/null 2>&1; }
 
           # Paycheck Truths
-          if [ "$HAVE_MONEY" = "true" ] && ! have_posts money "$US_TARGET"; then
+          if [ "$MAKE" = "yes" ] && [ "$HAVE_MONEY" = "true" ] && ! have_posts money "$US_TARGET"; then
             echo "Paycheck Truths has no posts for $US_TARGET."
             busy_or_capped money-make.yml 8 || gh api -X POST "repos/$REPO/actions/workflows/money-make.yml/dispatches" -f ref=main -f 'inputs[dry_run]=false'
           fi
           # Creator Adda (named by IST date)
-          if [ "$HAVE_ADDA" = "true" ] && ! have_posts adda "$IST_TODAY"; then
+          if [ "$MAKE" = "yes" ] && [ "$HAVE_ADDA" = "true" ] && ! have_posts adda "$IST_TODAY"; then
             echo "Creator Adda has no posts for $IST_TODAY."
             busy_or_capped adda-make.yml 12 || gh api -X POST "repos/$REPO/actions/workflows/adda-make.yml/dispatches" -f ref=main -f 'inputs[mode]=make' -f 'inputs[dry_run]=false'
           fi
           # US finance pages (only pages that are connected)
           for P in credit closing fineprint; do
             V="HAVE_$(echo $P | tr a-z A-Z)"
-            if [ "${!V}" = "true" ] && ! have_posts usfin/$P "$US_TARGET"; then
+            if [ "$MAKE" = "yes" ] && [ "${!V}" = "true" ] && ! have_posts usfin/$P "$US_TARGET"; then
               echo "$P has no posts for $US_TARGET."
               busy_or_capped usfin-make.yml 12 || gh api -X POST "repos/$REPO/actions/workflows/usfin-make.yml/dispatches" -f ref=main -f "inputs[page]=$P" -f 'inputs[dry_run]=false'
             fi
@@ -107,7 +116,7 @@ jobs:
           # Cricket / X: morning post due from 9:15 AM IST, evening post due from 8:15 PM IST
           HM=$((10#$(TZ=Asia/Kolkata date +%H%M)))
           cricket_busy_or_capped () {
-            RUNS=$(gh api "repos/$REPO/actions/workflows/daily.yml/runs?created=%3E%3D$TODAY_UTC&per_page=100" --jq '[.[]|select(.event=="workflow_dispatch")]')
+            RUNS=$(gh api "repos/$REPO/actions/workflows/daily.yml/runs?created=%3E%3D$TODAY_UTC&per_page=100" --jq '[.workflow_runs[]|select(.event=="workflow_dispatch")]')
             ACTIVE=$(echo "$RUNS" | jq '[.[]|select(.status!="completed")]|length')
             TRIES=$(echo "$RUNS" | jq 'length')
             [ "$ACTIVE" -gt 0 ] && { echo "daily.yml is already running."; return 0; }
@@ -140,6 +149,27 @@ jobs:
             else gh api -X POST "repos/$REPO/actions/workflows/xflash.yml/dispatches" -f ref=main -f 'inputs[dry_run]=false'; fi
           fi
           echo "Watchdog finished."
+
+      - name: Start any job whose timer has stopped
+        if: always()
+        continue-on-error: true
+        run: bash tools/stale_timers.sh
+
+      - name: Health page (X credit level, missed slots, first comments, dates that need Saurabh)
+        if: always()
+        continue-on-error: true
+        env:
+          X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
+          X_CONSUMER_SECRET: ${{ secrets.X_CONSUMER_SECRET }}
+        run: |
+          python3 tools/health.py
+          grep '^ACTION' status/health.md | sed 's/^/::warning::/' || true
+          git config user.name "watchdog-bot"; git config user.email "actions@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
+          git add status/health.md
+          git diff --cached --quiet && exit 0
+          git commit -qm "Health page"
+          for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push -q origin HEAD:main && break || sleep 5; done
 
       # Laltain Kahaniyan: GitHub often skips its own cron; kick it so due uploads and first comments go out.
       - name: Kick Laltain Kahaniyan uploader

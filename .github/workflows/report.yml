@@ -27,6 +27,9 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          # 23 Dec 2026: always the newest main. Without this a run that waited for another run used an old copy of the
+          # repo, did not see the post that had just gone out, and posted it a second time.
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -41,6 +44,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -53,6 +57,7 @@ jobs:
       - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -87,4 +92,4 @@ jobs:
           git config user.name "report-bot"; git config user.email "actions@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
           [ -e status/report.md ] && git add status/report.md || true
-          git diff --cached --quiet || (git commit -m "Status report" && for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)
+          git diff --cached --quiet || (git commit -m "Status report" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)

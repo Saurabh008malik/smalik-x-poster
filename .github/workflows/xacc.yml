@@ -44,6 +44,9 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          # 23 Dec 2026: always the newest main. Without this a run that waited for another run used an old copy of the
+          # repo, did not see the post that had just gone out, and posted it a second time.
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -58,6 +61,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -70,6 +74,7 @@ jobs:
       - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
         uses: actions/checkout@v4
         with:
+          ref: main
           # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -79,6 +84,9 @@ jobs:
 
       - name: Which slot is due?
         id: s
+        env:   # only used to ask X how much credit is left before any work is done
+          X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
+          X_CONSUMER_SECRET: ${{ secrets.X_CONSUMER_SECRET }}
         run: python3 xacc/run.py slot ${{ matrix.account }} ${{ inputs.dry_run == 'true' && 'true' || 'false' }}
 
       - uses: actions/setup-python@v5
@@ -108,6 +116,11 @@ jobs:
             DATE (account's local date) = ${{ steps.s.outputs.date }}
             KEY (local HHMM) = ${{ steps.s.outputs.key }}
             Write the file xacc/queue/${{ matrix.account }}-${{ steps.s.outputs.date }}-${{ steps.s.outputs.key }}.json
+            LAST_CHANCE = ${{ steps.s.outputs.last }}
+            If LAST_CHANCE is yes, this slot is lost unless you write a post now. Follow every rule in the prompt file, but do not stop at
+            "nothing new": search again for a smaller story from today, else write one of the prompt file's other formats that is true and
+            useful today (a verified data or scorecard post, what to watch today or this week, a plain explainer of a story still running
+            this week, clearly worded as an explainer). Accuracy, freshness wording, no-repeat and no-link rules still win over filling the slot.
           claude_args: |
             --max-turns 50
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
@@ -126,9 +139,19 @@ jobs:
             DATE (account's local date) = ${{ steps.s.outputs.date }}
             KEY (local HHMM) = ${{ steps.s.outputs.key }}
             Write the file xacc/queue/${{ matrix.account }}-${{ steps.s.outputs.date }}-${{ steps.s.outputs.key }}.json
+            LAST_CHANCE = ${{ steps.s.outputs.last }}
+            If LAST_CHANCE is yes, this slot is lost unless you write a post now. Follow every rule in the prompt file, but do not stop at
+            "nothing new": search again for a smaller story from today, else write one of the prompt file's other formats that is true and
+            useful today (a verified data or scorecard post, what to watch today or this week, a plain explainer of a story still running
+            this week, clearly worded as an explainer). Accuracy, freshness wording, no-repeat and no-link rules still win over filling the slot.
           claude_args: |
             --max-turns 40
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+
+      - name: Show what Claude did (for debugging)
+        if: always() && steps.s.outputs.skip == 'no'
+        continue-on-error: true
+        run: python3 tools/claude_log.py
 
       - name: Was a post written?
         id: w
@@ -145,8 +168,11 @@ jobs:
           print(d["text"])
           PY
             echo "have=yes" >> "$GITHUB_OUTPUT"
+          elif [ "${{ steps.a1.outcome }}" != "success" ] && [ "${{ steps.a2.outcome }}" != "success" ]; then
+            # rule 30 Nov 2026: when Claude itself is down (usage limit, outage) the slot is cancelled, not filled with a question
+            echo "::warning::Claude was not available - no post this try."; echo "have=no" >> "$GITHUB_OUTPUT"
           elif { [ "${{ steps.s.outputs.try }}" -ge 3 ] || [ "${{ steps.s.outputs.last }}" = "yes" ]; } && [ "${{ steps.s.outputs.dry }}" = "false" ]; then
-            python3 xacc/run.py fallback ${{ matrix.account }} ${{ steps.s.outputs.date }} ${{ steps.s.outputs.key }} && echo "have=yes" >> "$GITHUB_OUTPUT"
+            if python3 xacc/run.py fallback ${{ matrix.account }} ${{ steps.s.outputs.date }} ${{ steps.s.outputs.key }}; then echo "have=yes" >> "$GITHUB_OUTPUT"; else echo "have=no" >> "$GITHUB_OUTPUT"; fi
           else echo "No post this try - the next timer tries this slot again."; echo "have=no" >> "$GITHUB_OUTPUT"; fi
 
       - name: Dry run - keep as draft
@@ -172,4 +198,4 @@ jobs:
           git add -A xacc/posted xacc/failed xacc/drafts xacc/queue 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -qm "X ${{ matrix.account }} ${{ steps.s.outputs.date }} ${{ steps.s.outputs.key }}"
-          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD
+          for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push -q origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD
