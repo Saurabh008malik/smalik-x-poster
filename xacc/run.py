@@ -27,6 +27,9 @@ CFG_PATH = ROOT / "accounts.json"
 CFG = json.loads(CFG_PATH.read_text())
 Q, POSTED, FAILED, DRAFTS, TOK = (ROOT / d for d in ("queue", "posted", "failed", "drafts", "tokens"))
 API = "https://api.x.com"
+WINDOW_MIN = 45        # a slot can be filled for this long, then it is cancelled
+RETRY_GAP_MIN = 20     # two timers may call within minutes: never try the same slot twice that quickly
+MAX_QUESTIONS_A_DAY = 3  # question posts are at most about 1 in 6 posts (same rule as in the PROMPT files; X policy: no filler spam)
 
 
 def out(**kv):
@@ -63,35 +66,62 @@ def slot(acct, dry=False):
     # Rule (30 Nov 2026): X posts what is trending NOW. Only the current slot (at most 45 min old) is filled;
     # slots missed while posting was down are cancelled, never posted late or back-to-back.
     pick = None
-    for s in active_slots(acct, now.date()):
+    slots = active_slots(acct, now.date())
+    for i, s in enumerate(slots):
         h, m = map(int, s.split(":"))
         sm = h * 60 + m
         if nowm < sm:
             break
-        if nowm - sm > 45:
+        if nowm - sm > WINDOW_MIN:
             continue
         key = f"{h:02d}{m:02d}"
         name = f"{acct}-{date}-{key}"
         if (POSTED / f"{name}.json").exists() or (Q / f"{name}.json").exists():
             continue
         tries_f = FAILED / f"{name}.tries"
-        tries = len(tries_f.read_text().split()) if tries_f.exists() else 0
-        if tries >= 3:
+        stamps = tries_f.read_text().split() if tries_f.exists() else []
+        if len(stamps) >= 3:
             continue
-        pick = (key, tries_f, tries, nowm - sm)
+        if stamps and minutes_since(stamps[-1]) < RETRY_GAP_MIN:
+            pick = None   # tried a moment ago by another timer: wait for the next timer instead of paying for the same try twice
+            continue
+        following = next((x for x in (int(a[:2]) * 60 + int(a[3:]) for a in slots[i + 1:]) if x > sm), 24 * 60)
+        pick = (key, tries_f, len(stamps), nowm - sm, following)
+    if pick and credits_out():
+        # 23 Dec 2026: without X API credits nothing can be posted, so do not spend Claude usage on writing it.
+        print("::warning::X API credits are finished - slot cancelled. Top up at console.x.com, posting restarts by itself.")
+        return out(date=date, key="", skip="yes", dry="false", last="no", **{"try": 0})
     if pick:
-        key, tries_f, tries, age = pick
+        key, tries_f, tries, age, following = pick
         FAILED.mkdir(exist_ok=True)
         with open(tries_f, "a") as f:
             f.write(dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") + "\n")
-        # 19 Dec 2026: runs come every 30 min and a slot is open for 45 min, so a slot gets only 1-2 tries.
-        # last=yes when the next run (about 30 min later) would be past the 45 min window, so the
-        # question-post fallback fires now instead of waiting for a 3rd try that never comes.
-        last = "yes" if age + 30 > 45 else "no"
+        # last=yes when this is the last run that can still fill the slot: the next run (about 30 min later) would be past
+        # the window, or the next slot has started by then (10:30 and 11:00 are only 30 min apart, 23 Dec 2026).
+        last = "yes" if (age + 30 > WINDOW_MIN or nowm + 30 >= following) else "no"
         return out(date=date, key=key, skip="no", dry="false", last=last, **{"try": tries + 1})
     reason = "account not live yet (no token)" if not CFG[acct].get("go_live") else "every due slot is posted"
     print("Nothing to do:", reason)
-    out(date=date, key="", skip="yes", dry="false", **{"try": 0})
+    out(date=date, key="", skip="yes", dry="false", last="no", **{"try": 0})
+
+
+def minutes_since(stamp):
+    try:
+        t = dt.datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+        return (dt.datetime.now(dt.timezone.utc) - t).total_seconds() / 60
+    except ValueError:
+        return 9999
+
+
+def credits_out():
+    """True only when X itself says the paid balance is empty. Any doubt (no keys, network, new answer format) = False."""
+    try:
+        sys.path.insert(0, str(ROOT.parent / "tools"))
+        import xcredits
+        return xcredits.level() == "out"
+    except Exception as e:  # noqa: BLE001
+        print("credit check skipped:", type(e).__name__)
+        return False
 
 
 FALLBACK = {
@@ -169,6 +199,14 @@ def pick_fallback(acct, avoid=()):
 
 
 def fallback(acct, date, key):
+    asked = 0
+    for p in POSTED.glob(f"{acct}-{date}-*.json"):
+        try:
+            asked += json.loads(p.read_text(encoding="utf-8")).get("kind") == "question"
+        except Exception:  # noqa: BLE001
+            pass
+    if asked >= MAX_QUESTIONS_A_DAY:
+        raise SystemExit(f"Already {asked} question posts today - slot left out (never spam)")
     Q.mkdir(exist_ok=True)
     (Q / f"{acct}-{date}-{key}.json").write_text(json.dumps({
         "text": pick_fallback(acct), "kind": "question",
@@ -297,8 +335,11 @@ def post(acct, date, key):
         raise SystemExit(f"X post failed {r.status_code}: {r.text[:400]}")
     tid = r.json()["data"]["id"]
     time.sleep(4)
-    g = requests.get(f"{API}/2/tweets/{tid}", auth=a, timeout=30)
-    live = g.ok and g.json().get("data", {}).get("id") == tid
+    try:  # the post is out: a slow answer here must never lose its record (a lost record = the same slot posted twice)
+        g = requests.get(f"{API}/2/tweets/{tid}", auth=a, timeout=30)
+        live = g.ok and g.json().get("data", {}).get("id") == tid
+    except (requests.RequestException, ValueError):
+        live = False
     d["x_url"] = f"https://x.com/{CFG[acct]['handle']}/status/{tid}"
     d["posted_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
     d["confirmed_live"] = live

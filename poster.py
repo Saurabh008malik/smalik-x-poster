@@ -62,7 +62,10 @@ def post_x(text, image):
     live = False
     for _ in range(3):   # re-check: confirm the tweet really exists on X
         time.sleep(3)
-        g = requests.get(f"https://api.x.com/2/tweets/{tid}", auth=x_auth(), timeout=30)
+        try:
+            g = requests.get(f"https://api.x.com/2/tweets/{tid}", auth=x_auth(), timeout=30)
+        except requests.RequestException:   # the tweet is out; a slow check must not count as a failed post
+            continue
         if g.ok and g.json().get("data", {}).get("id") == tid:
             live = True
             break
@@ -85,6 +88,7 @@ def page_token():
 def post_fb_reel(fb, base_dir, page_id, token):
     import time
     video = base_dir / fb["video"]
+    igpost.FB_REEL_ID = None
     r = requests.post(f"{GRAPH}/{page_id}/video_reels", timeout=60, data={"upload_phase": "start", "access_token": token})
     if not r.ok:
         raise RuntimeError(f"Reel start failed {r.status_code}: {r.text}")
@@ -99,11 +103,10 @@ def post_fb_reel(fb, base_dir, page_id, token):
                             "description": fb["caption"], "access_token": token})
     if not f.ok:
         raise RuntimeError(f"Reel publish failed {f.status_code}: {f.text}")
+    igpost.FB_REEL_ID = vid
     note = ""
     if fb.get("first_comment"):
-        time.sleep(20)
-        c = requests.post(f"{GRAPH}/{vid}/comments", timeout=30, data={"message": fb["first_comment"], "access_token": token})
-        note = "" if c.ok else f" (first comment skipped: {c.status_code})"
+        note = igpost.add_comment(vid, fb["first_comment"], token, wait=20)
     return f"https://www.facebook.com/reel/{vid}{note}"
 
 
@@ -119,8 +122,7 @@ def post_facebook(fb, base_dir):
         post_id = r.json().get("id")
         note = ""
         if fb.get("first_comment"):
-            c = requests.post(f"{GRAPH}/{post_id}/comments", timeout=30, data={"message": fb["first_comment"], "access_token": token})
-            note = "" if c.ok else f" (first comment skipped: {c.status_code})"
+            note = igpost.add_comment(post_id, fb["first_comment"], token)
         return f"https://www.facebook.com/{post_id}{note}"
     image = base_dir / fb["image"]
     with image.open("rb") as f:
@@ -133,9 +135,7 @@ def post_facebook(fb, base_dir):
     post_id = res.get("post_id") or res.get("id")
     note = ""
     if fb.get("first_comment"):
-        c = requests.post(f"{GRAPH}/{post_id}/comments", timeout=30,
-                          data={"message": fb["first_comment"], "access_token": token})
-        note = "" if c.ok else f" (first comment skipped: {c.status_code})"
+        note = igpost.add_comment(post_id, fb["first_comment"], token)
     return f"https://www.facebook.com/{post_id}{note}"
 
 
