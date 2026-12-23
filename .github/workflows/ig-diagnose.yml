@@ -1,6 +1,11 @@
 name: Instagram health check (read-only)
 on:
   workflow_dispatch:
+    inputs:
+      reel:
+        description: "posted/<name>.mp4 = test if Instagram takes this reel file (never published)"
+        required: false
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -27,4 +32,6 @@ jobs:
           CREDIT_FB_PAGE_TOKEN: ${{ secrets.CREDIT_FB_PAGE_TOKEN }}
           ADDA_FB_PAGE_ID: ${{ secrets.ADDA_FB_PAGE_ID }}
           ADDA_FB_PAGE_TOKEN: ${{ secrets.ADDA_FB_PAGE_TOKEN }}
-        run: python tools/ig_diag.py
+          REEL: ${{ inputs.reel }}
+        run: |
+          if [ -n "$REEL" ]; then python tools/ig_reel_test.py "$REEL"; else python tools/ig_diag.py; fi
