@@ -239,12 +239,14 @@ def verify(max_min="25"):
     import re
     deadline = time.time() + float(max_min) * 60
     last = "no answer"
+    seen = False   # did YouTube ever give a readable status?
     while time.time() < deadline:
         try:
             html = requests.get(url, headers=hdr, timeout=40).text
             st = re.search(r'"playabilityStatus":\{"status":"([A-Z_]+)"', html)
             ln = re.search(r'"lengthSeconds":"(\d+)"', html)
             last = f"status={st.group(1) if st else '?'} length={ln.group(1) if ln else '?'}s (expected about {want:.0f}s)"
+            seen = seen or bool(st)
             if st and st.group(1) == "LOGIN_REQUIRED":   # YouTube's bot check on GitHub's servers: cannot be checked from here
                 summary(f"\u26a0\ufe0f Uploaded {res['url']} but YouTube blocks the automatic processing check from GitHub "
                         "(bot check). Check YouTube Studio that it shows a duration and is public.")
@@ -258,6 +260,12 @@ def verify(max_min="25"):
             last = f"check failed: {e}"
         print("waiting:", last, flush=True)
         time.sleep(60)
+    if not seen:
+        # 22 Dec 2026: YouTube answered GitHub with a page that holds no status, the mix was taken as failed and uploaded a
+        # second time. The upload itself was accepted, so log it as posted: one mix must never go up twice.
+        summary(f"\u26a0\ufe0f Uploaded {res['url']}, but YouTube's page could not be read from GitHub ({last}). "
+                "Logged as posted. Check in YouTube Studio that it shows a duration and is public.")
+        return
     summary(f"\u274c YouTube did NOT finish processing {res['url']} in {max_min} min ({last}). "
             "Not logged as posted. Delete that video in YouTube Studio; the mix can be rebuilt.")
     raise SystemExit(1)

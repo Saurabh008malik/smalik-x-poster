@@ -269,7 +269,15 @@ def unschedule(q):
 
 
 def thumb_due(it):
-    return it.get("done") and it.get("video_id") and it.get("thumb_main") and not it.get("thumb_set") and it.get("thumb_tries", 0) < 300
+    if not (it.get("done") and it.get("video_id") and it.get("thumb_main") and not it.get("thumb_set")):
+        return False
+    # 23 Dec 2026: once every 6 hours and never give up. It used to try every half hour (a quarter of the channel's daily
+    # YouTube limit) and would have stopped for good after 300 tries, before the channel's phone check is done.
+    try:
+        last = dt.datetime.fromisoformat((it.get("thumb_last") or "").split(" ")[0])
+    except ValueError:
+        return True
+    return now() - last >= dt.timedelta(hours=6)
 
 
 def thumbs(q):
