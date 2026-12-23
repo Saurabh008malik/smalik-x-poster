@@ -646,13 +646,25 @@
   {
    "channel": "sleepy",
    "slot": "2027-01-06",
-   "title": "Galileo Galilei (sleep biography, in progress)",
-   "status": "made-in-progress",
+   "title": "Galileo: The Man Who Looked Up at the Stars",
+   "status": "ready-cloud",
    "work_branch": "work-sleepy-galileo",
    "repo_folder": "sleepy/video16",
    "started": "2026-12-23",
    "playlist": "Scientists & Inventors for Sleep",
-   "topic_source": "Notion blueprint topic bank months 2-3 (Galileo); slot sits beside 7 Jan, the anniversary of his first sight of Jupiter's moons (1610); no vidIQ"
+   "topic_source": "Notion blueprint topic bank months 2-3 (Galileo); slot sits beside 7 Jan, the anniversary of his first sight of Jupiter's moons (1610); no vidIQ",
+   "backup_branch": "backup-sleepy-galileo",
+   "duration": "2:21:14",
+   "schedule_utc": "2027-01-06T00:00:00Z",
+   "finished": "2026-12-23",
+   "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2027-01-06 Galileo: The Man Who Looked Up at the Stars",
+   "drive_folder_id": "1nU_qyILIq2VBPD42-HFf6xyJSpHnXNe8",
+   "shorts": [
+    "sleepy-67",
+    "sleepy-68",
+    "sleepy-69",
+    "sleepy-70"
+   ]
   }
  ],
  "updated": "2026-12-23",

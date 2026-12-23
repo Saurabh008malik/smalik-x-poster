@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Venice saw its ships two hours early",
+ "text": "In August, sixteen oh nine, Galileo climbed the bell tower of Saint Mark's in Venice with a group of senators. He carried a tube with a lens at each end, a spyglass he had made himself, after hearing of a Dutch invention. When the senators put an eye to it, they could see ships far out at sea, sails that would not reach the harbour for two hours or more. For a city that lived by the sea, it was a treasure. Galileo gave the instrument to the Doge, and the Senate nearly doubled his salary.",
+ "images": [
+  "/home/claude/gal/shorts/imgt/s2b_008.jpg",
+  "/home/claude/gal/shorts/imgt/g3m_018.jpg",
+  "/home/claude/gal/shorts/imgt/s2d_004.jpg",
+  "/home/claude/gal/shorts/imgt/g3r_025.jpg",
+  "/home/claude/gal/shorts/imgt/g3v_009.jpg"
+ ],
+ "long_title": "Galileo: The Man Who Looked Up at the Stars",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "s2b_008.jpg",
+   "title": "File:Bertini fresco of Galileo Galilei and Doge of Venice Upscaled.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bertini_fresco_of_Galileo_Galilei_and_Doge_of_Venice_Upscaled.jpg",
+   "license": "Public domain",
+   "artist": "Giuseppe Bertini",
+   "query": "Galileo telescope Doge Venice painting Bertini",
+   "width": 2948,
+   "height": 3200,
+   "asset_set": "galileo_shorts_a"
+  },
+  {
+   "file": "g3m_018.jpg",
+   "title": "File:Canal, Giovanni Antonio - Venice, Piazza San Marco looking east towards basilica - Sotheby's, London 3 December 2014, lot 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Canal,_Giovanni_Antonio_-_Venice,_Piazza_San_Marco_looking_east_towards_basilica_-_Sotheby's,_London_3_December_2014,_lot_11.jpg",
+   "license": "Public domain",
+   "artist": "Giovanni Antonio Canal",
+   "query": "Canaletto Piazza San Marco campanile",
+   "width": 3200,
+   "height": 2009,
+   "asset_set": "gal3"
+  },
+  {
+   "file": "s2d_004.jpg",
+   "title": "File:Pietro Bellotti (attributed) - Portrait of Doge Leonardo Don\u00e0.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Pietro_Bellotti_(attributed)_-_Portrait_of_Doge_Leonardo_Don\u00e0.png",
+   "license": "Public domain",
+   "artist": "Pietro Bellotti (attributed)",
+   "query": "Doge Leonardo Dona portrait",
+   "width": 7088,
+   "height": 4215,
+   "asset_set": "galileo_shorts_a"
+  },
+  {
+   "file": "g3r_025.jpg",
+   "title": "File:Giovanni Antonio Canal - The Return of the Bucintoro at the Mole on Ascension Day - Royal Collection Buckingham Palace - c. 1733-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal_-_The_Return_of_the_Bucintoro_at_the_Mole_on_Ascension_Day_-_Royal_Collection_Buckingham_Palace_-_c._1733-4.jpg",
+   "license": "Public domain",
+   "artist": "Giovanni Antonio Canal",
+   "query": "Venice Arsenale painting 18th century",
+   "width": 2048,
+   "height": 1241,
+   "asset_set": "gal3"
+  },
+  {
+   "file": "g3v_009.jpg",
+   "title": "File:Canaletto, Entrance to the Grand Canal from the Molo, Venice, 1742-1744, NGA 32589.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Canaletto,_Entrance_to_the_Grand_Canal_from_the_Molo,_Venice,_1742-1744,_NGA_32589.jpg",
+   "license": "CC0",
+   "artist": "Giovanni Antonio Canal",
+   "query": "Canaletto Grand Canal Venice",
+   "width": 4000,
+   "height": 2979,
+   "asset_set": "gal3"
+  }
+ ]
+}

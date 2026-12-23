@@ -1,0 +1,107 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/gal/anim/title.mp4"
+ },
+ {
+  "t": 663.9133333333333,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch02.mp4"
+ },
+ {
+  "t": 1362.6586666666667,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch03.mp4"
+ },
+ {
+  "t": 2048.5986666666668,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch04.mp4"
+ },
+ {
+  "t": 2116.9794448516204,
+  "secs": 20.0,
+  "path": "/home/claude/gal/anim/map1.mp4"
+ },
+ {
+  "t": 2757.4666666666667,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch05.mp4"
+ },
+ {
+  "t": 3487.636,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch06.mp4"
+ },
+ {
+  "t": 4033.123477705156,
+  "secs": 12.0,
+  "path": "/home/claude/gal/anim/q_moon.mp4"
+ },
+ {
+  "t": 4171.357333333333,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch07.mp4"
+ },
+ {
+  "t": 4342.131727927329,
+  "secs": 12.0,
+  "path": "/home/claude/gal/anim/q_stars.mp4"
+ },
+ {
+  "t": 4844.830666666667,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch08.mp4"
+ },
+ {
+  "t": 5085.056125473651,
+  "secs": 12.0,
+  "path": "/home/claude/gal/anim/q_saturn.mp4"
+ },
+ {
+  "t": 5217.832255009961,
+  "secs": 12.0,
+  "path": "/home/claude/gal/anim/q_venus.mp4"
+ },
+ {
+  "t": 5491.877333333334,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch09.mp4"
+ },
+ {
+  "t": 6054.443126946641,
+  "secs": 12.0,
+  "path": "/home/claude/gal/anim/q_heaven.mp4"
+ },
+ {
+  "t": 6228.873333333334,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch10.mp4"
+ },
+ {
+  "t": 6503.130322764809,
+  "secs": 12.0,
+  "path": "/home/claude/gal/anim/q_book.mp4"
+ },
+ {
+  "t": 6973.458666666667,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch11.mp4"
+ },
+ {
+  "t": 7134.028786688138,
+  "secs": 20.0,
+  "path": "/home/claude/gal/anim/map2.mp4"
+ },
+ {
+  "t": 7661.774666666667,
+  "secs": 7.0,
+  "path": "/home/claude/gal/anim/ch12.mp4"
+ },
+ {
+  "t": 8092.639208834202,
+  "secs": 12.0,
+  "path": "/home/claude/gal/anim/q_milton.mp4"
+ }
+]

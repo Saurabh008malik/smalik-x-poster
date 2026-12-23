@@ -453,5 +453,43 @@
     "video_id": "pbSha5et6q0",
     "url": "https://youtu.be/pbSha5et6q0",
     "posted_at": "2026-12-19T10:50:57+00:00"
+  },
+  {
+    "id": "galileo",
+    "kind": "long",
+    "publish_after": "2026-12-23T10:45:37Z",
+    "schedule_at": "2027-01-06T00:00:00Z",
+    "parts_branch": "backup-sleepy-galileo",
+    "parts_dir": "sleepy_v16",
+    "sha256": "17781ce66a26737aa4b94bce9a58100e3eaf2cd9536b477e5c32d9d9538eef85",
+    "video": "sleepy_v16_galileo.mp4",
+    "thumbnail": "thumbnail.jpg",
+    "thumbnail_main": "sleepy/video16/thumbnail.jpg",
+    "title": "Galileo: The Man Who Looked Up at the Stars | Biography for Sleep",
+    "description": "Fall asleep to the true story of Galileo Galilei, the musician's son from Pisa who turned a simple spyglass toward the night sky and changed how we see the universe. In this calm, slow biography we follow him from his birth in Pisa in February 1564, his father Vincenzo's lute and experiments with strings, the forest abbey of Vallombrosa and his student years in Pisa, to the happy years in Padua with his garden, his workshop, his rolling balls on sloping boards, and his friends Sagredo and Sarpi. Then the spyglass of 1609: the climb up the bell tower of Saint Mark's in Venice, the mountains and valleys of the Moon, the countless stars of the Milky Way, and the cold January nights of 1610 when he watched four small moons circling Jupiter. We follow him home to Florence and to Rome, through the sunspots and the phases of Venus, his letters on scripture and nature, The Assayer and the great Dialogue, the trial of 1633, told slowly and calmly, and his last years at Arcetri near his beloved daughter, Sister Maria Celeste, blind but still thinking about pendulums and the motion of falling things. About 141 minutes of gentle narration over a quiet fireside sound, with calm animated chapter cards, quote cards and two journey maps.\n\n🌙 CHAPTERS\n0:00 1. A Musician's Son in Pisa\n11:03 2. The Forest Abbey and the Swinging Lamp\n22:42 3. The Young Teacher\n34:08 4. Padua, the Happiest Years\n45:57 5. Rolling Balls and a New Star\n58:07 6. The Spyglass\n1:09:31 7. Four Small Stars Beside Jupiter\n1:20:44 8. Home to Florence, and a Welcome in Rome\n1:31:31 9. Spots on the Sun, and Letters to Friends\n1:43:48 10. The Book of Nature and the Dialogue\n1:56:13 11. The Long Road to Rome\n2:07:41 12. Starlight over Arcetri\n\n📚 SOURCES\n- Galileo's own writings: Sidereus Nuncius (The Starry Messenger, 1610), Letters on Sunspots (1613), Letter to the Grand Duchess Christina (1615), The Assayer (1623), Dialogue Concerning the Two Chief World Systems (1632), Two New Sciences (1638); quotations are our own translations\n- Vincenzo Viviani's account of Galileo's life (1654); John Milton, Areopagitica (1644); the letters of Sister Maria Celeste\n- Museo Galileo, Florence; The Galileo Project, Rice University; Stanford Encyclopedia of Philosophy: Galileo Galilei; Encyclopaedia Britannica: Galileo; NASA: the Galileo mission to Jupiter\nStories that come from a single or later source (the swinging lamp in Pisa cathedral, the weights dropped from the leaning tower, \"and yet it moves\") are told as stories, and imagined moments are framed as imagined. The trial of 1633 is told calmly and without graphic detail.\n\n🎙 Narration: AI-generated voice (Kokoro, open source). Research, script writing, fact-checking and production: The Sleepy Biographer. This video is labelled as altered/synthetic content. No music recordings are used: the only sound under the voice is a fireside sound synthesized by us.\n🖼 Images: public-domain paintings, prints, manuscripts, maps and NASA images from Wikimedia Commons, the Library of Congress, the Rijksmuseum, The Metropolitan Museum of Art, the National Gallery of Art and other open collections. Animated title, chapter cards, quote cards and maps (coastlines from Natural Earth, public domain): made by us.\n\nThis is a calm history story for rest and sleep. It is not medical, legal or financial advice.\n\nNew biography every Tuesday and Friday. Subscribe for more calm history for sleep.\n\n#HistoryForSleep #BiographyForSleep #Galileo",
+    "tags": [
+      "galileo",
+      "galileo galilei",
+      "galileo biography",
+      "galileo life story",
+      "history of astronomy",
+      "science history",
+      "telescope history",
+      "moons of jupiter",
+      "sidereus nuncius",
+      "pisa",
+      "padua",
+      "florence",
+      "scientists and inventors for sleep",
+      "history for sleep",
+      "biography for sleep",
+      "fall asleep to history",
+      "sleep story for adults",
+      "bedtime history",
+      "calm biography"
+    ],
+    "playlist": "Scientists & Inventors for Sleep",
+    "category": "27",
+    "done": false
   }
 ]
