@@ -647,7 +647,7 @@
    "channel": "sleepy",
    "slot": "2027-01-06",
    "title": "Galileo: The Man Who Looked Up at the Stars",
-   "status": "ready-cloud",
+   "status": "scheduled",
    "work_branch": "work-sleepy-galileo",
    "repo_folder": "sleepy/video16",
    "started": "2026-12-23",
@@ -664,7 +664,9 @@
     "sleepy-68",
     "sleepy-69",
     "sleepy-70"
-   ]
+   ],
+   "video_id": "VTprI35tpHI",
+   "note": "found already uploaded with metadata, schedule 6 Jan 2027 05:30 set (Studio showed Pending while processing); verified 23 Dec laptop run"
   }
  ],
  "updated": "2026-12-23",
