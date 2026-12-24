@@ -1,0 +1,94 @@
+{
+ "hook": "Who came to Jesus in the dark?",
+ "title": "Nicodemus, the Visitor Who Came by Night (John 3)",
+ "tags": [
+  "nicodemus",
+  "born again",
+  "john 3",
+  "the wind blows where it wants",
+  "bible story"
+ ],
+ "text": "He was a Pharisee, a ruler of the Jews, a respected teacher in Jerusalem. And he came to Jesus by night. We are not told why. Jesus told him that a person must be born again, or born from above. How can a man be born when he is old? Nicodemus asked. And Jesus spoke about the wind. The wind blows where it wants to, and you hear its sound, but don't know where it comes from, or where it is going. In Greek, the same word means wind, and breath, and spirit. Nicodemus went home still wondering. But years later, when almost everyone had run away, he came back, openly this time, to help lay Jesus in his tomb.",
+ "source": "john s2",
+ "channel": "lamplight",
+ "long_title": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp15/simg/s2_nv_001.jpg",
+  "/home/claude/lamp15/simg/s2_cn_003.jpg",
+  "/home/claude/lamp15/simg/s2_cn_011.jpg",
+  "/home/claude/lamp15/simg/s2_cn_000.jpg",
+  "/home/claude/lamp15/simg/s2_hl_024.jpg",
+  "/home/claude/lamp15/simg/s2_cn_005.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s2_nv_001.jpg",
+   "title": "File:Nicodemus Visiting Jesus, by Henry Ossawa Tanner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicodemus_Visiting_Jesus,_by_Henry_Ossawa_Tanner.jpg",
+   "license": "Public domain",
+   "artist": "Henry Ossawa Tanner",
+   "query": "Nicodemus visiting Jesus",
+   "width": 2400,
+   "height": 2100,
+   "asset_set": "john_short_2"
+  },
+  {
+   "file": "s2_cn_003.jpg",
+   "title": "File:Unknown artist - Christ and Nicodemus - NG.K&H.B.15731 - National Museum of Art, Architecture and Design.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unknown_artist_-_Christ_and_Nicodemus_-_NG.K&H.B.15731_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+   "license": "Public domain",
+   "artist": "\nanonymous\u00a0",
+   "query": "Christ and Nicodemus",
+   "width": 4000,
+   "height": 3084,
+   "asset_set": "john_short_2c"
+  },
+  {
+   "file": "s2_cn_011.jpg",
+   "title": "File:L\u00e9onard Gaultier, Nicodemus Comes to Christ by Night, 1576, NGA 48118.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:L\u00e9onard_Gaultier,_Nicodemus_Comes_to_Christ_by_Night,_1576,_NGA_48118.jpg",
+   "license": "CC0",
+   "artist": "\nL\u00e9onard Gaultier",
+   "query": "Christ and Nicodemus",
+   "width": 2688,
+   "height": 2994,
+   "asset_set": "john_short_2c"
+  },
+  {
+   "file": "s2_cn_000.jpg",
+   "title": "File:Saint Joseph Church (Macon, GA) - stained glass, tympanum, Christ and Nicodemus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Joseph_Church_(Macon,_GA)_-_stained_glass,_tympanum,_Christ_and_Nicodemus.jpg",
+   "license": "CC0",
+   "artist": "Nheyob",
+   "query": "Christ and Nicodemus",
+   "width": 4496,
+   "height": 3596,
+   "asset_set": "john_short_2c"
+  },
+  {
+   "file": "s2_hl_024.jpg",
+   "title": "File:Oil Lamps, -9-10 Hellenistic; -11 \"Herodian\" (10450650274).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oil_Lamps,_-9-10_Hellenistic;_-11_\"Herodian\"_(10450650274).jpg",
+   "license": "CC0",
+   "artist": "Gary Todd from Xinzheng, China",
+   "query": "Herodian oil lamp",
+   "width": 3888,
+   "height": 2592,
+   "asset_set": "john_short_2c"
+  },
+  {
+   "file": "s2_cn_005.jpg",
+   "title": "File:The Entombment of Christ with the Virgin Mary, Saint John, Nicodemus, and Joseph of Arimathea MET sf07-298d1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Entombment_of_Christ_with_the_Virgin_Mary,_Saint_John,_Nicodemus,_and_Joseph_of_Arimathea_MET_sf07-298d1.jpg",
+   "license": "CC0",
+   "artist": "",
+   "query": "Christ and Nicodemus",
+   "width": 3031,
+   "height": 2180,
+   "asset_set": "john_short_2c"
+  }
+ ]
+}

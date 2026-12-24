@@ -1,0 +1,70 @@
+{
+ "hook": "Why fill six stone jars to the brim?",
+ "title": "Six Stone Jars at the Wedding in Cana (John 2)",
+ "tags": [
+  "wedding at cana",
+  "water into wine",
+  "john 2",
+  "first miracle of jesus",
+  "bible story"
+ ],
+ "text": "A village wedding in Galilee could last for days, and in the middle of this one, the wine ran out. For the family, that was a real embarrassment. Jesus' mother noticed first. She said to the servants, Whatever he says to you, do it. Nearby stood six stone water jars, each holding twenty or thirty gallons. Fill the water pots with water, he said, and they filled them up to the brim. Now draw some out, and take it to the ruler of the feast. The man tasted it, and didn't know where it came from. But the servants knew. Everyone serves the good wine first, he told the bridegroom. You have kept the good wine until now.",
+ "source": "john s1",
+ "channel": "lamplight",
+ "long_title": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp15/simg/s1_mu_000.jpg",
+  "/home/claude/lamp15/simg/s1_hk_000.jpg",
+  "/home/claude/lamp15/simg/s1_hk_008.jpg",
+  "/home/claude/lamp15/simg/s1_hk_007.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s1_mu_000.jpg",
+   "title": "File:The Barber Institute of Fine Arts - Bartolom\u00e9 Esteban Murillo - The Marriage Feast at Cana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Barber_Institute_of_Fine_Arts_-_Bartolom\u00e9_Esteban_Murillo_-_The_Marriage_Feast_at_Cana.jpg",
+   "license": "Public domain",
+   "artist": "DeFacto",
+   "query": "Murillo Marriage Feast at Cana",
+   "width": 3688,
+   "height": 2816,
+   "asset_set": "john_short_1"
+  },
+  {
+   "file": "s1_hk_000.jpg",
+   "title": "File:Les noces de Cana, avec Jean de Sedano, son fils et son \u00e9pouse - G\u00e9rard David - Mus\u00e9e du Louvre Peintures INV 1995 ; MR 704.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_noces_de_Cana,_avec_Jean_de_Sedano,_son_fils_et_son_\u00e9pouse_-_G\u00e9rard_David_-_Mus\u00e9e_du_Louvre_Peintures_INV_1995_;_MR_704.jpg",
+   "license": "Public domain",
+   "artist": "Gerard David",
+   "query": "Hochzeit zu Kana Gem\u00e4lde",
+   "width": 9869,
+   "height": 7574,
+   "asset_set": "john_short_1b"
+  },
+  {
+   "file": "s1_hk_008.jpg",
+   "title": "File:National Gallery Ireland 59.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Gallery_Ireland_59.jpg",
+   "license": "CC0",
+   "artist": "Jan Steen",
+   "query": "Hochzeit zu Kana Gem\u00e4lde",
+   "width": 4540,
+   "height": 3463,
+   "asset_set": "john_short_1b"
+  },
+  {
+   "file": "s1_hk_007.jpg",
+   "title": "File:Gem\u00e4ldegalerie Alte Meister (Dresden) Galeriewerk Payne 033.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gem\u00e4ldegalerie_Alte_Meister_(Dresden)_Galeriewerk_Payne_033.jpg",
+   "license": "Public domain",
+   "artist": "Paolo Veronese",
+   "query": "Hochzeit zu Kana Gem\u00e4lde",
+   "width": 5000,
+   "height": 4154,
+   "asset_set": "john_short_1b"
+  }
+ ]
+}

@@ -673,12 +673,24 @@
    "channel": "lamplight",
    "slot": "2027-01-06",
    "title": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
-   "status": "made-in-progress",
+   "status": "ready-cloud",
    "work_branch": "work-lamplight-john",
    "repo_folder": "lamplight/v15",
    "started": "2026-12-24",
    "playlist": "Bible Stories for Sleep",
-   "topic_source": "Gospel of John not yet on the channel; 6 Jan is Epiphany (the wedding at Cana and the Jordan are Epiphany readings); Notion blueprint idea list (Gospels), no vidIQ"
+   "topic_source": "Gospel of John not yet on the channel; 6 Jan is Epiphany (the wedding at Cana and the Jordan are Epiphany readings); Notion blueprint idea list (Gospels), no vidIQ",
+   "backup_branch": "backup-lamplight-john",
+   "duration": "2:33:28",
+   "schedule_utc": "2027-01-06T00:00:00Z",
+   "finished": "2026-12-24",
+   "shorts": [
+    "lamplight-72",
+    "lamplight-73",
+    "lamplight-74",
+    "lamplight-75"
+   ],
+   "drive_folder": "YouTube 2-week buffer/Lamplight Scripture/2027-01-06 The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
+   "drive_folder_id": "1U0MQncsjXXIJqs0m_179IiumgrRCC_Qn"
   }
  ],
  "updated": "2026-12-24",

@@ -1,0 +1,82 @@
+{
+ "hook": "Why did someone count 153 fish?",
+ "title": "Breakfast on the Beach and 153 Fish (John 21)",
+ "tags": [
+  "breakfast on the beach",
+  "153 fish",
+  "john 21",
+  "sea of tiberias",
+  "bible story"
+ ],
+ "text": "The disciples had fished all night on the Sea of Galilee, and caught nothing. At dawn, a man stood on the beach and called out to them. Cast the net on the right side of the boat. They did, and the net was so full they couldn't pull it in. It's the Lord, said one of them. Peter jumped into the water. On the shore they found a charcoal fire burning, with fish laid on it, and bread. Come and eat breakfast, Jesus said. And afterward, somebody counted the catch. One hundred fifty-three great fish, and even with so many, the net wasn't torn. Perhaps it is simply the memory of someone who was there, and never forgot that morning.",
+ "source": "john s4",
+ "channel": "lamplight",
+ "long_title": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp15/simg/s4_sf_012.jpg",
+  "/home/claude/lamp15/simg/s4_md_004.jpg",
+  "/home/claude/lamp15/simg/s4_md_001.jpg",
+  "/home/claude/lamp15/simg/s4_md_002.jpg",
+  "/home/claude/lamp15/simg/s4_sf_014.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s4_sf_012.jpg",
+   "title": "File:Fishermen with nets, Sea of Galilee LOC matpc.10483.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fishermen_with_nets,_Sea_of_Galilee_LOC_matpc.10483.jpg",
+   "license": "Public domain",
+   "artist": "Matson Collection",
+   "query": "Sea of Galilee fishermen photograph",
+   "width": 5829,
+   "height": 4317,
+   "asset_set": "john_short_4"
+  },
+  {
+   "file": "s4_md_004.jpg",
+   "title": "File:Jacopo Bassano, The Miraculous Draught of Fishes, 1545, NGA 96688.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacopo_Bassano,_The_Miraculous_Draught_of_Fishes,_1545,_NGA_96688.jpg",
+   "license": "CC0",
+   "artist": "\nJacopo Bassano",
+   "query": "miraculous draught of fishes painting",
+   "width": 4000,
+   "height": 2318,
+   "asset_set": "john_short_4"
+  },
+  {
+   "file": "s4_md_001.jpg",
+   "title": "File:The Miraculous Draught of Fishes by Peter Paul Rubens NG680.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Miraculous_Draught_of_Fishes_by_Peter_Paul_Rubens_NG680.jpg",
+   "license": "Public domain",
+   "artist": "Peter Paul Rubens",
+   "query": "miraculous draught of fishes painting",
+   "width": 6000,
+   "height": 3780,
+   "asset_set": "john_short_4"
+  },
+  {
+   "file": "s4_md_002.jpg",
+   "title": "File:The Miraculous Draught of Fishes Sebastiano Ricci.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Miraculous_Draught_of_Fishes_Sebastiano_Ricci.JPG",
+   "license": "Public domain",
+   "artist": "Sebastiano Ricci",
+   "query": "miraculous draught of fishes painting",
+   "width": 4775,
+   "height": 3730,
+   "asset_set": "john_short_4"
+  },
+  {
+   "file": "s4_sf_014.jpg",
+   "title": "File:Mount Hermon & Sea of Galilee & fishermen in foreground. 'Peace' LOC matpc.03690.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Hermon_&_Sea_of_Galilee_&_fishermen_in_foreground._'Peace'_LOC_matpc.03690.jpg",
+   "license": "Public domain",
+   "artist": "Matson Collection",
+   "query": "Sea of Galilee fishermen photograph",
+   "width": 5816,
+   "height": 4285,
+   "asset_set": "john_short_4"
+  }
+ ]
+}

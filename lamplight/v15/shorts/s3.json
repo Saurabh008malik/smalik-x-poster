@@ -1,0 +1,70 @@
+{
+ "hook": "The shortest verse has two words",
+ "title": "Jesus Wept: The Shortest Verse at Bethany (John 11)",
+ "tags": [
+  "jesus wept",
+  "lazarus",
+  "john 11",
+  "martha and mary",
+  "bible story"
+ ],
+ "text": "In the village of Bethany lived two sisters, Martha and Mary, and their brother Lazarus. Jesus loved them. Then Lazarus fell sick, and died. By the time Jesus came, he had been in the tomb four days. Lord, if you would have been here, Mary said, my brother wouldn't have died. She was weeping, and so were all her friends. And then come two words, in most English Bibles the shortest verse of all. Jesus wept. He knew what he was about to do. He knew that in a few minutes the crying would turn into laughter. And still, he didn't hurry past their grief. He stood in it with them, and cried too.",
+ "source": "john s3",
+ "channel": "lamplight",
+ "long_title": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp15/simg/s3_gi_000.jpg",
+  "/home/claude/lamp15/simg/s3_sp_013.jpg",
+  "/home/claude/lamp15/simg/s3_tl_005.jpg",
+  "/home/claude/lamp15/simg/s3_tl_011.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s3_gi_000.jpg",
+   "title": "File:R\u00e9surrection de Lazare, dans la chapelle des Scrovegni, \u00e0 Padoue (Histoire du Christ par Giotto).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:R\u00e9surrection_de_Lazare,_dans_la_chapelle_des_Scrovegni,_\u00e0_Padoue_(Histoire_du_Christ_par_Giotto).jpg",
+   "license": "Public domain",
+   "artist": "Filo g\u00e8n'",
+   "query": "Raising of Lazarus Giotto",
+   "width": 4608,
+   "height": 3456,
+   "asset_set": "john_short_3"
+  },
+  {
+   "file": "s3_sp_013.jpg",
+   "title": "File:Sebastiano del Piombo, The Raising of Lazarus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastiano_del_Piombo,_The_Raising_of_Lazarus.jpg",
+   "license": "Public domain",
+   "artist": "Sebastiano del Piombo",
+   "query": "Raising of Lazarus Sebastiano del Piombo",
+   "width": 2919,
+   "height": 3874,
+   "asset_set": "john_short_3"
+  },
+  {
+   "file": "s3_tl_005.jpg",
+   "title": "File:Environs of Jerusalem. Lazarus' Tomb LOC matpc.06749.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Environs_of_Jerusalem._Lazarus'_Tomb_LOC_matpc.06749.jpg",
+   "license": "Public domain",
+   "artist": "Matson Collection",
+   "query": "tomb of Lazarus Bethany photograph",
+   "width": 5938,
+   "height": 7386,
+   "asset_set": "john_short_3"
+  },
+  {
+   "file": "s3_tl_011.jpg",
+   "title": "File:Tomb of Lazarus, Bethany, Holy Land, (i.e. West Bank)-LCCN2002724964.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Lazarus,_Bethany,_Holy_Land,_(i.e._West_Bank)-LCCN2002724964.jpg",
+   "license": "Public domain",
+   "artist": "",
+   "query": "tomb of Lazarus Bethany photograph",
+   "width": 3730,
+   "height": 2770,
+   "asset_set": "john_short_3"
+  }
+ ]
+}
