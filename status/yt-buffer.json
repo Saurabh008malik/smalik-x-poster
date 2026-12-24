@@ -668,9 +668,20 @@
    "video_id": "VTprI35tpHI",
    "note": "found already uploaded with metadata, schedule 6 Jan 2027 05:30 set (Studio showed Pending while processing); verified 23 Dec laptop run",
    "uploaded_by": "cloud uploader (no laptop)"
+  },
+  {
+   "channel": "lamplight",
+   "slot": "2027-01-06",
+   "title": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
+   "status": "made-in-progress",
+   "work_branch": "work-lamplight-john",
+   "repo_folder": "lamplight/v15",
+   "started": "2026-12-24",
+   "playlist": "Bible Stories for Sleep",
+   "topic_source": "Gospel of John not yet on the channel; 6 Jan is Epiphany (the wedding at Cana and the Jordan are Epiphany readings); Notion blueprint idea list (Gospels), no vidIQ"
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "notes": [
   "2026-11-17: branch backup-newton holds a finished Isaac Newton video (2h29m, made 14 Nov) with no ledger entry or metadata; not used, because it may already be on the channel. Saurabh to confirm before it is scheduled anywhere.",
   "2026-11-18 run: horizon 2 Dec. Covered: sleepy 21 Nov, 25 Nov (Lincoln, made this run); lamplight 21 Nov. Still open: lamplight 25 Nov, sleepy+lamplight 28 Nov and 2 Dec (next runs, earliest first). Shorts: sleepy to 6 Dec, lamplight to 11 Dec (1/day). Warm Mug: plan.json mixes 22 Nov, 27 Nov, 2 Dec each have 12 tagged unused tracks; no untagged unused tracks left, so no mix date after 2 Dec until the monthly free-music task refills on 3 Dec; Short excerpts still plentiful.",
