@@ -17,9 +17,9 @@
  "lang": "en-us",
  "images": [
   "/home/claude/lamp15/simg/s4_sf_012.jpg",
-  "/home/claude/lamp15/simg/s4_md_002.jpg",
   "/home/claude/lamp15/simg/s4_md_004.jpg",
   "/home/claude/lamp15/simg/s4_md_001.jpg",
+  "/home/claude/lamp15/simg/s4_md_002.jpg",
   "/home/claude/lamp15/simg/s4_sf_014.jpg"
  ],
  "image_sources": [
@@ -32,17 +32,6 @@
    "query": "Sea of Galilee fishermen photograph",
    "width": 5829,
    "height": 4317,
-   "asset_set": "john_short_4"
-  },
-  {
-   "file": "s4_md_002.jpg",
-   "title": "File:The Miraculous Draught of Fishes Sebastiano Ricci.JPG",
-   "page": "https://commons.wikimedia.org/wiki/File:The_Miraculous_Draught_of_Fishes_Sebastiano_Ricci.JPG",
-   "license": "Public domain",
-   "artist": "Sebastiano Ricci",
-   "query": "miraculous draught of fishes painting",
-   "width": 4775,
-   "height": 3730,
    "asset_set": "john_short_4"
   },
   {
@@ -65,6 +54,17 @@
    "query": "miraculous draught of fishes painting",
    "width": 6000,
    "height": 3780,
+   "asset_set": "john_short_4"
+  },
+  {
+   "file": "s4_md_002.jpg",
+   "title": "File:The Miraculous Draught of Fishes Sebastiano Ricci.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Miraculous_Draught_of_Fishes_Sebastiano_Ricci.JPG",
+   "license": "Public domain",
+   "artist": "Sebastiano Ricci",
+   "query": "miraculous draught of fishes painting",
+   "width": 4775,
+   "height": 3730,
    "asset_set": "john_short_4"
   },
   {

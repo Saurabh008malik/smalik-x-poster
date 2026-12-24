@@ -19,7 +19,6 @@
   "/home/claude/lamp15/simg/s3_gi_000.jpg",
   "/home/claude/lamp15/simg/s3_sp_013.jpg",
   "/home/claude/lamp15/simg/s3_tl_005.jpg",
-  "/home/claude/lamp15/simg/s3_tl_009.jpg",
   "/home/claude/lamp15/simg/s3_tl_011.jpg"
  ],
  "image_sources": [
@@ -54,17 +53,6 @@
    "query": "tomb of Lazarus Bethany photograph",
    "width": 5938,
    "height": 7386,
-   "asset_set": "john_short_3"
-  },
-  {
-   "file": "s3_tl_009.jpg",
-   "title": "File:Tomb of Lazarus LOC matpc.11375.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Lazarus_LOC_matpc.11375.jpg",
-   "license": "Public domain",
-   "artist": "Matson Collection",
-   "query": "tomb of Lazarus Bethany photograph",
-   "width": 4072,
-   "height": 5510,
    "asset_set": "john_short_3"
   },
   {

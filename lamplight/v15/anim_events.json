@@ -1,0 +1,142 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/lamp15/anim/title.mp4"
+ },
+ {
+  "t": 369.5989976981257,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q1.mp4"
+ },
+ {
+  "t": 639.2786666666667,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch02.mp4"
+ },
+ {
+  "t": 1054.0533733355435,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q2.mp4"
+ },
+ {
+  "t": 1212.1337399856347,
+  "secs": 20.0,
+  "path": "/home/claude/lamp15/anim/map1.mp4"
+ },
+ {
+  "t": 1456.5013333333334,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch03.mp4"
+ },
+ {
+  "t": 1761.1961557402926,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q3.mp4"
+ },
+ {
+  "t": 2118.636,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch04.mp4"
+ },
+ {
+  "t": 2430.3969238814643,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q4.mp4"
+ },
+ {
+  "t": 2776.983315514236,
+  "secs": 20.0,
+  "path": "/home/claude/lamp15/anim/map2.mp4"
+ },
+ {
+  "t": 2836.416,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch05.mp4"
+ },
+ {
+  "t": 3146.098800370776,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q5.mp4"
+ },
+ {
+  "t": 3661.148,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch06.mp4"
+ },
+ {
+  "t": 4404.469333333333,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch07.mp4"
+ },
+ {
+  "t": 5088.289544292013,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q7.mp4"
+ },
+ {
+  "t": 5248.617333333334,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch08.mp4"
+ },
+ {
+  "t": 5503.410872095676,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q8.mp4"
+ },
+ {
+  "t": 5791.383913448692,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q8b.mp4"
+ },
+ {
+  "t": 5960.133333333333,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch09.mp4"
+ },
+ {
+  "t": 6150.19829805713,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q9.mp4"
+ },
+ {
+  "t": 6453.979070580605,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q9b.mp4"
+ },
+ {
+  "t": 6756.009333333333,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch10.mp4"
+ },
+ {
+  "t": 7413.724783668381,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q10.mp4"
+ },
+ {
+  "t": 7503.064,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch11.mp4"
+ },
+ {
+  "t": 7636.015860465117,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q11.mp4"
+ },
+ {
+  "t": 7762.225740176424,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q11b.mp4"
+ },
+ {
+  "t": 8175.644,
+  "secs": 7.0,
+  "path": "/home/claude/lamp15/anim/ch12.mp4"
+ },
+ {
+  "t": 8761.177345948568,
+  "secs": 12.0,
+  "path": "/home/claude/lamp15/anim/q12.mp4"
+ }
+]
