@@ -15,10 +15,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [card] score 0.0 | 𝗡𝗔𝗠𝗜𝗕𝗜𝗔 𝗡𝗘 𝗠𝗔𝗔𝗥𝗜 𝟯𝟵𝟭/𝟱! 🏏🔥 | 2026-12-10-evening
 - [reel] score 0.0 | 𝟮𝟰𝟬 𝗥𝗨𝗡 𝗞𝗘 𝗠𝗔𝗥𝗚𝗜𝗡 𝗦𝗘 𝗝𝗘𝗘𝗧! 😳🔥 | 2026-12-10-evening-reel
-- [card] score 0.0 | 𝗖𝗨𝗠𝗠𝗜𝗡𝗦 𝗞𝗔 𝗝𝗪𝗔𝗕! 🏏🇦🇺 | 2026-12-10-flash-0900
+- [card] score 0.0 | 𝗛𝗔𝗥𝗠𝗔𝗡𝗣𝗥𝗘𝗘𝗧 𝗞𝗔 𝗣𝗔𝗛𝗟𝗔 𝗧𝗘𝗦𝗧 𝗦𝗛𝗔𝗧𝗔𝗞! 💯🇮🇳 | 2026-12-10-flash-2100
 
 ## Average score by format
 
-- reel: 0.3 over 73 posts
-- card: 0.0 over 99 posts
+- reel: 0.3 over 71 posts
+- card: 0.0 over 101 posts
 - text: 0.0 over 1 posts
