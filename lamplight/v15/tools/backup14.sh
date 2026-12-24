@@ -1,14 +1,14 @@
 #!/bin/bash
 # backup9.sh: 90 MB parts + SHA256 on orphan branch backup-lamplight-acts (pushed in groups of 7)
 set -e
-V=/home/claude/lamp14/lamplight_v14_acts.mp4; N=lamplight_v14_acts.mp4
+V=/home/claude/lamp15/lamplight_v14_acts.mp4; N=lamplight_v14_acts.mp4
 B=/home/claude/bk; rm -rf $B; mkdir -p $B; cd $B; git init -q; git checkout -q --orphan backup-lamplight-acts
 git remote add origin https://github.com/Saurabh008malik/smalik-x-poster
 git config http.postBuffer 524288000; git config core.compression 0; git config pack.window 0
 mkdir lamplight_v14; cd lamplight_v14
 split -b 90000000 -d -a 3 $V $N.part
-(cd /home/claude/lamp14 && sha256sum lamplight_v14_acts.mp4) > SHA256
-cp /home/claude/lamp14/thumbnail.jpg /home/claude/lamp14/metadata.txt . 2>/dev/null || true
+(cd /home/claude/lamp15 && sha256sum lamplight_v14_acts.mp4) > SHA256
+cp /home/claude/lamp15/thumbnail.jpg /home/claude/lamp15/metadata.txt . 2>/dev/null || true
 cd $B
 P=($(ls lamplight_v14/*.part*)); n=${#P[@]}; i=0; first=1
 git add lamplight_v14/SHA256 lamplight_v14/thumbnail.jpg lamplight_v14/metadata.txt

@@ -1,5 +1,5 @@
 import json
-B='/home/claude/lamp14'; c=json.load(open(B+'/ch_imgs.json'))
+B='/home/claude/lamp15'; c=json.load(open(B+'/ch_imgs.json'))
 def order(n,first):
     L=c[str(n)]; f=[x for x in first if x in L]; c[str(n)]=f+[x for x in L if x not in f]
 order(12,['jac2_jl_007.jpg','sol9_ab_004.jpg','sol9_og_012.jpg','jac7_dr_008.jpg','jac4_rt_027.jpg','jac4_rt_028.jpg','jac4_rt_030.jpg','jac4_rt_031.jpg','jac4_rt_033.jpg','jac4_rt_035.jpg','jac5_hb_006.jpg','jac5_hb_008.jpg','jac1_tj_022.jpg','jac1_tj_010.jpg','jac7_bm_000.jpg','jac7_bm_002.jpg','jac7_bm_003.jpg','jac7_bm_006.jpg'])

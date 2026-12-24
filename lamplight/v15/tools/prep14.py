@@ -1,11 +1,11 @@
 """picks pictures per chapter. key = alias:file ; suffix ! = autocrop print margins, % = trim 5%, %% = trim 11% (framed), / = left stereo half"""
 import json, os, sys
-sys.path.insert(0, '/home/claude/lamp14/tools')
+sys.path.insert(0, '/home/claude/lamp15/tools')
 from PIL import Image, PngImagePlugin
 from autocrop import crop as acrop
 PngImagePlugin.MAX_TEXT_CHUNK = 100*1024*1024
 Image.MAX_IMAGE_PIXELS = None
-A = '/home/claude/assets'; B = '/home/claude/lamp14'
+A = '/home/claude/assets'; B = '/home/claude/lamp15'
 AL = {f'a{i}': f'acts{i}' for i in range(1, 17)}; AL.update(s2='psalms2', s3='psalms3', s4='psalms4', i5='isa5', i8='isa8', p7='par7', p5='par5', l7='lamplight7', o9='sol9')
 src = {}
 for al, d in AL.items():

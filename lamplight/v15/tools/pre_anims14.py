@@ -1,7 +1,7 @@
 import json, sys, os
-sys.path.insert(0,'/home/claude/lamp14/tools')
+sys.path.insert(0,'/home/claude/lamp15/tools')
 import anim, maps14 as maps
-B='/home/claude/lamp14'
+B='/home/claude/lamp15'
 ch={int(k):v for k,v in json.load(open(B+'/ch_imgs.json')).items()}
 titles={n:open(f'{B}/draft/ch{n:02d}.txt').readline().split(':',1)[1].strip() for n in range(1,13)}
 TITLE='acts7_mo_040.jpg'

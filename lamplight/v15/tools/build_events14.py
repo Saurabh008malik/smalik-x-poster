@@ -1,5 +1,5 @@
 import json, re
-B='/home/claude/lamp14'
+B='/home/claude/lamp15'
 tl=json.load(open(B+'/timeline.json')); durs={int(k):v for k,v in tl['durs'].items()}; LEAD=tl['lead']
 starts={}; c=LEAD
 for n in range(1,13): starts[n]=c; c+=durs[n]

@@ -1,5 +1,5 @@
 import json, sys, shutil, os, glob, datetime as dt, re
-R='/home/claude/smalik-x-poster'; B='/home/claude/lamp14'
+R='/home/claude/smalik-x-poster'; B='/home/claude/lamp15'
 sha=sys.argv[1]
 D=R+'/lamplight/v14'; os.makedirs(D,exist_ok=True)
 for sub in ('script','draft','tools','shorts','cfg'):
