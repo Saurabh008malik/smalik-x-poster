@@ -255,5 +255,12 @@
     "go_live": "2027-01-06T00:00:00Z",
     "text": "Welcome, and goodnight. 🌙 On the night of 7 January 1610, Galileo saw three little stars beside Jupiter, and kept looking, night after night, until he understood they were moons. Have you ever seen Jupiter's moons yourself, even through binoculars? And who should The Sleepy Biographer tell next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "The Gospel of John for Sleep",
+    "go_live": "2027-01-06T00:00:00Z",
+    "text": "Welcome, and goodnight. 🌙 This one is full of small quiet moments: six stone jars filled to the brim, a visitor in the night, a woman leaving her water jar at the well, two words at Bethany, and breakfast by a fire on the beach. Which moment stays with you? And which Bible story should Lamplight Scripture tell next?",
+    "done": false
   }
 ]
