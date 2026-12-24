@@ -1,0 +1,22 @@
+{
+  "text": "",
+  "created_at": "2026-12-24T03:18:23+00:00",
+  "platforms": [
+    "facebook"
+  ],
+  "facebook": {
+    "caption": "𝟭𝟭𝟳 𝗚𝗘𝗡𝗗 𝗕𝗔𝗔𝗞𝗜! 😳🏏\n\n👉 Bangladesh Women 162 all out\n👉 NZ Women 163/5, sirf 30.3 over mein\n👉 Melie Kerr 68 off 67, series 3-0\n\nKya Bangladesh is tarah ke chase rok sakti thi? Aapki kya raay hai?\n\n#CricketKiBaat #WomensCricket #NZvBAN",
+    "first_comment": "Aisi hi daily cricket updates ke liye Cricket Ki Baat ko Follow karo 🔔",
+    "video": "2026-12-24-morning-reel.mp4"
+  },
+  "instagram": {
+    "first_comment": "Roz ka cricket dose: @realcricketkibaat 🔥"
+  },
+  "sources": [
+    "https://tob.news/new-zealand-complete-3-0-wodi-series-sweep-over-bangladesh/",
+    "pattern: player-name + number hook reel"
+  ],
+  "posted_at": "2026-12-24T08:49:20.718955+05:30",
+  "facebook_url": "https://www.facebook.com/reel/1001981476041218",
+  "instagram_url": "https://www.instagram.com/reel/DhUOGLfQDhx/"
+}
