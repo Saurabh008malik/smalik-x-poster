@@ -2607,7 +2607,9 @@
     "video_id": "WFy0QpZw7ww",
     "posted_at": "2026-12-24T01:36:50+00:00",
     "long_url": "https://youtu.be/qhyRXECr3XU",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "qhyRXECr3XU"
   },
   {
     "id": "lamplight-42",
@@ -2759,7 +2761,9 @@
     "video_id": "XatwyGg8BzE",
     "posted_at": "2026-12-24T01:36:59+00:00",
     "long_url": "https://youtu.be/44Z7e4HlDmw",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true,
+    "related_video_id": "44Z7e4HlDmw"
   },
   {
     "id": "sleepy-44",
