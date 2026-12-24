@@ -1,0 +1,13 @@
+{
+ "text": "𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: The AI voice race, per CNBC\n→ OpenAI: Skydive, voice control of your computer\n→ Anthropic: \"Quick write\" beta, talk instead of type\n→ Meta: Muse Realtime Voice model\n→ Gartner: AI handles under 10% of enterprise voice chats today",
+ "image": "inf-2026-12-23-2000.png",
+ "created_at": "2026-12-24T01:28:50+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2135910558293512451",
+ "posted_at": "2026-12-24T01:28:59.460961+00:00",
+ "confirmed_live": true
+}
