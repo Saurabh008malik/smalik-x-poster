@@ -1,0 +1,13 @@
+{
+ "text": "𝗔𝗜 𝗧𝗢𝗢𝗟: To-do app Things now works with ChatGPT and Claude\n→ MCP support is in public beta; update to Things 3.26\n→ Local server (Mac): AI gets full access to your Things data\n→ Cloud server: mobile AI apps can add and edit to-dos, not read them",
+ "image": "inf-2026-12-24-1315.png",
+ "created_at": "2026-12-24T18:19:43+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2136164960581357906",
+ "posted_at": "2026-12-24T18:19:53.637351+00:00",
+ "confirmed_live": true
+}
