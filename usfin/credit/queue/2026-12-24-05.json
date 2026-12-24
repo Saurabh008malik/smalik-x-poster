@@ -1,0 +1,22 @@
+{
+  "caption": "Your credit report is free every week. 🧾\n\nAnnualCreditReport.com gives you your reports at $0. In 2027, the most a bureau can charge when you're NOT entitled to a free one is $16.50 (up from $16.00).\n\nSame report, very different price. Know which door you're walking through.\n\nWhen did you last read your own report line by line?",
+  "first_comment": "Found anything odd on your report? What was it? 👇",
+  "sources": [
+    "https://www.acainternational.org/news/cfpb-releases-fcra-disclosure-fees-for-2027/",
+    "https://public-inspection.federalregister.gov/2026-25161.pdf",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Send this to someone who pays for credit monitoring. @creditscoretruths"
+  },
+  "card": {
+    "big": "$16.50",
+    "kicker": "CARD TRAP",
+    "headline": "The most a bureau can charge for your report in <em>2027</em>",
+    "sub": "Free weekly reports: $0",
+    "theme": "green",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-24-05.mp4",
+  "publish_at": "2026-12-24T22:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Early late payments just hit their highest level in 13 months. 📈\n\nVantageScore's November data: 30–59 days past due rose across every credit tier compared with a year ago. The average VantageScore 4.0 held at 701.\n\nA missed payment is easiest to fix when it's only a few days old.\n\nDo you have autopay on at least the minimum for every card?",
+  "first_comment": "Do you set reminders or autopay for your bills? What works for you? 👇",
+  "sources": [
+    "https://vantagescore.com/resources/knowledge-center/press_releases/vantagescore-creditgauge-november-2026-early-stage-delinquencies-rising-even-as-consumers-hold-steady",
+    "pattern: news explainer"
+  ],
+  "instagram": {
+    "first_comment": "What's your trick for never missing a due date? @creditscoretruths"
+  },
+  "card": {
+    "big": "701",
+    "kicker": "NEWS",
+    "headline": "Early late payments hit a <em>13-month high</em>",
+    "sub": "Average VantageScore 4.0 held at 701",
+    "theme": "blue",
+    "source": "Source: VantageScore CreditGauge, Nov 2026"
+  },
+  "image": "2026-12-24-02.jpg",
+  "publish_at": "2026-12-24T12:00:00+00:00"
+}

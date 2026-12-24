@@ -1,0 +1,22 @@
+{
+  "caption": "Connecticut just finished erasing medical debt. 🏥\n\n$637 million for more than 326,000 residents over five rounds, with the nonprofit Undue Medical Debt. Nobody had to apply.\n\nIf you have medical bills, ask for an itemized bill and check your report for errors.\n\nHas a medical bill ever surprised you?",
+  "first_comment": "Did you know you can ask for an itemized bill? Have you ever? 👇",
+  "sources": [
+    "https://ctmirror.org/2026/12/10/ct-canceled-637m-in-medical-debt-for-over-300000-residents/",
+    "https://acainternational.org/news/connecticut-wraps-medical-debt-buyback-as-states-and-counties-expand-relief-efforts/",
+    "pattern: news explainer"
+  ],
+  "instagram": {
+    "first_comment": "Worth a share with anyone buried in medical bills. @creditscoretruths"
+  },
+  "card": {
+    "big": "$637M",
+    "kicker": "NEWS",
+    "headline": "Connecticut erased <em>medical debt</em> for 326,000 residents",
+    "sub": "No application needed",
+    "theme": "blue",
+    "source": "Source: CT Mirror"
+  },
+  "image": "2026-12-24-08.jpg",
+  "publish_at": "2026-12-24T18:00:00+00:00"
+}

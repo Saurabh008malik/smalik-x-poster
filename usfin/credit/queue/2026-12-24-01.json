@@ -1,0 +1,21 @@
+{
+  "caption": "9.8 million Americans were in default on federal student loans at the end of September. 😳\n\nThat's about $250 billion owed, and default shows up on credit reports.\n\nIf you're behind, the Education Department's loan servicer or studentaid.gov is the place to look at options (check your own situation).\n\nDid anyone in your family see this coming, or did it sneak up?",
+  "first_comment": "If you've dealt with student loan default or know someone who has, what was the hardest part? 👇",
+  "sources": [
+    "https://thecollegeinvestor.com/93433/student-loan-defaults-hit-record-9-8-million/",
+    "https://stateline.org/2026/11/12/collections-are-coming-for-millions-of-student-loans-in-default/",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Which part of student loans confuses you most? Tell us — @creditscoretruths"
+  },
+  "card": {
+    "big": "9.8M",
+    "kicker": "DEBT REALITY",
+    "headline": "Americans in <em>default</em> on federal student loans",
+    "sub": "About $250B owed as of Sept 30",
+    "theme": "red"
+  },
+  "video": "2026-12-24-01.mp4",
+  "publish_at": "2026-12-24T15:00:00+00:00"
+}

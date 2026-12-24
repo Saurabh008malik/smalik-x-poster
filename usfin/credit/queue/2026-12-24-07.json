@@ -1,0 +1,22 @@
+{
+  "caption": "5.0% of all US household debt is in some stage of delinquency. 📉\n\nThat's the New York Fed's Q3 number, the highest since 2016, on $19.1 trillion total.\n\nIt's about lots of ordinary bills slipping, not one big thing.\n\nWhich bill feels heaviest for you right now?",
+  "first_comment": "Which bill has gone up the most for you this year? 👇",
+  "sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "https://pro.thestreet.com/market-commentary/household-debt-jumps-the-most-since-2022-delinquencies-climb-to-highest-since-2016",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Sound familiar? @creditscoretruths"
+  },
+  "card": {
+    "big": "5.0%",
+    "kicker": "DEBT REALITY",
+    "headline": "Of household debt is <em>delinquent</em>, the most since 2016",
+    "sub": "On $19.1 trillion total",
+    "theme": "red",
+    "source": "Source: NY Fed Q3 2026"
+  },
+  "video": "2026-12-24-07.mp4",
+  "publish_at": "2026-12-25T01:00:00+00:00"
+}
