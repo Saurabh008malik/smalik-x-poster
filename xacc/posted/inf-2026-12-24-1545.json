@@ -1,0 +1,14 @@
+{
+ "text": "𝗪𝗔𝗧𝗖𝗛 𝗧𝗛𝗜𝗦 𝗪𝗘𝗘𝗞: AI dates before Jan 3\n→ Jan 1: NY's RAISE Act starts; Trump's chip bill deadline, reportedly\n→ Jan 3: Claude's doubled paid-plan limits end\n→ Any day: OpenAI's full EIM1 report, due \"within days\"",
+ "image": "inf-2026-12-24-1545.png",
+ "created_at": "2026-12-24T21:19:15+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+  "https://aiweekly.co/alerts/anthropic-doubles-claude-usage-for-paid-plans-through-january-3-with-free"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2136210131809341932",
+ "posted_at": "2026-12-24T21:19:23.338871+00:00",
+ "confirmed_live": true
+}
