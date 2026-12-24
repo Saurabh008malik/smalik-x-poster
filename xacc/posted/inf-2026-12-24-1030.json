@@ -1,0 +1,15 @@
+{
+ "text": "𝗝𝗨𝗦𝗧 𝗜𝗡: Ivanti's cloud ITSM is still offline after an AI-assisted attack\n→ Attackers reached a database of customer integration credentials\n→ Ivanti blames automated AI tools; no zero-day believed\n→ No restore date reported",
+ "image": "inf-2026-12-24-1030.png",
+ "created_at": "2026-12-24T16:04:49+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+  "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+  "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2136131009078870384",
+ "posted_at": "2026-12-24T16:04:59.107403+00:00",
+ "confirmed_live": true
+}
