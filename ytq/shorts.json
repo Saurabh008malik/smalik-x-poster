@@ -2601,8 +2601,13 @@
     ],
     "hook": "Shepherds in the Night",
     "source": "nativity ch9",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "The First Christmas: The Nativity Story from Luke and Matthew | Bible Stories for Sleep",
+    "video_id": "WFy0QpZw7ww",
+    "posted_at": "2026-12-24T01:36:50+00:00",
+    "long_url": "https://youtu.be/qhyRXECr3XU",
+    "comment_done": true
   },
   {
     "id": "lamplight-42",
@@ -2749,7 +2754,12 @@
     "hook": "At eleven, she translated a whole book",
     "source": "elizabeth ch3",
     "format": "anim-v3",
-    "done": false
+    "done": true,
+    "long_title": "Elizabeth I: From the Tower to the Throne | Biography for Sleep",
+    "video_id": "XatwyGg8BzE",
+    "posted_at": "2026-12-24T01:36:59+00:00",
+    "long_url": "https://youtu.be/44Z7e4HlDmw",
+    "comment_done": true
   },
   {
     "id": "sleepy-44",
