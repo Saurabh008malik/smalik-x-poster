@@ -1,4 +1,4 @@
-<!-- generated_at: 2026-12-24T11:56:45.848552+00:00 -->
+<!-- generated_at: 2026-12-24T19:14:44.132079+00:00 -->
 # X performance - smalik (last 10 days, 100 posts read)
 
 Average per post: 61 impressions, 0.1 interactions (likes + replies + reposts + quotes + bookmarks).
@@ -14,28 +14,28 @@ Average per post: 61 impressions, 0.1 interactions (likes + replies + reposts + 
 - 147 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗦𝗔 𝗦𝗟𝗜𝗗𝗘 𝗧𝗢 𝟭𝟭𝟬/𝟴! 🔥🏏
 
 ## Weakest posts - do NOT repeat these angles or formats
-- 11 imp | 0 interactions | 𝗧𝟮𝟬𝗜 𝗦𝗘𝗥𝗜𝗘𝗦 𝗡𝗘𝗫𝗧! 🇮🇳🏏
-- 10 imp | 0 interactions | 𝗖𝗨𝗧𝗧𝗔𝗖𝗞 𝗥𝗘𝗖𝗢𝗥𝗗 𝗖𝗛𝗘𝗖𝗞! 🇮🇳🏏
+- 13 imp | 0 interactions | 𝗙𝗥𝗔𝗦𝗘𝗥-𝗠𝗖𝗚𝗨𝗥𝗞 𝟭𝟯𝟲! 🔥🏏
+- 12 imp | 0 interactions | 𝗝𝗔𝗜𝗦𝗪𝗔𝗟 𝟭𝟲𝟲* & 𝗠𝗨𝗦𝗛𝗘𝗥 𝟭𝟯𝟵*! 🔥🏏
 - 9 imp | 0 interactions | 𝗪𝗛𝗜𝗧𝗘 𝗙𝗘𝗥𝗡𝗦 𝗦𝗪𝗘𝗘𝗣! 🏏🇳🇿
 - 8 imp | 0 interactions | 𝗦𝗧𝗢𝗞𝗘𝗦 𝗜𝗦 𝗞𝗞𝗥 𝗖𝗔𝗣𝗧𝗔𝗜𝗡! 🟣🏏
 
 ## By format (average impressions / interactions per post)
-- question / poll: 86 posts, 65 imp, 0.1 interactions
-- other news / text: 14 posts, 37 imp, 0.0 interactions
+- question / poll: 87 posts, 65 imp, 0.1 interactions
+- other news / text: 13 posts, 35 imp, 0.0 interactions
 - with card image: 100 posts, 61 imp, 0.1 interactions
 
 ## By hour (account local time, UTC+5h)
 - 13:00: 8 posts, 80 imp, 0.0 interactions
-- 20:00: 8 posts, 74 imp, 0.0 interactions
-- 04:00: 8 posts, 72 imp, 0.2 interactions
+- 20:00: 8 posts, 76 imp, 0.0 interactions
 - 17:00: 9 posts, 70 imp, 0.1 interactions
-- 02:00: 9 posts, 67 imp, 0.1 interactions
-- 19:00: 8 posts, 64 imp, 0.1 interactions
-- 23:00: 7 posts, 61 imp, 0.0 interactions
+- 02:00: 9 posts, 70 imp, 0.1 interactions
+- 04:00: 9 posts, 68 imp, 0.2 interactions
+- 19:00: 8 posts, 65 imp, 0.1 interactions
+- 23:00: 7 posts, 61 imp, 0.1 interactions
 - 16:00: 9 posts, 55 imp, 0.0 interactions
-- 14:00: 16 posts, 52 imp, 0.1 interactions
-- 22:00: 9 posts, 45 imp, 0.1 interactions
-- 01:00: 8 posts, 42 imp, 0.0 interactions
+- 14:00: 16 posts, 53 imp, 0.1 interactions
+- 22:00: 8 posts, 48 imp, 0.1 interactions
+- 01:00: 8 posts, 41 imp, 0.0 interactions
 - 00:00: 1 posts, 22 imp, 0.0 interactions
 
 How to use: keep the account's rules, but lean toward the formats, hooks and topics at the top of this file and away from the weakest. Never copy a post; repeat the pattern with new facts. Small samples (under ~5 posts per group) are hints, not proof.

@@ -1,4 +1,4 @@
-<!-- generated_at: 2026-12-24T11:56:46.282346+00:00 -->
+<!-- generated_at: 2026-12-24T19:14:44.484009+00:00 -->
 # X performance - wsp (last 10 days, 100 posts read)
 
 Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
@@ -14,10 +14,10 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 - 9 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: $RIVN jumps about 10% Monday on autonomy optimism and a broad...
 
 ## Weakest posts - do NOT repeat these angles or formats
+- 0 imp | 0 interactions | 𝗗𝗔𝗧𝗔: The Philly Fed factory index came in at 2.3 in December vs 12.0 ...
 - 0 imp | 0 interactions | 𝗠𝗢𝗥𝗧𝗚𝗔𝗚𝗘 𝗥𝗔𝗧𝗘𝗦: The average 30-year fixed rate slips to 7.15% from 7.2...
 - 0 imp | 0 interactions | 𝗧𝗛𝗘 𝗘𝗖𝗕: Europe's central bank raises its deposit rate a quarter point...
 - 0 imp | 0 interactions | 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bank of England holds Bank Rate at 4% in a 5-4 vote, per UK ...
-- 0 imp | 0 interactions | 𝗪𝗘𝗘𝗞 𝗔𝗛𝗘𝗔𝗗: Micron ($MU) reports fiscal Q1 Thursday, Dec. 17, after th...
 
 ## By format (average impressions / interactions per post)
 - other news / text: 91 posts, 3 imp, 0.0 interactions
@@ -28,20 +28,20 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 
 ## By hour (account local time, UTC-5h)
 - 20:00: 3 posts, 14 imp, 0.0 interactions
-- 07:00: 9 posts, 5 imp, 0.0 interactions
-- 15:00: 12 posts, 5 imp, 0.0 interactions
-- 19:00: 8 posts, 4 imp, 0.0 interactions
+- 15:00: 10 posts, 5 imp, 0.0 interactions
+- 19:00: 7 posts, 4 imp, 0.0 interactions
+- 07:00: 11 posts, 4 imp, 0.0 interactions
 - 21:00: 2 posts, 4 imp, 0.0 interactions
 - 22:00: 4 posts, 3 imp, 0.0 interactions
-- 18:00: 6 posts, 2 imp, 0.0 interactions
-- 09:00: 8 posts, 2 imp, 0.0 interactions
-- 13:00: 6 posts, 2 imp, 0.0 interactions
+- 09:00: 9 posts, 2 imp, 0.0 interactions
+- 18:00: 5 posts, 2 imp, 0.0 interactions
 - 14:00: 2 posts, 2 imp, 0.0 interactions
 - 17:00: 5 posts, 1 imp, 0.0 interactions
 - 11:00: 8 posts, 1 imp, 0.0 interactions
-- 10:00: 11 posts, 1 imp, 0.0 interactions
 - 12:00: 6 posts, 1 imp, 0.0 interactions
+- 10:00: 13 posts, 1 imp, 0.0 interactions
+- 13:00: 6 posts, 1 imp, 0.0 interactions
 - 08:00: 2 posts, 1 imp, 0.0 interactions
-- 16:00: 8 posts, 1 imp, 0.0 interactions
+- 16:00: 7 posts, 1 imp, 0.0 interactions
 
 How to use: keep the account's rules, but lean toward the formats, hooks and topics at the top of this file and away from the weakest. Never copy a post; repeat the pattern with new facts. Small samples (under ~5 posts per group) are hints, not proof.
