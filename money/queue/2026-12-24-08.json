@@ -1,0 +1,14 @@
+{
+  "caption": "Prices dipped in November. 🛒 Your costs probably didn't.\nThe BLS says consumer prices fell 0.1% for the month, mostly because gas dropped. But over the full year, prices are still up 3.7%.\nA monthly dip isn't the same as prices coming back down.\nWhich bill felt the least relief to you this year?",
+  "first_comment": "Which price do you wish would drop next? 👇",
+  "sources": [
+    "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+    "pattern: new test (news explainer)"
+  ],
+  "instagram": {
+    "first_comment": "A dip is not a drop. Follow @paychecktruths for more."
+  },
+  "image": "2026-12-24-08.jpg",
+  "publish_at": "2026-12-24T18:00:00+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "caption": "121 million Americans are traveling this holiday stretch. ✈️🚗\nMost are driving, but AAA says airfare is up 14% from last year, around $1,000 for an average domestic round trip.\nThe trip is the easy part. The bill is what shows up in January.\nDid you drive or fly this year, and was it worth the price?",
+  "first_comment": "What was the most expensive part of getting home this year? 👇",
+  "sources": [
+    "https://www.kctv5.com/2026/12/09/more-than-120-million-americans-travel-over-year-end-holidays/",
+    "https://aashtojournal.transportation.org/aaa-121-5-million-to-travel-for-year-end-holidays/",
+    "pattern: new test (news explainer)"
+  ],
+  "instagram": {
+    "first_comment": "Travel bills hit in January. Follow @paychecktruths for more."
+  },
+  "image": "2026-12-24-02.jpg",
+  "publish_at": "2026-12-24T12:00:00+00:00"
+}
