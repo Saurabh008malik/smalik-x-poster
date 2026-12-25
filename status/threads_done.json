@@ -1192,8 +1192,10 @@
   "credit/2026-12-24-08.json",
   "credit/2026-12-25-01.json",
   "credit/2026-12-25-02.json",
+  "credit/2026-12-25-03.json",
   "credit/2026-12-25-04.json",
   "credit/2026-12-25-06.json",
+  "credit/2026-12-25-08.json",
   "paycheck/2026-10-25-02.json",
   "paycheck/2026-10-25-reel.json",
   "paycheck/2026-10-25-reel2.json",
@@ -1654,8 +1656,10 @@
   "paycheck/2026-12-24-08.json",
   "paycheck/2026-12-25-01.json",
   "paycheck/2026-12-25-02.json",
+  "paycheck/2026-12-25-03.json",
   "paycheck/2026-12-25-04.json",
-  "paycheck/2026-12-25-06.json"
+  "paycheck/2026-12-25-06.json",
+  "paycheck/2026-12-25-08.json"
  ],
  "log": [
   "adda|2026-12-23T12:07:35.656298+00:00",
