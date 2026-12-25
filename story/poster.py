@@ -94,7 +94,7 @@ def pages():
     out = {}
     for name, c in load("config.json")["channels"].items():
         for p in rows:
-            if (p.get("username") or "").lower() == c["page_username"].lower() or p.get("name", "").strip().lower() == c["name"].lower():
+            if (p.get("username") or "").lower() == c["page_username"].lower() or p.get("name", "").strip().lower() in (c["name"].lower(), c.get("page_name", "").lower()) or p.get("id") == c.get("page_id"):
                 SECRETS.add(p["access_token"])
                 if os.environ.get("GITHUB_ACTIONS"):
                     print(f"::add-mask::{p['access_token']}", flush=True)
