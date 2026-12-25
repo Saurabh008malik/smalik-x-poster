@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-24)
+# What performed best on this page (last 14 days, updated 2026-12-25)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 Views/reach not available yet (token lacks insights permission) — ranking uses engagement only.
@@ -13,9 +13,9 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗡𝗔𝗠𝗜𝗕𝗜𝗔 𝗡𝗘 𝗠𝗔𝗔𝗥𝗜 𝟯𝟵𝟭/𝟱! 🏏🔥 | 2026-12-10-evening
-- [reel] score 0.0 | 𝟮𝟰𝟬 𝗥𝗨𝗡 𝗞𝗘 𝗠𝗔𝗥𝗚𝗜𝗡 𝗦𝗘 𝗝𝗘𝗘𝗧! 😳🔥 | 2026-12-10-evening-reel
-- [card] score 0.0 | 𝗛𝗔𝗥𝗠𝗔𝗡𝗣𝗥𝗘𝗘𝗧 𝗞𝗔 𝗣𝗔𝗛𝗟𝗔 𝗧𝗘𝗦𝗧 𝗦𝗛𝗔𝗧𝗔𝗞! 💯🇮🇳 | 2026-12-10-flash-2100
+- [card] score 0.0 | 𝗛𝗘𝗥𝗠𝗔𝗡𝗡 𝗡𝗘 𝗣𝗛𝗔𝗗 𝗗𝗜𝗬𝗔! 🔥🇿🇦 | 2026-12-11-evening
+- [reel] score 0.0 | 𝗛𝗘𝗥𝗠𝗔𝗡𝗡 𝗞𝗔 𝟴𝟮! 😳🔥 | 2026-12-11-evening-reel
+- [card] score 0.0 | 𝗡𝗜𝗖𝗛𝗢𝗟𝗟𝗦 𝗦𝗘𝗡𝗘𝗖𝗜𝗘𝗦 𝗞𝗘 𝗞𝗔𝗥𝗘𝗘𝗕! 🏏🇳🇿 | 2026-12-11-flash-0900
 
 ## Average score by format
 
