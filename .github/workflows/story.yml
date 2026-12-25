@@ -1,0 +1,113 @@
+name: Story channels - Facebook and Instagram (Laltain, Sleepy, Lamplight)
+
+on:
+  schedule:
+    - cron: "12,42 * * * *"      # backup only; the watchdog starts this about every 30 minutes
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "run = post what is due; check = test the key, posts nothing; report = views and comments; test = pretend run"
+        default: "run"
+        type: choice
+        options: ["run", "check", "report", "test"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: story
+  cancel-in-progress: false
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      # 19 Dec 2026: GitHub itself sometimes fails for a few minutes (503 / cannot connect). The checkout is
+      # tried up to 3 times with waits, so a short GitHub hiccup no longer fails the run or skips a post.
+      - id: checkout1
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          # 23 Dec 2026: always the newest main. Without this a run that waited for another run used an old copy of the
+          # repo, did not see the post that had just gone out, and posted it a second time.
+          ref: main
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+          fetch-depth: 1
+          persist-credentials: true
+      - name: GitHub hiccup - wait, then try the checkout again
+        if: steps.checkout1.outcome == 'failure'
+        run: sleep 120
+      - id: checkout2
+        if: steps.checkout1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+          fetch-depth: 1
+          persist-credentials: true
+      - name: GitHub still down - wait longer, then a last checkout try
+        if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        run: sleep 240
+      - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Anything due?
+        id: d
+        run: |
+          pip install -q requests pillow
+          N=$(python story/poster.py due)
+          echo "due=$N" >> "$GITHUB_OUTPUT"
+          echo "Due: $N"
+
+      - name: Video tools
+        if: inputs.action == 'test' || (steps.d.outputs.due != '0' && (inputs.action == 'run' || github.event_name == 'schedule'))
+        run: command -v ffmpeg >/dev/null || bash tools/get_ffmpeg.sh
+
+      - name: Pretend run (nothing is posted)
+        if: inputs.action == 'test'
+        run: python story/test_story.py
+
+      - name: Check or report (posts nothing)
+        if: inputs.action == 'check' || inputs.action == 'report'
+        env:
+          STORY_META_TOKEN: ${{ secrets.STORY_META_TOKEN }}
+        run: python story/poster.py ${{ inputs.action }}
+
+      - name: Post
+        if: steps.d.outputs.due != '0' && (inputs.action == 'run' || github.event_name == 'schedule')
+        env:
+          STORY_META_TOKEN: ${{ secrets.STORY_META_TOKEN }}
+        run: python story/poster.py run
+
+      - name: Save
+        if: always() && (steps.d.outputs.due != '0' || inputs.action == 'check' || inputs.action == 'report')
+        run: |
+          rm -rf story/work
+          git config user.name "story-bot"; git config user.email "actions@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
+          for f in story/state.json status/story_check.md status/story.md; do [ -e "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -qm "Story channels: update"
+          for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push -q origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD
