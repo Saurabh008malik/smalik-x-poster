@@ -1,7 +1,7 @@
 name: X accounts - Wall St Pulse + The Inference (fresh news only)
 
 # Each run fills only the current slot (at most 45 min late) of each account, researched fresh by Claude at that moment; older missed slots are cancelled (rule 30 Nov 2026).
-# Slots, ramp-up (4 -> 8 -> 12 -> 16 posts a day) and time zones: xacc/accounts.json. Rules: xacc/PROMPT-wsp.md, xacc/PROMPT-inf.md.
+# Slots (5 posts a day since 26 Dec 2026, 2 at weekends) and time zones: xacc/accounts.json. Rules: xacc/PROMPT-wsp.md, xacc/PROMPT-inf.md.
 # Main triggers: cron-job.org (one job per account, every 30 min). GitHub's own timers below are only a backup.
 # A slot gets up to 3 tries; the 3rd try, or the last try inside the 45 min window, falls back to a question post so a slot is never empty.
 on:
@@ -116,6 +116,7 @@ jobs:
             Read xacc/PROMPT-${{ matrix.account }}.md in the repository and follow it exactly.
             DATE (account's local date) = ${{ steps.s.outputs.date }}
             KEY (local HHMM) = ${{ steps.s.outputs.key }}
+            FORMAT = ${{ steps.s.outputs.format }} (card, roundup or video; see "Rule 0" in the prompt file)
             Write the file xacc/queue/${{ matrix.account }}-${{ steps.s.outputs.date }}-${{ steps.s.outputs.key }}.json
             LAST_CHANCE = ${{ steps.s.outputs.last }}
             If LAST_CHANCE is yes, this slot is lost unless you write a post now. Follow every rule in the prompt file, but do not stop at
@@ -139,6 +140,7 @@ jobs:
             Read xacc/PROMPT-${{ matrix.account }}.md in the repository and follow it exactly.
             DATE (account's local date) = ${{ steps.s.outputs.date }}
             KEY (local HHMM) = ${{ steps.s.outputs.key }}
+            FORMAT = ${{ steps.s.outputs.format }} (card, roundup or video; see "Rule 0" in the prompt file)
             Write the file xacc/queue/${{ matrix.account }}-${{ steps.s.outputs.date }}-${{ steps.s.outputs.key }}.json
             LAST_CHANCE = ${{ steps.s.outputs.last }}
             If LAST_CHANCE is yes, this slot is lost unless you write a post now. Follow every rule in the prompt file, but do not stop at

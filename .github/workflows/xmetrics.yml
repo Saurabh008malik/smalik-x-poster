@@ -2,7 +2,7 @@ name: X performance tracker (what worked)
 
 # Reads impressions / likes / replies / reposts / saves for our recent X posts (all three accounts) and writes status/perf-x-*.md.
 # The post-writing prompts read these files, so the formats, hooks, topics and times that perform best get repeated (rule 13 Nov 2026).
-# Cost: about $0.001 per post read, refreshed every 4 hours at most.
+# Cost: $0.005 per post, each post read once when it is 2 days old (26 Dec 2026).
 on:
   schedule:
     - cron: "40 */4 * * *"
@@ -86,7 +86,7 @@ jobs:
         run: |
           git config user.name "xmetrics-bot"; git config user.email "actions@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
-          git add -A status/perf-x-*.md 2>/dev/null || true
+          git add -A status/perf-x-*.md status/x-metrics.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -qm "X metrics: what worked"
           for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push -q origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD

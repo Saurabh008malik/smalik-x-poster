@@ -1,5 +1,5 @@
 {
-  "_note": "Two automated US X accounts (13 Nov 2026): Wall St Pulse (wsp) and The Inference (inf, replaced Bollywood Ki Baat the same day). Slots are listed in priority order: the first N are used, N comes from the ramp (posts/day by days since go_live). Slot times are HH:MM in the account's tz. go_live is set when the account's token is connected (xauth.yml). Weekends use weekend_factor x N.",
+  "_note": "Two automated US X accounts (13 Nov 2026): Wall St Pulse (wsp) and The Inference (inf, replaced Bollywood Ki Baat the same day). Slots are listed in priority order: the first N are used, N comes from the ramp (posts/day by days since go_live). Slot times are HH:MM in the account's tz. go_live is set when the account's token is connected (xauth.yml). Weekends use weekend_factor x N. 26 Dec 2026 (his yes): 5 posts a day. week_slots / weekend_slots win over ramp + slots; delete them to go back to 16. formats says what a slot is: video (a card until video.json switches the account on), roundup or card.",
   "wsp": {
     "name": "Wall St Pulse",
     "handle": "WallStPulseHQ",
@@ -43,7 +43,26 @@
       "20:30",
       "21:45",
       "18:00"
-    ]
+    ],
+    "week_slots": [
+      "08:30",
+      "11:00",
+      "13:30",
+      "16:30",
+      "19:00"
+    ],
+    "weekend_slots": [
+      "10:30",
+      "17:00"
+    ],
+    "formats": {
+      "0830": "video",
+      "1630": "video"
+    },
+    "weekend_formats": {
+      "1030": "video"
+    },
+    "slots_from": "2026-12-26"
   },
   "inf": {
     "name": "The Inference",
@@ -88,7 +107,27 @@
       "21:15",
       "22:30",
       "19:30"
-    ]
+    ],
+    "week_slots": [
+      "08:15",
+      "12:00",
+      "14:30",
+      "17:30",
+      "20:00"
+    ],
+    "weekend_slots": [
+      "11:00",
+      "17:30"
+    ],
+    "formats": {
+      "1200": "video",
+      "1730": "video",
+      "2000": "roundup"
+    },
+    "weekend_formats": {
+      "1100": "video"
+    },
+    "slots_from": "2026-12-26"
   },
   "smk": {
     "_note": "Only for connecting @Smalik_wc to the X app (xauth.yml, account = smk). Posting is done by poster.py, not xacc/run.py.",

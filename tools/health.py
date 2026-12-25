@@ -117,6 +117,9 @@ def main():
         c = cfg[a]; tz = dt.timezone(dt.timedelta(minutes=c["tz_offset_minutes"]))
 
         def times(day, c=c):
+            fixed = c.get("weekend_slots" if day.weekday() >= 5 else "week_slots")
+            if fixed and str(day) >= c.get("slots_from", ""):
+                return sorted(fixed)
             days = (day - dt.date.fromisoformat(c["go_live"])).days
             n = next(n for d, n in c["ramp"] if days < d)
             if day.weekday() >= 5:

@@ -29,7 +29,7 @@ Q, POSTED, FAILED, DRAFTS, TOK = (ROOT / d for d in ("queue", "posted", "failed"
 API = "https://api.x.com"
 WINDOW_MIN = 45        # a slot can be filled for this long, then it is cancelled
 RETRY_GAP_MIN = 20     # two timers may call within minutes: never try the same slot twice that quickly
-MAX_QUESTIONS_A_DAY = 3  # question posts are at most about 1 in 6 posts (same rule as in the PROMPT files; X policy: no filler spam)
+MAX_QUESTIONS_A_DAY = 1  # question posts are at most 1 in 5 posts (same rule as in the PROMPT files; X policy: no filler spam)
 
 
 def out(**kv):
@@ -51,17 +51,28 @@ def active_slots(acct, today):
     days = (today - dt.date.fromisoformat(c["go_live"])).days
     if days < 0:
         return []
+    fixed = c.get("weekend_slots" if today.weekday() >= 5 else "week_slots")
+    if fixed and str(today) >= c.get("slots_from", ""):   # 26 Dec 2026: fewer, better posts
+        return sorted(fixed)
     n = next(n for d, n in c["ramp"] if days < d)
     if today.weekday() >= 5:
         n = max(2, round(n * c.get("weekend_factor", 1)))
     return sorted(c["slots"][:n])
 
 
+def slot_format(acct, day, key):
+    """video | roundup | card. A video slot is a normal card until xacc/video.json switches this account on."""
+    c = CFG[acct]
+    f = c.get("weekend_formats" if day.weekday() >= 5 else "formats", {}).get(key, "card")
+    on = json.loads((ROOT / "video.json").read_text()).get(acct) is True if (ROOT / "video.json").exists() else False
+    return "card" if f == "video" and not on else f
+
+
 def slot(acct, dry=False):
     now = now_local(acct)
     date = now.strftime("%Y-%m-%d")
     if dry:
-        return out(date=date, key=now.strftime("%H%M"), skip="no", dry="true", **{"try": 1})
+        return out(date=date, key=now.strftime("%H%M"), skip="no", dry="true", format=os.environ.get("DRY_FORMAT") or "card", **{"try": 1})
     nowm = now.hour * 60 + now.minute
     # Rule (30 Nov 2026): X posts what is trending NOW. Only the current slot (at most 45 min old) is filled;
     # slots missed while posting was down are cancelled, never posted late or back-to-back.
@@ -99,7 +110,7 @@ def slot(acct, dry=False):
         # last=yes when this is the last run that can still fill the slot: the next run (about 30 min later) would be past
         # the window, or the next slot has started by then (10:30 and 11:00 are only 30 min apart, 23 Dec 2026).
         last = "yes" if (age + 30 > WINDOW_MIN or nowm + 30 >= following) else "no"
-        return out(date=date, key=key, skip="no", dry="false", last=last, **{"try": tries + 1})
+        return out(date=date, key=key, skip="no", dry="false", last=last, format=slot_format(acct, now.date(), key), **{"try": tries + 1})
     reason = "account not live yet (no token)" if not CFG[acct].get("go_live") else "every due slot is posted"
     print("Nothing to do:", reason)
     out(date=date, key="", skip="yes", dry="false", last="no", **{"try": 0})
