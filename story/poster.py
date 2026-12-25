@@ -373,6 +373,13 @@ def check():
         ig = p and p["ig_username"]
         L.append(f"{'✅' if p else '❌'} {c['name']}: Facebook {'reached' if p else 'not reached'}, Instagram "
                  + (f"✅ @{ig}" if p and (ig or "").lower() == c["ig_username"] else f"❌ {'wrong account @' + ig if ig else 'not linked'}"))
+        if p and p["ig"]:   # is the profile complete? (read only)
+            try:
+                f = call("GET", p["ig"], p["token"], "Read the profile", params={"fields": "biography,profile_picture_url,media_count"})
+                L.append(f"   profile: picture {'yes' if f.get('profile_picture_url') else 'NO'}, posts {f.get('media_count')}, bio: "
+                         + (f.get("biography") or "EMPTY").replace("\n", " / "))
+            except (Meta, requests.RequestException) as e:
+                L.append(f"   profile: could not be read ({type(e).__name__})")
     mine = [p["id"] for p in have.values()]
     others = [r for r in rows if r["id"] not in mine]
     L.append("other Pages the key reaches: " + (", ".join(sorted(f"{r.get('name')} (Instagram @{(r.get('instagram_business_account') or {}).get('username') or 'none'})" for r in others)) or "none"))
