@@ -1,0 +1,13 @@
+{
+ "text": "𝗪𝗔𝗧𝗖𝗛 𝗡𝗘𝗫𝗧: ChatGPT changes with dates\n→ Jan 5: the Legacy Read Aloud voice retires on web\n→ Jan 15: Intel Mac support ends for the ChatGPT app, Codex CLI and IDE extension\n→ Existing installs won't be disabled\nPer OpenAI's release notes",
+ "image": "inf-2026-12-25-1245.png",
+ "created_at": "2026-12-25T17:50:00+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2136519863325880377",
+ "posted_at": "2026-12-25T17:50:09.103955+00:00",
+ "confirmed_live": true
+}
