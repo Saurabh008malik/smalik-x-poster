@@ -1,47 +1,45 @@
-<!-- generated_at: 2026-12-25T19:00:05.632878+00:00 -->
-# X performance - wsp (last 10 days, 100 posts read)
+<!-- generated_at: 2026-12-25T23:58:44.086255+00:00 -->
+# X performance - wsp (last 28 days, 32 posts, each read once at 2 days old)
 
-Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
+Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
 ## Best posts (by impressions) - REPEAT these patterns: topic type, hook, format, length
 - 26 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Rare earth stocks jump on reports Beijing is considering new...
-- 18 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗙𝗧𝗘𝗥 𝗛𝗢𝗨𝗥𝗦: $LEN falls about 8% after Lennar misses Q4 estimates, per...
 - 10 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗣𝗥𝗘𝗠𝗔𝗥𝗞𝗘𝗧: Dow futures +0.4%, S&P 500 +0.1% ahead of the PCE report at...
 - 9 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: $RIVN jumps about 10% Monday on autonomy optimism and a broad...
 - 8 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦 𝗧𝗢𝗗𝗔𝗬: $PAYX reports fiscal Q2 before the open, with its call...
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗘𝗥𝗞𝗦𝗛𝗜𝗥𝗘: Berkshire Hathaway bought about 3.8M more $DAL shares last ...
 - 6 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗢𝗡𝗗𝗦: The 10-year Treasury yield climbs back above 5% for the first t...
-- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Imperial Brands' board is minded to recommend Altria and Jap...
+- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: Capital One agrees to buy Cars.com for about $993M in cash, p...
+- 4 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗪𝗔𝗧𝗖𝗛 𝗧𝗛𝗜𝗦 𝗪𝗘𝗘𝗞: Jobless claims are the next labor check after the lat...
 
 ## Weakest posts - do NOT repeat these angles or formats
-- 0 imp | 0 interactions | 𝗗𝗔𝗧𝗔: The Philly Fed factory index came in at 2.3 in December vs 12.0 ...
-- 0 imp | 0 interactions | 𝗠𝗢𝗥𝗧𝗚𝗔𝗚𝗘 𝗥𝗔𝗧𝗘𝗦: The average 30-year fixed rate slips to 7.15% from 7.2...
-- 0 imp | 0 interactions | 𝗧𝗛𝗘 𝗘𝗖𝗕: Europe's central bank raises its deposit rate a quarter point...
-- 0 imp | 0 interactions | 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bank of England holds Bank Rate at 4% in a 5-4 vote, per UK ...
+- 0 imp | 0 interactions | 𝗗𝗔𝗧𝗔: Third-quarter GDP is confirmed at 4.3% annualized, matching the ...
+- 0 imp | 0 interactions | 𝗗𝗢𝗪 𝗠𝗢𝗩𝗘𝗥𝗦: Boeing leads the Dow at Monday's close, per Aktiencheck.
+- 0 imp | 0 interactions | 𝗠𝗔𝗥𝗞𝗘𝗧 𝗖𝗟𝗢𝗦𝗘: Stocks rise for a 4th straight day to open Christmas wee...
+- 0 imp | 0 interactions | 𝗚𝗢𝗟𝗗: Spot gold was down 1.1% at $3,655 an ounce Friday, heading for a...
 
 ## By format (average impressions / interactions per post)
-- other news / text: 90 posts, 2 imp, 0.0 interactions
-- weekly recap: 3 posts, 1 imp, 0.0 interactions
-- question / poll: 7 posts, 1 imp, 0.0 interactions
-- with card image: 90 posts, 2 imp, 0.0 interactions
-- text only: 10 posts, 1 imp, 0.0 interactions
+- other news / text: 29 posts, 3 imp, 0.0 interactions
+- question / poll: 2 posts, 2 imp, 0.0 interactions
+- weekly recap: 1 posts, 0 imp, 0.0 interactions
+- with card image: 30 posts, 3 imp, 0.0 interactions
+- text only: 2 posts, 2 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
-- 20:00: 2 posts, 10 imp, 0.0 interactions
-- 15:00: 10 posts, 4 imp, 0.0 interactions
-- 07:00: 10 posts, 3 imp, 0.0 interactions
-- 22:00: 4 posts, 2 imp, 0.0 interactions
-- 21:00: 3 posts, 2 imp, 0.0 interactions
-- 19:00: 7 posts, 2 imp, 0.0 interactions
-- 09:00: 8 posts, 2 imp, 0.0 interactions
-- 18:00: 5 posts, 1 imp, 0.0 interactions
-- 17:00: 5 posts, 1 imp, 0.0 interactions
-- 10:00: 14 posts, 1 imp, 0.0 interactions
-- 11:00: 8 posts, 1 imp, 0.0 interactions
-- 08:00: 3 posts, 1 imp, 0.0 interactions
-- 13:00: 6 posts, 1 imp, 0.0 interactions
-- 16:00: 8 posts, 1 imp, 0.0 interactions
-- 12:00: 6 posts, 1 imp, 0.0 interactions
-- 14:00: 1 posts, 0 imp, 0.0 interactions
+- 22:00: 1 posts, 9 imp, 0.0 interactions
+- 15:00: 4 posts, 8 imp, 0.0 interactions
+- 21:00: 1 posts, 7 imp, 0.0 interactions
+- 07:00: 4 posts, 6 imp, 0.0 interactions
+- 13:00: 2 posts, 3 imp, 0.0 interactions
+- 09:00: 3 posts, 2 imp, 0.0 interactions
+- 10:00: 4 posts, 2 imp, 0.0 interactions
+- 17:00: 2 posts, 1 imp, 0.0 interactions
+- 11:00: 2 posts, 1 imp, 0.0 interactions
+- 19:00: 2 posts, 1 imp, 0.0 interactions
+- 08:00: 1 posts, 1 imp, 0.0 interactions
+- 18:00: 2 posts, 0 imp, 0.0 interactions
+- 12:00: 2 posts, 0 imp, 0.0 interactions
+- 16:00: 2 posts, 0 imp, 0.0 interactions
 
 How to use: keep the account's rules, but lean toward the formats, hooks and topics at the top of this file and away from the weakest. Never copy a post; repeat the pattern with new facts. Small samples (under ~5 posts per group) are hints, not proof.
