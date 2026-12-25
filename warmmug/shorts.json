@@ -592,6 +592,8 @@
     "url": "https://youtu.be/-T5jUNXU0BQ",
     "track": "First Snow Glockenspiel",
     "track_url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/84c347e0-cf9a-411f-9a5a-0c7b8d0bbcd6/25349517-41f1-4312-8df5-dae7e2bf7850.wav",
-    "start": 10
+    "start": 10,
+    "related_done": true,
+    "related_video_id": "TCCDJxhxN5I"
   }
 ]
