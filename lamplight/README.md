@@ -18,3 +18,27 @@ Same standard as sleepy/PLAYBOOK.md "Upgrade 30 Nov 2026": `tools/anim_short.py`
 - v12/: Solomon for Sleep: Wisdom, the Temple and a Time for Everything (2 Samuel 12; 1 Kings 1-11; 2 Chronicles 1, 3, 5; Proverbs; Song of Songs; Ecclesiastes; Psalms 72, 127, 4; Matthew 6, 12; 12 chapters, ~19,300 words incl. scripture, 3:03:28), slot 26 Dec 2026, video sZsh9Wq_Esw; 220 pictures from asset sets sol1-sol10 + lamplight5/isa5/psalms2-4/par7 (v12/tools/prep12.py with autocrop for prints, fallback 5% trim when autocrop cuts too much), 23 animations (maps12.py: cedars Lebanon-Joppa, incense road Saba-Jerusalem); thumbnails A/B; backup branch backup-lamplight-solomon; Shorts lamplight-60..63 (anim-v3, set sol_shorts) on feed-shorts-lamplight-14 (12-15 Jan 2027). Gotchas: Commons search often answers 'cirrussearch-too-busy' (fetch_assets.py now retries); a git worktree of main checks out research/assets (17 GB) and fills the disk, so use a separate shallow clone for work branches.
 - v13/: Jacob for Sleep: The Ladder, the Wrestling and the Road Home (Genesis 24-35 with 48:15-16 and Numbers 6:24-26; 12 chapters, ~18,600 words incl. ~4,450 WEB scripture, 2:53:41), slot 30 Dec 2026; fact-checked by a separate pass before narration (10 fixes); 215 public-domain pictures from asset sets jac1-jac7 plus sol9/psalms3 (v13/tools/prep13.py + order13.py, stereo halves cropped, Tissot sketches trimmed), 20-29 per chapter, none repeated inside a chapter; 24 animations (10 scripture cards, maps13.py: Beersheba-Haran, Gilead-Hebron); thumbnails A/B; backup branch backup-lamplight-jacob; Shorts lamplight-64..67 (anim-v3, set jac_shorts, none from the long video) on feed-shorts-lamplight-15 (16-19 Jan 2027). Gotchas: background jobs must be started with setsid nohup (plain & jobs survive, but logs only flush per chapter); Drive thumbnail upload by file reference still refused.
 - v14/: The Book of Acts for Sleep: Peter, Paul and the Road to Rome (Luke 1:1-4; Acts 1-28; Philippians 4:6-7; 12 chapters, ~20,800 words incl. scripture, 3:06:40), slot 2 Jan 2027, video zw7yUkkCOP0; 281 pictures from asset sets acts1-acts15 plus earlier landscape sets (v14/tools/prep14.py: suffix ! autocrop, % trim), 26 animations (maps14.py has reusable hand-drawn Mediterranean coastlines); thumbnails A/B; backup branch backup-lamplight-acts; Shorts lamplight-68..71 (anim-v3, set acts_shorts) on feed-shorts-lamplight-16 (20-23 Jan 2027). Gotchas: check the content of every engraving, not only its topic (two prints of the Philippi jailer with his sword had to be swapped; never show a person about to harm himself); pictures can be swapped in a finished video without a full render (swap.py: render the new clip, split with -f segment -segment_frames at the clip's first frame, concat, mux audio_final.m4a); set core.compression 0 in the backup repo (backup takes 3 min instead of 10+); Drive uploads by file reference work if the file is copied to the session scratchpad folder first; lift dark prison paintings (gamma ~0.6) before anim_short.py.
+
+## Upgrade 25 Dec 2026: make each video clearly different (long videos with a slot AFTER 6 Jan 2027 only)
+Read "Upgrade 25 Dec 2026" in sleepy/PLAYBOOK.md first: the reasons, what stays the same, the half-page `plan.md`, the opening rule, the check before upload and the log all apply here too. Do not touch any video, Short, thumbnail or queue item that is already made, queued or scheduled.
+
+What we found in v11 to v14: the same brown thumbnail with "NAME for Sleep" on the left and a painting on the right, openings built on "Hello, and welcome. Settle in...", and nearly the same goodnight.
+
+**One more YouTube rule matters here** (Help, answer 1311392, reused content): "Content that exclusively features readings of other materials that you did not originally create" can't earn. So Lamplight stays a retelling in our own words. Scripture stays about a quarter of the narration, as in Jacob (v13), always with story, place or history around it. Never make a straight reading of a book, even though such videos get views on other channels.
+
+**Shapes for Lamplight** (don't repeat one within the last three videos):
+- A. *The story in order* (the old way): at most one video in four.
+- B. *One person who was there*: the story follows someone named in the text. Only what the text says happened is told as fact; the rest is framed as "we can imagine".
+- C. *A road*: each chapter is a stop on a journey, with the land, food, weather and people of that time.
+- D. *One theme through many books*: water, bread, lamps, shepherds, night.
+- E. *Objects*: a jar, a coat, a scroll, a net.
+- F. *One night*: a single night in the Bible, told slowly from dusk to dawn.
+
+**Point of view:** one sentence that this video holds on to (example: "Ruth is a story about ordinary kindness"), respectful to every Christian tradition. Say where traditions or scholars read a passage differently, calmly and without taking a side.
+
+**Thumbnail:** choose from the five layouts in the Sleepy section, with a colour mood that fits the story. **Title:** people search "Fall Asleep to..." and the book or person. Use it on some videos, not on all.
+
+**Format log** (date | video | shape | point of view | colour | thumbnail layout)
+- up to 6 Jan 2027 | v1 to the Gospel of John | mostly A | none written down | brown | 5
+
+**To undo:** delete this section (or revert its commit).

@@ -92,3 +92,37 @@ Applies to The Sleepy Biographer AND Lamplight Scripture Shorts from now on (and
 - Commons search terms give mixed results; category jobs in the fetch-assets config ({"category": "Portraits of Ludwig van Beethoven", ...}) were much better (bee5: 121 pictures). Several Commons "jpg" files are really PNG with huge text chunks: re-save every picture as real JPEG before use (PngImagePlugin.MAX_TEXT_CHUNK).
 - Handwritten letters/manuscripts behind Short captions are unreadable: tone them down first (contrast 0.4 + sepia colorize) before anim_short.py.
 - ytq/shorts.json and ytq/comments.json use indent=2; status/yt-buffer.json uses indent=1. Keep the file's own indent when rewriting JSON.
+
+## Upgrade 25 Dec 2026: make each video clearly different (long videos with a slot AFTER 6 Jan 2027 only)
+Applies to The Sleepy Biographer; lamplight/README.md has the matching section for Lamplight Scripture. Do not touch any video, Short, thumbnail or queue item that is already made, queued or scheduled.
+
+**Why**
+- YouTube's rule (Help, answer 1311392, "Generic or repetitive content"): content that looks like it is made with a template can't earn, including "AI-generated content made with generic or unoriginal templates, giving the impression of mass production". Reviewers may look at the main theme, the most-viewed and newest videos, and titles, thumbnails and descriptions.
+- A claim by another channel, not a YouTube statement: Sleepy History Channel (75K subscribers, same kind of video) posted about a month before 25 Dec 2026 that YouTube disabled its monetization. Its post gives no reason.
+- What we found in our own videos 12 to 16: every one opens with "welcome... let your shoulders drop... Tonight we are going to follow the life of...", runs birth to death in 12 chapters of about 12 minutes, and has the same thumbnail (brown background, name on the left, portrait on the right, "BIOGRAPHY FOR SLEEP" label).
+
+**What stays exactly as it is:** voice and speed, slots, 2 long videos a week at most, 1 Short a day, length and chapter count in the job's brief, fact-checking, public-domain pictures, no invented quotes, AI disclosure on, calm pace with no jolts.
+
+**Before writing: a half-page plan (`plan.md` in the video's folder)** that names the five choices below. None of them may be the same as in the video just before, and the shape and the thumbnail layout may not repeat within the last three videos of the channel.
+
+1. **Shape** (what holds the 12 chapters together):
+   - A. *A life in order* (the old way): at most one video in four.
+   - B. *One night or one year*: start at the moment that decides everything, then go back and forward from it.
+   - C. *Places*: each chapter is a room, a house or a town the person knew.
+   - D. *Things*: each chapter starts from one real object, letter, notebook or picture.
+   - E. *People around them*: each chapter is seen through one person who left a record.
+   - F. *A normal day*: from morning to night in that time and place (for "daily life" topics).
+2. **Opening** (first 60 to 90 seconds). Start inside the subject: a sound, a place, an object, a question. The welcome comes after that, in fresh words, one or two sentences. Don't use "let your shoulders drop", "Tonight we are going to follow" or "Our story begins in" again.
+3. **Point of view.** Write one sentence that says what THIS video thinks about the person, and let the chapters build it. Example: "Galileo's real gift was patience, not genius." It must rest on the sources. Include one passage of 3 to 5 minutes on what historians still disagree about or what nobody knows, with the sources named in the narration.
+4. **Chapter pattern.** Chapters don't all do the same job or run the same length: mix long story chapters with short ones (a letter, a walk, a list of small things in a room). No fixed closing line for chapters. Write a new goodnight each time that uses something from this story.
+5. **Look.** Choose one colour mood that fits the subject (sea blue, snow, green garden, gold, night sky) for title, chapter cards and quote cards. Use one visual idea made for this video only (a map that grows, a page that fills with handwriting, a building going up), in place of the same card set every time.
+   **Thumbnail**, one of: (1) portrait close up, name across the bottom; (2) a scene or place with a small figure; (3) one object, very large; (4) two people facing each other; (5) the old layout, portrait right and name left, at most one video in four. Keep the small channel name so people still recognise it.
+
+**Title, description, first comment:** keep the person's name and the words people search ("for sleep", "fall asleep to"), but don't build every title as "Name: The ... | Biography for Sleep". Write the description's first two sentences and the first comment new each time.
+
+**Check before upload:** put the new plan, opening, chapter list and thumbnail beside the last three videos. If someone could swap the names and not notice, change it. Then add one line to the log.
+
+**Format log** (date | video | shape | point of view | colour | thumbnail layout)
+- up to 6 Jan 2027 | videos 1 to 16 | A | none written down | brown | 5
+
+**To undo:** delete this section (or revert its commit). Nothing else depends on it.
