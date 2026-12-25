@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-25T19:37:46Z (26 Dec, 1:07 AM IST)
+checked: 2026-12-25T22:38:38Z (26 Dec, 4:08 AM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
@@ -8,13 +8,13 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 
 ## X slots, last 24 hours
 - Wall St Pulse: 15 of 15 posted
-- The Inference: 14 of 15 posted; missed (IST): 25 Dec 9:00 AM
+- The Inference: 13 of 14 posted; missed (IST): 25 Dec 9:00 AM
 - @Smalik_wc: 12 of 12 posted
 
 ## Facebook and Instagram, last 24 hours
 - Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
-- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 6 Instagram; all first comments in
-- Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
+- Paycheck Truths: 2 Facebook (1 of 1 planned reels), 6 Instagram; all first comments in
+- Credit Score Truths: 2 Facebook (1 of 1 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
 - Creator Adda: 2 Facebook (2 of 2 planned reels), 4 Instagram; all first comments in
 
 ## YouTube, ready until
@@ -30,8 +30,8 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 ## Story channels (Facebook + Instagram)
 - Laltain Kahaniyan Facebook: 0 posted in 24 h, 22 videos left
 - Laltain Kahaniyan Instagram: 0 posted in 24 h, 25 videos left
-- The Sleepy Biographer Facebook: 0 posted in 24 h, 29 videos left
-- The Sleepy Biographer Instagram: 0 posted in 24 h, 29 videos left
-- Lamplight Scripture Facebook: 0 posted in 24 h, 33 videos left
-- Lamplight Scripture Instagram: 0 posted in 24 h, 33 videos left
+- The Sleepy Biographer Facebook: 1 posted in 24 h, 28 videos left
+- The Sleepy Biographer Instagram: 1 posted in 24 h, 28 videos left
+- Lamplight Scripture Facebook: 1 posted in 24 h, 32 videos left
+- Lamplight Scripture Instagram: 1 posted in 24 h, 32 videos left
 - Key good until 25 Mar 2027
