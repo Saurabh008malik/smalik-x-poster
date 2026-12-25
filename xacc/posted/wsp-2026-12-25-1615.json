@@ -1,0 +1,13 @@
+{
+ "text": "𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: What is a put-to-call ratio?\n\nIt divides put options (bets on falls or hedges) by call options (bets on rises).\n\nBelow 1: more calls. Above 1: more puts.\n\nBitcoin options on Deribit read 0.73 this week, per CryptoTicker.",
+ "image": "wsp-2026-12-25-1615.png",
+ "created_at": "2026-12-25T21:34:38+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "sources": [
+  "https://cryptoticker.io"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2136576429043192125",
+ "posted_at": "2026-12-25T21:34:55.467836+00:00",
+ "confirmed_live": true
+}
