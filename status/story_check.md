@@ -1,4 +1,4 @@
-checked: 2026-12-25T18:49+00:00
+checked: 2026-12-25T19:07+00:00
 key valid: yes, kind: USER
 key ends: never
 data access ends: 25 Mar 2027
@@ -8,5 +8,5 @@ missing permissions: none
 view counts: yes, yes
 ✅ Laltain Kahaniyan: Facebook reached, Instagram ❌ not linked
 ✅ The Sleepy Biographer: Facebook reached, Instagram ✅ @thesleepybiographerhq
-✅ Lamplight Scripture: Facebook reached, Instagram ❌ not linked
+✅ Lamplight Scripture: Facebook reached, Instagram ✅ @lamplightscripturehq
 other Pages the key reaches: All About WC (Instagram @all_about_wc), Creator Adda (Instagram @real_creator_adda), Credit Score Truths (Instagram @none), Cricket Ki Baat (Instagram @realcricketkibaat), Delhi Wheelchair Cricket Team (Instagram @none), Paycheck Truths (Instagram @paychecktruths)
