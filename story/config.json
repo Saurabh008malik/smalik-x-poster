@@ -1,15 +1,15 @@
 {
-  "_note": "Facebook + Instagram for the three story channels (25 Dec 2026). A page posts only when its switch is true AND 'start' is a date. WAY BACK: set the switch to false. Times are local to 'tz'. Volume: 'slots' first (Laltain 1 a day because only 22 Shorts are ready, the others 2), 'slots_later' from day 15 only if Meta never complained and at least a week of videos is ready. Meta's own creator guide: a few a week when starting, up to 2-3 a day later.",
-  "window_minutes": 70,
+  "_note": "Facebook + Instagram for the three story channels (25 Dec 2026). A page posts only when its switch is true AND 'start' is a date. WAY BACK: set the switch to false. Switched on 25 Dec 2026 after his yes: Sleepy both, Laltain Facebook. A slot can be filled up to window_minutes late, then it is skipped, never doubled. Times are local to 'tz'. Volume: 'slots' first (Laltain 1 a day because only 22 Shorts are ready, the others 2), 'slots_later' from day 15 only if Meta never complained and at least a week of videos is ready. Meta's own creator guide: a few a week when starting, up to 2-3 a day later.",
+  "window_minutes": 110,
   "keep_media_until": "2027-03-15",
   "channels": {
     "laltain": {
       "name": "Laltain Kahaniyan",
       "page_username": "LaltainKahaniyanHQ",
       "ig_username": "laltainkahaniyanhq",
-      "facebook": false,
+      "facebook": true,
       "instagram": false,
-      "start": null,
+      "start": "2026-12-26",
       "tz": "Asia/Kolkata",
       "slots": ["21:00"],
       "slots_later": ["13:00", "21:00"]
@@ -18,9 +18,9 @@
       "name": "The Sleepy Biographer",
       "page_username": "TheSleepyBiographerHQ",
       "ig_username": "thesleepybiographerhq",
-      "facebook": false,
-      "instagram": false,
-      "start": null,
+      "facebook": true,
+      "instagram": true,
+      "start": "2026-12-25",
       "tz": "America/New_York",
       "slots": ["16:00", "20:30"],
       "slots_later": ["16:00", "20:30", "22:45"]

@@ -67,6 +67,16 @@ def story(act, rows):
                 rest = state.get("paused", {}).get(k)
                 if rest and when(rest["until"]) > NOW:
                     act.append(f"ACTION: {name} rests until {when(rest['until']).astimezone(IST):%d %b}: Meta asked to slow down")
+                if not (rest and when(rest["until"]) > DAY_AGO):
+                    from zoneinfo import ZoneInfo  # noqa: PLC0415
+                    tz, sent = ZoneInfo(c["tz"]), {p.get("slot") for p in posts.values() if p.get("url")}
+                    for n in (0, 1, 2):   # slots whose posting time closed in the last 24 h with nothing published
+                        d = NOW.astimezone(tz).date() - dt.timedelta(days=n)
+                        for hm in c["slots"]:
+                            t = dt.datetime(d.year, d.month, d.day, int(hm[:2]), int(hm[3:]), tzinfo=tz)
+                            shut = t + dt.timedelta(minutes=cfg["window_minutes"] + 20)
+                            if d.isoformat() >= c["start"] and DAY_AGO < shut <= NOW and f"{k}|{d}|{hm}" not in sent:
+                                act.append(f"ACTION: {name} missed its {t.astimezone(IST):%d %b %-I:%M %p} IST post")
                 if k in state.get("setup", {}):
                     act.append(f"ACTION: {name}: {state['setup'][k]['why'][:140]}")
                 if len(left) < 2 * len(c["slots"]):
