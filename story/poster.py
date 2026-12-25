@@ -362,8 +362,8 @@ def check():
         L.append(f"{'✅' if p else '❌'} {c['name']}: Facebook {'reached' if p else 'not reached'}, Instagram "
                  + (f"✅ @{ig}" if p and (ig or "").lower() == c["ig_username"] else f"❌ {'wrong account @' + ig if ig else 'not linked'}"))
     mine = [p["id"] for p in have.values()]
-    L.append("other Pages the key reaches: " + ", ".join(sorted(r.get("name", "?") + f" (Instagram @{r['instagram_business_account'].get('username')})" * bool(r.get("instagram_business_account"))
-                                                                for r in rows if r["id"] not in mine)))
+    others = [r for r in rows if r["id"] not in mine]
+    L.append("other Pages the key reaches: " + (", ".join(sorted(f"{r.get('name')} (Instagram @{(r.get('instagram_business_account') or {}).get('username') or 'none'})" for r in others)) or "none"))
     out = HERE.parent / "status" / "story_check.md"
     out.write_text("\n".join(L) + "\n", encoding="utf-8")
     say("\n".join(L))

@@ -49,7 +49,8 @@ class FakeMeta:
         self.log.append((method, p, dict(data or {})))
         if p == "me/accounts":
             return R({"data": [{"id": "1", "name": "The Sleepy Biographer", "username": "x", "access_token": "PAGESECRET456", "followers_count": 3,
-                                "instagram_business_account": {"id": "9", "username": self.ig, "followers_count": 2}}]})
+                                "instagram_business_account": {"id": "9", "username": self.ig, "followers_count": 2}},
+                               {"id": "2", "name": "Other Page", "access_token": "PAGESECRET789"}]})
         if p == "debug_token":
             return R({"data": {"expires_at": 1803000000, "data_access_expires_at": 1805000000, "scopes": ["pages_show_list"]}})
         if self.fail and method == "POST" and not p.endswith("/comments"):
