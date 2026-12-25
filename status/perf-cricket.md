@@ -15,10 +15,10 @@ Views/reach not available yet (token lacks insights permission) — ranking uses
 
 - [card] score 0.0 | 𝗛𝗘𝗥𝗠𝗔𝗡𝗡 𝗡𝗘 𝗣𝗛𝗔𝗗 𝗗𝗜𝗬𝗔! 🔥🇿🇦 | 2026-12-11-evening
 - [reel] score 0.0 | 𝗛𝗘𝗥𝗠𝗔𝗡𝗡 𝗞𝗔 𝟴𝟮! 😳🔥 | 2026-12-11-evening-reel
-- [card] score 0.0 | 𝗡𝗜𝗖𝗛𝗢𝗟𝗟𝗦 𝗦𝗘𝗡𝗘𝗖𝗜𝗘𝗦 𝗞𝗘 𝗞𝗔𝗥𝗘𝗘𝗕! 🏏🇳🇿 | 2026-12-11-flash-0900
+- [card] score 0.0 | 𝗪𝗢𝗟𝗩𝗔𝗔𝗥𝗗𝗧 𝗔𝗨𝗥 𝗖𝗔𝗡𝗗𝗟𝗘𝗥 𝗔𝗨𝗧! 🏏🇮🇳 | 2026-12-11-flash-2100
 
 ## Average score by format
 
-- reel: 0.3 over 71 posts
-- card: 0.0 over 101 posts
+- reel: 0.3 over 69 posts
+- card: 0.0 over 103 posts
 - text: 0.0 over 1 posts
