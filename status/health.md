@@ -1,19 +1,19 @@
 # Posting health
 
-checked: 2026-12-25T09:36:11Z (25 Dec, 3:06 PM IST)
+checked: 2026-12-25T13:03:31Z (25 Dec, 6:33 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
 - X API credit: ok
 
 ## X slots, last 24 hours
-- Wall St Pulse: 16 of 16 posted
-- The Inference: 15 of 16 posted; missed (IST): 25 Dec 9:00 AM
+- Wall St Pulse: 14 of 14 posted
+- The Inference: 14 of 15 posted; missed (IST): 25 Dec 9:00 AM
 - @Smalik_wc: 11 of 11 posted
 
 ## Facebook and Instagram, last 24 hours
 - Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
-- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
+- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 6 Instagram; all first comments in
 - Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
 - Creator Adda: 2 Facebook (2 of 2 planned reels), 4 Instagram; all first comments in
 
