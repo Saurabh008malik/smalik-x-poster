@@ -86,6 +86,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: python report.py "$DAYS"
+      - name: Story channels (Laltain, Sleepy, Lamplight) - added at the end of the same report
+        continue-on-error: true
+        env:
+          STORY_META_TOKEN: ${{ secrets.STORY_META_TOKEN }}
+          DAYS: ${{ inputs.days }}
+        run: python story/poster.py report "${DAYS:-7}" && { echo; cat status/story.md; } >> status/report.md
       - name: Save report
         if: always()
         run: |

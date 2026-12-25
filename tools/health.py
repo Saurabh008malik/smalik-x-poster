@@ -50,6 +50,41 @@ def slots(tz, times, prefix, folder):
     return due, missed
 
 
+def story(act, rows):
+    """Story channels on Facebook + Instagram (25 Dec 2026): stock, rests asked by Meta, set-up problems, failed videos."""
+    try:
+        cfg, state, queue = j(ROOT / "story/config.json"), j(ROOT / "story/state.json"), j(ROOT / "story/queue.json")
+        posts = state.get("posts", {})
+        rows.append("\n## Story channels (Facebook + Instagram)")
+        for ch, c in cfg.get("channels", {}).items():
+            for pl in ("facebook", "instagram"):
+                k, name = f"{ch}|{pl}", f"{c['name']} {pl.title()}"
+                if not (c.get(pl) and c.get("start")):
+                    rows.append(f"- {name}: switched off"); continue
+                left = [i for i in queue if i["channel"] == ch and pl in i.get("platforms", ["facebook", "instagram"]) and not posts.get(f"{i['id']}|{pl}", {}).get("url")]
+                day = [p for x, p in posts.items() if x.endswith("|" + pl) and str(p.get("slot", "")).startswith(k + "|") and p.get("posted_at") and when(p["posted_at"]) > DAY_AGO]
+                rows.append(f"- {name}: {len(day)} posted in 24 h, {len(left)} videos left")
+                rest = state.get("paused", {}).get(k)
+                if rest and when(rest["until"]) > NOW:
+                    act.append(f"ACTION: {name} rests until {when(rest['until']).astimezone(IST):%d %b}: Meta asked to slow down")
+                if k in state.get("setup", {}):
+                    act.append(f"ACTION: {name}: {state['setup'][k]['why'][:140]}")
+                if len(left) < 2 * len(c["slots"]):
+                    act.append(f"ACTION: {name} has only {len(left)} videos left")
+        bad = [x for x, p in posts.items() if p.get("attempts", 0) >= 3 and not p.get("url")]
+        if bad:
+            act.append(f"ACTION: story channels gave up on {', '.join(bad[:5])}")
+        f = ROOT / "status/story_check.md"
+        m = re.search(r"end_ts: (\d{9,})", f.read_text()) if f.exists() else None
+        if m:
+            end = dt.datetime.fromtimestamp(int(m.group(1)), UTC)
+            rows.append(f"- Key good until {end.astimezone(IST):%d %b %Y}")
+            if (end - NOW).days <= 14:
+                act.append(f"ACTION: the story channels' Meta key ends on {end.astimezone(IST):%d %b %Y}")
+    except Exception as e:  # noqa: BLE001 - this part must never stop the health page
+        rows.append(f"- story channels: could not be read ({type(e).__name__})")
+
+
 def main():
     if "--force" not in sys.argv and OUT.exists():
         m = re.search(r"checked: (\S+)", OUT.read_text())
@@ -157,6 +192,7 @@ def main():
         rows.append(f"- Facebook and Instagram access runs until {end.astimezone(IST):%d %b %Y} ({left} days)")
         if left <= 14:
             act.append(f"ACTION: Facebook and Instagram access ends on {end.astimezone(IST):%d %b %Y}. It has to be renewed before that")
+    story(act, rows)
     head = f"# Posting health\n\nchecked: {NOW:%Y-%m-%dT%H:%M:%SZ} ({NOW.astimezone(IST):%d %b, %-I:%M %p} IST)\n\n"
     OUT.write_text(head + ("\n".join(act) if act else "No action needed.") + "\n\n" + "\n".join(rows) + "\n", encoding="utf-8")
     print(OUT.read_text())

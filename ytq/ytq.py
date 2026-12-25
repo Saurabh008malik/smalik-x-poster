@@ -253,6 +253,16 @@ def post_short(ch, it):
     return vid, "posted"
 
 
+def story_needs(branch):
+    try:
+        sys.path.insert(0, str(HERE.parent / "story"))
+        from common import branch_needed  # noqa: PLC0415
+        return branch_needed(branch)
+    except Exception as e:  # noqa: BLE001
+        summary(f"story queue not readable, keeping {branch}: {type(e).__name__}")
+        return True
+
+
 def delete_finished_branches(shorts):
     branches = {}
     for it in shorts:
@@ -261,6 +271,8 @@ def delete_finished_branches(shorts):
         if b in ("main", "master") or not b.startswith("feed-shorts-"):
             continue  # never delete anything but temporary feed-shorts-* branches
         if all(flags):
+            if story_needs(b):   # 25 Dec 2026: Facebook/Instagram still have to post a video from this branch
+                continue
             subprocess.run(["git", "push", "-q", "origin", "--delete", b], check=False)
             summary(f"branch {b} finished and removed")
 

@@ -341,6 +341,18 @@ def run():
         save("state.json", state)
 
 
+def cleanup():
+    """Clears the temporary story-media-* branches whose videos are out on every planned page. Nothing else is ever deleted:
+    not a published post, not an original file, not the YouTube branches (ytq.py removes those when both sides are done)."""
+    from common import branch_needed  # noqa: PLC0415
+    live = subprocess.run(["git", "ls-remote", "--heads", "origin", "story-media-*"], capture_output=True, text=True).stdout
+    used = {i.get("branch") for i in load("queue.json", [])}
+    for b in re.findall(r"refs/heads/(story-media-[\w-]+)", live):
+        if b in used and not branch_needed(b):
+            subprocess.run(["git", "push", "-q", "origin", "--delete", b], check=False)
+            say(f"🧹 {b}: all its videos are posted, cloud copy cleared")
+
+
 # ---------- check, plan, report ----------
 def check():
     have, rows = pages()
@@ -436,6 +448,7 @@ def main():
             print(len(due()) + sum(bool(p.get("url") and p.get("comment_error") and p.get("comment_tries", 0) < 4) for p in st.get("posts", {}).values()))
         elif a == "run":
             run()
+            cleanup()
         elif a == "check":
             check()
         elif a == "report":

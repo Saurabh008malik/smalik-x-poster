@@ -180,3 +180,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/laltain-publish.yml/dispatches" -f ref=main -f 'inputs[action]=publish' || true
+
+      # 25 Dec 2026: story channels on Facebook and Instagram (does nothing while the pages are switched off or no slot is open)
+      - name: Kick the story channels
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/story.yml/dispatches" -f ref=main -f 'inputs[action]=run' || true
