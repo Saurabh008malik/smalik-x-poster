@@ -29,13 +29,15 @@ GRAPH = "https://graph.facebook.com/v26.0"
 LEDGER = ROOT / "status" / "threads_done.json"
 MAX_AGE_H = float(os.environ.get("THREADS_MAX_AGE_H", "4"))
 DAILY_CAP = int(os.environ.get("THREADS_DAILY_CAP", "8"))
+# PAUSED (26 Dec 2026, Saurabh's yes): Meta suspended ckb, paycheck and credit on Threads on 3 Dec, so nothing is
+# sent for them. Their tokens stay in the repo secrets. To switch one back on, delete its paused=True (only that).
 ACCOUNTS = [
     dict(key="ckb", name="Cricket Ki Baat", token="THREADS_TOKEN_CKB", dir="posted",
-         page_id="FB_PAGE_ID", page_token="FB_PAGE_TOKEN"),
+         page_id="FB_PAGE_ID", page_token="FB_PAGE_TOKEN", paused=True),
     dict(key="paycheck", name="Paycheck Truths", token="THREADS_TOKEN_PAYCHECK", dir="money/posted",
-         page_id="MONEY_FB_PAGE_ID", page_token="MONEY_FB_PAGE_TOKEN"),
+         page_id="MONEY_FB_PAGE_ID", page_token="MONEY_FB_PAGE_TOKEN", paused=True),
     dict(key="credit", name="Credit Score Truths", token="THREADS_TOKEN_CREDIT", dir="usfin/credit/posted",
-         page_id="CREDIT_FB_PAGE_ID", page_token="CREDIT_FB_PAGE_TOKEN"),
+         page_id="CREDIT_FB_PAGE_ID", page_token="CREDIT_FB_PAGE_TOKEN", paused=True),
     dict(key="adda", name="Creator Adda", token="THREADS_TOKEN_ADDA", dir="adda/posted",
          page_id="ADDA_FB_PAGE_ID", page_token="ADDA_FB_PAGE_TOKEN"),
 ]
@@ -102,6 +104,18 @@ def run(dry=False, first=False):
     now = dt.datetime.now(dt.timezone.utc)
     changed = False
     for a in ACCOUNTS:
+        if a.get("paused"):
+            # live items are marked done while paused, so switching back on never posts a backlog
+            for f in sorted((ROOT / a["dir"]).glob("*.json")):
+                key = f"{a['key']}/{f.name}"
+                if key in done:
+                    continue
+                item = json.loads(f.read_text())
+                if parse_time(item) and (item.get("facebook_url") or item.get("x_url") or item.get("facebook_skipped")):
+                    done.add(key)
+                    changed = True
+            print(f"[{a['key']}] paused - nothing sent to Threads")
+            continue
         token = os.environ.get(a["token"])
         if not token:
             print(f"[{a['key']}] no Threads token yet - skipped")
