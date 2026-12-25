@@ -194,7 +194,10 @@ def run(dry=False, first=False):
                 changed = True
             except Exception as e:  # never break other accounts
                 print(f"   FAILED: {e}")
-    ledger["done"] = sorted(done)[-3000:]
+    # newest 3000 per account (file names start with the date). One shared limit dropped adda's entries first
+    # (first by alphabet), which would have made Creator Adda post old items again.
+    ledger["done"] = sorted(k for a in ACCOUNTS
+                            for k in sorted(x for x in done if x.startswith(a["key"] + "/"))[-3000:])
     ledger["log"] = [x for x in ledger["log"] if now - dt.datetime.fromisoformat(x.split("|")[1]) < dt.timedelta(days=3)]
     if changed and not dry:
         LEDGER.parent.mkdir(exist_ok=True)
