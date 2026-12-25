@@ -8,5 +8,8 @@
     "first_comment": "What's on your 48-hour list? @paychecktruths 👇"
   },
   "image": "2026-12-25-06.jpg",
-  "publish_at": "2026-12-25T16:00:00+00:00"
+  "publish_at": "2026-12-25T16:00:00+00:00",
+  "facebook_skipped": "not on Facebook: 2 reels a day plan (fbplan.json)",
+  "instagram_error": "paused: Instagram blocked image posts (2207051); or the 2-images-a-day Instagram cap reached; reels still post",
+  "done_at": "2026-12-25T16:02:22.710778+00:00"
 }
