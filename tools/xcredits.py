@@ -54,5 +54,35 @@ def level():
     return status()[0]
 
 
+def spend():
+    """26 Dec 2026: what X really costs per day, for the 15-day video trial. The balance itself is only kept encrypted
+    (status/x-balance.enc, key from X_CONSUMER_SECRET); status/x-spend.md shows only the dollars used between two checks."""
+    import datetime as dt
+    import hashlib
+    import pathlib
+    from cryptography.fernet import Fernet
+    st = pathlib.Path(__file__).resolve().parent.parent / "status"
+    key = Fernet(base64.urlsafe_b64encode(hashlib.sha256(b"x-balance" + os.environ["X_CONSUMER_SECRET"].encode()).digest()))
+    f, rows = st / "x-balance.enc", []
+    if f.exists():
+        rows = json.loads(key.decrypt(f.read_bytes()))
+    rows = (rows + [[dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), balance()]])[-200:]
+    f.write_bytes(key.encrypt(json.dumps(rows).encode()))
+    used, hours, days = 0.0, 0.0, {}
+    for (t0, b0), (t1, b1) in zip(rows, rows[1:]):
+        if b1 <= b0:   # a top-up between two checks is left out
+            used += b0 - b1
+            hours += (dt.datetime.fromisoformat(t1) - dt.datetime.fromisoformat(t0)).total_seconds() / 3600
+            days[t1[:10]] = days.get(t1[:10], 0) + b0 - b1
+    out = ["# X API: dollars really used (all three accounts)", ""] + [f"- {d}: ${v:.2f}" for d, v in sorted(days.items())]
+    if hours >= 1:
+        out += ["", f"Average over {hours:.0f} hours: ${used / hours * 24:.2f} a day, about ${used / hours * 24 * 30:.0f} a month"]
+    (st / "x-spend.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    print("\n".join(out))
+
+
 if __name__ == "__main__":
-    print(level())
+    if sys.argv[1:] == ["spend"]:
+        spend()
+    else:
+        print(level())
