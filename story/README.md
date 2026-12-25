@@ -5,7 +5,7 @@ Laltain Kahaniyan, The Sleepy Biographer, Lamplight Scripture. Shorts first; eve
 **Switches:** `story/config.json`. A page posts only when its switch is `true` and `start` has a date. Way back: switch to `false`.
 
 **Rules built in** (Meta's own pages, read 25 Dec 2026)
-- 2 posts a day per account, 3 from day 15 only without any complaint from Meta and with a week of videos ready.
+- 2 posts a day per account (Laltain 1, few Shorts ready), one more from day 15 only without any complaint from Meta and with a week of videos ready.
   Meta's limits are far higher (Facebook 30 reels, Instagram 100 posts in 24 h by API), but its creator guide says a few a
   week for beginners and up to 2-3 a day later, and it cuts the reach of repeated and near-copied videos.
 - Facebook reels by API: 3 to 90 seconds. Instagram reels: up to 15 minutes and 300 MB.

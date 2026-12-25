@@ -453,6 +453,12 @@ def main():
             check()
         elif a == "report":
             report(*(sys.argv[2:3] or [7]))
+        elif a == "media":   # makes the next video of each channel, posts nothing
+            q, st = load("queue.json", []), load("state.json")
+            for ch in load("config.json")["channels"]:
+                it = ready(ch, "facebook", q, st, now())[0]
+                media(it)
+                say(f"{ch}: {it['id']} ready, {it['_seconds']:.1f} s, {it['_bytes'] / 1e6:.0f} MB")
         elif a == "plan":
             for t, ch, pl, k in plan(*(sys.argv[2:4]), all_on=True):
                 print(t.astimezone(ZoneInfo("Asia/Kolkata")).strftime("%a %d %b %I:%M %p IST"), ch, pl, k or "(no video ready)")

@@ -87,7 +87,7 @@ jobs:
 
       - name: Pretend run (nothing is posted)
         if: inputs.action == 'test'
-        run: python story/test_story.py
+        run: python story/test_story.py && python story/poster.py media
 
       - name: Check or report (posts nothing)
         if: inputs.action == 'check' || inputs.action == 'report'
