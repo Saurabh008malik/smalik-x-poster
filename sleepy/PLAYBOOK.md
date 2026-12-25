@@ -126,3 +126,7 @@ Applies to The Sleepy Biographer; lamplight/README.md has the matching section f
 - up to 6 Jan 2027 | videos 1 to 16 | A | none written down | brown | 5
 
 **To undo:** delete this section (or revert its commit). Nothing else depends on it.
+
+## Facebook and Instagram pieces (25 Dec 2026)
+Before the big video file is cleared after the YouTube upload: cut 2 or 3 pieces with `story/cut.py` (Instagram up to 3 minutes,
+Facebook up to 90 seconds, from chapters the Shorts don't use), and add the new Shorts and pieces to `story/` as `story/README.md` says.
