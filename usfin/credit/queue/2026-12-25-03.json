@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: a late payment disappears in a few months. ❌\nTruth: most negative info can be reported for 7 years.\nIts impact usually fades as newer on-time payments pile up, but it's on the report.\nWhat's the one thing you now automate?",
+  "first_comment": "Which bill do you have on autopay? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-stay-on-my-credit-report-en-323/",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Which bill is on autopay for you? 👇 @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "Late payments can be <em>reported</em> for 7 years",
+    "theme": "red",
+    "big": "7 yrs",
+    "sub": "Most negative info, per the CFPB",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-25-03.mp4",
+  "publish_at": "2026-12-25T18:00:00+00:00"
+}

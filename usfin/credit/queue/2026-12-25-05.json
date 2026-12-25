@@ -1,0 +1,21 @@
+{
+  "caption": "A $5,000 balance at 24% APR (the average on new card offers, LendingTree) costs about $100 a month in interest. 😳\nThat's $1,200 a year for a balance that isn't shrinking.\nSend this to someone who only pays the minimum.\nWhat would you do with an extra $100 a month?",
+  "first_comment": "What would you do with $100 a month back? 👇",
+  "sources": [
+    "https://www.lendingtree.com/credit-cards/study/average-credit-card-interest-rate-in-america/",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "What would you do with $100/month back? 👇 @creditscoretruths"
+  },
+  "card": {
+    "kicker": "DEBT REALITY",
+    "headline": "What <em>$5,000</em> costs each month at 24% APR",
+    "theme": "red",
+    "big": "$100",
+    "sub": "Interest alone, about $1,200 a year",
+    "source": "Source: LendingTree (24.00% avg new-offer APR)"
+  },
+  "video": "2026-12-25-05.mp4",
+  "publish_at": "2026-12-25T22:00:00+00:00"
+}

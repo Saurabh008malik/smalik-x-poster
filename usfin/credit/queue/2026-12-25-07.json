@@ -1,0 +1,21 @@
+{
+  "caption": "A bankruptcy can stay on your credit report for up to 10 years, says the CFPB.\nMost other negative marks: about 7.\nNothing here is permanent, but time is part of the plan. ⏳\nWhat credit goal are you working toward?",
+  "first_comment": "What's your next credit goal? 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-stay-on-my-credit-report-en-323/",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Your next credit goal? 👇 @creditscoretruths"
+  },
+  "card": {
+    "kicker": "NEWS",
+    "headline": "Bankruptcy can stay on your report up to <em>10 years</em>",
+    "theme": "blue",
+    "big": "10 yrs",
+    "sub": "Most other negative marks: 7 years",
+    "source": "Source: CFPB"
+  },
+  "video": "2026-12-25-07.mp4",
+  "publish_at": "2026-12-26T01:00:00+00:00"
+}

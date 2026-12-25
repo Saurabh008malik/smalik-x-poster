@@ -1,0 +1,21 @@
+{
+  "caption": "Good credit: 20.36% average APR on new cards.\nRough credit: 27.65%.\nThat's a 7.29-point gap on the same kind of card. 💳\nYour score quietly sets the price of borrowing.\nDo you know the APR on the card you use most?",
+  "first_comment": "What APR is on your main card right now? 👇",
+  "sources": [
+    "https://www.lendingtree.com/credit-cards/study/average-credit-card-interest-rate-in-america/",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Do you know your card's APR? Tell us 👇 @creditscoretruths"
+  },
+  "card": {
+    "kicker": "SCORE TRUTH",
+    "headline": "Rough credit pays <em>7 points</em> more APR",
+    "theme": "red",
+    "big": "27.65%",
+    "sub": "Vs 20.36% for really good credit",
+    "source": "Source: LendingTree, Dec 2026"
+  },
+  "video": "2026-12-25-01.mp4",
+  "publish_at": "2026-12-25T15:00:00+00:00"
+}
