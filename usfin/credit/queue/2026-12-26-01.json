@@ -1,0 +1,21 @@
+{
+  "caption": "387,400. 📞 That is how many debt-collection complaints the CFPB got in 2025, about 6% of all its complaints.\nThe most common issue: people being chased for debt they say isn't theirs.\nIf a collector contacted you, would you know how to check the debt is real?",
+  "first_comment": "What would you do first if an unknown collector called you? 👇",
+  "sources": [
+    "https://www.consumerfinancemonitor.com/2026/12/23/cfpb-releases-2026-fdcpa-annual-report-complaints-remain-high-but-bureaus-debt-collection-enforcement-and-regulatory-activities-have-changed-significantly/",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Have you ever been chased for a debt that wasn't yours? @creditscoretruths"
+  },
+  "card": {
+    "big": "387,400",
+    "kicker": "DEBT REALITY",
+    "headline": "Debt-collection <em>complaints</em> to the CFPB in 2025",
+    "sub": "Most common: debt people say isn't theirs",
+    "theme": "red",
+    "source": "Source: CFPB FDCPA report"
+  },
+  "video": "2026-12-26-01.mp4",
+  "publish_at": "2026-12-26T15:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "A 10% cap on credit card interest is being talked about in Washington. 🏛️\nBut right now it is a proposal, not a law. No bill has passed, and your card's APR hasn't changed because of it.\nUntil something is actually signed, the number on your statement is the one that counts.\nDo you know your card's APR off the top of your head?",
+  "first_comment": "Check your statement: what APR are you paying? 👇",
+  "sources": [
+    "https://www.pbs.org/newshour/politics/trump-vows-to-work-with-democrats-to-cap-credit-card-interest-rates-at-10",
+    "https://washingtontimes.com/news/2026/dec/24/populist-storm-puts-exploitative-credit-card-interest-rates"
+  ],
+  "instagram": {
+    "first_comment": "Do you know your card's APR? @creditscoretruths"
+  },
+  "card": {
+    "big": "10%",
+    "kicker": "NEWS",
+    "headline": "A card rate cap is a <em>proposal</em>, not law",
+    "sub": "Check your own APR today",
+    "theme": "blue",
+    "source": "Source: PBS NewsHour / Washington Times"
+  },
+  "image": "2026-12-26-02.jpg",
+  "publish_at": "2026-12-26T12:00:00+00:00"
+}

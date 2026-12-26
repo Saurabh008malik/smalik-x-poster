@@ -1,0 +1,20 @@
+{
+  "caption": "Myth: one hard inquiry wrecks your credit score. ❌\nTruth: myFICO says an inquiry typically lowers a FICO Score by less than 5 points, and FICO only counts inquiries from the last 12 months.\nApply when you need to, just don't apply for everything at once.\nWhat made you nervous the last time you applied for credit?",
+  "first_comment": "Which credit myth did you believe the longest? 👇",
+  "sources": [
+    "https://www.myfico.com/credit-education/credit-reports/does-checking-credit-score-lower-it",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "What credit myth did you believe? @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "One hard inquiry <em>won't</em> wreck your score",
+    "sub": "myFICO: typically under 5 points, counted 12 months",
+    "theme": "green",
+    "source": "Source: myFICO"
+  },
+  "video": "2026-12-26-03.mp4",
+  "publish_at": "2026-12-26T18:00:00+00:00"
+}

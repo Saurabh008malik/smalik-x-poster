@@ -1,0 +1,21 @@
+{
+  "caption": "Americans paid down cards a little in October. 💳\nThe Fed says revolving credit, mostly credit cards, fell at a 2.6% annual rate, while total consumer credit grew 1.4%.\nOne month isn't a trend, and the data can be revised.\nAre you paying your cards down or carrying more than a year ago?",
+  "first_comment": "Honestly, is your card balance up or down this year? 👇",
+  "sources": [
+    "https://www.federalreserve.gov/releases/g19/current/",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Is your card balance up or down this year? @creditscoretruths"
+  },
+  "card": {
+    "big": "2.6%",
+    "kicker": "NEWS",
+    "headline": "Card balances <em>shrank</em> in October",
+    "sub": "Revolving credit fell at a 2.6% annual rate",
+    "theme": "blue",
+    "source": "Source: Federal Reserve G.19"
+  },
+  "video": "2026-12-26-07.mp4",
+  "publish_at": "2026-12-27T01:00:00+00:00"
+}
