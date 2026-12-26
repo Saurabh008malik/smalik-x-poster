@@ -1,0 +1,136 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+/*FONTS*/
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:"Outfit","Noto Color Emoji",sans-serif;-webkit-font-smoothing:antialiased}
+#s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--ink);--mut:#AEB9CE;--box:rgba(255,255,255,.055);--line:rgba(255,255,255,.13)}
+.bgl{position:absolute;inset:-80px}
+/* accounts */
+.wsp{--bg:#060C12;--ink:#F3F7FA}.inf{--bg:#080A18;--ink:#F4F5FD}.x{--bg:#050B08;--ink:#F4F6FB}
+/* three looks, so two videos in a row never look the same */
+.lookA .b1{background:radial-gradient(760px 620px at 82% 6%,var(--glow),transparent 66%)}
+.lookA .b2{background-image:linear-gradient(rgba(255,255,255,.04) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.04) 2px,transparent 2px);background-size:90px 90px;mask-image:linear-gradient(200deg,#000,transparent 70%)}
+.lookB .b1{background:linear-gradient(155deg,var(--glow),transparent 46%)}
+.lookB .b2{background-image:radial-gradient(rgba(255,255,255,.10) 2px,transparent 2.4px);background-size:44px 44px;mask-image:linear-gradient(0deg,#000,transparent 55%)}
+.lookC .b1{background:radial-gradient(900px 520px at 50% 104%,var(--glow),transparent 70%)}
+.lookC .b2{background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 60px,transparent 60px 150px)}
+.x .b2{background:repeating-linear-gradient(90deg,rgba(80,160,90,.13) 0 120px,rgba(80,160,90,.03) 120px 240px);inset:auto -15% -40px;height:560px;transform:perspective(700px) rotateX(56deg);transform-origin:bottom;mask-image:none}
+#top{position:absolute;left:70px;right:70px;top:62px;display:flex;justify-content:space-between;align-items:center}
+#tag{font-size:31px;letter-spacing:.09em;text-transform:uppercase;padding:13px 28px;border-radius:999px;background:var(--acc);color:#071012}
+#date{font-family:"Mono";font-size:28px;color:var(--mut)}
+#h{position:absolute;left:70px;right:70px;top:168px;font-size:104px;line-height:1.03;letter-spacing:-.025em}
+.x #h{font-family:"Anton";text-transform:uppercase;letter-spacing:0;line-height:1.1}
+#h em{font-style:normal;color:var(--acc)}
+#stage{position:absolute;left:70px;right:70px;top:480px;height:640px}
+#take{position:absolute;left:70px;right:70px;top:1128px;font-size:41px;line-height:1.2;height:100px;display:flex;align-items:center}
+#foot{position:absolute;left:70px;right:70px;bottom:40px;padding-top:22px;border-top:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;font-size:31px}
+#foot span{font-family:"OutfitR";color:var(--mut);font-size:26px;margin-left:12px}
+#src{font-family:"OutfitR";color:var(--mut);font-size:24px;text-align:right}
+#pr{position:absolute;left:0;bottom:0;height:9px;width:100%;background:var(--acc);transform-origin:left;transform:scaleX(0)}
+/* bars */
+.row{position:absolute;left:0;right:0}
+.row .l{display:flex;justify-content:space-between;align-items:baseline;font-size:45px}
+.row .l b{font-weight:400;font-size:64px;letter-spacing:-.02em}
+.row .t{margin-top:12px;border-radius:14px;background:var(--box);overflow:hidden}
+.row .f{height:100%;border-radius:14px;background:#5D6B84;transform-origin:left}
+.row.hi .f{background:var(--acc)}.row.hi b{color:var(--acc)}
+/* list */
+.it{position:absolute;inset:0;opacity:0}
+.it .n{font-size:200px;line-height:.86;color:var(--acc);letter-spacing:-.05em}
+.it .a{margin-top:28px;font-size:70px;line-height:1.08;letter-spacing:-.015em}
+.it .d{margin-top:24px;font-family:"OutfitR";font-size:43px;line-height:1.28;color:#D3DAEA}
+.mini{position:absolute;left:0;right:0;height:198px;border:2px solid var(--line);background:var(--box);border-radius:24px;display:flex;align-items:center;padding:0 34px;opacity:0;font-size:45px;line-height:1.14}
+.mini i{font-style:normal;color:var(--acc);font-size:86px;width:92px;flex:none}
+/* score */
+.tm{position:absolute;left:0;right:0;height:196px;border:2px solid var(--line);background:rgba(10,24,17,.86);border-radius:24px;padding:22px 32px;overflow:hidden}
+.tm.win{border-color:var(--acc)}
+.tm .q{display:flex;justify-content:space-between;align-items:center;font-size:50px}
+.tm .q b{font-family:"Anton";font-weight:400;font-size:92px;line-height:1.1}
+.tm .q small{font-family:"OutfitR";font-size:28px;color:var(--mut);margin-left:14px}
+.tm .t{height:20px;border-radius:12px;background:rgba(255,255,255,.09);margin-top:14px;overflow:hidden}
+.tm .f{height:100%;background:#7F8F87;border-radius:12px;transform-origin:left}.tm.win .f{background:var(--acc)}
+.chips{position:absolute;left:0;right:0;top:436px;display:flex;gap:18px}
+.chip{flex:1;border:2px solid var(--line);background:rgba(4,10,7,.92);border-radius:22px;padding:20px 22px;height:200px}
+.chip b{font-family:"Anton";font-weight:400;font-size:52px;display:block;color:var(--acc);white-space:nowrap}
+.chip span{font-size:33px;line-height:1.15;display:block;margin-top:8px}
+/* number */
+#big{position:absolute;left:-6px;top:-10px;font-size:270px;letter-spacing:-.055em;line-height:1;color:var(--acc);white-space:nowrap}
+#bigs{position:absolute;left:0;right:0;top:282px;font-family:"OutfitR";font-size:43px;line-height:1.25;color:#D3DAEA}
+</style></head><body>
+<div id="s"><div class="bgl b1"></div><div class="bgl b2"></div>
+<div id="top"><div id="tag"></div><div id="date"></div></div><div id="h"></div><div id="stage"></div><div id="take"></div>
+<div id="foot"><div id="nm"></div><div id="src"></div></div><div id="pr"></div></div>
+<script>/*GSAP*/</script><script>/*DATA*/
+(()=>{
+const D=window.DATA,B=window.BRAND,$=i=>document.getElementById(i),S=$('stage');
+const esc=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const C={green:['#2EE6A6','rgba(46,230,166,.30)'],red:['#FF6B6B','rgba(255,107,107,.30)'],blue:['#6BA6FF','rgba(80,140,255,.36)'],violet:['#B79BFF','rgba(140,105,255,.38)'],amber:['#FFC64D','rgba(255,180,60,.28)'],saffron:['#FF9933','rgba(255,205,140,.22)']};
+const c=C[D.theme]||C[{wsp:'green',inf:'blue',x:'saffron'}[B.key]];
+const st=$('s');st.className=B.key+' look'+(D.look||'A');st.style.setProperty('--acc',c[0]);st.style.setProperty('--glow',c[1]);
+$('tag').textContent=D.tag;$('date').textContent=D.date||'';$('h').innerHTML=D.headline;$('take').textContent=D.takeaway||'';
+$('nm').innerHTML=esc(B.name)+'<span>'+esc(B.handle)+'</span>';$('src').textContent=D.source?'Data: '+D.source:'';
+const tl=gsap.timeline({paused:true});
+const NUM=/-?\d[\d,]*(\.\d+)?/;
+function count(el,txt,at,dur){const m=String(txt).match(NUM);el.textContent=txt;if(!m)return;
+ const v=parseFloat(m[0].replace(/,/g,'')),dec=(m[1]||'.').length-1,sep=m[0].includes(','),o={v:0};
+ const put=()=>{let s=o.v.toFixed(dec);if(sep)s=s.replace(/\B(?=(\d{3})+(?!\d))/g,',');el.textContent=String(txt).replace(NUM,s)};
+ tl.set(el,{opacity:1},0);tl.fromTo(o,{v:0},{v,duration:dur,ease:'power2.out',onUpdate:put,immediateRender:false},at);el._put=put;put();}
+let end=9;
+const L=D.layout;
+if(L==='bars'){
+ const r=D.rows,gap=640/r.length,mx=Math.max(...r.map(x=>Math.abs(x.value)));
+ r.forEach((x,i)=>{const e=document.createElement('div');e.className='row'+(x.hi?' hi':'');e.style.top=i*gap+'px';
+  e.innerHTML=`<div class="l"><span>${esc(x.label)}</span><b></b></div><div class="t" style="height:${Math.min(54,gap-104)}px"><div class="f" style="width:${Math.abs(x.value)/mx*100}%"></div></div>`;S.appendChild(e);
+  const at=1.3+i*1.25;tl.fromTo(e.querySelector('.f'),{scaleX:0},{scaleX:1,duration:1.1,ease:'power3.out'},at);count(e.querySelector('b'),x.text,at,1.1);
+  tl.fromTo(e,{opacity:.28},{opacity:1,duration:.3},at);});
+ end=1.3+r.length*1.25+.5;
+ const hi=S.querySelector('.hi');if(hi){tl.to(hi,{scale:1.035,transformOrigin:'left center',duration:.35,yoyo:true,repeat:3},end);tl.to([...S.querySelectorAll('.row:not(.hi)')],{opacity:.5,duration:.4},end);}
+}
+if(L==='list'){
+ const r=D.items.slice(0,3),hold=D.hold||3.7;
+ r.forEach((x,i)=>{const e=document.createElement('div');e.className='it';e.innerHTML=`<div class="n">${i+1}</div><div class="a">${esc(x.title)}</div><div class="d">${esc(x.detail)}</div>`;S.appendChild(e);
+  const at=.0+(i?1.4+i*hold:0);
+  if(!i)tl.set(e,{opacity:1},0);else tl.fromTo(e,{opacity:0,x:140},{opacity:1,x:0,duration:.45,ease:'power3.out',immediateRender:false},at);
+  tl.fromTo(e.querySelector('.d'),{opacity:0,y:26},{opacity:1,y:0,duration:.45},(i?at+.45:.9));
+  tl.to(e,{opacity:0,x:-140,duration:.35,ease:'power2.in'},1.4+(i+1)*hold-.35);});
+ end=1.4+r.length*hold+.05;
+ r.forEach((x,i)=>{const e=document.createElement('div');e.className='mini';e.style.top=i*216+'px';e.innerHTML=`<i>${i+1}</i><span>${esc(x.short||x.title)}</span>`;S.appendChild(e);
+  tl.fromTo(e,{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:'power3.out',immediateRender:false},end+i*.18);});
+ end+=.6;
+}
+if(L==='score'){
+ const mx=Math.max(...D.teams.map(t=>t.runs));
+ D.teams.forEach((t,i)=>{const e=document.createElement('div');e.className='tm'+(t.win?' win':'');e.style.top=i*216+'px';
+  e.innerHTML=`<div class="q"><span>${esc(t.name)}<small>${esc(t.note||'')}</small></span><b></b></div><div class="t"><div class="f" style="width:${t.runs/mx*100}%"></div></div>`;S.appendChild(e);
+  const at=1.2+i*2.2;tl.fromTo(e,{opacity:.35},{opacity:1,duration:.3},at);tl.fromTo(e.querySelector('.f'),{scaleX:0},{scaleX:1,duration:1.7,ease:'power2.out'},at);
+  const b=e.querySelector('b'),o={v:0,w:0};const put=()=>b.textContent=Math.round(o.v)+(t.wkts==null?'':'/'+Math.round(o.w));tl.fromTo(o,{v:0,w:0},{v:t.runs,w:t.wkts||0,duration:1.7,ease:'power2.out',onUpdate:put,immediateRender:false},at);put();});
+ const w=document.createElement('div');w.className='chips';w.innerHTML=(D.chips||[]).slice(0,3).map(x=>`<div class="chip"><b>${esc(x.big)}</b><span>${esc(x.small)}</span></div>`).join('');S.appendChild(w);
+ [...w.children].forEach((e,i)=>tl.fromTo(e,{opacity:0,y:50},{opacity:1,y:0,duration:.45,ease:'back.out(1.5)'},5.6+i*1.1));
+ end=5.6+(D.chips||[]).length*1.1+.4;
+}
+if(L==='number'){
+ S.innerHTML='<div id="big"></div><div id="bigs"></div>';count($('big'),D.big,.5,1.8);$('bigs').textContent=D.sub||'';
+ tl.fromTo('#bigs',{opacity:0,y:24},{opacity:1,y:0,duration:.5},2.2);
+ const r=(D.rows||[]).slice(0,2),mx=Math.max(1,...r.map(x=>Math.abs(x.value)));
+ r.forEach((x,i)=>{const e=document.createElement('div');e.className='row'+(x.hi?' hi':'');e.style.top=420+i*116+'px';e.innerHTML=`<div class="l" style="font-size:36px"><span>${esc(x.label)}</span><b style="font-size:46px">${esc(x.text)}</b></div><div class="t" style="height:30px"><div class="f" style="width:${Math.abs(x.value)/mx*100}%"></div></div>`;S.appendChild(e);
+  tl.fromTo(e,{opacity:0},{opacity:1,duration:.3},3.4+i*1.2);tl.fromTo(e.querySelector('.f'),{scaleX:0},{scaleX:1,duration:1,ease:'power3.out'},3.4+i*1.2);});
+ end=3.4+r.length*1.2+.6;
+}
+tl.fromTo('#take',{opacity:0,y:26},{opacity:1,y:0,duration:.5,ease:'power2.out'},end);
+const dur=Math.max(10.5,end+3.4);
+tl.fromTo('#h',{y:0,scale:1.035,transformOrigin:'left top'},{scale:1,duration:.8,ease:'power2.out'},0);
+tl.fromTo('.b1',{x:0,y:0},{x:-50,y:36,duration:dur,ease:'none'},0);
+tl.fromTo('#pr',{scaleX:0},{scaleX:1,duration:dur,ease:'none'},0);
+document.fonts.ready.then(()=>{
+ const warn=[];let z=104;const h=$('h');while((h.scrollHeight>290||h.scrollWidth>h.clientWidth+1)&&z>50)h.style.fontSize=(z-=2)+'px';if(z<76)warn.push('headline too long');
+ const t=$('take');let k=41;while(t.scrollHeight>102&&k>28)t.style.fontSize=(k-=1)+'px';if(k<34)warn.push('takeaway too long');
+ S.querySelectorAll('.it').forEach(e=>{const a=e.querySelector('.a');let q=70;while(e.scrollHeight>640&&q>44)a.style.fontSize=(q-=2)+'px';if(q<54)warn.push('list item too long')});
+ S.querySelectorAll('.mini').forEach(e=>{let q=45;while(e.querySelector('span').scrollHeight>170&&q>30)e.style.fontSize=(q-=1)+'px';if(q<36)warn.push('list short text too long')});
+ S.querySelectorAll('.chip').forEach(e=>{const b=e.querySelector('b');let q=52;while(b.scrollWidth>b.clientWidth+1&&q>30)b.style.fontSize=(q-=1)+'px';if(q<36||e.scrollHeight>e.clientHeight+2)warn.push('chip too long')});
+ const g=$('big');if(g){let q=270;while(g.scrollWidth>940&&q>120)g.style.fontSize=(q-=4)+'px'}
+ window.__warn=warn;window.__duration=dur;window.setT=x=>{tl.time(Math.min(x,dur-.001))};window.setT(0);window.__ready=true;
+});
+})();
+</script></body></html>

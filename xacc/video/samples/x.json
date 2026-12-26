@@ -1,0 +1,39 @@
+{
+ "layout": "score",
+ "tag": "IND v SL",
+ "date": "2nd T20I, Cuttack",
+ "headline": "KISHAN 82, <em>SERIES SEALED</em>",
+ "look": "A",
+ "theme": "saffron",
+ "teams": [
+  {
+   "name": "India",
+   "note": "20 overs",
+   "runs": 191,
+   "wkts": 8,
+   "win": true
+  },
+  {
+   "name": "Sri Lanka",
+   "note": "20 overs",
+   "runs": 161,
+   "wkts": 7
+  }
+ ],
+ "chips": [
+  {
+   "big": "82 off 54",
+   "small": "Ishan Kishan"
+  },
+  {
+   "big": "26 off 11",
+   "small": "Vaibhav Sooryavanshi"
+  },
+  {
+   "big": "2/26",
+   "small": "Arshdeep Singh"
+  }
+ ],
+ "takeaway": "India win by 30 runs and lead 2-0. Pune next: clean sweep?",
+ "source": "Deccan Herald"
+}
