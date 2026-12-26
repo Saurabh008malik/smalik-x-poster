@@ -102,6 +102,8 @@ jobs:
           bash tools/apt_fast.sh
           timeout -k 10 240 python -m playwright install --with-deps chromium >/dev/null
           sudo timeout -k 10 90 apt-get install -y -qq fonts-noto-color-emoji >/dev/null 2>&1 || true
+          [ "${{ steps.s.outputs.format }}" = "video" ] && { bash tools/get_ffmpeg.sh || true; }
+          true
 
       - name: Claude researches and writes the post
         id: a1
@@ -167,6 +169,9 @@ jobs:
           p = pathlib.Path(sys.argv[1]); d = json.loads(p.read_text(encoding="utf-8"))
           if d.get("image") and not (p.parent / d["image"]).exists():
               print("Card missing - posting as text"); d.pop("image")
+          v = d.get("video") and p.parent / d["video"]
+          if v and (not v.exists() or v.stat().st_size < 50000):
+              print("::warning::Video missing - posting the card"); d.pop("video")
           p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
           print(d["text"])
           PY
@@ -178,10 +183,12 @@ jobs:
             if python3 xacc/run.py fallback ${{ matrix.account }} ${{ steps.s.outputs.date }} ${{ steps.s.outputs.key }}; then echo "have=yes" >> "$GITHUB_OUTPUT"; else echo "have=no" >> "$GITHUB_OUTPUT"; fi
           else echo "No post this try - the next timer tries this slot again."; echo "have=no" >> "$GITHUB_OUTPUT"; fi
 
+      # 26 Dec 2026: a video slot without a finished video file still posts its card
       - name: Dry run - keep as draft
         if: steps.w.outputs.have == 'yes' && steps.s.outputs.dry == 'true'
         run: |
           mkdir -p xacc/drafts
+          rm -f xacc/queue/*.mp4   # videos are never kept in the repo
           mv xacc/queue/${{ matrix.account }}-${{ steps.s.outputs.date }}-${{ steps.s.outputs.key }}* xacc/drafts/
           cat xacc/drafts/${{ matrix.account }}-${{ steps.s.outputs.date }}-${{ steps.s.outputs.key }}.json
 

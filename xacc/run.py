@@ -325,7 +325,17 @@ def post(acct, date, key):
     payload = {"text": d["text"]}
     img = Q / d["image"] if d.get("image") else None
     a = auth(acct)
-    if img and img.exists():
+    vid = Q / d["video"] if d.get("video") else None
+    if vid and vid.exists():
+        sys.path.insert(0, str(ROOT / "video"))
+        import upload
+        mid = upload.video(vid, a, requests)
+        if mid:
+            payload["media"] = {"media_ids": [mid]}
+        vid.unlink()   # videos are never kept in the repo
+    if "media" not in payload:
+        d.pop("video", None)
+    if img and img.exists() and "media" not in payload:
         up = requests.post(API + "/2/media/upload", auth=a, timeout=60,
                            json={"media": base64.b64encode(img.read_bytes()).decode(), "media_category": "tweet_image"})
         if up.ok:

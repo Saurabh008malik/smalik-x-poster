@@ -1,7 +1,7 @@
 """Real daily numbers for the "line" layout, from FRED (Federal Reserve Bank of St. Louis), free and without a key.
 
 In the video's data.json a series can say {"name": "S&P 500", "fred": "SP500"} instead of listing values; the top level then
-needs "start": "2025-12-31" and may have "end", and "mode": "pct" (percent change since start) or "level".
+needs "start": "2025-12-31" and may have "end", and "mode": "pct" (percent change since start) or "level". FRED is about a day behind, so today's close goes in as "add": [["YYYY-MM-DD", number]] on each series.
 Handy ids: SP500, NASDAQCOM, DJIA, VIXCLS, DGS10 (10-year yield), DGS2, MORTGAGE30US, DCOILWTICO, DCOILBRENTEU, CBBTCUSD (bitcoin),
 UNRATE, CPIAUCSL, GASREGW, FEDFUNDS.   python3 xacc/video/series.py SP500 2025-12-31   prints first, last, high and low to check a text.
 """
@@ -30,6 +30,8 @@ def read(fid, start, end=None):
 
 def fill(data):
     raw = {s["name"]: dict(read(s["fred"], data["start"], data.get("end"))) for s in data["series"]}
+    for s in data["series"]:   # FRED is a day behind: "add": [["2026-12-24", 7430.93]] = the newest close, checked in the news
+        raw[s["name"]].update({d: float(v) for d, v in s.get("add", [])})
     days = sorted(set.intersection(*(set(r) for r in raw.values())))
     if len(days) < 8:
         raise SystemExit(f"only {len(days)} days of data")

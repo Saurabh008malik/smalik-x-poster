@@ -15,19 +15,37 @@
   {
    "name": "S&P 500",
    "fred": "SP500",
-   "color": "#2EE6A6"
+   "color": "#2EE6A6",
+   "add": [
+    [
+     "2026-12-24",
+     7430.93
+    ]
+   ]
   },
   {
    "name": "Nasdaq",
    "fred": "NASDAQCOM",
-   "color": "#6BA6FF"
+   "color": "#6BA6FF",
+   "add": [
+    [
+     "2026-12-24",
+     25187.15
+    ]
+   ]
   },
   {
    "name": "Dow",
    "fred": "DJIA",
-   "hi": true
+   "hi": true,
+   "add": [
+    [
+     "2026-12-24",
+     50539.15
+    ]
+   ]
   }
  ],
  "takeaway": "4 trading days left in 2026. Can the Dow catch up?",
- "source": "FRED, price change only"
+ "source": "FRED, NYSE and Nasdaq closes"
 }

@@ -48,8 +48,8 @@ body{font-family:"Outfit","Noto Color Emoji",sans-serif;-webkit-font-smoothing:a
 .it svg .fl{fill:var(--glow);stroke:none}
 .it .n{font-size:42px;width:86px;height:86px;border-radius:50%;background:var(--acc);color:#071012;display:flex;align-items:center;justify-content:center}
 .it .k{margin-top:34px;font-size:150px;line-height:1;letter-spacing:-.045em;color:var(--acc);white-space:nowrap;width:max-content}
-.it .a{margin-top:30px;font-size:66px;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
-.it .d{margin-top:22px;font-family:"OutfitR";font-size:42px;line-height:1.26;color:#D3DAEA;text-wrap:balance}
+.it .a{margin-top:32px;font-size:72px;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.it .d{margin-top:22px;font-family:"OutfitR";font-size:47px;line-height:1.26;color:#D3DAEA;text-wrap:balance}
 .mini{position:absolute;left:0;right:0;height:198px;border:2px solid var(--line);background:var(--box);border-radius:24px;display:flex;align-items:center;padding:0 34px;opacity:0;font-size:45px;line-height:1.14}
 .mini i{font-style:normal;color:var(--acc);font-size:86px;width:92px;flex:none}
 /* line chart */
@@ -66,10 +66,10 @@ body{font-family:"Outfit","Noto Color Emoji",sans-serif;-webkit-font-smoothing:a
 .lane .f{position:absolute;left:0;top:0;bottom:0;border-radius:23px;width:0}
 .lane .ball{position:absolute;top:-7px;width:60px;height:60px;border-radius:50%;margin-left:-32px;background:radial-gradient(circle at 34% 30%,#FF8A7A,#C4161C 55%,#7D0A0F)}
 .lane .ball:after{content:"";position:absolute;left:27px;top:3px;bottom:3px;border-left:5px dashed rgba(255,255,255,.85)}
-#tgt{position:absolute;top:236px;height:172px;border-left:5px dashed #fff}
-#gap{position:absolute;font-family:"Anton";font-size:44px;color:var(--acc);white-space:nowrap}
-.chips{position:absolute;left:0;right:0;top:440px;display:flex;gap:18px}
-.chip{flex:1;border:2px solid var(--line);background:rgba(4,10,7,.92);border-radius:22px;padding:20px 22px;height:196px}
+#tgt{position:absolute;top:252px;height:140px;border-left:5px dashed #fff}
+#gap{position:absolute;font-family:"Anton";font-size:40px;color:var(--acc);white-space:nowrap}
+.chips{position:absolute;left:0;right:0;top:462px;display:flex;gap:18px}
+.chip{flex:1;border:2px solid var(--line);background:rgba(4,10,7,.92);border-radius:22px;padding:18px 22px;height:178px}
 .chip b{font-family:"Anton";font-weight:400;font-size:56px;display:block;color:var(--acc);white-space:nowrap}
 .chip span{font-size:33px;line-height:1.15;display:block;margin-top:8px}
 /* number */
@@ -138,7 +138,7 @@ if(L==='list'){
  end+=.5;
 }
 if(L==='line'){
- const s=D.series,W=700,Hh=560,all=s.flatMap(x=>x.values),lo=Math.min(0,...all),hi=Math.max(...all),pad=(hi-lo)*.08,y=v=>Hh-(v-lo+pad)/(hi-lo+2*pad)*Hh,n=Math.max(...s.map(x=>x.values.length)),X=i=>i/(n-1)*W;
+ const s=D.series,W=640,Hh=560,all=s.flatMap(x=>x.values),lo=Math.min(0,...all),hi=Math.max(...all),pad=(hi-lo)*.08,y=v=>Hh-(v-lo+pad)/(hi-lo+2*pad)*Hh,n=Math.max(...s.map(x=>x.values.length)),X=i=>i/(n-1)*W;
  const dec=D.decimals==null?1:D.decimals,fmt=v=>(D.sign?(v>=0?'+':'-'):(v<0?'-':''))+(D.prefix||'')+Math.abs(v).toFixed(dec)+(D.unit||'');
  const step=(()=>{const q=(hi-lo)/4,m=Math.pow(10,Math.floor(Math.log10(q)));return[1,2,5,10].map(k=>k*m).find(k=>k>=q)})();
  let g='';for(let v=Math.ceil((lo-pad)/step)*step;v<=hi+pad;v+=step)g+=`<line class="g" x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" ${Math.abs(v)<1e-9?'style="stroke:rgba(255,255,255,.4)"':''}/><text x="0" y="${y(v)-9}">${(D.sign&&v>0?'+':'')+(v<0?'-':'')+(D.prefix||'')+Math.abs(+v.toFixed(2))+(D.unit||'')}</text>`;
@@ -153,21 +153,21 @@ if(L==='line'){
   const xs=X(f)+26;pos.forEach(q=>{const t=$('t'+q.i);t.style.top=q.y+'px';t.style.left=xs+'px'});};
  tl.fromTo(w,{opacity:H?0:1},{opacity:1,duration:.3},H);s.forEach((x,i)=>tl.fromTo('#t'+i,{opacity:H?0:1},{opacity:1,duration:.3},H));
  tl.fromTo(o,{p:0},{p:1,duration:T,ease:'power1.inOut',onUpdate:put,immediateRender:false},H+.2);o.p=0;put();hits.push(H+.05);end=H+T+.35;hits.push(end);
- s.forEach((x,i)=>{if(!x.hi)tl.to(['#p'+i,'#t'+i,'#d'+i],{opacity:.5,duration:.4},end)});
+ s.forEach((x,i)=>{if(!x.hi)tl.to(['#p'+i,'#t'+i,'#d'+i],{opacity:.62,duration:.4},end)});
  const hi1=s.findIndex(x=>x.hi);if(hi1>=0)tl.to('#d'+hi1,{attr:{r:22},duration:.35,yoyo:true,repeat:5},end);
 }
 if(L==='score'){
  const [a,b]=D.teams,mx=Math.max(a.runs+1,b.runs)*1.04,col=[a.color||'#4C8DFF',b.color||'#F6B73C'];
  S.insertAdjacentHTML('beforeend',`<div id="sb"><div class="sc"><div class="q">${esc(a.name)}<small>${esc(a.note||'')}</small></div><b id="s0"></b></div><div class="sc r"><div class="q"><small>${esc(b.note||'')}</small>${esc(b.name)}</div><b id="s1"></b></div>
- ${[0,1].map(i=>`<div class="lane" style="top:${262+i*82}px"><div class="f" id="f${i}" style="background:${col[i]}"></div><div class="ball" id="b${i}"></div></div>`).join('')}
+ ${[0,1].map(i=>`<div class="lane" style="top:${264+i*70}px"><div class="f" id="f${i}" style="background:${col[i]}"></div><div class="ball" id="b${i}"></div></div>`).join('')}
  <div id="tgt" style="left:${(a.runs+1)/mx*100}%"></div><div id="gap" style="top:334px"></div></div>`);
  tl.fromTo('#sb',{opacity:H?0:1},{opacity:1,duration:.3},H);
- [[a,H+.3,2.2],[b,H+2.9,2.6]].forEach(([t,at,d],i)=>{const o={v:0};const put=()=>{const k=o.v/t.runs,pc=o.v/mx*100;$('s'+i).textContent=Math.round(o.v)+(t.wkts==null?'':'/'+Math.round(t.wkts*k));$('f'+i).style.width=pc+'%';$('b'+i).style.left=pc+'%';$('b'+i).style.transform='rotate('+o.v*9+'deg)'};
-  tl.fromTo(o,{v:0},{v:t.runs,duration:d,ease:i?'power2.out':'power1.inOut',onUpdate:put,immediateRender:false},at);o.v=0;put();hits.push(at);tl.fromTo($('s'+i).parentNode,{opacity:.4},{opacity:1,duration:.3},at);});
+ [[a,H+.3,2.2],[b,H+2.9,2.6]].forEach(([t,at,d],i)=>{const o={v:0};const put=()=>{const k=o.v/t.runs,pc=o.v/mx*100;$('s'+i).textContent=Math.round(o.v)+(t.wkts==null||k<.999?'':'/'+t.wkts);$('f'+i).style.width=pc+'%';$('b'+i).style.left=pc+'%';$('b'+i).style.transform='rotate('+o.v*9+'deg)'};
+  tl.fromTo(o,{v:0},{v:t.runs,duration:d,ease:i?'power2.out':'power1.inOut',onUpdate:put,immediateRender:false},at);o.v=0;put();hits.push(at);tl.set(['#b'+i,'#s'+i],{opacity:0},0);tl.set(['#b'+i,'#s'+i],{opacity:1},at);tl.fromTo($('s'+i).parentNode,{opacity:.4},{opacity:1,duration:.3},at);});
  tl.fromTo('#tgt',{scaleY:0,transformOrigin:'top'},{scaleY:1,duration:.35},H+2.5);
  end=H+5.6;const g=$('gap');g.textContent=D.gap||(b.runs<a.runs?`${a.runs+1-b.runs} short of ${a.runs+1}`:'Target reached');
  const gx=b.runs<a.runs?b.runs/mx*940:0;tl.fromTo(g,{opacity:0},{opacity:1,duration:.3},end);hits.push(end);
- g.style.cssText+=`;top:210px;right:0;text-align:right`;
+ g.style.cssText+=`;top:392px;right:0;text-align:right`;
  const w=document.createElement('div');w.className='chips';w.innerHTML=(D.chips||[]).slice(0,3).map(x=>`<div class="chip"><b>${esc(x.big)}</b><span>${esc(x.small)}</span></div>`).join('');S.appendChild(w);
  [...w.children].forEach((e,i)=>{tl.fromTo(e,{opacity:0,y:50},{opacity:1,y:0,duration:.45,ease:'back.out(1.5)'},end+.7+i*.8);hits.push(end+.7+i*.8)});
  end+=.7+(D.chips||[]).length*.8+.2;
@@ -189,7 +189,7 @@ document.fonts.ready.then(()=>{
  const warn=[];let z=104;const h=$('h');while((h.scrollHeight>290||h.scrollWidth>h.clientWidth+1)&&z>50)h.style.fontSize=(z-=2)+'px';if(z<76)warn.push('headline too long');
  const t=$('take');let k=41;while(t.scrollHeight>102&&k>28)t.style.fontSize=(k-=1)+'px';if(k<34)warn.push('takeaway too long');
  const hb=document.querySelector('#hook b');if(hb){let q=330;while(hb.scrollWidth>940&&q>110)hb.style.fontSize=(q-=4)+'px';if(q<150)warn.push('hook big text too long')}
- S.querySelectorAll('.it').forEach(e=>{const a=e.querySelector('.a'),f=e.querySelector('.k');let z2=150;while(f.scrollWidth>930&&z2>80)f.style.fontSize=(z2-=2)+'px';let q=66;while(e.lastChild.getBoundingClientRect().bottom>1124&&q>44)a.style.fontSize=(q-=2)+'px';if(q<54)warn.push('list item too long')});
+ S.querySelectorAll('.it').forEach(e=>{const a=e.querySelector('.a'),f=e.querySelector('.k');let z2=150;while(f.scrollWidth>930&&z2>80)f.style.fontSize=(z2-=2)+'px';let q=72;while(e.lastChild.getBoundingClientRect().bottom>1124&&q>44)a.style.fontSize=(q-=2)+'px';if(q<54)warn.push('list item too long')});
  S.querySelectorAll('.mini').forEach(e=>{let q=45;while(e.querySelector('span').scrollHeight>170&&q>30)e.style.fontSize=(q-=1)+'px';if(q<36)warn.push('list short text too long')});
  S.querySelectorAll('.chip').forEach(e=>{const b=e.querySelector('b');let q=52;while(b.scrollWidth>b.clientWidth+1&&q>30)b.style.fontSize=(q-=1)+'px';if(q<36||e.scrollHeight>e.clientHeight+2)warn.push('chip too long')});
  const g=$('big');if(g){let q=270;while(g.scrollWidth>940&&q>120)g.style.fontSize=(q-=4)+'px'}
