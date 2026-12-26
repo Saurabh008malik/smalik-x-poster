@@ -46,7 +46,12 @@ def x_auth():
     return xtoken.user_auth()
 
 
+X_MEDIA = "text"   # what the last X post really carried: video | card | text (written to the posting record since 26 Dec 2026)
+
+
 def post_x(text, image, video=None):
+    global X_MEDIA
+    X_MEDIA = "text"
     payload = {"text": text}
     if video and video.exists():   # 26 Dec 2026: video posts; if X refuses the video, the card goes out instead
         sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "xacc" / "video"))
@@ -54,6 +59,7 @@ def post_x(text, image, video=None):
         mid = upload.video(video, x_auth(), requests)
         if mid:
             payload["media"] = {"media_ids": [mid]}
+            X_MEDIA = "video"
     if image and image.exists() and "media" not in payload:
         up = requests.post("https://api.x.com/2/media/upload", auth=x_auth(), timeout=60,
                            json={"media": base64.b64encode(image.read_bytes()).decode(),
@@ -61,6 +67,7 @@ def post_x(text, image, video=None):
         if not up.ok:
             raise RuntimeError(f"X image upload failed {up.status_code}: {up.text}")
         payload["media"] = {"media_ids": [up.json()["data"]["id"]]}
+        X_MEDIA = "card"
     r = requests.post("https://api.x.com/2/tweets", auth=x_auth(), json=payload, timeout=30)
     if not r.ok:
         raise RuntimeError(f"X post failed {r.status_code}: {r.text}")
@@ -327,7 +334,8 @@ def post_item(item, data):
         else:
             try:
                 results["x_url"] = post_x(data["text"], x_image, QUEUE / data["video"] if data.get("video") else None)
-                print("✅ X:", results["x_url"])
+                results["x_media"] = X_MEDIA
+                print("✅ X:", results["x_url"], f"({X_MEDIA})")
             except Exception as e:
                 errors["x_error"] = str(e); print("❌ X:", e)
     if "facebook" in platforms and not fbplan.on_facebook("cricket", item.name, fb_video):

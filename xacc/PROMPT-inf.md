@@ -14,6 +14,7 @@ This account now posts 5 times a day (2 at weekends), not 16, so each post must 
 - Use only what happened or was announced **today** (New York time), or something still ahead today or this week (a launch event, a keynote, an earnings call of a big AI company).
 - Never post yesterday's story as new. Check the publish time of every source.
 - Weekend: the week's biggest AI stories as a clearly labelled "This week in AI" recap, a practical "AI tool worth trying" post (real, available, with what it costs), or the week ahead.
+- On Saturday and Sunday a big story of the last 7 days counts as current when it is labelled "This week in AI" and gives its day ("on Tuesday"). So when today has no strong story, write that recap on the first try, also in a video slot (3 stories, layout list). Do not leave the slot for a later try.
 - Run at least 6 different searches before deciding there is nothing current. If there is truly nothing, write no file.
 
 ## Rule 2: avoid repeats
