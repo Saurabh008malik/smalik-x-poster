@@ -153,10 +153,18 @@ jobs:
           [ "${{ steps.s.outputs.video }}" = "yes" ] && { bash tools/get_ffmpeg.sh || true; }
           true
 
+      - name: His own wheelchair cricket clip for the 9 PM slot, when one is ready (no Claude usage)
+        id: clip
+        if: steps.s.outputs.skip == 'no' && steps.s.outputs.key == '2100'
+        continue-on-error: true
+        run: |
+          mkdir -p queue
+          U=$(python3 xacc/video/clip_today.py "${{ steps.s.outputs.date }}" 2100 queue); echo "own clip today: $U"; echo "used=$U" >> "$GITHUB_OUTPUT"
+
       - name: Claude finds fresh news and writes the tweet
         id: a1
         continue-on-error: true
-        if: steps.s.outputs.skip == 'no'
+        if: steps.s.outputs.skip == 'no' && steps.clip.outputs.used != 'yes'
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
