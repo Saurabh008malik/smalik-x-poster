@@ -1,6 +1,1 @@
-{
-  "_note": "Videos on X (26 Dec 2026). false = the video slots post a card as before. Set an account to true only after Saurabh has said yes to the samples.",
-  "wsp": false,
-  "inf": false,
-  "smalik": false
-}
+{"wsp": true, "inf": true, "smalik": true}
