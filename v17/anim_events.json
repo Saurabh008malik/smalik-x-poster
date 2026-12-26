@@ -1,0 +1,117 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/shk/anim/title.mp4"
+ },
+ {
+  "t": 509.6813192998512,
+  "secs": 12.0,
+  "path": "/home/claude/shk/anim/q_task.mp4"
+ },
+ {
+  "t": 622.708,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch02.mp4"
+ },
+ {
+  "t": 1185.3546666666666,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch03.mp4"
+ },
+ {
+  "t": 1804.9586666666667,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch04.mp4"
+ },
+ {
+  "t": 2541.6106666666665,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch05.mp4"
+ },
+ {
+  "t": 3007.817709790377,
+  "secs": 12.0,
+  "path": "/home/claude/shk/anim/q_motto.mp4"
+ },
+ {
+  "t": 3040.252,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch06.mp4"
+ },
+ {
+  "t": 3571.1546666666663,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch07.mp4"
+ },
+ {
+  "t": 4052.3913900212037,
+  "secs": 20.0,
+  "path": "/home/claude/shk/anim/map1.mp4"
+ },
+ {
+  "t": 4125.094666666666,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch08.mp4"
+ },
+ {
+  "t": 4725.743999999999,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch09.mp4"
+ },
+ {
+  "t": 4880.551032679738,
+  "secs": 12.0,
+  "path": "/home/claude/shk/anim/q_job.mp4"
+ },
+ {
+  "t": 5257.605083416416,
+  "secs": 20.0,
+  "path": "/home/claude/shk/anim/map2.mp4"
+ },
+ {
+  "t": 5365.891999999999,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch10.mp4"
+ },
+ {
+  "t": 5653.755537670591,
+  "secs": 20.0,
+  "path": "/home/claude/shk/anim/map3.mp4"
+ },
+ {
+  "t": 5872.941333333332,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch11.mp4"
+ },
+ {
+  "t": 6285.51449607914,
+  "secs": 12.0,
+  "path": "/home/claude/shk/anim/q_wave.mp4"
+ },
+ {
+  "t": 6390.980029195318,
+  "secs": 20.0,
+  "path": "/home/claude/shk/anim/map4.mp4"
+ },
+ {
+  "t": 6552.67955591748,
+  "secs": 12.0,
+  "path": "/home/claude/shk/anim/q_music.mp4"
+ },
+ {
+  "t": 6600.696384002895,
+  "secs": 12.0,
+  "path": "/home/claude/shk/anim/q_four.mp4"
+ },
+ {
+  "t": 6662.646666666666,
+  "secs": 7.0,
+  "path": "/home/claude/shk/anim/ch12.mp4"
+ },
+ {
+  "t": 6956.24266560615,
+  "secs": 12.0,
+  "path": "/home/claude/shk/anim/q_boss.mp4"
+ }
+]

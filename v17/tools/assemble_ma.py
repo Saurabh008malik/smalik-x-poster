@@ -72,7 +72,7 @@ def grade(im):
     """Warm, slightly darkened lamplight grade, gentle vignette, full frame."""
     im = ImageEnhance.Color(im).enhance(0.85)
     a = np.asarray(im).astype(np.float32)
-    a *= np.array([1.0, 0.94, 0.84], np.float32)
+    a *= np.array([0.93, 0.98, 1.04], np.float32)
     a *= 0.86
     h, w = a.shape[:2]
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)

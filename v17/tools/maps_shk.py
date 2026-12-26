@@ -4,7 +4,7 @@ R0=land.rings('/home/claude/npmf/wa/package/land-50m.json','land')
 from maps import clip
 B=(-66.0,-22.0,-78.6,-52.0)
 def LAND():
-    x0,x1,y0,y1=B[0]-7,B[1]+7,B[2]-3,B[3]+3
+    x0,x1,y0,y1=-140.0,50.0,B[2]-6,B[3]+6
     out=[]
     for r0 in R0:
       if min(la for _,la in r0)<-80:
@@ -24,7 +24,7 @@ def run(name,title,cap,stops,prior,plabels,side):
     st=[(n,lo,la) for n,lo,la in stops]
     # unnamed waypoints: give them empty names (drawn as tiny dots)
     return anim.journey_map(f'/home/claude/shk/anim/{name}.mp4',title,cap,st,B,land=L,secs=20.0,label_side=side,prior=prior,prior_labels=plabels)
-side={'Grytviken':'r','Beset, January 1915':'r','Ship abandoned, October 1915':'r','Endurance sinks':'r','Patience Camp':'r','Boats launched':'r','Elephant Island':'l','King Haakon Bay':'b','South Georgia':'r','pack ice':'r'}
+side={'Grytviken':'r','Beset, January 1915':'r','Ship abandoned, October 1915':'l','Endurance sinks':'r','Patience Camp':'r','Boats launched':'r','Elephant Island':'l','King Haakon Bay':'b','South Georgia':'r','pack ice':'r'}
 if __name__=='__main__':
     run('map1','Into the Weddell Sea','South Georgia to the place where the ice closed, December 1914 to January 1915 (track simplified)',S1,(),[],side)
     run('map2','The Long Drift','Nine months in the ice, then five more on the floes, 1915 to 1916 (track simplified)',S2,pts(S1),[('Grytviken',-36.5,-54.28,'r')],side)
