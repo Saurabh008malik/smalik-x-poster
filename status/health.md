@@ -1,13 +1,13 @@
 # Posting health
 
-checked: 2026-12-26T08:33:56Z (26 Dec, 2:03 PM IST)
+checked: 2026-12-26T12:02:40Z (26 Dec, 5:32 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
 - X API credit: ok
 
 ## X slots, last 24 hours
-- Wall St Pulse: 16 of 16 posted
+- Wall St Pulse: 15 of 15 posted
 - The Inference: 15 of 16 posted; missed (IST): 26 Dec 9:00 AM
 - @Smalik_wc: 11 of 11 posted
 
@@ -19,10 +19,10 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 
 ## YouTube, ready until
 - Lamplight Shorts: 27 Jan 2027
-- Sleepy Shorts: 20 Jan 2027
+- Sleepy Shorts: 24 Jan 2027
 - Laltain Kahaniyan: 16 Jan 2027
 - Lamplight Scripture long videos: 06 Jan 2027
-- The Sleepy Biographer long videos: 06 Jan 2027
+- The Sleepy Biographer long videos: 09 Jan 2027
 
 ## Meta access
 - Facebook and Instagram access runs until 25 Mar 2027 (89 days)
