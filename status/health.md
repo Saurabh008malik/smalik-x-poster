@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-26T05:05:56Z (26 Dec, 10:35 AM IST)
+checked: 2026-12-26T08:33:56Z (26 Dec, 2:03 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
