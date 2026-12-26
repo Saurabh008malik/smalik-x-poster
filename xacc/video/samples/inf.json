@@ -2,23 +2,33 @@
  "layout": "list",
  "tag": "Today in AI",
  "date": "25 Dec 2026",
- "headline": "3 AI STORIES IN <em>15 SECONDS</em>",
+ "headline": "3 AI STORIES <em>TO KNOW TODAY</em>",
  "look": "B",
  "theme": "violet",
+ "hook": {
+  "big": "331–0",
+  "small": "That's how the US House voted on AI chips."
+ },
  "items": [
   {
-   "title": "AI helped trace an iPhone attack",
-   "detail": "OpenAI's cyber model helped researchers study a flaw already used by attackers. The fix is iOS 27.3.1.",
-   "short": "AI helped trace an iPhone attack"
+   "icon": "phone",
+   "fact": "iOS 27.3.1",
+   "title": "AI helped study an iPhone attack",
+   "detail": "OpenAI's cyber model aided the researchers. Update your phone.",
+   "short": "AI helped study an iPhone attack"
   },
   {
+   "icon": "deal",
+   "fact": "$500M+",
    "title": "Palo Alto Networks is buying Terra",
-   "detail": "Terra's AI agents hunt for security holes. The reported price is $500M to $550M.",
-   "short": "Palo Alto Networks buys Terra"
+   "detail": "Terra's AI agents hunt for security holes. The price is from press reports.",
+   "short": "Palo Alto Networks is buying Terra"
   },
   {
-   "title": "The AI chip export bill gets a yes",
-   "detail": "Trump says he will sign it. The House passed it 331 to 0.",
+   "icon": "chip",
+   "fact": "331–0",
+   "title": "The AI chip export bill",
+   "detail": "The House passed it. Trump now says he will sign.",
    "short": "Trump says he'll sign the AI chip bill"
   }
  ],

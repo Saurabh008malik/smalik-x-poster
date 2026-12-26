@@ -1,33 +1,33 @@
 {
- "layout": "bars",
+ "layout": "line",
  "tag": "2026 so far",
  "date": "Close, Dec 24",
- "headline": "SMALL STOCKS ARE <em>WINNING 2026</em>",
+ "headline": "THE DOW IS <em>FALLING BEHIND</em>",
  "look": "A",
- "theme": "green",
- "rows": [
+ "theme": "amber",
+ "hook": {
+  "big": "+5.2%",
+  "small": "The Dow this year. The S&P 500 has gained +8.6%."
+ },
+ "start": "2025-12-31",
+ "end": "2026-12-24",
+ "series": [
   {
-   "label": "Dow",
-   "value": 5.15,
-   "text": "+5.2%"
+   "name": "S&P 500",
+   "fred": "SP500",
+   "color": "#2EE6A6"
   },
   {
-   "label": "Nasdaq",
-   "value": 8.37,
-   "text": "+8.4%"
+   "name": "Nasdaq",
+   "fred": "NASDAQCOM",
+   "color": "#6BA6FF"
   },
   {
-   "label": "S&P 500",
-   "value": 8.55,
-   "text": "+8.6%"
-  },
-  {
-   "label": "Russell 2000 (small caps)",
-   "value": 8.84,
-   "text": "+8.8%",
+   "name": "Dow",
+   "fred": "DJIA",
    "hi": true
   }
  ],
- "takeaway": "4 trading days left, and the lead is only 0.3 points.",
- "source": "index closes, price only"
+ "takeaway": "4 trading days left in 2026. Can the Dow catch up?",
+ "source": "FRED, price change only"
 }
