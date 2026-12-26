@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Thirty-six hours across the mountains. Then a whistle.",
+ "text": "May nineteen sixteen, South Georgia. Shackleton, Worsley and Crean had landed on the wrong side of the island. The whaling stations lay beyond mountains and glaciers that no one had ever crossed. So they walked, with a rope, a small stove and screws through their boots for grip. For thirty-six hours they climbed, turned back and climbed again. Early on the second morning, standing on a ridge, they heard a faint sound. A steam whistle, calling the whalers of Stromness to work. Shackleton wrote that none of them had ever heard sweeter music. That afternoon, three ragged men walked into the station, and the rescue of their friends could begin.",
+ "images": [
+  "/home/claude/shk/shorts/imgt/k3g_017.jpg",
+  "/home/claude/shk/shorts/imgt/k3g_021.jpg",
+  "/home/claude/shk/shorts/imgt/k3g_019.jpg",
+  "/home/claude/shk/shorts/imgt/sd3_012.jpg",
+  "/home/claude/shk/shorts/imgt/sd1_005.jpg"
+ ],
+ "long_title": "Shackleton's Endurance: Ice, Patience and the Long Way Home",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "k3g_017.jpg",
+   "title": "File:Antarktisområdet- Berg, båt och hus- DIG132679.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Antarktisområdet-_Berg,_båt_och_hus-_DIG132679.tif",
+   "license": "Public domain",
+   "artist": "Edward Binnie",
+   "query": "South Georgia",
+   "width": 3543,
+   "height": 2550,
+   "asset_set": "shk3"
+  },
+  {
+   "file": "k3g_021.jpg",
+   "title": "File:Antarktisområdet- Husvik Harbour- DIG132552.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Antarktisområdet-_Husvik_Harbour-_DIG132552.tif",
+   "license": "Public domain",
+   "artist": "Edward Binnie",
+   "query": "South Georgia",
+   "width": 3543,
+   "height": 2541,
+   "asset_set": "shk3"
+  },
+  {
+   "file": "k3g_019.jpg",
+   "title": "File:Antarktisområdet- Flod och berg- DIG132656.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Antarktisområdet-_Flod_och_berg-_DIG132656.tif",
+   "license": "Public domain",
+   "artist": "Edward Binnie",
+   "query": "South Georgia",
+   "width": 3543,
+   "height": 2513,
+   "asset_set": "shk3"
+  },
+  {
+   "file": "sd3_012.jpg",
+   "title": "File:Snowy South Georgia Island (154002).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowy_South_Georgia_Island_(154002).jpg",
+   "license": "Public domain",
+   "artist": "Astronaut photograph ISS071-E-581751 was acquired on September 1, 2024, with a Nikon Z 9 digital camera using a focal le",
+   "query": "Allardyce Range",
+   "width": 2000,
+   "height": 1333,
+   "asset_set": "shk_short_b"
+  },
+  {
+   "file": "sd1_005.jpg",
+   "title": "File:Clouds and Sea Ice Surround South Georgia Island (MODIS 2024-09-22).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Clouds_and_Sea_Ice_Surround_South_Georgia_Island_(MODIS_2024-09-22).jpg",
+   "license": "Public domain",
+   "artist": "MODIS Land Rapid Response Team, NASA GSFC",
+   "query": "South Georgia glacier mountains",
+   "width": 4009,
+   "height": 3128,
+   "asset_set": "shk_short_b"
+  }
+ ]
+}

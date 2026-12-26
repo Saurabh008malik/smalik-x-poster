@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Twenty-six years at sea. Never a wave like this.",
+ "text": "Midnight, in an open boat on the Southern Ocean, in May nineteen sixteen. Ernest Shackleton was at the tiller of the James Caird, a twenty-two foot lifeboat carrying six men toward South Georgia. He looked to the south west and saw a line of clear sky, and called out that the weather was clearing. Then he looked again. It was not a break in the clouds. It was the white crest of an enormous wave. In his own book he wrote that in twenty-six years at sea he had never met a wave so gigantic. It filled the boat almost to the top. The men baled with pots, mugs and bare hands, and she sailed on.",
+ "images": [
+  "/home/claude/shk/shorts/imgt/sa1_000.jpg",
+  "/home/claude/shk/shorts/imgt/sa1_002.jpg",
+  "/home/claude/shk/shorts/imgt/sa5_010.jpg",
+  "/home/claude/shk/shorts/imgt/sa1_005.jpg",
+  "/home/claude/shk/shorts/imgt/sa1_003.jpg"
+ ],
+ "long_title": "Shackleton's Endurance: Ice, Patience and the Long Way Home",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "sa1_000.jpg",
+   "title": "File:Burya na more.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burya_na_more.jpg",
+   "license": "Public domain",
+   "artist": "Ivan Aivazovsky",
+   "query": "Aivazovsky storm sea",
+   "width": 7444,
+   "height": 5811,
+   "asset_set": "shk_short_a"
+  },
+  {
+   "file": "sa1_002.jpg",
+   "title": "File:Иван Константинович Айвазовский - Черное море (на Черном море начинает разыгрываться буря) - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Иван_Константинович_Айвазовский_-_Черное_море_(на_Черном_море_начинает_разыгрываться_буря)_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Ivan Aivazovsky",
+   "query": "Aivazovsky storm sea",
+   "width": 4000,
+   "height": 2870,
+   "asset_set": "shk_short_a"
+  },
+  {
+   "file": "sa5_010.jpg",
+   "title": "File:Carl Locher - Redningsbaaden gaaer ud. Forrygende Storm - 1878.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Redningsbaaden_gaaer_ud._Forrygende_Storm_-_1878.png",
+   "license": "Public domain",
+   "artist": "Carl Locher",
+   "query": "lifeboat storm painting 19th century",
+   "width": 4221,
+   "height": 2709,
+   "asset_set": "shk_short_a"
+  },
+  {
+   "file": "sa1_005.jpg",
+   "title": "File:Иван Константинович Айвазовский - Черное море (1881).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Иван_Константинович_Айвазовский_-_Черное_море_(1881).jpg",
+   "license": "Public domain",
+   "artist": "Ivan Aivazovsky",
+   "query": "Aivazovsky storm sea",
+   "width": 2048,
+   "height": 1453,
+   "asset_set": "shk_short_a"
+  },
+  {
+   "file": "sa1_003.jpg",
+   "title": "File:Ayvazovskiy - A storm begins to whip up in the Black Sea (heliography).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayvazovskiy_-_A_storm_begins_to_whip_up_in_the_Black_Sea_(heliography).jpg",
+   "license": "Public domain",
+   "artist": "",
+   "query": "Aivazovsky storm sea",
+   "width": 2752,
+   "height": 2020,
+   "asset_set": "shk_short_a"
+  }
+ ]
+}

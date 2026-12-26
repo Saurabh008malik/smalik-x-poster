@@ -124,6 +124,7 @@ Applies to The Sleepy Biographer; lamplight/README.md has the matching section f
 
 **Format log** (date | video | shape | point of view | colour | thumbnail layout)
 - up to 6 Jan 2027 | videos 1 to 16 | A | none written down | brown | 5
+- 26 Dec 2026 | video 17 Shackleton (slot 9 Jan 2027) | B (one night: 27 Oct 1915, back and forward) | his gift was care, not daring; twice he turned back | ice blue / snow, warm lamp accent | 2 (scene: Endurance in the ice, name across the bottom); B = night ship, 'Trapped in the Ice'. One-off visual: a drift map that grows (chapters 7, 9, 10, 11)
 
 **To undo:** delete this section (or revert its commit). Nothing else depends on it.
 

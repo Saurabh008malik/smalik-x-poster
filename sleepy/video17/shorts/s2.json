@@ -1,0 +1,61 @@
+{
+ "channel": "sleepy",
+ "hook": "Why couldn't thousands of pounds buy one biscuit?",
+ "text": "January nineteen hundred and nine. Four men were walking back from the high polar plateau, after turning back just ninety-seven miles from the South Pole. They were starving. Every scrap of food was counted. Frank Wild was the weakest of them, sick and exhausted. One morning Ernest Shackleton quietly pressed his own breakfast biscuit into Wild's hands, and made him eat it. That night Wild wrote in his diary that he did not suppose anyone else in the world could understand what that meant, and that thousands of pounds would not have bought that one biscuit. Years later, when Shackleton went south again, Wild went with him.",
+ "images": [
+  "/home/claude/shk/shorts/imgt/sb1_012.jpg",
+  "/home/claude/shk/shorts/imgt/sb1_015.jpg",
+  "/home/claude/shk/shorts/imgt/sb4_021.jpg",
+  "/home/claude/shk/shorts/imgt/sb4_023.jpg"
+ ],
+ "long_title": "Shackleton's Endurance: Ice, Patience and the Long Way Home",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "sb1_012.jpg",
+   "title": "File:Shackleton nimrod 21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shackleton_nimrod_21.jpg",
+   "license": "Public domain",
+   "artist": "Ernest Henry Shackleton (1874-1922)",
+   "query": "Beardmore Glacier",
+   "width": 3321,
+   "height": 2479,
+   "asset_set": "shk_short_a"
+  },
+  {
+   "file": "sb1_015.jpg",
+   "title": "File:Le Tour du monde, nouvelle série-20-p063.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde,_nouvelle_série-20-p063.jpg",
+   "license": "Public domain",
+   "artist": "Robert Falcon Scott",
+   "query": "Beardmore Glacier",
+   "width": 2829,
+   "height": 1902,
+   "asset_set": "shk_short_a"
+  },
+  {
+   "file": "sb4_021.jpg",
+   "title": "File:Shackleton nimrod 42.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shackleton_nimrod_42.jpg",
+   "license": "Public domain",
+   "artist": "Ernest Henry Shackleton (1874—1922)",
+   "query": "Frank Wild explorer",
+   "width": 3488,
+   "height": 3016,
+   "asset_set": "shk_short_a"
+  },
+  {
+   "file": "sb4_023.jpg",
+   "title": "File:South BHL48114954.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:South_BHL48114954.jpg",
+   "license": "Public domain",
+   "artist": "Shackleton, Ernest Henry, Sir",
+   "query": "Frank Wild explorer",
+   "width": 1819,
+   "height": 2941,
+   "asset_set": "shk_short_a"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "channel": "sleepy",
+ "hook": "Why did he smash four hundred of his photographs?",
+ "text": "November nineteen fifteen. The Endurance had been crushed by the ice, and her crew were camped on a floating floe. The photographer, Frank Hurley, went down into the flooded ship and brought up his glass negatives, about five hundred of them. But every pound would have to be dragged across the ice. So he sat down with Shackleton and they went through the plates one by one, choosing the best, a little over a hundred. The rest he smashed on the ice, so that he would never be tempted to go back for them. Many of the pictures of this famous story that we still have today exist because of that afternoon.",
+ "images": [
+  "/home/claude/shk/shorts/imgt/k1e_001.jpg",
+  "/home/claude/shk/shorts/imgt/k1e_010.jpg",
+  "/home/claude/shk/shorts/imgt/k1e_011.jpg",
+  "/home/claude/shk/shorts/imgt/k1e_012.jpg",
+  "/home/claude/shk/shorts/imgt/k7e_024.jpg"
+ ],
+ "long_title": "Shackleton's Endurance: Ice, Patience and the Long Way Home",
+ "voice": "bm_george",
+ "speed": 0.74,
+ "lang": "en-gb",
+ "image_sources": [
+  {
+   "file": "k1e_001.jpg",
+   "title": "File:Frank Hurley photographing under the bows of the 'Endurance', 1915 (3523860471).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frank_Hurley_photographing_under_the_bows_of_the_'Endurance',_1915_(3523860471).jpg",
+   "license": "Public domain",
+   "artist": "Frank Hurley",
+   "query": "Endurance (ship, 1912)",
+   "width": 5000,
+   "height": 3572,
+   "asset_set": "shk1"
+  },
+  {
+   "file": "k1e_010.jpg",
+   "title": "File:Diapositief glaspositief toverlantaarnplaat – reeks 010.906 – De zuidpooltocht van Shackleton – nr. 20, asset T1SKOnweRsZWvGQCdHf7dPh9.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_toverlantaarnplaat_–_reeks_010.906_–_De_zuidpooltocht_van_Shackleton_–_nr._20,_asset_T1SKOnweRsZWvGQCdHf7dPh9.tif",
+   "license": "CC0",
+   "artist": "Lichtbeelden Vereeniging (verspreider)",
+   "query": "Endurance (ship, 1912)",
+   "width": 4118,
+   "height": 4134,
+   "asset_set": "shk1"
+  },
+  {
+   "file": "k1e_011.jpg",
+   "title": "File:Diapositief glaspositief toverlantaarnplaat – reeks 010.906 – De zuidpooltocht van Shackleton – nr. 24, asset I25xWOPbHhCOFsfVMNidzNuQ.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_toverlantaarnplaat_–_reeks_010.906_–_De_zuidpooltocht_van_Shackleton_–_nr._24,_asset_I25xWOPbHhCOFsfVMNidzNuQ.tif",
+   "license": "CC0",
+   "artist": "Lichtbeelden Vereeniging (verspreider)",
+   "query": "Endurance (ship, 1912)",
+   "width": 4117,
+   "height": 4108,
+   "asset_set": "shk1"
+  },
+  {
+   "file": "k1e_012.jpg",
+   "title": "File:Diapositief glaspositief toverlantaarnplaat – reeks 010.906 – De zuidpooltocht van Shackleton – nr. 33, asset QJbdfDkeVIWPYam4MEInou14.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_toverlantaarnplaat_–_reeks_010.906_–_De_zuidpooltocht_van_Shackleton_–_nr._33,_asset_QJbdfDkeVIWPYam4MEInou14.tif",
+   "license": "CC0",
+   "artist": "Lichtbeelden Vereeniging (verspreider)",
+   "query": "Endurance (ship, 1912)",
+   "width": 4115,
+   "height": 4095,
+   "asset_set": "shk1"
+  },
+  {
+   "file": "k7e_024.jpg",
+   "title": "File:Shackleton's expedition to the Antarctic winter flashlight scene in the Weddell Sea, showing Endurance stuck fast. LCCN2013646120.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Shackleton's_expedition_to_the_Antarctic_winter_flashlight_scene_in_the_Weddell_Sea,_showing_Endurance_stuck_fast._LCCN2013646120.tif",
+   "license": "Public domain",
+   "artist": "Underwood &amp; Underwood, copyright claimant",
+   "query": "Endurance expedition 1915 photograph",
+   "width": 4904,
+   "height": 3562,
+   "asset_set": "shk7"
+  }
+ ]
+}

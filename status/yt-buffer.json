@@ -697,12 +697,24 @@
     {
       "channel": "sleepy",
       "slot": "2027-01-09",
-      "title": "Ernest Shackleton and the Endurance (sleep biography)",
-      "status": "made-in-progress",
+      "title": "Shackleton's Endurance: Ice, Patience and the Long Way Home",
+      "status": "ready-cloud",
       "work_branch": "work-sleepy-shackleton",
       "repo_folder": "sleepy/video17",
       "started": "2026-12-26",
-      "schedule_utc": "2027-01-09T00:00:00Z"
+      "schedule_utc": "2027-01-09T00:00:00Z",
+      "backup_branch": "backup-sleepy-shackleton",
+      "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2027-01-09 Shackleton's Endurance: Ice, Patience and the Long Way Home",
+      "drive_folder_id": "1JnnzDAowqIxwZMYAoJsc5aBuRVU7vKqE",
+      "duration": "2:03:01",
+      "playlist": "Explorers & Adventurers for Sleep",
+      "shorts": [
+        "sleepy-71",
+        "sleepy-72",
+        "sleepy-73",
+        "sleepy-74"
+      ],
+      "finished": "2026-12-26"
     }
   ],
   "updated": "2026-12-26",
