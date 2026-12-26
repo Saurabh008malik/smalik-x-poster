@@ -1,0 +1,15 @@
+{
+ "text": "𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: PaperCut's AI-assisted attacks, still running\n→ GreyNoise: 440 servers, 395 orgs, 48 countries hit earlier\n→ New AI-built attacks on NG/MF servers; fixes due Dec 28\n→ Until then PaperCut says take them offline",
+ "image": "inf-2026-12-26-1100.png",
+ "video": "inf-2026-12-26-1100.mp4",
+ "created_at": "2026-12-26T16:34:44+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "https://bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2136863325631942831",
+ "posted_at": "2026-12-26T16:34:56.756410+00:00",
+ "confirmed_live": true
+}
