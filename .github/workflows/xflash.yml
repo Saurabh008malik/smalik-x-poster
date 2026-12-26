@@ -129,6 +129,9 @@ jobs:
           if [ -z "$KEY" ]; then SKIP=yes; echo "Every slot due so far is already posted (or used its tries). Nothing to do."; else
             SKIP=no; mkdir -p failed; echo "$(date -u +%FT%TZ)" >> "failed/$DATE-flash-$KEY.tries"; fi
           echo "last=${LAST:-no}" >> "$GITHUB_OUTPUT"
+          # 26 Dec 2026: two of the 12 X posts a day are videos, once "smalik" is true in xacc/video.json
+          VIDEO=no; case "$KEY" in 1330|2100) python3 -c "import json,sys;sys.exit(json.load(open('xacc/video.json')).get('smalik') is not True)" && VIDEO=yes ;; esac
+          echo "video=$VIDEO" >> "$GITHUB_OUTPUT"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"; echo "key=$KEY" >> "$GITHUB_OUTPUT"; echo "dry=$DRY" >> "$GITHUB_OUTPUT"
           echo "skip=$SKIP" >> "$GITHUB_OUTPUT"; echo "try=$TRY" >> "$GITHUB_OUTPUT"
           echo "Date=$DATE Slot=$KEY Try=$TRY Dry=$DRY Skip=$SKIP"
@@ -147,6 +150,8 @@ jobs:
           sudo timeout -k 10 150 apt-get install -y -qq fonts-inter fonts-noto-color-emoji >/dev/null || true
           pip install -q requests requests-oauthlib cryptography playwright
           timeout -k 10 240 python -m playwright install --with-deps chromium >/dev/null
+          [ "${{ steps.s.outputs.video }}" = "yes" ] && { bash tools/get_ffmpeg.sh || true; }
+          true
 
       - name: Claude finds fresh news and writes the tweet
         id: a1
@@ -162,6 +167,7 @@ jobs:
             DATE (IST) = ${{ steps.s.outputs.date }}
             KEY (IST HHMM) = ${{ steps.s.outputs.key }}
             Write the file queue/${{ steps.s.outputs.date }}-flash-${{ steps.s.outputs.key }}.json
+            VIDEO = ${{ steps.s.outputs.video }} (yes = this slot's X post is a video: also read xacc/PROMPT-video-cricket.md and follow it)
           claude_args: |
             --max-turns 50
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
@@ -180,6 +186,7 @@ jobs:
             DATE (IST) = ${{ steps.s.outputs.date }}
             KEY (IST HHMM) = ${{ steps.s.outputs.key }}
             Write the file queue/${{ steps.s.outputs.date }}-flash-${{ steps.s.outputs.key }}.json
+            VIDEO = ${{ steps.s.outputs.video }} (yes = this slot's X post is a video: also read xacc/PROMPT-video-cricket.md and follow it)
           claude_args: |
             --max-turns 50
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
@@ -232,6 +239,9 @@ jobs:
           q = p.parent
           if d.get("image") and not (q / d["image"]).exists():
               print("X card missing - tweet goes out as text"); d.pop("image")
+          v = d.get("video") and q / d["video"]
+          if v and (not v.exists() or v.stat().st_size < 50000):
+              print("::warning::X video missing - posting the card"); d.pop("video")
           fb = d.get("facebook") or {}
           if fb.get("image") and not (q / fb["image"]).exists():
               print("Facebook card missing - Facebook text post, Instagram skipped"); fb.pop("image")
@@ -279,6 +289,7 @@ jobs:
           git config user.name "smalik-poster-bot"
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
           git config user.email "actions@users.noreply.github.com"
+          rm -f queue/*-flash-*-x.mp4 drafts/*-x.mp4 posted/*-x.mp4   # X videos are never kept in the repo
           for d in queue posted failed drafts; do [ -e "$d" ] && git add -A "$d" || true; done
           # a tweet that failed to reach X goes back for another try (up to 3) instead of being lost
           for q in queue/*-flash-*; do [ -e "$q" ] && git rm -q --cached "$q" 2>/dev/null; [ -e "$q" ] && rm -f "$q"; done

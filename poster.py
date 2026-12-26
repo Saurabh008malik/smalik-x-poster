@@ -46,9 +46,15 @@ def x_auth():
     return xtoken.user_auth()
 
 
-def post_x(text, image):
+def post_x(text, image, video=None):
     payload = {"text": text}
-    if image and image.exists():
+    if video and video.exists():   # 26 Dec 2026: video posts; if X refuses the video, the card goes out instead
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "xacc" / "video"))
+        import upload
+        mid = upload.video(video, x_auth(), requests)
+        if mid:
+            payload["media"] = {"media_ids": [mid]}
+    if image and image.exists() and "media" not in payload:
         up = requests.post("https://api.x.com/2/media/upload", auth=x_auth(), timeout=60,
                            json={"media": base64.b64encode(image.read_bytes()).decode(),
                                  "media_category": "tweet_image"})
@@ -320,7 +326,7 @@ def post_item(item, data):
             print("⏭️  X skipped, stale:", item.name)
         else:
             try:
-                results["x_url"] = post_x(data["text"], x_image)
+                results["x_url"] = post_x(data["text"], x_image, QUEUE / data["video"] if data.get("video") else None)
                 print("✅ X:", results["x_url"])
             except Exception as e:
                 errors["x_error"] = str(e); print("❌ X:", e)

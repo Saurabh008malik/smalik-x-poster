@@ -2,6 +2,10 @@ name: X video test (makes sample videos, never posts)
 # 26 Dec 2026: renders xacc/video/samples/*.json with the same tools as the real posts. The videos are put on the throwaway branch xvideo-samples (one commit, replaced each time).
 on:
   workflow_dispatch:
+    inputs:
+      upload:
+        description: "yes = also send each sample to X's upload service to test it. Nothing is posted."
+        default: "no"
 permissions:
   contents: write
 jobs:
@@ -19,6 +23,11 @@ jobs:
             /xacc/video/
             /money/music/
             /tools/
+            /xacc/
+            !/xacc/posted/
+            !/xacc/failed/
+            !/xacc/drafts/
+            /xtoken.py
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -31,3 +40,23 @@ jobs:
           mkdir /tmp/b && cp out/*.mp4 /tmp/b && cd /tmp/b && git init -q -b xvideo-samples && git add . 
           git -c user.name="xvideo-test" -c user.email="actions@users.noreply.github.com" commit -qm "sample videos"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" xvideo-samples
+      - name: Upload test (no post is made)
+        if: inputs.upload == 'yes'
+        env:
+          X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
+          X_CONSUMER_SECRET: ${{ secrets.X_CONSUMER_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: |
+          pip install -q requests requests-oauthlib cryptography
+          python3 - <<'PY'
+          import pathlib, sys
+          import requests
+          sys.path[:0] = [".", "xacc", "xacc/video", "tools"]
+          import run, upload, xcredits, xtoken
+          b0 = xcredits.balance()
+          for a, auth in (("wsp", lambda: run.auth("wsp")), ("inf", lambda: run.auth("inf")), ("x", xtoken.user_auth)):
+              print("UPLOAD", a, "ok" if upload.video(pathlib.Path(f"out/{a}.mp4"), auth(), requests) else "FAILED")
+          import time; time.sleep(45)
+          print(f"UPLOAD cost seen so far: ${b0 - xcredits.balance():.4f}")
+          PY
