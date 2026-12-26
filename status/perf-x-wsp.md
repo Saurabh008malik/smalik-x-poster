@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-25T23:58:44.086255+00:00 -->
-# X performance - wsp (last 28 days, 32 posts, each read once at 2 days old)
+<!-- generated_at: 2026-12-26T20:27:38.230085+00:00 -->
+# X performance - wsp (last 28 days, 44 posts, each read once at 2 days old)
 
 Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -10,8 +10,8 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 - 8 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗘𝗔𝗥𝗡𝗜𝗡𝗚𝗦 𝗧𝗢𝗗𝗔𝗬: $PAYX reports fiscal Q2 before the open, with its call...
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗘𝗥𝗞𝗦𝗛𝗜𝗥𝗘: Berkshire Hathaway bought about 3.8M more $DAL shares last ...
 - 6 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗢𝗡𝗗𝗦: The 10-year Treasury yield climbs back above 5% for the first t...
-- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: Capital One agrees to buy Cars.com for about $993M in cash, p...
-- 4 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗪𝗔𝗧𝗖𝗛 𝗧𝗛𝗜𝗦 𝗪𝗘𝗘𝗞: Jobless claims are the next labor check after the lat...
+- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: $CMRC agrees to be acquired by Haveli Investments for $4.15 ...
+- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Imperial Brands' board is minded to recommend Altria and Jap...
 
 ## Weakest posts - do NOT repeat these angles or formats
 - 0 imp | 0 interactions | 𝗗𝗔𝗧𝗔: Third-quarter GDP is confirmed at 4.3% annualized, matching the ...
@@ -20,26 +20,26 @@ Average per post: 3 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗚𝗢𝗟𝗗: Spot gold was down 1.1% at $3,655 an ounce Friday, heading for a...
 
 ## By format (average impressions / interactions per post)
-- other news / text: 29 posts, 3 imp, 0.0 interactions
+- other news / text: 41 posts, 3 imp, 0.0 interactions
 - question / poll: 2 posts, 2 imp, 0.0 interactions
 - weekly recap: 1 posts, 0 imp, 0.0 interactions
-- with card image: 30 posts, 3 imp, 0.0 interactions
+- with card image: 42 posts, 3 imp, 0.0 interactions
 - text only: 2 posts, 2 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
-- 22:00: 1 posts, 9 imp, 0.0 interactions
-- 15:00: 4 posts, 8 imp, 0.0 interactions
-- 21:00: 1 posts, 7 imp, 0.0 interactions
-- 07:00: 4 posts, 6 imp, 0.0 interactions
-- 13:00: 2 posts, 3 imp, 0.0 interactions
-- 09:00: 3 posts, 2 imp, 0.0 interactions
-- 10:00: 4 posts, 2 imp, 0.0 interactions
+- 15:00: 5 posts, 7 imp, 0.0 interactions
+- 22:00: 2 posts, 5 imp, 0.0 interactions
+- 07:00: 6 posts, 4 imp, 0.0 interactions
+- 21:00: 2 posts, 4 imp, 0.0 interactions
+- 09:00: 4 posts, 3 imp, 0.0 interactions
+- 10:00: 6 posts, 2 imp, 0.0 interactions
+- 13:00: 3 posts, 2 imp, 0.0 interactions
+- 12:00: 3 posts, 1 imp, 0.0 interactions
+- 11:00: 3 posts, 1 imp, 0.0 interactions
+- 19:00: 3 posts, 1 imp, 0.0 interactions
 - 17:00: 2 posts, 1 imp, 0.0 interactions
-- 11:00: 2 posts, 1 imp, 0.0 interactions
-- 19:00: 2 posts, 1 imp, 0.0 interactions
 - 08:00: 1 posts, 1 imp, 0.0 interactions
 - 18:00: 2 posts, 0 imp, 0.0 interactions
-- 12:00: 2 posts, 0 imp, 0.0 interactions
 - 16:00: 2 posts, 0 imp, 0.0 interactions
 
 How to use: keep the account's rules, but lean toward the formats, hooks and topics at the top of this file and away from the weakest. Never copy a post; repeat the pattern with new facts. Small samples (under ~5 posts per group) are hints, not proof.
