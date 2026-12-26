@@ -1,0 +1,13 @@
+{
+ "text": "𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: METR tested Anthropic's agent controls\n→ 861 simulated escapes; 85% weren't blocked\n→ Humans flagged none that got through\n→ 3% of agent directions came from people (late Oct)\nPer TechCrunch, Dec 23. Anthropic will update its controls.",
+ "image": "inf-2026-12-25-2115.png",
+ "created_at": "2026-12-26T02:50:29+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2136655897204244841",
+ "posted_at": "2026-12-26T02:50:42.106943+00:00",
+ "confirmed_live": true
+}
