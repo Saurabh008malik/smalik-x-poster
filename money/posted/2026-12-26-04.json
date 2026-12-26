@@ -4,5 +4,7 @@
   "sources": [
     "pattern: paycheck relatability"
   ],
-  "publish_at": "2026-12-26T14:00:00+00:00"
+  "publish_at": "2026-12-26T14:00:00+00:00",
+  "facebook_skipped": "not on Facebook: 2 reels a day plan (fbplan.json)",
+  "done_at": "2026-12-26T14:06:16.499053+00:00"
 }
