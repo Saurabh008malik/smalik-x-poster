@@ -8,14 +8,23 @@ UNRATE, CPIAUCSL, GASREGW, FEDFUNDS.   python3 xacc/video/series.py SP500 2025-1
 import csv
 import datetime as dt
 import io
+import subprocess
 import sys
-import urllib.request
 
 
 def read(fid, start, end=None):
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={fid}&cosd={start}" + (f"&coed={end}" if end else "")
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    rows = list(csv.reader(io.StringIO(urllib.request.urlopen(req, timeout=40).read().decode())))[1:]
+    err = None
+    for n, cmd in enumerate((["curl", "-sSfL", "--max-time", "25", url], ["curl", "-sSfL", "--http1.1", "--max-time", "25", url],
+                             ["curl", "-sSfL", "-A", "Wget/1.21", "--max-time", "40", url])):
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode == 0 and "," in r.stdout:
+            print(f"{fid}: read on try {n + 1}")
+            break
+        err = r.stderr.strip()
+    else:
+        raise SystemExit(f"FRED did not answer for {fid}: {err}")
+    rows = list(csv.reader(io.StringIO(r.stdout)))[1:]
     return [(d, float(v)) for d, v in rows if v not in (".", "")]
 
 
