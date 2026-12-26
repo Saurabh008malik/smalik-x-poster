@@ -2671,8 +2671,13 @@
     ],
     "hook": "An Old Man's Long Wait",
     "source": "nativity ch10",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "The First Christmas: The Nativity Story from Luke and Matthew | Bible Stories for Sleep",
+    "video_id": "YRZfK3Y8rGc",
+    "posted_at": "2026-12-26T01:37:14+00:00",
+    "long_url": "https://youtu.be/qhyRXECr3XU",
+    "comment_done": true
   },
   {
     "id": "lamplight-44",
@@ -2833,7 +2838,12 @@
     "hook": "What did she call the glory of her crown?",
     "source": "elizabeth ch11",
     "format": "anim-v3",
-    "done": false
+    "done": true,
+    "long_title": "Elizabeth I: From the Tower to the Throne | Biography for Sleep",
+    "video_id": "U2gbaFsGGQk",
+    "posted_at": "2026-12-26T01:37:22+00:00",
+    "long_url": "https://youtu.be/44Z7e4HlDmw",
+    "comment_done": true
   },
   {
     "id": "lamplight-45",
