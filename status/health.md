@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-25T22:38:38Z (26 Dec, 4:08 AM IST)
+checked: 2026-12-26T01:38:43Z (26 Dec, 7:08 AM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
@@ -13,8 +13,8 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 
 ## Facebook and Instagram, last 24 hours
 - Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
-- Paycheck Truths: 2 Facebook (1 of 1 planned reels), 6 Instagram; all first comments in
-- Credit Score Truths: 2 Facebook (1 of 1 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
+- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 6 Instagram; all first comments in
+- Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
 - Creator Adda: 2 Facebook (2 of 2 planned reels), 4 Instagram; all first comments in
 
 ## YouTube, ready until
