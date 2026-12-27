@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-27T13:37:22Z (27 Dec, 7:07 PM IST)
+checked: 2026-12-27T17:07:17Z (27 Dec, 10:37 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
@@ -8,14 +8,14 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 
 ## X slots, last 24 hours
 - Wall St Pulse: 2 of 2 posted
-- The Inference: 2 of 2 posted
+- The Inference: 1 of 1 posted
 - @Smalik_wc: 11 of 11 posted
 
 ## Facebook and Instagram, last 24 hours
-- Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
-- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 6 Instagram; all first comments in
+- Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 6 Instagram; all first comments in
+- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
 - Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
-- Creator Adda: 2 Facebook (2 of 2 planned reels), 4 Instagram; all first comments in
+- Creator Adda: 2 Facebook (1 of 1 planned reels), 4 Instagram; all first comments in
 
 ## YouTube, ready until
 - Lamplight Shorts: 31 Jan 2027
@@ -25,11 +25,11 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - The Sleepy Biographer long videos: 09 Jan 2027
 
 ## Meta access
-- Facebook and Instagram access runs until 25 Mar 2027 (88 days)
+- Facebook and Instagram access runs until 25 Mar 2027 (87 days)
 
 ## Story channels (Facebook + Instagram)
-- Laltain Kahaniyan Facebook: 1 posted in 24 h, 21 videos left
-- Laltain Kahaniyan Instagram: 1 posted in 24 h, 24 videos left
+- Laltain Kahaniyan Facebook: 1 posted in 24 h, 20 videos left
+- Laltain Kahaniyan Instagram: 1 posted in 24 h, 23 videos left
 - The Sleepy Biographer Facebook: 2 posted in 24 h, 25 videos left
 - The Sleepy Biographer Instagram: 2 posted in 24 h, 25 videos left
 - Lamplight Scripture Facebook: 2 posted in 24 h, 33 videos left
