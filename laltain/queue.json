@@ -115,8 +115,8 @@
     "url": "https://youtu.be/_3SAucnG6Xw",
     "posted_at": "2026-12-17T05:49:03+00:00",
     "thumb_main": "laltain/thumbs/ep002.jpg",
-    "thumb_tries": 235,
-    "thumb_last": "2026-12-27T09:04:11+00:00 403",
+    "thumb_tries": 236,
+    "thumb_last": "2026-12-27T15:34:36+00:00 403",
     "comment_done": true,
     "comment_posted_at": "2026-12-20T15:34:12+00:00"
   },
@@ -518,7 +518,9 @@
     "done": true,
     "video_id": "ZwwFh52N-Sc",
     "url": "https://youtu.be/ZwwFh52N-Sc",
-    "posted_at": "2026-12-19T08:34:11+00:00"
+    "posted_at": "2026-12-19T08:34:11+00:00",
+    "comment_done": true,
+    "comment_posted_at": "2026-12-27T15:34:38+00:00"
   },
   {
     "id": "ep004",
