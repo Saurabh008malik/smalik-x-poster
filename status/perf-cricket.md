@@ -12,12 +12,11 @@ Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Insta
 
 ## Weakest — avoid repeating these patterns
 
-- [text] score 0.0 | 𝗖𝗥𝗜𝗖𝗞𝗘𝗧 𝗧𝗔𝗟𝗞 🎙️ | 2026-12-13-flash-1200
 - [card] score 0.0 | 𝗠𝗨𝗠𝗕𝗔𝗜 𝗞𝗔 𝟯𝟴𝟳/𝟴! 🔥🏏 | 2026-12-14-evening
 - [reel] score 0.0 | 𝗧𝗛𝗔𝗞𝗨𝗥 𝗞𝗘 𝟰/𝟯𝟰! 😳🔥 | 2026-12-14-evening-reel
+- [card] score 0.0 | 𝗦𝗪𝗘𝗣𝗦𝗢𝗡 𝗞𝗔𝗔 𝗖𝗢𝗠𝗘𝗕𝗔𝗖𝗞! 🏏🇦🇺 | 2026-12-14-flash-0730
 
 ## Average score by format
 
-- reel: 0.7 over 71 posts
-- card: 0.0 over 109 posts
-- text: 0.0 over 1 posts
+- reel: 0.7 over 73 posts
+- card: 0.0 over 116 posts
