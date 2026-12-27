@@ -116,5 +116,5 @@ jobs:
         run: |
           git config user.name "laltain-bot"; git config user.email "actions@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
-          git add laltain/queue.json
+          git add laltain/queue.json laltain/thumbs
           git commit -m "Laltain Kahaniyan: queue update" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD || true

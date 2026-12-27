@@ -229,7 +229,14 @@ def publish_one(it, token):
         with open(work / it["thumbnail"], "rb") as f:
             t = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": vid},
                               headers={**h, "Content-Type": "image/jpeg"}, data=f.read(), timeout=60)
-        notes.append("thumbnail " + ("set" if t.status_code == 200 else f"NOT set ({t.status_code}: verify the channel at youtube.com/verify)"))
+        notes.append("thumbnail " + ("set" if t.status_code == 200 else f"NOT set ({t.status_code}), kept on main and retried every 6 h"))
+        if t.status_code == 200:
+            it["thumb_set"] = now().isoformat(timespec="seconds")
+        else:  # 28 Dec 2026: never lose a thumbnail when YouTube refuses it at upload; thumbs() retries from main
+            keep = it.get("thumbnail_main") or f"laltain/thumbs/{it['id']}.jpg"
+            if not it.get("thumbnail_main"):
+                (HERE.parent / keep).write_bytes((work / it["thumbnail"]).read_bytes())
+            it["thumb_main"] = keep
     if it.get("playlist"):
         notes.append("playlist " + add_to_playlist(h, vid, it["playlist"]))
     if it.get("comment") and not it.get("schedule_at"):

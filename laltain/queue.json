@@ -116,9 +116,10 @@
     "posted_at": "2026-12-17T05:49:03+00:00",
     "thumb_main": "laltain/thumbs/ep002.jpg",
     "thumb_tries": 237,
-    "thumb_last": "2026-12-27T21:38:34+00:00 403",
+    "thumb_last": "",
     "comment_done": true,
-    "comment_posted_at": "2026-12-20T15:34:12+00:00"
+    "comment_posted_at": "2026-12-20T15:34:12+00:00",
+    "thumb_note": "28 Dec 2026: new clickable thumbnail (big face, 2 lines yellow, red label)"
   },
   {
     "id": "short003",
@@ -520,7 +521,10 @@
     "url": "https://youtu.be/ZwwFh52N-Sc",
     "posted_at": "2026-12-19T08:34:11+00:00",
     "comment_done": true,
-    "comment_posted_at": "2026-12-27T15:34:38+00:00"
+    "comment_posted_at": "2026-12-27T15:34:38+00:00",
+    "thumb_main": "laltain/thumbs/ep003.jpg",
+    "thumb_last": "",
+    "thumb_note": "28 Dec 2026: new clickable thumbnail (big face, 2 lines yellow, red label)"
   },
   {
     "id": "ep004",
@@ -550,7 +554,10 @@
     "done": true,
     "video_id": "jaNZHG59Qjs",
     "url": "https://youtu.be/jaNZHG59Qjs",
-    "posted_at": "2026-12-21T08:34:51+00:00"
+    "posted_at": "2026-12-21T08:34:51+00:00",
+    "thumb_main": "laltain/thumbs/ep004.jpg",
+    "thumb_last": "",
+    "thumb_note": "28 Dec 2026: new clickable thumbnail (big face, 2 lines yellow, red label)"
   },
   {
     "id": "short017",
@@ -655,7 +662,10 @@
     "done": true,
     "video_id": "OJGBWn9dpjQ",
     "url": "https://youtu.be/OJGBWn9dpjQ",
-    "posted_at": "2026-12-22T08:34:09+00:00"
+    "posted_at": "2026-12-22T08:34:09+00:00",
+    "thumb_main": "laltain/thumbs/ep005.jpg",
+    "thumb_last": "",
+    "thumb_note": "28 Dec 2026: new clickable thumbnail (big face, 2 lines yellow, red label)"
   },
   {
     "id": "short020",
