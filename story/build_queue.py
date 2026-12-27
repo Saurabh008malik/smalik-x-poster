@@ -1,7 +1,9 @@
 """Builds story/queue.json from the caption tables in story/src and the YouTube queues.
 
   python story/build_queue.py        (safe to run again: it never touches state.json, so nothing goes out twice)
-Caption rules (Meta, 25 Dec 2026): no links, at most five hashtags, caption about this very video, AI voice disclosed.
+Caption rules (Meta, 25 Dec 2026): at most five hashtags, caption about this very video, AI voice disclosed.
+Links: Facebook captions carry the full YouTube channel link (his ask, 28 Dec 2026); Instagram captions keep the @handle
+(links are not clickable there) and Instagram comments carry no link.
 """
 import json
 import pathlib
@@ -11,14 +13,15 @@ from common import HERE, load, save
 ROOT = HERE.parent
 CHAN = {
     "sleepy": {"handle": "@TheSleepyBiographerHQ", "outro": "True stories for quiet nights",
-               "fb_cta": "🌙 The full bedtime biography is on YouTube: @TheSleepyBiographerHQ",
+               "fb_cta": "🌙 The full bedtime biography is on YouTube: https://www.youtube.com/@TheSleepyBiographerHQ",
                "ig_cta": "🌙 Full bedtime biography on YouTube: @TheSleepyBiographerHQ\nSave this one for tonight.",
                "ai": "Narration is AI-generated. The story is based on historical sources.", "tags": "#BedtimeStories #SleepStory"},
     "lamplight": {"handle": "@LamplightScriptureHQ", "outro": "Bible stories for a quiet night",
-                  "fb_cta": "🕯️ The full story, told slowly for sleep, is on YouTube: @LamplightScriptureHQ",
+                  "fb_cta": "🕯️ The full story, told slowly for sleep, is on YouTube: https://www.youtube.com/@LamplightScriptureHQ",
                   "ig_cta": "🕯️ Full story for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.",
                   "ai": "Scripture: World English Bible. Narration is AI-generated.", "tags": "#BibleStories #BedtimePrayer"},
 }
+LALTAIN_YT = "https://www.youtube.com/@LaltainKahaniyanHQ"
 LALTAIN_AI = "यह कहानी काल्पनिक है। चित्र, एनीमेशन और आवाज़ AI की मदद से बने हैं।"
 TEASERS = {"lk-short-0101": ("2027-01-01T00:00:00Z", "3 जनवरी"), "lk-short-0102": ("2027-01-01T00:00:00Z", "3 जनवरी"),
            "lk-short-0103": ("2027-01-01T00:00:00Z", "3 जनवरी"), "lk-short-0109": ("2027-01-09T00:00:00Z", "10 जनवरी"),
@@ -100,8 +103,8 @@ def laltain(eps):
         ai = LALTAIN_AI
         return {"id": fid, "channel": "laltain", "branch": media.get(fid), "file": f"{fid}.mp4", "not_before": nb, "key": hook,
                 **({"platforms": ["instagram"]} if full else {}),
-                "facebook": {"caption": f"{hook}\n\n{body}\n\n🏮 {cta}\n{ai}\n\n{tags}",
-                             "comment": f"{ask} 👇" + (f"\n\nपूरी कहानी यहाँ देखिए: https://youtu.be/{e['video_id']}" if fid not in TEASERS else "")},
+                "facebook": {"caption": f"{hook}\n\n{body}\n\n🏮 {cta.replace('@LaltainKahaniyanHQ', LALTAIN_YT)}\n{ai}\n\n{tags}",
+                             "comment": f"{ask} 👇" + (f"\n\nपूरी कहानी यहाँ देखिए: https://youtu.be/{e['video_id']}" if fid not in TEASERS else f"\n\nहर रविवार नई कहानी: {LALTAIN_YT}")},
                 "instagram": {"caption": f"{hook}\n\n{body}\n\n🏮 {cta}\n{ai}\n\n{tags} #Reels",
                               "comment": f"{ask} 💬 हर रविवार नई कहानी, YouTube पर @LaltainKahaniyanHQ"}}
 
@@ -134,7 +137,8 @@ def main():
     for i in q:
         for p in ("facebook", "instagram"):
             cap = i[p]["caption"]
-            assert cap.count("#") <= 5 and "http" not in cap and len(cap) < 2100, (i["id"], p)
+            assert cap.count("#") <= 5 and len(cap) < 2100, (i["id"], p)
+            assert ("http" not in cap) if p == "instagram" else (cap.count("https://www.youtube.com/@") == 1), (i["id"], p)
         assert "http" not in i["instagram"]["comment"], i["id"]
     save("queue.json", q)
     for c in ("laltain", "sleepy", "lamplight"):
