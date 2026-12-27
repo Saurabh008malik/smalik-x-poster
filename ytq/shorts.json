@@ -2704,8 +2704,13 @@
     ],
     "hook": "Were There Really Three Wise Men?",
     "source": "nativity ch11",
-    "done": false,
-    "format": "anim-v3"
+    "done": true,
+    "format": "anim-v3",
+    "long_title": "The First Christmas: The Nativity Story from Luke and Matthew | Bible Stories for Sleep",
+    "video_id": "Yzsjr5jQG7M",
+    "posted_at": "2026-12-27T01:36:55+00:00",
+    "long_url": "https://youtu.be/qhyRXECr3XU",
+    "comment_done": true
   },
   {
     "id": "sleepy-42",
@@ -2982,7 +2987,12 @@
     "hook": "His father lied about his age",
     "source": "beethoven ch2",
     "format": "anim-v3",
-    "done": false
+    "done": true,
+    "long_title": "Beethoven: Music Out of Silence | Biography for Sleep",
+    "video_id": "cYLtrCO9lwg",
+    "posted_at": "2026-12-27T01:37:01+00:00",
+    "long_url": "https://youtu.be/_ykFuFHfXrI",
+    "comment_done": true
   },
   {
     "id": "sleepy-47",
