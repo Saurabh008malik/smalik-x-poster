@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-27T07:03:16Z (27 Dec, 12:33 PM IST)
+checked: 2026-12-27T10:33:01Z (27 Dec, 4:03 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
@@ -18,7 +18,7 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - Creator Adda: 2 Facebook (2 of 2 planned reels), 4 Instagram; all first comments in
 
 ## YouTube, ready until
-- Lamplight Shorts: 27 Jan 2027
+- Lamplight Shorts: 31 Jan 2027
 - Sleepy Shorts: 24 Jan 2027
 - Laltain Kahaniyan: 16 Jan 2027
 - Lamplight Scripture long videos: 06 Jan 2027
