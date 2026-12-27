@@ -1,0 +1,21 @@
+{
+  "caption": "Myth: buy now, pay later never touches your credit.\nReality: it's changing. FICO studied BNPL accounts reported as installment loans and found score changes within about 10 points, 3 points lower on average.\nThat study used 2020 data from one provider, and results depend on how a lender reports.\nHave you used BNPL this year?",
+  "first_comment": "Honest answer: has BNPL ever snuck up on your budget? 👇",
+  "sources": [
+    "https://www.fico.com/blogs/bnpl-credit-reports-how-could-data-impact-fico-scores",
+    "pattern: myth with proof"
+  ],
+  "instagram": {
+    "first_comment": "Have you used pay-later this year? Tell us on @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "±10",
+    "kicker": "CREDIT MYTH",
+    "headline": "Pay-later loans moved scores <em>10 pts</em> or less",
+    "sub": "FICO study: average change was -3 points",
+    "theme": "gold",
+    "source": "Source: FICO"
+  },
+  "video": "2026-12-27-03.mp4",
+  "publish_at": "2026-12-27T18:00:00+00:00"
+}

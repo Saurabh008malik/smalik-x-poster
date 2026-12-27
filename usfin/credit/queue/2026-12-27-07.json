@@ -1,0 +1,21 @@
+{
+  "caption": "1 in 5 adults paid less than the minimum or skipped a card payment in the past year.\nThat's from a FICO survey of 2,078 US adults in July 2026.\nIf that's you, you're far from alone. Calling your lender early can open options.\nWhat would make a payment easier to keep up with?",
+  "first_comment": "What's one bill you'd love to automate? 👇",
+  "sources": [
+    "https://finviz.com/news/385222/fico-score-credit-insights-report-average-fico-score-holds-steady-at-714-as-consumers-show-resilience",
+    "pattern: reassurance / relatability"
+  ],
+  "instagram": {
+    "first_comment": "What's one payment you'd automate first? 👇"
+  },
+  "card": {
+    "big": "20%",
+    "kicker": "DEBT REALITY",
+    "headline": "1 in 5 adults paid <em>less than the minimum</em> or skipped",
+    "sub": "FICO survey of 2,078 adults, July 2026",
+    "theme": "red",
+    "source": "Source: FICO"
+  },
+  "video": "2026-12-27-07.mp4",
+  "publish_at": "2026-12-28T01:00:00+00:00"
+}

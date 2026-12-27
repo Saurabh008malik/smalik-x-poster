@@ -1,0 +1,20 @@
+{
+  "caption": "Big change for mortgage shoppers.\nSince Sept 9, 2026, any Fannie Mae or Freddie Mac approved lender can use VantageScore 4.0, and Classic FICO is still allowed.\nOne catch: a lender must use the same model for every borrower on one loan.\nDid you know there was more than one score used for mortgages?",
+  "first_comment": "Have you ever asked a lender which score model they use? 👇",
+  "sources": [
+    "https://www.fhfa.gov/credit-scores"
+  ],
+  "instagram": {
+    "first_comment": "Did your lender ever tell you which score they pulled? 👇"
+  },
+  "card": {
+    "big": "Sep 9",
+    "kicker": "NEWS",
+    "headline": "Mortgage lenders can now <em>choose</em> VantageScore 4.0",
+    "sub": "Classic FICO is still allowed. One model per loan.",
+    "theme": "blue",
+    "source": "Source: FHFA"
+  },
+  "image": "2026-12-27-02.jpg",
+  "publish_at": "2026-12-27T12:00:00+00:00"
+}

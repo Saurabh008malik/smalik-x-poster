@@ -1,0 +1,21 @@
+{
+  "caption": "A recent student-loan delinquency cost people 38 points.\nFICO says about 3.2 million consumers with one saw an average year-over-year drop of 38 points. People who paid consistently gained 6.\nIf payments are getting tight, contact your servicer before you miss one. Check your own situation.\nHave you ever been surprised by how fast a score moved?",
+  "first_comment": "Did a late payment ever move your score more than you expected? 👇",
+  "sources": [
+    "https://finviz.com/news/385222/fico-score-credit-insights-report-average-fico-score-holds-steady-at-714-as-consumers-show-resilience",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Has your score ever moved more than you expected? 👇"
+  },
+  "card": {
+    "big": "38 pts",
+    "kicker": "DEBT REALITY",
+    "headline": "A recent student-loan delinquency cost <em>38 points</em>",
+    "sub": "Average drop over a year. On-time payers gained 6.",
+    "theme": "red",
+    "source": "Source: FICO"
+  },
+  "video": "2026-12-27-05.mp4",
+  "publish_at": "2026-12-27T22:00:00+00:00"
+}

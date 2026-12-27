@@ -1,0 +1,21 @@
+{
+  "caption": "The average FICO Score in the US is 714.\nThat's flat since October 2025 and down 1 point from a year ago, per FICO's fall report.\nA score between 670 and 739 is generally considered \"good.\"\nDo you know roughly where yours sits?",
+  "first_comment": "Not asking for your exact number: are you above or below 714? 👇",
+  "sources": [
+    "https://finviz.com/news/385222/fico-score-credit-insights-report-average-fico-score-holds-steady-at-714-as-consumers-show-resilience",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Above or below 714? Tell us on @creditscoretruths 👇"
+  },
+  "card": {
+    "big": "714",
+    "kicker": "SCORE TRUTH",
+    "headline": "The average FICO Score is <em>714</em>",
+    "sub": "Flat since Oct 2025, down 1 point in a year",
+    "theme": "blue",
+    "source": "Source: FICO"
+  },
+  "video": "2026-12-27-01.mp4",
+  "publish_at": "2026-12-27T15:00:00+00:00"
+}
