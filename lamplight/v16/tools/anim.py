@@ -10,7 +10,8 @@ FD = '/home/claude/fonts/'
 GLOOCK = FD + 'Gloock-Regular.ttf'
 CRIM = FD + 'CrimsonPro.ttf'
 CRIMI = FD + 'CrimsonPro-Italic.ttf'
-GOLD = (222, 184, 112); CREAM = (244, 232, 206); DIM = (186, 160, 120)
+GOLD = (226, 186, 108); CREAM = (240, 234, 220); DIM = (168, 172, 196)
+TINT = np.array([0.74, 0.82, 1.08])  # v16 Samuel: night indigo
 
 def ease(t):
     t = min(max(t, 0.0), 1.0); return t * t * (3 - 2 * t)
@@ -33,15 +34,15 @@ def bg_from_image(path, dim=0.30, blur=18, scale=1.12):
     l, t = (im.width - BW) // 2, int((im.height - BH) * 0.35)
     im = im.crop((l, t, l + BW, t + BH)).filter(ImageFilter.GaussianBlur(blur))
     im = ImageEnhance.Color(im).enhance(0.7)
-    a = np.asarray(im).astype(np.float32) * np.array([1.0, 0.92, 0.80]) * dim
+    a = np.asarray(im).astype(np.float32) * TINT * dim
     return a
 
-def bg_plain(scale=1.12, warm=(64, 40, 20)):
+def bg_plain(scale=1.12, warm=(24, 30, 66)):
     BW, BH = int(W * scale), int(H * scale)
     yy, xx = np.mgrid[0:BH, 0:BW].astype(np.float32)
     d = np.sqrt(((xx - BW / 2) / (BW / 2)) ** 2 + ((yy - BH * 0.55) / (BH / 2)) ** 2)
     g = np.clip(1.0 - 0.6 * d, 0, 1)[..., None] * np.array(warm, np.float32)
-    return g + np.array([12, 9, 7], np.float32)
+    return g + np.array([7, 8, 14], np.float32)
 
 _vig = None
 def vignette():
@@ -119,7 +120,27 @@ def drift_bg(bg, t, secs, zoom_from=1.0, zoom_to=1.06):
     im = Image.fromarray(np.clip(crop, 0, 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
     return np.asarray(im).astype(np.float32)
 
-def card(out, secs, bg, items, timings, rule=None, fade_in=1.2, fade_out=1.2, seed=1):
+_fy, _fx = np.mgrid[-160:160, -160:160].astype(np.float32)
+def flame(f, t, cx, cy, sc=1.0, alpha=1.0):
+    """v16 one-off visual: a small clay-lamp flame that breathes and flickers gently (no flashes)."""
+    fl = 1.0 + 0.06 * math.sin(t * 7.1) + 0.04 * math.sin(t * 11.3 + 1.3) + 0.03 * math.sin(t * 3.7)
+    sway = 3.0 * math.sin(t * 1.9) + 1.5 * math.sin(t * 4.3)
+    x = _fx / sc - sway * (np.clip(-_fy, 0, None) / 60.0); y = _fy / sc
+    # teardrop: narrow at top, round at bottom
+    w = 19.0 * np.clip(1 - (-y) / (58 * fl), 0, 1) ** 0.75 * (y < 8) + 19.0 * (y >= 8) * np.exp(-((y - 8) / 10.0) ** 2)
+    core = np.exp(-(x / (w * 0.55 + 1e-3)) ** 2) * ((y > -62 * fl) & (y < 22))
+    core = np.clip(core * (1 - np.clip((y - 10) / 14, 0, 1)), 0, 1)
+    glow = np.exp(-((_fx) ** 2 + (_fy + 14) ** 2) / (2 * (70 * sc * fl) ** 2)) * 0.55
+    y0, x0 = int(cy - 160), int(cx - 160)
+    reg = f[y0:y0 + 320, x0:x0 + 320]
+    col_core = np.array([255, 236, 190], np.float32); col_glow = np.array([255, 190, 100], np.float32)
+    reg[:] = reg + (glow[..., None] * col_glow * 0.75 + core[..., None] * (col_core - reg) * 0.95) * alpha
+    # lamp body (dark clay) below flame
+    body = (((_fx / (sc * 58)) ** 2 + ((_fy - 40 * sc) / (sc * 18)) ** 2) < 1) | (((_fx - 50 * sc) / (sc * 22)) ** 2 + ((_fy - 30 * sc) / (sc * 9)) ** 2 < 1)
+    reg[body] = reg[body] * (1 - 0.85 * alpha) + np.array([92, 62, 40], np.float32) * 0.85 * alpha
+    return f
+
+def card(out, secs, bg, items, timings, rule=None, fade_in=1.2, fade_out=1.2, seed=1, lamp=None):
     """timings: list of (start, dur_in) per item; rule: (y, max_halfwidth, start, dur) gold line drawing out from centre."""
     if os.path.exists(out): return out
     wr = Writer(out, secs); layers = text_layer(items); dust = Dust(seed=seed); rng = np.random.default_rng(seed)
@@ -132,6 +153,8 @@ def card(out, secs, bg, items, timings, rule=None, fade_in=1.2, fade_out=1.2, se
             ry, hw, st, du = rule; e = ease((t - st) / du); w = int(hw * e)
             if w > 2:
                 f[ry - 1:ry + 1, W // 2 - w:W // 2 + w] = f[ry - 1:ry + 1, W // 2 - w:W // 2 + w] * 0.2 + np.array(GOLD, np.float32) * 0.8
+        if lamp:
+            lx, ly, lsc = lamp; f = flame(f, t, lx, ly, lsc, ease(t / 1.5))
         f = finish(f, t, dust, rng)
         g = min(ease(t / fade_in), ease((secs - t) / fade_out))
         wr.put(f * g)
@@ -144,7 +167,7 @@ def chapter_card(out, n, title, bg_img, secs=7.0):
     sz = 92 if len(title) < 34 else (76 if len(title) < 46 else 62)
     items = [(spaced('CHAPTER ' + NUM[n].upper(), 1), CRIM, 38, GOLD, 430, None),
              (title, GLOOCK, sz, CREAM, 540, None)]
-    return card(out, secs, bg, items, [(0.6, 1.6), (1.4, 1.8)], rule=(625, 230, 2.0, 2.2), seed=n)
+    return card(out, secs, bg, items, [(0.6, 1.6), (1.4, 1.8)], rule=(625, 230, 2.0, 2.2), seed=n, lamp=(W // 2, 300, 0.9))
 
 def quote_card(out, quote_lines, attribution, bg_img=None, secs=12.0):
     bg = bg_from_image(bg_img, dim=0.22, blur=20) if bg_img else bg_plain()
@@ -159,7 +182,7 @@ def title_card(out, channel, title, subtitle, foot, bg_img, secs=24.0):
     items = [(spaced(channel, 1), CRIM, 40, GOLD, 330, None), (title, GLOOCK, 150, CREAM, 490, None),
              (subtitle, CRIMI, 70, (232, 206, 160), 640, None), (foot, CRIM, 34, DIM, 900, None)]
     return card(out, secs, bg, items, [(1.0, 2.0), (2.2, 2.6), (3.6, 2.4), (5.2, 2.0)], rule=(715, 260, 4.2, 2.6),
-                fade_in=2.0, fade_out=2.5, seed=11)
+                fade_in=2.0, fade_out=2.5, seed=11, lamp=(W // 2, 190, 1.1))
 
 # ---------------- journey map ----------------
 def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, secs=20.0, label_side=None):
@@ -173,11 +196,11 @@ def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, s
     P = lambda lon, lat: (ox + (lon - lon0) * kx * s, oy + (lat1 - lat) * s)
     # parchment base
     rng = np.random.default_rng(5)
-    base = bg_plain(scale=1.0, warm=(70, 50, 28)) + rng.normal(0, 4, (H, W, 1))
+    base = bg_plain(scale=1.0, warm=(30, 38, 74)) + rng.normal(0, 4, (H, W, 1))
     bim = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
     d = ImageDraw.Draw(bim)
-    d.rectangle((mx - 30, my - 30, mx + mw + 30, my + mh + 30), outline=(120, 92, 56), width=2)
-    d.rectangle((mx - 40, my - 40, mx + mw + 40, my + mh + 40), outline=(90, 68, 40), width=1)
+    d.rectangle((mx - 30, my - 30, mx + mw + 30, my + mh + 30), outline=(120, 110, 80), width=2)
+    d.rectangle((mx - 40, my - 40, mx + mw + 40, my + mh + 40), outline=(80, 80, 96), width=1)
     if rivers:
         rl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); rd = ImageDraw.Draw(rl)
         for r in rivers: rd.line([P(*q) for q in r], fill=(78, 92, 98, 255), width=4, joint='curve')
