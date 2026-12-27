@@ -1,0 +1,82 @@
+{
+ "hook": "Two mother cows walked away from their calves.",
+ "title": "The Cows That Carried the Ark Home (1 Samuel 6)",
+ "tags": [
+  "ark of the covenant",
+  "beth shemesh",
+  "1 samuel 6",
+  "philistines",
+  "bible story"
+ ],
+ "text": "For seven months the Philistines had kept the captured ark of God, and they wanted it gone. Their priests proposed a test. Take two milk cows that have never pulled a cart. Shut their calves up at home. Tie the cows to a new cart with the ark on it, and let them go. If they turn back to their calves, it was only chance. But the cows took the straight road toward Beth Shemesh, lowing as they went, and they didn't turn to the right or to the left. In the valley, the people were reaping their wheat. They lifted up their eyes, saw the ark coming, and rejoiced.",
+ "source": "samuel s3",
+ "channel": "lamplight",
+ "long_title": "Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp16/simg/s3_0_af_005.jpg",
+  "/home/claude/lamp16/simg/s3_1_ta_001.jpg",
+  "/home/claude/lamp16/simg/s3_2_a_000.jpg",
+  "/home/claude/lamp16/simg/s3_3_g_014.jpg",
+  "/home/claude/lamp16/simg/s3_4_g_016.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s3_0_af_005.jpg",
+   "title": "File:Ark des Verbonds in de tempel van Dagon, RP-P-OB-36.155.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ark_des_Verbonds_in_de_tempel_van_Dagon,_RP-P-OB-36.155.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Ark Filistijnen",
+   "width": 5282,
+   "height": 3440,
+   "asset_set": "sam18"
+  },
+  {
+   "file": "s3_1_ta_001.jpg",
+   "title": "File:Ark des Verbonds in de tempel van Dagon Terugkeer van de Ark des Verbonds, RP-P-1896-A-19368-1340.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ark_des_Verbonds_in_de_tempel_van_Dagon_Terugkeer_van_de_Ark_des_Verbonds,_RP-P-1896-A-19368-1340.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Terugkeer van de Ark des Verbonds",
+   "width": 3512,
+   "height": 6098,
+   "asset_set": "sam18"
+  },
+  {
+   "file": "s3_2_a_000.jpg",
+   "title": "File:Philippe-Jacques de Loutherbourg - Landscape with Horse and Oxen Cart - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippe-Jacques_de_Loutherbourg_-_Landscape_with_Horse_and_Oxen_Cart_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Philip James de Loutherbourg",
+   "query": "cart oxen painting",
+   "width": 6361,
+   "height": 4213,
+   "asset_set": "sam_short_3"
+  },
+  {
+   "file": "s3_3_g_014.jpg",
+   "title": "File:The valley of Sorek. Where the men of Beth-Shemesh were reaping their wheat harvest when the ark arrived from Ekron (NYPL b10607452-80664).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_valley_of_Sorek._Where_the_men_of_Beth-Shemesh_were_reaping_their_wheat_harvest_when_the_ark_arrived_from_Ekron_(NYPL_b10607452-80664).jpg",
+   "license": "Public domain",
+   "artist": "Scan by NYPL",
+   "query": "wheat harvest Palestine",
+   "width": 4033,
+   "height": 4576,
+   "asset_set": "sam_short_3b"
+  },
+  {
+   "file": "s3_4_g_016.jpg",
+   "title": "File:Agricultural and botanical explorations in Palestine (1910) (17943963875).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Agricultural_and_botanical_explorations_in_Palestine_(1910)_(17943963875).jpg",
+   "license": "No restrictions",
+   "artist": "Internet Archive Book Images",
+   "query": "wheat harvest Palestine",
+   "width": 2212,
+   "height": 1412,
+   "asset_set": "sam_short_3b"
+  }
+ ]
+}

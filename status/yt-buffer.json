@@ -722,13 +722,25 @@
       "channel": "lamplight",
       "slot": "2027-01-09",
       "title": "Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night",
-      "status": "made-in-progress",
+      "status": "ready-cloud",
       "work_branch": "work-lamplight-samuel",
       "repo_folder": "lamplight/v16",
       "started": "2026-12-27",
       "playlist": "Bible Stories for Sleep",
       "topic_source": "Not yet on the channel or in the ledger (1 Samuel 1-16, 25:1; David video v4 starts at 1 Sam 16). Shape B (one person who was there: Samuel), first Lamplight video under the 25 Dec rules",
-      "schedule_utc": "2027-01-09T00:00:00Z"
+      "schedule_utc": "2027-01-09T00:00:00Z",
+      "backup_branch": "backup-lamplight-samuel",
+      "parts_dir": "lamplight_v16",
+      "sha256": "4f04e0f1c19308ad5badfc65671a5b06e71c5b72d72cda805cb9df7e348df164",
+      "length": "2:36:23",
+      "finished": "2026-12-27",
+      "drive_folder": "YouTube 2-week buffer/Lamplight Scripture/2027-01-09 Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night (metadata.txt + thumbnail.jpg)",
+      "shorts": [
+        "lamplight-76",
+        "lamplight-77",
+        "lamplight-78",
+        "lamplight-79"
+      ]
     }
   ],
   "updated": "2026-12-27",

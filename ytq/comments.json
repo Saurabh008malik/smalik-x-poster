@@ -273,5 +273,12 @@
     "go_live": "2027-01-09T00:00:00Z",
     "text": "Goodnight, and welcome aboard. 🌙 On 9 January 1909, 118 years ago today, Shackleton turned back 97 miles from the South Pole rather than risk his men. Would you have turned back? And which explorer or life should we tell slowly next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "Fall Asleep to the Story of Samuel",
+    "go_live": "2027-01-09T00:00:00Z",
+    "text": "Goodnight, and welcome. 🌙 Samuel's whole life seems to turn on one quiet sentence: Speak, for your servant hears. Which moment stayed with you: Hannah's silent prayer, the little robe every year, the boy running three times to Eli's bed, or the cows lowing on the road home? And which Bible story should Lamplight Scripture tell next?",
+    "done": false
   }
 ]

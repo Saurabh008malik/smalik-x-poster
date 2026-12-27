@@ -1,0 +1,70 @@
+{
+ "hook": "A priest mistook her silent prayer for drunkenness.",
+ "title": "Hannah's Silent Prayer at Shiloh (1 Samuel 1)",
+ "tags": [
+  "hannah",
+  "hannah prayer",
+  "1 samuel 1",
+  "shiloh",
+  "bible story"
+ ],
+ "text": "Every year Hannah went up to Shiloh with her family, and every year she came home without the thing she longed for most, a child. This year she slipped away to the house of the Lord, and prayed. Her lips moved, but no sound came out. The old priest Eli was watching from his seat by the door, and he thought she was drunk. No, my lord, she said. I am a woman of a sorrowful spirit. I have not been drinking wine or strong drink, but I poured out my soul before the Lord. And Eli's heart changed. Go in peace, he told her. Nothing had happened yet. But she went home, and ate, and her face was no longer sad.",
+ "source": "samuel s1",
+ "channel": "lamplight",
+ "long_title": "Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night",
+ "voice": "am_michael",
+ "speed": 0.74,
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp16/simg/s1_0_g_008.jpg",
+  "/home/claude/lamp16/simg/s1_1_g_008.jpg",
+  "/home/claude/lamp16/simg/s1_2_f_007.jpg",
+  "/home/claude/lamp16/simg/s1_3_k_004.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s1_0_g_008.jpg",
+   "title": "File:Paysage avec Elkana et ses deux \u00e9pouses Anna et Pennina - Nicolaes Pietersz. Berchem - Mus\u00e9e du Louvre Peintures INV 1046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paysage_avec_Elkana_et_ses_deux_\u00e9pouses_Anna_et_Pennina_-_Nicolaes_Pietersz._Berchem_-_Mus\u00e9e_du_Louvre_Peintures_INV_1046.jpg",
+   "license": "Public domain",
+   "artist": "Nicolaes Pieterszoon Berchem",
+   "query": "Hannah Elkanah painting",
+   "width": 2810,
+   "height": 3382,
+   "asset_set": "sam_short_1b"
+  },
+  {
+   "file": "s1_1_g_008.jpg",
+   "title": "File:Paysage avec Elkana et ses deux \u00e9pouses Anna et Pennina - Nicolaes Pietersz. Berchem - Mus\u00e9e du Louvre Peintures INV 1046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paysage_avec_Elkana_et_ses_deux_\u00e9pouses_Anna_et_Pennina_-_Nicolaes_Pietersz._Berchem_-_Mus\u00e9e_du_Louvre_Peintures_INV_1046.jpg",
+   "license": "Public domain",
+   "artist": "Nicolaes Pieterszoon Berchem",
+   "query": "Hannah Elkanah painting",
+   "width": 2810,
+   "height": 3382,
+   "asset_set": "sam_short_1b"
+  },
+  {
+   "file": "s1_2_f_007.jpg",
+   "title": "File:Bijbelsche geschiedenissen uit het Oude Testament, RP-P-OB-203.941.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bijbelsche_geschiedenissen_uit_het_Oude_Testament,_RP-P-OB-203.941.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Hanna gebed",
+   "width": 4738,
+   "height": 6052,
+   "asset_set": "sam_short_1b"
+  },
+  {
+   "file": "s1_3_k_004.jpg",
+   "title": "File:Samuel brought to Eli, by George Tinworth.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samuel_brought_to_Eli,_by_George_Tinworth.jpg",
+   "license": "No restrictions",
+   "artist": "Internet Archive Book Images",
+   "query": "Hannah Samuel illustration book 1890",
+   "width": 2002,
+   "height": 2832,
+   "asset_set": "sam_short_1c"
+  }
+ ]
+}
