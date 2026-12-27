@@ -1,14 +1,14 @@
 # Posting health
 
-checked: 2026-12-26T21:37:15Z (27 Dec, 3:07 AM IST)
+checked: 2026-12-27T00:37:15Z (27 Dec, 6:07 AM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
 - X API credit: ok
 
 ## X slots, last 24 hours
-- Wall St Pulse: 6 of 6 posted
-- The Inference: 6 of 7 posted; missed (IST): 26 Dec 9:00 AM
+- Wall St Pulse: 4 of 4 posted
+- The Inference: 4 of 5 posted; missed (IST): 26 Dec 9:00 AM
 - @Smalik_wc: 12 of 12 posted
 
 ## Facebook and Instagram, last 24 hours
@@ -32,6 +32,6 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - Laltain Kahaniyan Instagram: 1 posted in 24 h, 24 videos left
 - The Sleepy Biographer Facebook: 2 posted in 24 h, 26 videos left
 - The Sleepy Biographer Instagram: 2 posted in 24 h, 26 videos left
-- Lamplight Scripture Facebook: 2 posted in 24 h, 31 videos left
-- Lamplight Scripture Instagram: 2 posted in 24 h, 31 videos left
+- Lamplight Scripture Facebook: 2 posted in 24 h, 30 videos left
+- Lamplight Scripture Instagram: 2 posted in 24 h, 30 videos left
 - Key good until 25 Mar 2027
