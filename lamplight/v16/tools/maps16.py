@@ -9,7 +9,7 @@ def m1(out, secs=20):
         label_side={'Shiloh': 'r', 'Aphek': 'a', 'Ashdod': 'l', 'Gath': 'b', 'Ekron': 'a', 'Beth Shemesh': 'b', 'Kiriath Jearim': 'r'})
 def m2(out, secs=22):
     # Samuel's yearly circuit (1 Samuel 7:16-17): a closed loop from Ramah and home again
-    stops = [('Ramah', 35.233, 31.850), ('Bethel', 35.222, 31.930), ('Gilgal', 35.48, 31.86), ('Mizpah', 35.205, 31.886), ('home to Ramah', 35.233, 31.851)]
+    stops = [('Ramah', 35.233, 31.850), ('Bethel', 35.222, 31.930), ('Gilgal', 35.48, 31.86), ('Mizpah', 35.205, 31.886), (' ', 35.233, 31.851)]
     return anim.journey_map(out, 'Samuel\u2019s Yearly Circuit', 'Bethel, Gilgal, Mizpah, and home to Ramah (1 Samuel 7:16-17). Ramah, Mizpah and Gilgal: places uncertain; route simplified.',
-        stops, (34.95, 35.70, 31.70, 32.08), rivers=[JORDAN, DEADSEA], secs=secs,
-        label_side={'Ramah': 'b', 'Bethel': 'r', 'Gilgal': 'r', 'Mizpah': 'l', 'home to Ramah': 'r'})
+        stops, (35.08, 35.62, 31.78, 31.98), rivers=[JORDAN, DEADSEA], secs=secs,
+        label_side={'Ramah': 'b', 'Bethel': 'r', 'Gilgal': 'r', 'Mizpah': 'l', ' ': 'r'})
