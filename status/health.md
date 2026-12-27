@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-27T10:33:01Z (27 Dec, 4:03 PM IST)
+checked: 2026-12-27T13:37:22Z (27 Dec, 7:07 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
@@ -13,7 +13,7 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 
 ## Facebook and Instagram, last 24 hours
 - Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
-- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
+- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 6 Instagram; all first comments in
 - Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
 - Creator Adda: 2 Facebook (2 of 2 planned reels), 4 Instagram; all first comments in
 
@@ -21,7 +21,7 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - Lamplight Shorts: 31 Jan 2027
 - Sleepy Shorts: 24 Jan 2027
 - Laltain Kahaniyan: 16 Jan 2027
-- Lamplight Scripture long videos: 06 Jan 2027
+- Lamplight Scripture long videos: 09 Jan 2027
 - The Sleepy Biographer long videos: 09 Jan 2027
 
 ## Meta access
@@ -32,6 +32,6 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - Laltain Kahaniyan Instagram: 1 posted in 24 h, 24 videos left
 - The Sleepy Biographer Facebook: 2 posted in 24 h, 25 videos left
 - The Sleepy Biographer Instagram: 2 posted in 24 h, 25 videos left
-- Lamplight Scripture Facebook: 2 posted in 24 h, 29 videos left
-- Lamplight Scripture Instagram: 2 posted in 24 h, 29 videos left
+- Lamplight Scripture Facebook: 2 posted in 24 h, 33 videos left
+- Lamplight Scripture Instagram: 2 posted in 24 h, 33 videos left
 - Key good until 25 Mar 2027
