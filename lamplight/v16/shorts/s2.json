@@ -14,5 +14,57 @@
  "long_title": "Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night",
  "voice": "am_michael",
  "speed": 0.74,
- "lang": "en-us"
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp16/simg/s2_0_l_008.jpg",
+  "/home/claude/lamp16/simg/s2_1_l_008.jpg",
+  "/home/claude/lamp16/simg/s2_2_l_012.jpg",
+  "/home/claude/lamp16/simg/s2_3_l_012.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s2_0_l_008.jpg",
+   "title": "File:Bijbelsche geschiedenissen uit het Oude Testament, RP-P-OB-203.971.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bijbelsche_geschiedenissen_uit_het_Oude_Testament,_RP-P-OB-203.971.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Samuel Eli engraving",
+   "width": 6030,
+   "height": 4962,
+   "asset_set": "sam_short_2c"
+  },
+  {
+   "file": "s2_1_l_008.jpg",
+   "title": "File:Bijbelsche geschiedenissen uit het Oude Testament, RP-P-OB-203.971.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bijbelsche_geschiedenissen_uit_het_Oude_Testament,_RP-P-OB-203.971.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Samuel Eli engraving",
+   "width": 6030,
+   "height": 4962,
+   "asset_set": "sam_short_2c"
+  },
+  {
+   "file": "s2_2_l_012.jpg",
+   "title": "File:True stories for little people.. (1894) (14597864800).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:True_stories_for_little_people.._(1894)_(14597864800).jpg",
+   "license": "No restrictions",
+   "artist": "Internet Archive Book Images",
+   "query": "Samuel Eli engraving",
+   "width": 2072,
+   "height": 1668,
+   "asset_set": "sam_short_2c"
+  },
+  {
+   "file": "s2_3_l_012.jpg",
+   "title": "File:True stories for little people.. (1894) (14597864800).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:True_stories_for_little_people.._(1894)_(14597864800).jpg",
+   "license": "No restrictions",
+   "artist": "Internet Archive Book Images",
+   "query": "Samuel Eli engraving",
+   "width": 2072,
+   "height": 1668,
+   "asset_set": "sam_short_2c"
+  }
+ ]
 }

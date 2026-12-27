@@ -14,5 +14,57 @@
  "long_title": "Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night",
  "voice": "am_michael",
  "speed": 0.74,
- "lang": "en-us"
+ "lang": "en-us",
+ "images": [
+  "/home/claude/lamp16/simg/s4_0_f_006.jpg",
+  "/home/claude/lamp16/simg/s4_1_mb_013.jpg",
+  "/home/claude/lamp16/simg/s4_2_b_008.jpg",
+  "/home/claude/lamp16/simg/s4_3_e_001.jpg"
+ ],
+ "image_sources": [
+  {
+   "file": "s4_0_f_006.jpg",
+   "title": "File:Friedrich Wilhelm Keyl Familie in idyllischer Landschaft 1856.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Keyl_Familie_in_idyllischer_Landschaft_1856.jpg",
+   "license": "Public domain",
+   "artist": "Friedrich Wilhelm Keyl",
+   "query": "donkey painting 19th century",
+   "width": 5315,
+   "height": 3486,
+   "asset_set": "sam_short_4b"
+  },
+  {
+   "file": "s4_1_mb_013.jpg",
+   "title": "File:Bethlehem and surroundings. Shepherd's field from Bethlehem LOC matpc.00980.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bethlehem_and_surroundings._Shepherd's_field_from_Bethlehem_LOC_matpc.00980.jpg",
+   "license": "Public domain",
+   "artist": "Matson Collection",
+   "query": "Matson Bethlehem shepherds",
+   "width": 6034,
+   "height": 4431,
+   "asset_set": "sam14"
+  },
+  {
+   "file": "s4_2_b_008.jpg",
+   "title": "File:Saul door Samu\u00ebl tot koning gezalfd, RP-P-OB-45.146.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saul_door_Samu\u00ebl_tot_koning_gezalfd,_RP-P-OB-45.146.jpg",
+   "license": "CC0",
+   "artist": "Rijksmuseum",
+   "query": "Saul anointed",
+   "width": 5896,
+   "height": 4088,
+   "asset_set": "sam_short_4"
+  },
+  {
+   "file": "s4_3_e_001.jpg",
+   "title": "File:Fran\u00e7ois de Nom\u00e9 - Samuel Anointing Saul - 2012.62 - Fogg Museum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fran\u00e7ois_de_Nom\u00e9_-_Samuel_Anointing_Saul_-_2012.62_-_Fogg_Museum.jpg",
+   "license": "Public domain",
+   "artist": "Fran\u00e7ois de Nom\u00e9",
+   "query": "Saul anointed by Samuel painting",
+   "width": 2400,
+   "height": 1862,
+   "asset_set": "sam_short_4b"
+  }
+ ]
 }

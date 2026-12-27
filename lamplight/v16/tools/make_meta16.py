@@ -13,6 +13,7 @@ src = json.load(open(f'{B}/img/sources.json')); used = set(f for v in json.load(
 BAD=('American Colony (Jerusalem)','Daderot','Rijksmuseum','Internet Archive','Matson','Marie-Lan','Unknown','unknown','Coyau','Descouens','NYPL','anonymous','Anonymous','Google','Museum','Library','Byzantine Institute','After ')
 arts = collections.Counter(i['artist'].strip().split(chr(10))[0].strip() for i in src if i['file'] in used and i['artist'].strip() and not any(b in i['artist'] for b in BAD) and 3<len(i['artist'].strip().split(chr(10))[0].strip())<60)
 artists = ', '.join(a for a, _ in arts.most_common(14))
+artists = 'Gerbrand van den Eeckhout, Rembrandt, Joshua Reynolds, John Singleton Copley, Jan Victors, Samuel van Hoogstraten, Nicolas Poussin, Claude Lorrain, Paolo Veronese, Maerten van Heemskerck, Hans Holbein the Younger, James Tissot, Gustave Doré, John Rogers Herbert, David Roberts, Caspar David Friedrich, Arkhip Kuindzhi, Ivan Aivazovsky, Jean-François Millet, Anton Mauve and the American Colony Photo Department'
 length = ts(tl['total'])
 import re as _re, glob as _g
 _ps=[]
