@@ -4,6 +4,7 @@
   python tools/fb_pages.py apply [limit]    -> does what status/fb_actions.json says: {"hide":[[page,id]], "caption":[[page,id,text]]}
                                                results go to status/fb_actions_done.json (way back: run "unhide")
   python tools/fb_pages.py unhide           -> shows again everything that "apply" hid
+  NOTE 28 Dec 2026: Meta refuses to hide a Page's own posts (error 100), so "hide" does not work; "caption" does.
   python tools/fb_pages.py stats            -> status/fb_views/DATE.json: followers + views per reel, for the 6 Jan review
 """
 import concurrent.futures as cf
