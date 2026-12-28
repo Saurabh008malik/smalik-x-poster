@@ -350,7 +350,10 @@ def post_item(item, data):
             errors["facebook_error"] = str(e); print("❌ Facebook:", e)
 
     if "facebook" in platforms and (fb_image or fb_video) and data.get("instagram", {}).get("skip") is not True:
-        if not fb_video and (ig_images_blocked() or not igpost.image_budget_ok(POSTED)):
+        if not fbplan.on_instagram("cricket", item.name, fb_video):
+            notes["instagram_skipped"] = fbplan.IG_SKIP_NOTE
+            print("⏭️  Instagram left out:", fbplan.IG_SKIP_NOTE)
+        elif not fb_video and (ig_images_blocked() or not igpost.image_budget_ok(POSTED)):
             errors["instagram_error"] = "paused: Instagram blocked image posts (2207051); or the 2-images-a-day Instagram cap reached; reels still post"
             print("⏸️  Instagram image skipped (circuit breaker)")
         else:

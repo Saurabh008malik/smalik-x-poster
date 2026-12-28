@@ -1,5 +1,5 @@
 {
-  "_note": "Facebook plan for the four automated Pages. Approved by Saurabh 23 Dec 2026: reels only, 2 a day on each Page. Only Facebook is limited here: Instagram, X, Threads and YouTube post exactly as before. WAY BACK: set mode to \"all\" and every item goes to Facebook again, as before 23 Dec 2026. To change how many reels a Page gets, change its list. Why 2: Meta's own creator guide says a few reels a week when starting and up to 2-3 a day once established. Look at the result again on 6 Jan 2027.",
+  "_note": "Facebook plan for the four automated Pages. Approved by Saurabh 23 Dec 2026: reels only, 2 a day on each Page. This part is about Facebook; the Instagram part is under \"instagram\" below. X, Threads and YouTube post exactly as before. WAY BACK: set mode to \"all\" and every item goes to Facebook again, as before 23 Dec 2026. To change how many reels a Page gets, change its list. Why 2: Meta's own creator guide says a few reels a week when starting and up to 2-3 a day once established. Look at the result again on 6 Jan 2027.",
   "mode": "reels",
   "since": "2026-12-23",
   "pages": {
@@ -50,6 +50,55 @@
         "10:00",
         "17:00"
       ]
+    }
+  },
+  "instagram": {
+    "_note": "Instagram plan. Approved by Saurabh 28 Dec 2026: reels only on Cricket Ki Baat, Creator Adda and Paycheck Truths, no picture cards, 3 reels a day at most. WAY BACK: set this mode to \"all\" and every item goes to Instagram again, as before 28 Dec 2026. Why 3: Meta's creator guide says up to 2-3 a day at most. Why these times: the average reach of each slot over about 3 weeks (28 Dec 2026): Cricket morning 94, evening 47, 1:30 PM 46, 10:30 PM 28 (left out); Adda 71, 57, 80; Paycheck 1 PM, 5 PM and 8 PM New York did better than 10 AM (left out). Cards: 0 to 2 people. Look at the result again on 6 Jan 2027.",
+    "mode": "reels",
+    "since": "2026-12-28",
+    "pages": {
+      "cricket": {
+        "slots": [
+          "morning-reel",
+          "flash-1330",
+          "evening-reel"
+        ],
+        "times": "8:45 AM, 1:30 PM and 7:45 PM IST",
+        "tz_offset_minutes": 330,
+        "at": [
+          "08:41",
+          "13:30",
+          "19:41"
+        ]
+      },
+      "adda": {
+        "slots": [
+          "02",
+          "03",
+          "04"
+        ],
+        "times": "7:30 PM, 9 PM and 10:30 PM IST",
+        "tz_offset_minutes": 330,
+        "at": [
+          "19:30",
+          "21:00",
+          "22:30"
+        ]
+      },
+      "money": {
+        "slots": [
+          "03",
+          "05",
+          "07"
+        ],
+        "times": "1 PM, 5 PM and 8 PM New York (the promo reel is 05)",
+        "tz_offset_minutes": -300,
+        "at": [
+          "13:00",
+          "17:00",
+          "20:00"
+        ]
+      }
     }
   }
 }

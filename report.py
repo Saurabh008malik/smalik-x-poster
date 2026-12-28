@@ -90,7 +90,7 @@ def platform_status(d, kind):
     s["fbc"] = NA if not fb_comment_wanted or not fu else (BAD if "comment skipped" in fu else OK)
     posted = dt.datetime.fromisoformat(d.get("done_at") or d.get("posted_at") or NOW.isoformat())
     iu = d.get("instagram_url") or ""
-    if not has_media or (posted < IG_START and not iu):
+    if not has_media or (posted < IG_START and not iu) or d.get("instagram_skipped"):
         s["ig"] = s["igc"] = NA
     else:
         s["ig"] = OK if iu else BAD

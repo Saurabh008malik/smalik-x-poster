@@ -120,8 +120,9 @@ jobs:
             done
           fi
           # 23 Dec 2026: most flashes now go to X only. If X's paid credit is finished they have nowhere to go, so do not spend Claude
-          # usage on them. 1330 and 2230 still go to Instagram and are made anyway.
-          case "$KEY" in ""|1330|2230) ;; *)
+          # usage on them. A slot that still goes to Instagram (1330; see fbplan.json) is made anyway.
+          IGS=no; case "$KEY" in 1330|2230) python3 fbplan.py cricket "flash-$KEY" instagram && IGS=yes ;; esac
+          case "$KEY$IGS" in no|*yes) ;; *)
             if ! python3 fbplan.py cricket "flash-$KEY" && [ "$(python3 tools/xcredits.py)" = "out" ]; then
               echo "::warning::X API credits are finished - slot $KEY cancelled. Top up at console.x.com, posting restarts by itself."; KEY=""
             fi ;;
@@ -266,7 +267,12 @@ jobs:
           case "${{ steps.s.outputs.key }}" in
             1200|1330|1800|2230)
               # 23 Dec 2026: the 1200 and 1800 reels were only for Facebook, which now gets 2 reels a day (fbplan.json) - no need to render them
-              NEED=yes; case "${{ steps.s.outputs.key }}" in 1200|1800) python3 fbplan.py cricket "flash-${{ steps.s.outputs.key }}" || NEED=no ;; esac
+              # 28 Dec 2026: 2230 left Instagram too (3 reels a day there), so its reel is made only if a plan wants it back
+              K="flash-${{ steps.s.outputs.key }}"; NEED=yes
+              case "${{ steps.s.outputs.key }}" in
+                1200|1800) python3 fbplan.py cricket "$K" || NEED=no ;;
+                *) python3 fbplan.py cricket "$K" || python3 fbplan.py cricket "$K" instagram || NEED=no ;;
+              esac
               [ "$NEED" = "yes" ] && { bash tools/get_ffmpeg.sh || true; }
               if [ "$NEED" = "yes" ] && [ -f /tmp/card.json ]; then python3 tools/flash_reel.py "queue/${{ steps.s.outputs.date }}-flash-${{ steps.s.outputs.key }}.json" /tmp/card.json || true; fi ;;
           esac

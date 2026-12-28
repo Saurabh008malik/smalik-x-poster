@@ -221,7 +221,10 @@ def main():
                 print("Facebook left out:", f.name, "-", fbplan.SKIP_NOTE)
             dest = POSTED
             if (data.get("image") or data.get("video")) and (data.get("instagram") or {}).get("skip") is not True:
-                if not data.get("video") and (ig_images_blocked() or not igpost.image_budget_ok(POSTED)):
+                if not fbplan.on_instagram(PLAN_PAGE, f.name, data.get("video")):
+                    extra["instagram_skipped"] = fbplan.IG_SKIP_NOTE
+                    print("Instagram left out:", f.name, "-", fbplan.IG_SKIP_NOTE)
+                elif not data.get("video") and (ig_images_blocked() or not igpost.image_budget_ok(POSTED)):
                     extra["instagram_error"] = "paused: Instagram blocked image posts (2207051); or the 2-images-a-day Instagram cap reached; reels still post"
                     print("SKIP Instagram image (circuit breaker)")
                 else:

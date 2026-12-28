@@ -206,12 +206,16 @@ def main():
                 print("Facebook left out:", f.name, "-", fbplan.SKIP_NOTE)
             dest = POSTED
             if (data.get("image") or data.get("video")) and (data.get("instagram") or {}).get("skip") is not True:
-                try:
-                    extra["instagram_url"] = post_instagram(data, QUEUE, page_id, token)
-                    print("OK Instagram", extra["instagram_url"])
-                except Exception as e:  # noqa: BLE001  (never blocks Facebook)
-                    extra["instagram_error"] = str(e)
-                    print("FAIL Instagram", e)
+                if not fbplan.on_instagram(PLAN_PAGE, f.name, data.get("video")):
+                    extra["instagram_skipped"] = fbplan.IG_SKIP_NOTE
+                    print("Instagram left out:", f.name, "-", fbplan.IG_SKIP_NOTE)
+                else:
+                  try:
+                      extra["instagram_url"] = post_instagram(data, QUEUE, page_id, token)
+                      print("OK Instagram", extra["instagram_url"])
+                  except Exception as e:  # noqa: BLE001  (never blocks Facebook)
+                      extra["instagram_error"] = str(e)
+                      print("FAIL Instagram", e)
         except Exception as e:  # noqa: BLE001
             extra["error"] = str(e)
             dest = FAILED

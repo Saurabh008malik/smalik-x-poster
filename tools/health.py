@@ -145,20 +145,22 @@ def main():
     plan = j(ROOT / "fbplan.json")
     for name, base, key in (("Cricket Ki Baat", ROOT, "cricket"), ("Paycheck Truths", ROOT / "money", "money"),
                             ("Credit Score Truths", ROOT / "usfin/credit", "credit"), ("Creator Adda", ROOT / "adda", "adda")):
-        # Facebook reel plan (fbplan.json): did each planned reel go out? Posts left out on purpose never count as missed.
-        want, gone = 0, []
-        pl = plan.get("pages", {}).get(key) if plan.get("mode") == "reels" else None
-        if pl:
-            tz = dt.timezone(dt.timedelta(minutes=pl["tz_offset_minutes"]))
-            for back in (1, 0):
-                day = (NOW.astimezone(tz) - dt.timedelta(days=back)).date()
-                for s, hm in zip(pl["slots"], pl["at"]):
-                    t = dt.datetime(day.year, day.month, day.day, int(hm[:2]), int(hm[3:]), tzinfo=tz)
-                    if t < DAY_AGO or t + dt.timedelta(minutes=90) > NOW or str(day) < plan.get("since", ""):
-                        continue
-                    want += 1
-                    if not j(base / "posted" / f"{day}-{s}.json").get("facebook_url"):
-                        gone.append(t.astimezone(IST).strftime("%d %b %-I:%M %p"))
+        # Reel plans (fbplan.json): did each planned reel go out? Posts left out on purpose never count as missed.
+        def planned(cfg, field):
+            want, gone = 0, []
+            pl = cfg.get("pages", {}).get(key) if cfg.get("mode") == "reels" else None
+            if pl:
+                tz = dt.timezone(dt.timedelta(minutes=pl["tz_offset_minutes"]))
+                for back in (1, 0):
+                    day = (NOW.astimezone(tz) - dt.timedelta(days=back)).date()
+                    for s, hm in zip(pl["slots"], pl["at"]):
+                        t = dt.datetime(day.year, day.month, day.day, int(hm[:2]), int(hm[3:]), tzinfo=tz)
+                        if t < DAY_AGO or t + dt.timedelta(minutes=90) > NOW or str(day) < cfg.get("since", ""):
+                            continue
+                        want += 1
+                        if not j(base / "posted" / f"{day}-{s}.json").get(field):
+                            gone.append(t.astimezone(IST).strftime("%d %b %-I:%M %p"))
+            return f" ({want - len(gone)} of {want} planned reels" + (f", missed: {', '.join(gone)}" if gone else "") + ")" if want else ""
         fb = ig = nofc = 0; igerr = set(); skipped = failed = 0
         for f in glob.glob(str(base / "posted" / "*.json")):
             d = j(f); t = when(d.get("done_at") or d.get("posted_at"), IST)
@@ -176,7 +178,7 @@ def main():
             t = when(j(f).get("skipped_at")); skipped += bool(t and t > DAY_AGO)
         for f in glob.glob(str(base / "failed" / "*.json")):
             d = j(f); t = when(d.get("done_at") or d.get("posted_at"), IST); failed += bool(t and t > DAY_AGO)
-        rows.append(f"- {name}: {fb} Facebook" + (f" ({want - len(gone)} of {want} planned reels" + (f", missed: {', '.join(gone)}" if gone else "") + ")" if pl and want else "") + f", {ig} Instagram" + (f"; {skipped} slots cancelled" if skipped else "") + (f"; {failed} failed" if failed else "")
+        rows.append(f"- {name}: {fb} Facebook" + planned(plan, "facebook_url") + f", {ig} Instagram" + planned(plan.get("instagram", {}), "instagram_url") + (f"; {skipped} slots cancelled" if skipped else "") + (f"; {failed} failed" if failed else "")
                     + (f"; {nofc} without a first comment" if nofc else "; all first comments in") + (f"; Instagram: {', '.join(sorted(igerr))}" if igerr else ""))
         if "not linked to the Page" in igerr:
             act.append(f"ACTION: the Instagram account of {name} is not linked to its Facebook Page, so nothing goes to that Instagram")
