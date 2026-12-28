@@ -1,7 +1,8 @@
 """Facebook/Instagram version of a YouTube Short: the YouTube end part ("tap the link above the title", SUBSCRIBE)
 is cut off at `cut` seconds (the pause after the last sentence of the story) and a page end card is added instead.
 
-  make(src, cut, out, handle, story_title, outro)
+  make(src, cut, out, handle, story_title, outro, line="is on YouTube", hq=False)
+hq (creative Shorts, 28 Dec 2026): keeps the source's frame rate and sharpness; the card lies on the blurred last picture.
 """
 import pathlib
 import subprocess
@@ -28,14 +29,20 @@ def _lines(d, text, font, width):
     return out + [cur]
 
 
-def card(path, handle, story_title, outro):
-    img = Image.new("RGBA", (W, H), (14, 11, 9, 255))
+def card(path, handle, story_title, outro, line="is on YouTube", back=255):
+    img = Image.new("RGBA", (W, H), (14, 11, 9, back))
     d = ImageDraw.Draw(img)
     gold, cream = (232, 190, 110, 255), (247, 241, 230, 255)
     rows = [("The full story", _font("InstrumentSerif-Regular.ttf", 128), cream, 20)]
     small = _font("InstrumentSerif-Italic.ttf", 62)
-    rows += [(t, small, cream, 6) for t in _lines(d, story_title, small, 860)]
-    rows += [("is on YouTube", _font("Outfit-Regular.ttf", 46), cream, 44), (handle, _font("Outfit-Bold.ttf", 58), gold, 90)]
+    title = _lines(d, story_title, small, 860)
+    for width in range(420, 860, 20):   # even lines, no single word left over
+        even = _lines(d, story_title, small, width)
+        if len(even) == len(title) and all(d.textlength(t, font=small) <= 860 for t in even):
+            title = even
+            break
+    rows += [(t, small, cream, 6) for t in title[:-1]] + [(title[-1], small, cream, 26)]
+    rows += [(line, _font("Outfit-Regular.ttf", 46), cream, 44), (handle, _font("Outfit-Bold.ttf", 58), gold, 90)]
     rows += [(outro, _font("Outfit-Regular.ttf", 42), cream, 0)]
     hs = [f.getbbox("Ag")[3] + gap for _, f, _, gap in rows]
     y = (H - sum(hs)) // 2 - 60
@@ -45,17 +52,25 @@ def card(path, handle, story_title, outro):
     img.save(path)
 
 
-def make(src, cut, out, handle, story_title, outro):
+def make(src, cut, out, handle, story_title, outro, line="is on YouTube", hq=False):
     png = pathlib.Path(out).with_suffix(".png")
-    card(png, handle, story_title, outro)
+    card(png, handle, story_title, outro, line, 165 if hq else 255)
     total = cut + CARD
     vf = (f"[0:v]trim=0:{cut},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={CARD},fps=24[v];"
           f"[1:v]format=rgba,fade=t=in:st={cut}:d=0.5:alpha=1[c];[v][c]overlay=0:0:format=auto,format=yuv420p[o];"
           f"[0:a]atrim=0:{cut},asetpts=PTS-STARTPTS,afade=t=out:st={cut - 0.25}:d=0.25,apad=whole_dur={total},"
           "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-loop", "1", "-framerate", "24", "-t", str(total), "-i", str(png),
-                    "-filter_complex", vf, "-map", "[o]", "-map", "[a]", "-t", str(total), "-c:v", "libx264", "-preset", "veryfast",
-                    "-crf", "22", "-maxrate", "7M", "-bufsize", "14M", "-g", "48", "-c:a", "aac", "-b:a", "160k",
+    fps, enc = "24", ["-preset", "veryfast", "-crf", "22", "-maxrate", "7M", "-bufsize", "14M", "-g", "48"]
+    if hq:
+        fps, enc = "30", ["-preset", "fast", "-crf", "18", "-maxrate", "14M", "-bufsize", "28M", "-g", "60"]
+        vf = (f"[0:v]trim=0:{cut},setpts=PTS-STARTPTS,fps=30,tpad=stop_mode=clone:stop_duration={CARD},split[v][b0];"
+              f"[b0]trim={cut},scale=108:192,gblur=sigma=7,scale={W}:{H}:flags=bicubic,format=yuva420p,fade=t=in:st={cut}:d=0.5:alpha=1[b];"
+              f"[1:v]format=rgba,fade=t=in:st={cut}:d=0.5:alpha=1[c];[v][b]overlay=0:0:eof_action=pass[vb];[vb][c]overlay=0:0:format=auto,format=yuv420p[o];"
+              f"[0:a]atrim=0:{cut},asetpts=PTS-STARTPTS,afade=t=out:st={cut - 0.4}:d=0.4,apad=whole_dur={total},"
+              "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-loop", "1", "-framerate", fps, "-t", str(total), "-i", str(png),
+                    "-filter_complex", vf, "-map", "[o]", "-map", "[a]", "-t", str(total), "-c:v", "libx264", *enc,
+                    "-c:a", "aac", "-b:a", "160k",
                     "-movflags", "+faststart", str(out)], check=True, timeout=900)
     png.unlink(missing_ok=True)
     return pathlib.Path(out)

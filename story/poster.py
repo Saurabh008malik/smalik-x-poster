@@ -104,9 +104,12 @@ def pages():
     return out, rows
 
 
-def ready(chan, plat, queue, state, at):
-    return [i for i in queue if i["channel"] == chan and not finished(i, plat, state) and ts(i["not_before"]) <= at
-            and (i.get("branch") or i.get("file_main"))]
+def ready(chan, plat, queue, state, at, slot=None):
+    """Videos that may go out now, best first. A video with its own "slot" (day|time, creative Shorts since 28 Dec 2026) goes out
+    at that slot, or at the first one after it if its own was missed. All others only when no such video is there."""
+    r = [i for i in queue if i["channel"] == chan and not finished(i, plat, state) and ts(i["not_before"]) <= at
+         and (i.get("branch") or i.get("file_main")) and not (slot and i.get("slot", "") > slot)]
+    return sorted(r, key=lambda i: (i.get("slot") != slot, "slot" not in i, i.get("slot", ""))) if slot else r
 
 
 def day_slots(c, chan, plat, day, queue, state):
@@ -140,7 +143,7 @@ def due(at=None):
                     t = dt.datetime(day.year, day.month, day.day, int(hm[:2]), int(hm[3:]), tzinfo=tz)
                     key = f"{chan}|{plat}|{day}|{hm}"
                     if t <= at < t + dt.timedelta(minutes=cfg["window_minutes"]) and key not in used:
-                        r = ready(chan, plat, queue, state, at)
+                        r = ready(chan, plat, queue, state, at, f"{day}|{hm}")
                         if r:
                             out.append((chan, plat, key, r[0]))
     return out
@@ -169,7 +172,8 @@ def media(item):
             subprocess.run(["git", "show", f"FETCH_HEAD:{item['file']}"], check=True, stdout=f, timeout=300)
     if item.get("cut"):
         import endcard  # noqa: PLC0415
-        endcard.make(src, item["cut"], done, item["card"]["handle"], item["card"]["story"], item["card"]["outro"])
+        endcard.make(src, item["cut"], done, item["card"]["handle"], item["card"]["story"], item["card"]["outro"],
+                     line=item["card"].get("line", "is on YouTube"), hq=bool(item.get("hq")))
         if src.parent == WORK:
             src.unlink()
     elif src.parent == WORK:
@@ -440,7 +444,7 @@ def plan(days=7, start=None, all_on=False):
                 day = begin + dt.timedelta(days=n)
                 for hm in c["slots"]:
                     t = dt.datetime(day.year, day.month, day.day, int(hm[:2]), int(hm[3:]), tzinfo=tz)
-                    r = ready(chan, plat, queue, state, t)
+                    r = ready(chan, plat, queue, state, t, f"{day}|{hm}")
                     if r:
                         state["posts"][f"{r[0]['id']}|{plat}"] = {"url": "x"}
                     out.append((t, chan, plat, r[0]["key"] if r else None))

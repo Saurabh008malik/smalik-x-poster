@@ -16,6 +16,13 @@ Laltain Kahaniyan, The Sleepy Biographer, Lamplight Scripture. Shorts first; eve
 **Files:** `src/*.tsv` captions and questions, `build_queue.py` makes `queue.json`, `poster.py` posts, `endcard.py` swaps the
 YouTube end card for a page end card, `test_story.py` pretend runs. Key: secret `STORY_META_TOKEN` (check: workflow action `check`).
 
+**Creative week (his ask, 28 Dec 2026):** from the 28 Dec 4 PM New York slot to 3 Jan (New York dates) both daily posts of Sleepy and
+Lamplight are the new animated Shorts of `creative/`, the same day as on YouTube. Each has its own `slot` in `src/creative.tsv`
+(`day|time`, New York). Trimmed Shorts stay in the queue: they fill a slot only when no creative one is there, and go on by
+themselves after the week. Missed creative ones go out first after that. The last spoken line ("just above this title") only fits
+YouTube, so `cuts.json` ends the video before it and `endcard.py` (hq) adds the page end card.
+**More creative Shorts:** add lines to `src/creative.tsv` and cut times, run `build_queue.py`. Warm Mug Radio has no Page or Instagram.
+
 **New videos (whoever makes the next episode or long video):**
 1. English Shorts: keep them in the `feed-shorts-*` branch, add a line to `src/<channel>.tsv` and the cut time (pause after the
    last story sentence, before the YouTube end part) to `src/cuts.json`, then run `build_queue.py`.

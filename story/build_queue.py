@@ -92,6 +92,34 @@ def english(chan, shorts, longs, cuts):
     return mixed(chan, out)
 
 
+def creative(shorts, cuts):
+    """The new animated Shorts (his ask, 28 Dec 2026): each has its own slot, the same day as on YouTube. Trimmed ones wait.
+    src/creative.tsv: id, slot, text, question, tags, day the long video comes out (only when it is not public yet)"""
+    out = []
+    for fid, slot, body, ask, tags, soon in table("creative"):
+        chan = fid.split("-")[0]
+        c, s = CHAN[chan], shorts[fid]
+        base = " ".join([tags] + c["tags"].split())
+        yt = "https://www.youtube.com/" + c["handle"]
+        fb, ig = c["fb_cta"], c["ig_cta"]
+        if soon:   # teaser: the long video is not public yet, so nothing may say "is on YouTube"
+            icon = fb.split()[0]
+            fb = f"{icon} The full story, told slowly for sleep, comes to YouTube on {soon}: {yt}"
+            ig = f"{icon} The full story comes to YouTube on {soon}: {c['handle']}\nSave this one for tonight."
+        out.append({
+            "id": fid, "channel": chan, "branch": s["branch"], "file": s["file"], "cut": cuts[pathlib.Path(s["file"]).name],
+            "card": {"handle": c["handle"], "story": s["long_title"].split("|")[0].strip(), "outro": c["outro"],
+                     **({"line": f"comes to YouTube on {soon}"} if soon else {})},
+            "hq": True, "slot": slot, "not_before": "2026-12-28T00:00:00Z", "key": s["title"],
+            "facebook": {"caption": f"{bold(s['title'])}\n\n{body}\n\n{fb}\n{c['ai']}\n\n{base}",
+                         "comment": f"{ask} 👇\n\n" + (f"Full story on YouTube from {soon}: {yt}" if soon else f"Full story on YouTube: {s['long_url']}")},
+            "instagram": {"caption": f"{bold(s['title'])}\n\n{body}\n\n{ig}\n{c['ai']}\n\n{base}",
+                          "comment": f"{ask} 💬 " + (f"The full story comes to our YouTube channel on {soon}, {c['handle']}" if soon else f"The full story is on our YouTube channel, {c['handle']}")},
+        })
+    assert len({(i["channel"], i["slot"]) for i in out}) == len(out), "two creative Shorts share a slot"
+    return out
+
+
 def laltain(eps):
     titles = {v["schedule_at"][:10]: v["title"].replace("#Shorts", "").strip() for v in eps.values() if v["kind"] == "short" and v["id"] != "short001"}
     heads = {x["id"]: titles[x["date"]] for x in load("src/laltain_shorts.json", [])}
@@ -130,8 +158,10 @@ def main():
     shorts = {s["id"]: s for s in j("ytq/shorts.json")}
     cuts = load("src/cuts.json")
     q = laltain({v["id"]: v for v in j("laltain/queue.json")})
-    for chan in ("sleepy", "lamplight"):
-        q += english(chan, shorts, [v for v in j(f"{chan}/queue.json") if v["kind"] == "long"], cuts)
+    longs = {chan: [v for v in j(f"{chan}/queue.json") if v["kind"] == "long"] for chan in ("sleepy", "lamplight")}
+    q += creative(shorts, cuts)
+    for chan in longs:
+        q += english(chan, shorts, longs[chan], cuts)
     ids, keys = [i["id"] for i in q], [(i["channel"], i["key"]) for i in q]
     assert len(ids) == len(set(ids)) and len(keys) == len(set(keys)), "a video or a hook is in the list twice"
     for i in q:
