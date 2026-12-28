@@ -6,6 +6,7 @@ TARGET_DATE (US Eastern) is given at the end of this prompt. The workflow publis
 
 MODE is also given at the end of this prompt:
 - **MODE = reels** (normal since 28 Dec 2026): make ONLY the 4 reels, items 1, 3, 5 and 7 of section 3, in that order. Make NO cards and NO text post, and do no research for them: they are not shown anywhere any more. Wherever this file speaks of 8 items or of cards, read it as these 4 reels.
+- **MODE = two-reels** (Credit Score Truths since 28 Dec 2026): this Page has no Instagram and Facebook gets 2 reels a day, so make ONLY 2 reels, the best two you can, as section 2b says. Write a JSON list with exactly these 2 objects, each with `"reel": true` and a `card`. They become files 01 (10 AM New York) and 05 (5 PM New York; on a promo date the second one is the promo reel).
 - **MODE = all**: make all 8 items of section 3.
 
 Folders for this page: `usfin/<PAGE_SLUG>/posted`, `usfin/<PAGE_SLUG>/queue`. Status files: `status/perf-<PAGE_SLUG>.md` and `status/trends-money.md`.
@@ -29,6 +30,15 @@ Go wide. Run many WebSearch queries and WebFetch pages across news (AP, Reuters,
 Page topics to lean on: the `topics` field for this page in `usfin/pages.json`.
 Pick the biggest, most talked-about stories — not the first result. Verify every number against at least one reliable source (ideally the original data). If you can't verify a number, don't use it. Original wording only.
 
+## 2b. THE REEL FORMAT SINCE 28 DEC 2026: a voiced story (read `design/voicereel/GUIDE.md` now and follow it)
+Our Facebook posts were invisible to the public until 28 Dec 2026 (the posting app was not published), so old Facebook numbers say nothing about quality. The study of the Pages that do well in this field says: reels of 15 seconds or more, a voice, ONE person or ONE question, one concrete number. Our 8-second silent text reels are over.
+- EVERY reel's `card` now also has a `voice` object (scenes with what is said, shown and drawn). The old fields (`kicker`, `headline`, `sub`, `theme`, `big`) stay filled as the safety net.
+- 25 to 45 seconds, 5 to 8 scenes, 60 to 110 spoken words.
+- This format is for PAGE_SLUG credit. **First reel (file 01)** = one credit fear or surprise told as a small story: a letter, a denied application, a 40-point drop, a card that closed. **Second reel (file 05)** = "What really happens when...", one credit question answered with one number. Calm and kind, never a promise about a score.
+- No two reels of a day may open with the same scene or have the same shape. Read `voice_script` in the last 6 reel files of this Page (posted and queue) before you write, and do not repeat a story, an opening scene, a hook shape or a last question.
+- An example person is always clearly an example ("Say you make...", "Picture a nurse in Ohio"). Never an invented person, quote or result told as real.
+- The caption is short: the hook, one or two lines that add something, one honest question. Never ask for comments, tags, likes or shares.
+
 ## 3. The 8 items (in this order; MODE reels makes only 1, 3, 5 and 7) — REELS FIRST (rule from 27 Nov 2026, updated same day)
 Our data after 100+ posts: static cards got ZERO engagement; only reels got any. Facebook and Instagram show Reels to people who don't follow us yet, while plain image posts mostly reach only followers (we have almost none), and Instagram flagged our image volume as spam. So every day = **4 reels + 3 cards + 1 text post**. Instagram gets all 4 reels but at most 2 images a day (the publisher enforces this). Quality beats quantity.
 1. **REEL A (hook number)** — the most surprising verified number of the day. Put the number in `big` (e.g. "$1,412", "23%", "740") — it counts up in the first second. Headline explains it.
@@ -39,7 +49,7 @@ Our data after 100+ posts: static cards got ZERO engagement; only reels got any.
 6. **Practical tip card** — one specific, useful habit people will want to keep or send to someone.
 7. **REEL D (today's story in one number)** — the day's biggest verified money story, reduced to one number in `big` and one plain-English line. Different topic from items 1 and 2.
 8. **Mindset or news card #2** — short punchy truth, or a second verified story.
-Reels: headline max ~55 characters, sub max ~60 characters, about 8–14 seconds. Every reel needs a DIFFERENT topic and a different hook type (number, myth, cost, story) so no two look or read alike — repeated, templated reels get less reach and can be judged unoriginal. Caption: 2–3 short lines + one genuine question.
+Reels: voiced, 25 to 45 seconds (section 2b). For the safety-net fields: headline max ~55 characters, sub max ~60 characters. Every reel needs a DIFFERENT topic and a different hook type (number, myth, cost, story) so no two look or read alike — repeated, templated reels get less reach and can be judged unoriginal. Caption: 2–3 short lines + one genuine question.
 
 ## 3b. What makes people stop, keep and send (use on every item)
 - First line = the hook. Lead with the surprising number or the uncomfortable truth, never with "Did you know".
@@ -72,7 +82,8 @@ A JSON list with one object per item (4 reels in MODE reels, 8 items in MODE all
  "first_comment":"<one line that drives replies, e.g. 'Be honest: what is your biggest monthly bill right now? 👇'>",
  "instagram_first_comment":"<a different one-liner for Instagram; mention the page handle>",
  "reel": false,
- "card":{"big":"optional short stat shown huge, e.g. $1,412 or 23% (counts up in reels)","kicker":"CREDIT MYTH","headline":"Closing old cards can <em>hurt</em> your score.","sub":"optional one line","theme":"green|gold|red|blue","source":"optional, e.g. Source: CFPB"},
+ "card":{"big":"optional short stat shown huge, e.g. $1,412 or 23% (counts up in reels)","kicker":"CREDIT MYTH","headline":"Closing old cards can <em>hurt</em> your score.","sub":"optional one line","theme":"green|gold|red|blue","source":"optional, e.g. Source: CFPB",
+         "voice":{"music":"calm|uplift|focus","scenes":[{"art":"mailbox","title":"...","say":"...","show":"..."}]}},
  "sources":["<url>","<url>"]}
 ```
 - `headline`: max ~70 characters, punchy, wrap key words in `<em></em>`. `kicker`: 1–3 words — pick from this page's `kickers`.
@@ -84,6 +95,6 @@ Card posts and the reel are also published to Instagram (the page's handle) auto
 
 ## 6. Build
 Run: `python3 usfin/build.py <PAGE_SLUG> /tmp/posts.json TARGET_DATE usfin/<PAGE_SLUG>/queue`
-It renders each card (1080x1350, new poster design) and each reel (1080x1920, animated) and writes `usfin/<PAGE_SLUG>/queue/TARGET_DATE-NN.json` + `.jpg`. If it prints "SMALL, shorten the headline" for a card, shorten that headline and run again. Open at least 3 of the generated `.jpg` files with the Read tool and confirm nothing is cut off or overlapping. In MODE reels there are no `.jpg` files: check with `ls -la` that the 4 reels `-01`, `-03`, `-05` and `-07` each have a `.json` and an `.mp4` over 100 KB.
+It renders each card (1080x1350, new poster design) and each reel (1080x1920, animated) and writes `usfin/<PAGE_SLUG>/queue/TARGET_DATE-NN.json` + `.jpg`. If it prints "SMALL, shorten the headline" for a card, shorten that headline and run again. Open at least 3 of the generated `.jpg` files with the Read tool and confirm nothing is cut off or overlapping. In MODE reels there are no `.jpg` files: check with `ls -la` that the 4 reels `-01`, `-03`, `-05` and `-07` (in MODE two-reels only `-01` and `-05`) each have a `.json` and an `.mp4` over 1 MB, and open the scene pictures the build names (`/tmp/TARGET_DATE-NN-sheet.jpg`) with Read. If it prints "VOICE REEL FAILED", fix that script and build again.
 
 Do NOT run git, do NOT run usfin/poster.py, do NOT post anything — the workflow does that.

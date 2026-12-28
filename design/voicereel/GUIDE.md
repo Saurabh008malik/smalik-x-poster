@@ -32,11 +32,12 @@ Use a different mix every time; never the same first scene twice in a row on a P
 | stumps | bowled, bails flying | `mood` |
 | tvroom, radio | family at the TV, commentary on the radio | |
 | scoreboard | old board with one number | `big` (max 8 letters), `label` (max 28) |
+| window | the ball breaks the neighbour's window | |
 | kitbag, trophy, rain | bat and pads, cup, covers on | |
-| kitchen, apartment, office, house | bills at night, windows at night, desk, a home | house: `big`, `label`, `mood` |
+| kitchen, apartment, office, house | bills at night, windows at night, desk, an American home (the money Pages only) | house: `big`, `label`, `mood` |
 | phone | phone screen with one number | `big`, `label`, `tone`: good or bad |
 | receipt | a list that prints itself | `label`, `rows` (max 5 pairs) |
-| payday | calendar being crossed out | `label` (max 20) |
+| payday | calendar being crossed out | `label` (max 20, never the same words as the title) |
 | mailbox, grocery, car | letter, cart, gas sign | grocery and car: `big`; car: `label` |
 | gauge | credit score dial, 300 to 850 | `big` = score, `from` = start, `label` |
 | card, jar, number | credit card, savings jar, one huge number | `big`, `label` |

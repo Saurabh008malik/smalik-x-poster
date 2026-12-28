@@ -4,7 +4,7 @@ const path = require('path');
 const W = 1080, H = 1920, TAU = Math.PI * 2;
 const FD = path.join(__dirname, '..', 'fonts');
 for (const [k, f] of [['Anton', 'Anton-Regular'], ['Brico', 'BricolageGrotesque-Bold'], ['Outfit', 'Outfit-Bold'], ['OutfitR', 'Outfit-Regular']])
-  GlobalFonts.registerFromPath(path.join(FD, f + '.ttf'), k);
+  if (!GlobalFonts.registerFromPath(path.join(FD, f + '.ttf'), k)) throw Error('font missing: ' + f);
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, u) => a + (b - a) * u;
 const io = x => { x = cl(x); return x * x * (3 - 2 * x) }, out = x => 1 - (1 - cl(x)) ** 3;
 const back = x => { x = cl(x); const c = 1.6; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2 };

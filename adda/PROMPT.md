@@ -15,6 +15,14 @@ After 100+ posts the page still has almost no followers. Our data: plain image c
 - No engagement bait anywhere (no "comment karo", "tag karo", "like karo", "share karo"). End with one genuine question.
 - Never two items with the same structure back to back; vary hook type and theme.
 
+## 0b. Facebook plan since 28 Dec 2026
+Our Facebook reels were invisible to the public until 28 Dec 2026 (the posting app was not published), so old Facebook numbers say nothing about quality. Our own reels that WERE visible in Sept and Oct got about 159 views each (best 291) with 10 followers. Study of the Hindi creator pages that do well:
+- One BIG beginner question or a bold, true promise in the first second ("2027 mein channel shuru karna sahi hai?", "Dead channel 48 ghante mein kaise uthaye", "1 video se kitne subscribers aate hain?"), then the honest answer.
+- 25 to 40 seconds, spoken, one problem, 2 or 3 steps that can be done today on a phone.
+- Item 2 (7:30 PM) and item 4 (10:30 PM) are the two that go to Facebook: they must be the strongest and never share a topic or a shape.
+- `icon`: never a hand or finger emoji (👉 ☝ 👆 and so on): in the big faded size it looks like a weapon. Use objects or faces.
+- `end.say` never asks for comments. It asks one honest question or invites people to follow Creator Adda.
+
 ## Learn from what worked (do this first)
 If `status/perf-adda.md` exists, read it. It ranks this page's recent posts and reels by engagement (likes, comments, shares, saves, views).
 - Repeat the PATTERNS of the top performers: their hook style, format (card / reel / text), topic type, length and theme. Never copy their text or repeat their topic.
@@ -96,8 +104,8 @@ The reel is spoken by a Microsoft Hindi neural voice, with big captions, scene c
 - `show` = the on-screen caption of the SAME words in Roman Hinglish; wrap the 1–3 most important words in `*stars*` (shown in yellow).
 - `hook.say` ≤ 11 words and must create curiosity or a problem in the first 2 seconds (question, "galti", "ruko", a number). `headline` ≤ 28 characters with 1–2 words in `<em>`. `sticker` 1–2 words + emoji (RUKO ✋, GALAT ❌, NEW 🔥, DAY 3 📅) or empty.
 - `steps`: 2–4 items. Each `say` 8–22 words; `title` ≤ 26 characters (1–4 words, the key idea, with `<em>`); `icon` one emoji that shows the idea. For Myth vs Fact use 2 steps with `"n": false`, `"kicker":"MYTH"` + icon ❌, then `"kicker":"FACT"` + icon ✅. Optional `note` (≤ 40 characters) for a small extra line.
-- `end.say`: one short line that asks to follow or comment ("Aap kaunsi galti karte the? Comment karo."). On PROMO_DAY = yes set `"promo": true` on ONE reel only (Reel B) — its end line may add "Poori kit ka link bio mein hai."
-- Total spoken words about 55–80 (reel ≈ 20–28 seconds). Shorter is better than boring.
+- `end.say`: one short line: an honest question ("Aap kaunsi galti karte the?") or an invitation to follow. Never "comment karo". On PROMO_DAY = yes set `"promo": true` on ONE reel only (Reel B) — its end line may add "Poori kit ka link bio mein hai."
+- Total spoken words about 65–100 (reel ≈ 25–40 seconds; Facebook shows reels under 15 seconds less). Every line must earn its place.
 - Never copy a creator's script. Facts must come from your research.
 
 ## 7. Build

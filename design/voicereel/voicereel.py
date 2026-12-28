@@ -103,7 +103,8 @@ def _caps(words, t):
         cur.append(w)
         nxt = words[i + 1]["w"] if i + 1 < len(words) else ""
         size = len(" ".join(c["w"] for c in cur))
-        if not nxt or len(cur) >= 4 or size + len(nxt) > 22 or re.search(r"[.!?,:;]$", w["w"]):
+        last = bool(re.search(r"[.!?,:;]$", nxt)) or i + 2 == len(words)      # never leave one word alone
+        if not nxt or (len(cur) >= 4 and not last) or size + len(nxt) > (30 if last else 22) or re.search(r"[.!?,:;]$", w["w"]):
             out.append(cur)
             cur = []
     caps = [dict(t0=t + c[0]["t0"] - .03, t1=t + c[-1]["t1"], words=[dict(w=x["w"], t0=t + x["t0"], t1=t + x["t1"]) for x in c]) for c in out]

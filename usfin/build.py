@@ -52,7 +52,9 @@ def main(slug, posts_file, date, outdir):
             if post.get("reel") and post.get("card"):
                 reels.append((post["card"], out / f"{name}.mp4"))  # rendered after this browser closes
                 item["video"] = f"{name}.mp4"
-                slot = REEL_SLOTS_ET[n_reel % len(REEL_SLOTS_ET)]
+                if post["card"].get("voice"):   # kept, so the next days do not repeat a story, an opening scene or a question
+                    item["voice_script"] = [f"{s.get('art')}: {s.get('show') or s.get('say')}" for s in post["card"]["voice"].get("scenes", [])]
+                slot = REEL_SLOTS_ET[(n_reel if fbplan.make_mode(slug) == "all" else (i - 1) // 2) % len(REEL_SLOTS_ET)]
                 n_reel += 1
             elif post.get("card"):
                 size = None

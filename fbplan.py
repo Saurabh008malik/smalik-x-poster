@@ -3,7 +3,7 @@
   from fbplan import on_facebook, on_instagram, SKIP_NOTE, IG_SKIP_NOTE
   python3 fbplan.py cricket flash-1200             -> exit code 0 if that slot goes to Facebook, 1 if not
   python3 fbplan.py cricket flash-2230 instagram   -> the same for Instagram
-  python3 fbplan.py make money                     -> what the daily maker of that page makes: reels or all
+  python3 fbplan.py make money                     -> what the daily maker of that page makes: reels, two-reels or all
 Any problem with the settings file means "post as before", so a typo can never silence a Page.
 """
 import json
@@ -46,12 +46,13 @@ def on_instagram(page, name, is_video):
 
 
 def make_mode(page):
-    """"reels" = the daily maker makes only the reels; "all" = cards and text posts too (also when anything is unclear)"""
+    """"reels" = the daily maker makes only the 4 reels; "two-reels" = only the two that Facebook gets (01 and 05); "all" = cards and text posts too (also when anything is unclear)"""
     try:
         cfg = json.loads(FILE.read_text(encoding="utf-8"))
         if cfg.get("mode") != "reels" or (page in cfg["instagram"]["pages"] and cfg["instagram"].get("mode") != "reels"):
             return "all"
-        return "reels" if cfg["make"].get(page) == "reels" else "all"
+        m = cfg["make"].get(page)
+        return m if m in ("reels", "two-reels") else "all"
     except Exception as e:  # noqa: BLE001
         print("fbplan.json not usable, making everything as before:", e, file=sys.stderr)
         return "all"
@@ -59,8 +60,11 @@ def make_mode(page):
 
 def to_make(page, posts):
     """[(file number, post)]. Reels only: cards and text posts are dropped and the reels keep the numbers 01, 03, 05, 07."""
-    if make_mode(page) != "reels":
+    mode = make_mode(page)
+    if mode == "all":
         return list(enumerate(posts, 1))
+    if mode == "two-reels":   # only the two reels Facebook gets: 01 and 05
+        return [(n, p) for n, p in zip((1, 5), [p for p in posts if p.get("reel") and p.get("card")])]
     return [(2 * i + 1, p) for i, p in enumerate([p for p in posts if p.get("reel") and p.get("card")][:4])]
 
 

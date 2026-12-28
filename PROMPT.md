@@ -69,17 +69,22 @@ Write `queue/DATE-SLOT.json` (UTF-8, keep the bold letters and emoji as-is):
 ## 6. Reel — REQUIRED every slot (morning AND evening, since 27 Nov 2026)
 The reel is not optional: budget your research so you always reach this step. Keep research to what the post needs.
 Why: after 100+ posts our data shows image cards got ZERO engagement and only reels got any. Facebook and Instagram show Reels to people who don't follow us yet; images mostly reach followers (we have almost none). The reel is now the most important item of the slot.
-Reel rules: the hook number or the moment in the first second (put the key number in `big`, e.g. "85" or "4/28" — it counts up on screen); a DIFFERENT angle from the card (stat reveal, "kisne socha tha", record, turning point); headline in caps with the key word in `<em>`. Never invent facts.
+**THE REEL FORMAT SINCE 28 DEC 2026: a voiced story. Read `design/voicereel/GUIDE.md` now and follow it.** Our Facebook posts were invisible to the public until 28 Dec 2026 (the posting app was not published), so old Facebook numbers say nothing about quality. The study of cricket Pages that do well says: score and news graphics do badly even on Pages with millions of followers; feelings, memories and one human moment do well (gully cricket, a childhood ball, a player's struggle, an umpire, one over).
+- **morning reel** = the night's or yesterday's cricket as a STORY about one person or one over: who was under pressure, what changed, what it means. Not a scorecard: at most two numbers in the whole reel.
+- **evening reel** = a feeling every fan knows: gully and roof cricket, exam time and the India match, the radio, the first bat, the last over in the dark, rain and a waiting crowd; or the true story behind a record or a comeback (verified). Two evenings a week may tell a player's journey.
+- 5 to 8 scenes, 60 to 110 spoken words, 25 to 45 seconds. Voice in Hindi (Devanagari in `say`), captions in Roman Hinglish (`show`) with the same number of words. Respectful "aap", never "tu/tum".
+- Read `voice_script` in the newest 6 `*-reel.json` files (posted and queue) first: no repeated memory, opening scene, hook shape or last question.
+- Never invent facts, quotes or feelings of real players. Never describe match footage as if we had it.
 
-Also make ONE short animated Reel for the Facebook Page (not for X). Same brand design and same music as everything else.
-- Pick the most exciting fact/moment of the day (can be the same story as the post but a different angle, e.g. a stat reveal). Never invent facts.
-- Write `/tmp/reel.json`: `{"brand":"ckb","theme":"saffron","music":"uplift","kicker":"Record alert","big":"156*","headline":"ERASMUS <em>156*</em> OFF 125","sub":"Namibia 321/6, Ireland all out 290","source":"Data: ESPNcricinfo"}` (`big` optional: the one key number, max ~6 characters; `theme`: saffron, gold, green, red or blue) — headline max ~40 characters (caps, key number in `<em>`), sub max ~60 characters, `source` optional.
-- Render: `python3 money/reel.py /tmp/reel.json queue/DATE-SLOT-reel.mp4` (about 20–40 seconds; new animated design). Optionally view a frame with `ffmpeg -ss 5 -i queue/DATE-SLOT-reel.mp4 -frames:v 1 /tmp/f.png` and Read it.
+Make ONE voiced Reel for Cricket Ki Baat (not for X).
+- Write `/tmp/reel.json`: `{"brand":"ckb","theme":"saffron","music":"uplift","kicker":"Gully yaadein","headline":"WOH <em>AAKHRI</em> OVER","sub":"Andhera ho gaya, match baaki tha","voice":{"music":"uplift","scenes":[{"art":"gully","mood":"dusk","title":"...","say":"...","show":"..."}]}}`. kicker, headline (max ~40 characters, caps) and sub (max ~60) are the safety net: if the voice fails, the old text reel is made from them.
+- Render: `python3 money/reel.py /tmp/reel.json queue/DATE-SLOT-reel.mp4`. It prints the length and the path of a picture with every scene: open that picture with Read and check it. If it prints "VOICE REEL FAILED", fix the script and render again.
 - Write `queue/DATE-SLOT-reel.json`:
 ```json
 {"text":"","created_at":"<now, UTC ISO-8601 with +00:00, 1 minute AFTER the main post's created_at>",
  "platforms":["facebook"],
  "facebook":{"caption":"<Hinglish caption, bold Unicode hook, 👉 bullets, fan question, #CricketKiBaat>","first_comment":"<Hinglish one-liner>","video":"DATE-SLOT-reel.mp4"},
+ "voice_script":["<art>: <what is said, Roman Hinglish>", "..."],
  "instagram":{"first_comment":"<different Hinglish one-liner that mentions @realcricketkibaat>"},
  "sources":["<url>"]}
 ```
@@ -87,7 +92,7 @@ Also make ONE short animated Reel for the Facebook Page (not for X). Same brand 
 ## 6b. Own-product promo (approved by Saurabh 17 Dec 2026, policy first) — reel ONLY, never X
 Our own product: "Cricket Fan Tracker" (a printable tracker for following matches, series and players).
 - PROMO DATES: the EVENING slot of 2026-12-21 (Christmas gift angle: "a small gift for the cricket fan in your family"), then once a month on the EVENING slot of the 10th. If the 10th's evening story is a big India match result, move it to the 11th, then the 12th. Before using it, grep `posted/` and `queue/` for `gumroad.com/l/dsgon` in files of the same month; if one exists, there is no promo this slot. On every other slot this section does not apply.
-- On a promo slot the reel still covers the day's cricket story as usual (news first, nothing missed). Only the reel's Facebook caption gets one extra plain Hinglish line before the hashtags, e.g. "Match follow karne ke liye maine ek simple Cricket Fan Tracker banaya hai — link first comment mein."
+- On a promo slot the reel is made as usual (section 6). Only the reel's Facebook caption gets one extra plain Hinglish line before the hashtags, e.g. "Match follow karne ke liye maine ek simple Cricket Fan Tracker banaya hai — link first comment mein."
 - The reel's `facebook.first_comment` becomes one short line + exactly `https://saurabhspark07.gumroad.com/l/dsgon`, saying it is our own printable (e.g. "Mera Cricket Fan Tracker (printable, one-time price): https://saurabhspark07.gumroad.com/l/dsgon").
 - The reel's `instagram.first_comment`: no link (not clickable on Instagram): "Tracker ka link bio mein hai 👆 @realcricketkibaat".
 - The X tweet and the main card post stay EXACTLY as normal: no product, no link (X @Smalik_wc is cricket news only). This first_comment is the only place a link may appear.

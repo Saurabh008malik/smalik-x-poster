@@ -1,5 +1,5 @@
 {"music":"focus","scenes":[
-{"art":"payday","label":"Payday was Friday","title":"Payday was Friday. It's *Tuesday.*","say":"Payday was Friday. It is Tuesday, and the money is already gone.","show":"Payday was Friday. It is Tuesday, and the money is already gone."},
+{"art":"payday","label":"December","title":"Payday was Friday. It's *Tuesday.*","say":"Payday was Friday. It is Tuesday, and the money is already gone.","show":"Payday was Friday. It is Tuesday, and the money is already gone."},
 {"art":"receipt","label":"One paycheck","rows":[["Take-home","$2,000"],["Rent, half","$850"],["Car + insurance","$430"],["Groceries","$260"],["Left","$460"]],"say":"Say you bring home two thousand dollars every two weeks. Rent, the car, groceries.","show":"Say you bring home $2,000 every two weeks. Rent, the car, groceries."},
 {"art":"phone","big":"$460","label":"Until next payday","title":"*$460* for 14 days","say":"That leaves four hundred sixty dollars. For fourteen days.","show":"That leaves $460. For 14 days."},
 {"art":"number","big":"$32","label":"a day","say":"Which is thirty-two dollars a day, before one thing breaks.","show":"Which is $32 a day, before one thing breaks."},
