@@ -100,5 +100,10 @@
         ]
       }
     }
+  },
+  "make": {
+    "_note": "What the daily makers of the two money Pages make (Saurabh, 28 Dec 2026: stop the picture and text posts, they went nowhere). reels = only the 4 reels, still numbered 01, 03, 05, 07 because the plans above use those numbers. WAY BACK: set a page to \"all\" and the 8 items (4 reels, 3 cards, 1 text post) are made again; this also happens by itself when the Facebook or Instagram mode above is set to \"all\".",
+    "money": "reels",
+    "credit": "reels"
   }
 }

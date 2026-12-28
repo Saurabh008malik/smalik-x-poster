@@ -14,6 +14,8 @@ from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import reel as reel_mod  # noqa: E402
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+import fbplan  # noqa: E402
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "design"))
 try:
     import engine as design  # new poster design (Nov 2026); old template stays as fallback
@@ -39,8 +41,8 @@ def main(posts_file, date, outdir):
         b = p.chromium.launch()
         n_std = n_reel = 0
         reels = []
-        for i, post in enumerate(posts[: len(SLOTS_ET) + 4]):
-            name = f"{date}-{i + 1:02d}"
+        for i, post in fbplan.to_make("money", posts[: len(SLOTS_ET) + 4]):
+            name = f"{date}-{i:02d}"
             item = {"caption": post["caption"], "first_comment": post.get("first_comment", ""),
                     "sources": post.get("sources", [])}
             if post.get("instagram_first_comment"):

@@ -3,6 +3,7 @@
   from fbplan import on_facebook, on_instagram, SKIP_NOTE, IG_SKIP_NOTE
   python3 fbplan.py cricket flash-1200             -> exit code 0 if that slot goes to Facebook, 1 if not
   python3 fbplan.py cricket flash-2230 instagram   -> the same for Instagram
+  python3 fbplan.py make money                     -> what the daily maker of that page makes: reels or all
 Any problem with the settings file means "post as before", so a typo can never silence a Page.
 """
 import json
@@ -44,6 +45,28 @@ def on_instagram(page, name, is_video):
     return _allowed(page, name, is_video, "instagram")
 
 
+def make_mode(page):
+    """"reels" = the daily maker makes only the reels; "all" = cards and text posts too (also when anything is unclear)"""
+    try:
+        cfg = json.loads(FILE.read_text(encoding="utf-8"))
+        if cfg.get("mode") != "reels" or (page in cfg["instagram"]["pages"] and cfg["instagram"].get("mode") != "reels"):
+            return "all"
+        return "reels" if cfg["make"].get(page) == "reels" else "all"
+    except Exception as e:  # noqa: BLE001
+        print("fbplan.json not usable, making everything as before:", e, file=sys.stderr)
+        return "all"
+
+
+def to_make(page, posts):
+    """[(file number, post)]. Reels only: cards and text posts are dropped and the reels keep the numbers 01, 03, 05, 07."""
+    if make_mode(page) != "reels":
+        return list(enumerate(posts, 1))
+    return [(2 * i + 1, p) for i, p in enumerate([p for p in posts if p.get("reel") and p.get("card")][:4])]
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "make":   # python3 fbplan.py make money   -> prints reels or all
+        print(make_mode(sys.argv[2]))
+        sys.exit(0)
     s = slots(sys.argv[1], sys.argv[3] if len(sys.argv) > 3 else "facebook")
     sys.exit(0 if s is None or sys.argv[2] in s else 1)

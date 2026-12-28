@@ -88,6 +88,8 @@ jobs:
           if [ "$DRY" = "false" ] && [ -z "${!VAR}" ]; then SKIP=yes; echo "$SLUG page not connected yet - skipping."; fi
           if [ -n "$(ls usfin/$SLUG/posted/$TARGET-* usfin/$SLUG/queue/$TARGET-* 2>/dev/null)" ] && [ "$DRY" = "false" ]; then SKIP=yes; echo "Already made for $TARGET."; fi
           echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+          # 28 Dec 2026: only the 4 reels are made; the cards and the text post went nowhere (way back: fbplan.json, "make")
+          MODE=$(python3 fbplan.py make "$SLUG"); echo "mode=${MODE:-all}" >> "$GITHUB_OUTPUT"; echo "Making: ${MODE:-all}"
 
       - uses: actions/setup-python@v5
         if: steps.s.outputs.skip == 'no'
@@ -115,7 +117,7 @@ jobs:
           FINEPRINT_FB_PAGE_TOKEN: ${{ secrets.FINEPRINT_FB_PAGE_TOKEN }}
         run: python perf.py "$SLUG"
 
-      - name: Claude researches, writes and builds the 8 posts
+      - name: Claude researches, writes and builds the day's posts
         id: a1
         continue-on-error: true
         if: steps.s.outputs.skip == 'no'
@@ -128,6 +130,7 @@ jobs:
             Read usfin/PROMPT.md in the repository root and follow it exactly.
             PAGE_SLUG = ${{ inputs.page }}
             TARGET_DATE = ${{ steps.s.outputs.target }}
+            MODE = ${{ steps.s.outputs.mode }}
           claude_args: |
             --max-turns 70
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
@@ -136,7 +139,7 @@ jobs:
         if: (steps.s.outputs.skip == 'no') && steps.a1.outcome == 'failure'
         run: sleep 600
 
-      - name: Claude researches, writes and builds the 8 posts (attempt 2)
+      - name: Claude researches, writes and builds the day's posts (attempt 2)
         id: a2
         continue-on-error: true
         if: (steps.s.outputs.skip == 'no') && steps.a1.outcome == 'failure'
@@ -149,6 +152,7 @@ jobs:
             Read usfin/PROMPT.md in the repository root and follow it exactly.
             PAGE_SLUG = ${{ inputs.page }}
             TARGET_DATE = ${{ steps.s.outputs.target }}
+            MODE = ${{ steps.s.outputs.mode }}
           claude_args: |
             --max-turns 70
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
@@ -157,7 +161,7 @@ jobs:
         if: (steps.s.outputs.skip == 'no') && steps.a2.outcome == 'failure'
         run: sleep 1200
 
-      - name: Claude researches, writes and builds the 8 posts (attempt 3)
+      - name: Claude researches, writes and builds the day's posts (attempt 3)
         id: a3
         if: (steps.s.outputs.skip == 'no') && steps.a2.outcome == 'failure'
         uses: anthropics/claude-code-action@v1
@@ -169,6 +173,7 @@ jobs:
             Read usfin/PROMPT.md in the repository root and follow it exactly.
             PAGE_SLUG = ${{ inputs.page }}
             TARGET_DATE = ${{ steps.s.outputs.target }}
+            MODE = ${{ steps.s.outputs.mode }}
           claude_args: |
             --max-turns 70
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
@@ -176,7 +181,7 @@ jobs:
       - name: Check the posts were made
         if: steps.s.outputs.skip == 'no'
         run: |
-          N=$(ls usfin/$SLUG/queue/${{ steps.s.outputs.target }}-*.json | wc -l); echo "posts: $N"; test "$N" -ge 6
+          N=$(ls usfin/$SLUG/queue/${{ steps.s.outputs.target }}-*.json | wc -l); echo "posts: $N"; MIN=6; [ "${{ steps.s.outputs.mode }}" = "reels" ] && MIN=3; test "$N" -ge "$MIN"
 
       - name: Dry run - keep as drafts
         if: steps.s.outputs.skip == 'no' && steps.s.outputs.dry == 'true'

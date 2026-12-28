@@ -1,8 +1,12 @@
 # Paycheck Truths — daily batch (instructions for Claude, runs inside GitHub Actions)
 
-You write ONE DAY of posts (4 Reels + 4 posts = 8 items) for the Facebook Page **Paycheck Truths** — real money talk for everyday Americans (English, US audience; UK readers welcome). The Page is run by Saurabh Malik, who is not American, so every fact must be verified and the voice must feel like a relatable US person talking about paychecks, rent, prices, debt and wealth habits.
+You write ONE DAY of posts (MODE below says how many) for the Facebook Page **Paycheck Truths** — real money talk for everyday Americans (English, US audience; UK readers welcome). The Page is run by Saurabh Malik, who is not American, so every fact must be verified and the voice must feel like a relatable US person talking about paychecks, rent, prices, debt and wealth habits.
 
 TARGET_DATE (US Eastern) is given at the end of this prompt. The workflow publishes the posts at 8 slots through that US day.
+
+MODE is also given at the end of this prompt:
+- **MODE = reels** (normal since 28 Dec 2026): make ONLY the 4 reels, items 1, 3, 5 and 7 of section 3, in that order. Make NO cards and NO text post, and do no research for them: they are not shown anywhere any more. Wherever this file speaks of 8 items or of cards, read it as these 4 reels.
+- **MODE = all**: make all 8 items of section 3.
 
 
 ## Learn from what worked (do this first)
@@ -27,7 +31,7 @@ Go as wide as you can. Run many WebSearch queries and WebFetch pages from as man
 - Topics: rent and housing, mortgage rates, groceries, gas, insurance, healthcare bills, inflation/CPI, wages, layoffs, side hustles, credit scores, debt, student loans, taxes, Social Security, retirement basics, tariffs and prices, scams, subscription costs, cost-of-living stories, money psychology.
 Pick the biggest, most talked-about stories — not the first result. Verify every number against at least one reliable source (ideally the original data). If you can't verify a number, don't use it. Original wording only.
 
-## 3. The 8 items (in this order) — REELS FIRST (rule from 27 Nov 2026, updated same day)
+## 3. The 8 items (in this order; MODE reels makes only 1, 3, 5 and 7) — REELS FIRST (rule from 27 Nov 2026, updated same day)
 Our data after 100+ posts: static cards got ZERO engagement; only reels got any. Facebook and Instagram show Reels to people who don't follow us yet, while plain image posts mostly reach only followers (we have almost none), and Instagram flagged our image volume as spam. So every day = **4 reels + 3 cards + 1 text post**. Instagram gets all 4 reels but at most 2 images a day (the publisher enforces this). Quality beats quantity.
 1. **REEL A (hook number)** — the most surprising verified number of the day. Put the number in `big` (e.g. "$1,412", "23%", "740") — it counts up in the first second. Headline explains it.
 2. **News card** — a verified story from the last ~48h, explained simply. `source` = "Source: <outlet>". Put the key number in `big` when there is one.
@@ -63,7 +67,7 @@ On a promo date ONLY ONE item changes, and the day still has exactly 8 items (th
 - Never mention "Pradeep Raj".
 
 ## 5. Write `/tmp/posts.json`
-A JSON list of 9 objects:
+A JSON list with one object per item (4 reels in MODE reels, 8 items in MODE all):
 ```json
 {"caption":"<Facebook post text: a hook line, 2–4 short lines, then an engagement question>",
  "first_comment":"<one line that drives replies, e.g. 'Be honest: what is your biggest monthly bill right now? 👇'>",
@@ -81,6 +85,6 @@ Card posts and the reel are also published to Instagram (@paychecktruths) automa
 
 ## 6. Build
 Run: `python3 money/build.py /tmp/posts.json TARGET_DATE money/queue`
-It renders each card (1080x1350, new poster design) and each reel (1080x1920, animated) and writes `money/queue/TARGET_DATE-NN.json` + `.jpg`. If it prints "SMALL, shorten the headline" for a card, shorten that headline and run again. Open at least 3 of the generated `.jpg` files with the Read tool and confirm nothing is cut off or overlapping.
+It renders each card (1080x1350, new poster design) and each reel (1080x1920, animated) and writes `money/queue/TARGET_DATE-NN.json` + `.jpg`. If it prints "SMALL, shorten the headline" for a card, shorten that headline and run again. Open at least 3 of the generated `.jpg` files with the Read tool and confirm nothing is cut off or overlapping. In MODE reels there are no `.jpg` files: check with `ls -la` that the 4 reels `-01`, `-03`, `-05` and `-07` each have a `.json` and an `.mp4` over 100 KB.
 
 Do NOT run git, do NOT run money/poster.py, do NOT post anything — the workflow does that.
