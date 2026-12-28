@@ -14,7 +14,7 @@ Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Insta
 
 - [card] score 0.0 | 𝗠𝗨𝗠𝗕𝗔𝗜 𝗞𝗔 𝟯𝟴𝟳/𝟴! 🔥🏏 | 2026-12-14-evening
 - [reel] score 0.0 | 𝗧𝗛𝗔𝗞𝗨𝗥 𝗞𝗘 𝟰/𝟯𝟰! 😳🔥 | 2026-12-14-evening-reel
-- [card] score 0.0 | 𝗦𝗔 𝘃 𝗘𝗡𝗚 𝗧𝗘𝗦𝗧 𝗦𝗘𝗥𝗜𝗘𝗦! 🏏🇿🇦 | 2026-12-14-flash-0900
+- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗪𝗢𝗠𝗘𝗡 𝗞𝗘 𝗢𝗗𝗜 𝗦𝗛𝗨𝗥𝗨! 🏏🇮🇳 | 2026-12-14-flash-1030
 
 ## Average score by format
 

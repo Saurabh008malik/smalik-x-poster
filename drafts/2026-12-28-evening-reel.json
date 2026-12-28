@@ -1,0 +1,28 @@
+{
+ "text": "",
+ "created_at": "2026-12-28T04:23:53+00:00",
+ "platforms": [
+  "facebook"
+ ],
+ "facebook": {
+  "caption": "𝗪𝗢𝗛 𝗔𝗔𝗞𝗛𝗥𝗜 𝗢𝗩𝗘𝗥 🏏🌙\n\n👉 Shaam ke saat baj gaye, gali mein ek over baaki tha\n👉 Street light jal gayi, gend sirf awaaz se dikhti thi\n👉 Chhe gend, aath run — aur ek khidki ka darr\n\nAapki gali ka sabse yaadgaar aakhri over kaun sa tha?\n\n#CricketKiBaat #GullyCricket #Cricket",
+  "first_comment": "Aisi yaadon ke liye Cricket Ki Baat ko Follow karo 🏏🔔",
+  "video": "2026-12-28-evening-reel.mp4"
+ },
+ "voice_script": [
+  "gully: Shaam ke saat baj gaye the, gali mein ek over baaki tha",
+  "window: Gend upar gayi to Sharma uncle ki khidki gayi",
+  "gully: Street light jal chuki thi, gend awaaz se dikhti thi",
+  "scoreboard: Chhe gend, aath run, hamare mohalle mein",
+  "stumps: Aakhri gend par chhakka, gend andhere mein gum",
+  "crowd: Mummy ki awaaz nahi suni, sab gend dhoondhne nikle",
+  "gully: Gend mili ya nahi yaad nahi, par woh over yaad hai",
+  "tvroom: Aapki gali ka sabse yaadgaar aakhri over kaun sa tha?"
+ ],
+ "instagram": {
+  "first_comment": "Gully ki yaadein roz — follow @realcricketkibaat 🏏"
+ },
+ "sources": [
+  "pattern: emotional gully-memory voiced story (original, no facts claimed)"
+ ]
+}
