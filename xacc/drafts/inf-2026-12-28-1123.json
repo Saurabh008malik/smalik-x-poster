@@ -1,0 +1,11 @@
+{
+ "text": "Google ($GOOGL) adds guardrails so Gemini won't help break widely used cryptography (said Sunday)\n→ Carbon and Neon models update first\n→ Google: few requests affected; post-quantum code work still allowed\n→ Some wrongful refusals possible, per TechCrunch",
+ "image": "inf-2026-12-28-1123.png",
+ "created_at": "2026-12-28T16:24:59+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+ ]
+}
