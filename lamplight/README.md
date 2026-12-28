@@ -49,3 +49,12 @@ What we found in v11 to v14: the same brown thumbnail with "NAME for Sleep" on t
 ## Facebook and Instagram pieces (25 Dec 2026)
 Before the big video file is cleared after the YouTube upload: cut 2 or 3 pieces with `story/cut.py` (Instagram up to 3 minutes,
 Facebook up to 90 seconds, from chapters the Shorts don't use), and add the new Shorts and pieces to `story/` as `story/README.md` says.
+
+## Upgrade 28 Dec 2026 (his plan): creative Shorts, two a day
+Read `creative/README.md` first. In short:
+- 28 Dec to 3 Jan (New York dates) both daily Shorts of Lamplight Scripture are creative ones, drawn in code from zero. They are uploaded ahead
+  (private, YouTube's own schedule), slots 01:30 and 19:30 UTC.
+- Do NOT cut new Shorts from the long videos while that week runs. The ones already in the queue are `"reserve": true`: nothing is
+  deleted, and one goes out only when a slot has no creative Short. After the week he decides whether they come back.
+- This replaces "max 1 Short a day" above for creative Shorts only: each has its own idea, look, music and pictures.
+- Related video is set by hand in Studio and can only point to a long video that is already public.
