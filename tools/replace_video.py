@@ -44,6 +44,9 @@ def swap(chan, iid):
     if abs(seconds(n["contentDetails"]["duration"]) - seconds(o["contentDetails"]["duration"])) > 1:
         raise SystemExit("the two versions do not have the same length, nothing changed")
     snip = {k: o["snippet"][k] for k in SNIP if k in o["snippet"]}
+    text = snip["description"]
+    for a, b in it.get("desc_fix", []):      # a credit that no longer fits, like the painter of the replaced picture
+        text = text.replace(a, b)
     # 1. old one off the schedule, with another name
     put(h, "status", {"id": old, "status": {"privacyStatus": "private", **FLAGS}})
     if not snip["title"].startswith("OLD VERSION"):
@@ -56,7 +59,7 @@ def swap(chan, iid):
         raise SystemExit(f"old video still scheduled, new one left on hold: {o['status']}")
     print("old:", old, o["snippet"]["title"], o["status"]["privacyStatus"], "no schedule")
     # 2. new one takes text and slot
-    put(h, "snippet", {"id": new, "snippet": snip})
+    put(h, "snippet", {"id": new, "snippet": {**snip, "description": text}})
     put(h, "status", {"id": new, "status": {"privacyStatus": "private", "publishAt": slot, **FLAGS}})
     n = video(h, new)
     print("new:", new, n["snippet"]["title"], n["status"]["privacyStatus"], n["status"].get("publishAt"))
