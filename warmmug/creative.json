@@ -145,7 +145,8 @@
    "comment": "🌧️ Fix the roof, or keep the band? Tell us.\n\n☕ The full 34-minute mix is \"Rain Against the Window and a Cup of Tea\". Tap the video link just above the title ⬆️",
    "ready": true,
    "video_id": "cD2_a-XaANM",
-   "first_comment": "posted"
+   "first_comment": "posted",
+   "scheduled": true
   },
   {
    "id": "kitchen",
