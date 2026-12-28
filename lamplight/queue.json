@@ -461,7 +461,7 @@
     ],
     "playlist": "Bible Stories for Sleep",
     "category": "27",
-    "done": false,
+    "done": true,
     "promo_desc": true,
     "replaces": "zw7yUkkCOP0",
     "replaced_note": "28 Dec 2026: claimed picture changed",
@@ -472,7 +472,10 @@
         "Rembrandt, Caravaggio, Nicolas Poussin",
         "Rembrandt, Peter Snayers, Nicolas Poussin"
       ]
-    ]
+    ],
+    "video_id": "kjwBhqiLeU4",
+    "url": "https://youtu.be/kjwBhqiLeU4",
+    "posted_at": "2026-12-28T04:25:54+00:00"
   },
   {
     "id": "john",
