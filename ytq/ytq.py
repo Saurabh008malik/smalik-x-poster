@@ -312,9 +312,25 @@ def upload_early(ch, it):
             "status": {"privacyStatus": "private", "publishAt": it["publish_after"], "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True, "embeddable": True}}
     it["video_id"] = upload_video(ch.h, path, body, path.stat().st_size)
-    it["uploaded_at"] = now().isoformat(timespec="seconds")
+    it["uploaded_at"], it["scheduled_for"] = now().isoformat(timespec="seconds"), it["publish_after"]
     path.unlink(missing_ok=True)
     return f"uploaded, goes public {it['publish_after']}: https://youtube.com/shorts/{it['video_id']}"
+
+
+def move_early(ch, it):
+    """The date in the queue changed after the upload: give YouTube the new schedule time (video stays private until then)."""
+    body = {"id": it["video_id"], "status": {"privacyStatus": "private", "publishAt": it["publish_after"], "selfDeclaredMadeForKids": False,
+                                             "containsSyntheticMedia": True, "embeddable": True}}
+    r = requests.put(f"{API}/videos", params={"part": "status"}, headers=ch.h, json=body, timeout=30)
+    if r.status_code >= 300:
+        raise RuntimeError(f"{r.status_code} {r.text[:300]}")
+    it["scheduled_for"] = it["publish_after"]
+    return f"moved, goes public {it['publish_after']}"
+
+
+def early_to_move(it):
+    return bool(it.get("early") and not it.get("done") and it.get("video_id") and it.get("scheduled_for", it["publish_after"]) != it["publish_after"]
+                and ts(it["publish_after"]) > now() and ts(it["scheduled_for"]) > now() + dt.timedelta(minutes=10))
 
 
 def check_early(ch, it):
@@ -374,6 +390,12 @@ def run():
             summary(f"❌ comment {it['channel']} / {it['title_contains']}: {e}")
         save(COMMENTS, comments)
 
+    for it in [x for x in shorts if early_to_move(x)]:
+        try:
+            summary(f"\U0001F3A8 creative {it['id']}: {move_early(chan(it['channel']), it)}")
+        except Exception as e:  # noqa: BLE001
+            summary(f"\u274c creative move {it['id']}: {e}")
+        save(SHORTS, shorts)
     for it in [x for x in shorts if early_to_check(x)]:
         try:
             summary(f"\U0001F3A8 creative {it['id']}: {check_early(chan(it['channel']), it)}")
@@ -431,7 +453,7 @@ def run():
 def due():
     sh = load(SHORTS)
     turn = {n: reserve_turn(n, sh) for n in CHANNELS}
-    n = sum(1 for c in load(COMMENTS) if comment_due(c)) + sum(1 for s in sh if (short_due(s) and (not s.get("reserve") or turn.get(s["channel"]))) or comment_pending(s) or early_to_upload(s) or early_to_check(s))
+    n = sum(1 for c in load(COMMENTS) if comment_due(c)) + sum(1 for s in sh if (short_due(s) and (not s.get("reserve") or turn.get(s["channel"]))) or comment_pending(s) or early_to_upload(s) or early_to_move(s) or early_to_check(s))
     print(n)
 
 
