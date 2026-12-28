@@ -15,6 +15,7 @@ Why: X's word search leaves this account's posts out, posts average 1 view, and 
 - **The name comes first.** Line 1 starts with the exact company or product name people type, then what happened, with a number if there is one: "Neuralwatt raised $7M to cut GPU power use".
 - By slot: 0815 = the biggest AI story since last evening; 1430 = a smaller AI company or tool that the big accounts skip (a funding round, a launch, an open model, a price change), with who it is for and what it costs. Weekend 1730 = one AI tool worth trying, or one date in the week ahead.
 - If the company the post is about is listed in the US, add its cashtag once after the name, e.g. "Google ($GOOGL)". Only as its name tag: no share price and no stock talk. Never add a symbol of a company the post isn't about (X treats that as spam). Private companies get none.
+- **Never leave a slot empty because no story fits its slot type.** If 4 searches find no such story, write the best other AI story Rule 1 allows, on the first try, in the plain style below.
 - **Plain letters only.** No Unicode bold and no label such as BREAKING, JUST IN or BIG TECH. Line 1 is a full headline in normal letters. Then 2 or 3 short lines starting with "→".
 - Say one thing the headline alone doesn't: what a user can do with it today, what it costs, or what changed from the last version. Do not open the same way as the last two posts.
 - Roundup: line 1 "Today in AI, <Mon DD>:" in plain letters, then the numbered lines, each starting with the company or product name.
