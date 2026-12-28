@@ -1,0 +1,12 @@
+{
+ "text": "Google ($GOOGL) adds cryptography guardrails to Gemini Carbon and Neon\n→ Its policy now bars uses that weaken widely used cryptography\n→ Still allowed: post-quantum code porting, defensive security, study, proofs\n→ Google says some refusals may be needless",
+ "image": "inf-2026-12-27-2311.png",
+ "created_at": "2026-12-28T04:12:44+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+ ]
+}
