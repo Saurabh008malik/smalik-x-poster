@@ -1,0 +1,11 @@
+{
+ "text": "Ant Group's Ling-3.3-flash is an open model you can download, out this week\n→ 560B parameters, 25B active; 1M-token context\n→ Takes text, image and video; MIT license\n→ Self-reported: 41 on Artificial Analysis' index, up from 30\nSelf-hosting only so far.",
+ "image": "inf-2026-12-27-2314.png",
+ "created_at": "2026-12-28T04:15:55+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+ ]
+}
