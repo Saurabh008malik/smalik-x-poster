@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-28T12:35:12Z (28 Dec, 6:05 PM IST)
+checked: 2026-12-28T16:03:02Z (28 Dec, 9:33 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
@@ -12,10 +12,10 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - @Smalik_wc: 11 of 11 posted
 
 ## Facebook and Instagram, last 24 hours
-- Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 6 Instagram (2 of 2 planned reels); all first comments in
-- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 5 Instagram; all first comments in
-- Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
-- Creator Adda: 2 Facebook (2 of 2 planned reels), 3 Instagram; all first comments in
+- Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 5 Instagram (3 of 3 planned reels); all first comments in
+- Paycheck Truths: 2 Facebook (1 of 1 planned reels), 4 Instagram; all first comments in
+- Credit Score Truths: 2 Facebook (1 of 1 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
+- Creator Adda: 2 Facebook (2 of 2 planned reels), 3 Instagram (1 of 1 planned reels); all first comments in
 
 ## YouTube, ready until
 - Lamplight Shorts: 31 Jan 2027
@@ -25,11 +25,11 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - The Sleepy Biographer long videos: 09 Jan 2027
 
 ## Meta access
-- Facebook and Instagram access runs until 25 Mar 2027 (87 days)
+- Facebook and Instagram access runs until 25 Mar 2027 (86 days)
 
 ## Story channels (Facebook + Instagram)
-- Laltain Kahaniyan Facebook: 1 posted in 24 h, 20 videos left
-- Laltain Kahaniyan Instagram: 1 posted in 24 h, 23 videos left
+- Laltain Kahaniyan Facebook: 1 posted in 24 h, 19 videos left
+- Laltain Kahaniyan Instagram: 1 posted in 24 h, 22 videos left
 - The Sleepy Biographer Facebook: 2 posted in 24 h, 39 videos left
 - The Sleepy Biographer Instagram: 2 posted in 24 h, 39 videos left
 - Lamplight Scripture Facebook: 2 posted in 24 h, 47 videos left
