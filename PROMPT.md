@@ -73,11 +73,11 @@ Why: after 100+ posts our data shows image cards got ZERO engagement and only re
 - **morning reel** = the night's or yesterday's cricket as a STORY about one person or one over: who was under pressure, what changed, what it means. Not a scorecard: at most two numbers in the whole reel.
 - **evening reel** = a feeling every fan knows: gully and roof cricket, exam time and the India match, the radio, the first bat, the last over in the dark, rain and a waiting crowd; or the true story behind a record or a comeback (verified). Two evenings a week may tell a player's journey.
 - 5 to 8 scenes, 60 to 110 spoken words, 25 to 45 seconds. Voice in Hindi (Devanagari in `say`), captions in Roman Hinglish (`show`) with the same number of words. Respectful "aap", never "tu/tum".
-- Read `voice_script` in the newest 6 `*-reel.json` files (posted and queue) first: no repeated memory, opening scene, hook shape or last question.
+- Read `voice_script` in the newest 6 `*-reel.json` files (posted, queue and drafts) first: no repeated memory, opening scene, hook shape or last question. Never reuse the example stories of this file or the guide.
 - Never invent facts, quotes or feelings of real players. Never describe match footage as if we had it.
 
 Make ONE voiced Reel for Cricket Ki Baat (not for X).
-- Write `/tmp/reel.json`: `{"brand":"ckb","theme":"saffron","music":"uplift","kicker":"Gully yaadein","headline":"WOH <em>AAKHRI</em> OVER","sub":"Andhera ho gaya, match baaki tha","voice":{"music":"uplift","scenes":[{"art":"gully","mood":"dusk","title":"...","say":"...","show":"..."}]}}`. kicker, headline (max ~40 characters, caps) and sub (max ~60) are the safety net: if the voice fails, the old text reel is made from them.
+- Write `/tmp/reel.json`: `{"brand":"ckb","theme":"saffron","music":"uplift","kicker":"<2-3 words>","headline":"<CAPS WITH ONE <em>KEY</em> WORD>","sub":"<one line>","voice":{"music":"uplift","scenes":[{"art":"gully","mood":"dusk","title":"...","say":"...","show":"..."}]}}`. kicker, headline (max ~40 characters, caps) and sub (max ~60) are the safety net: if the voice fails, the old text reel is made from them.
 - Render: `python3 money/reel.py /tmp/reel.json queue/DATE-SLOT-reel.mp4`. It prints the length and the path of a picture with every scene: open that picture with Read and check it. If it prints "VOICE REEL FAILED", fix the script and render again.
 - Write `queue/DATE-SLOT-reel.json`:
 ```json

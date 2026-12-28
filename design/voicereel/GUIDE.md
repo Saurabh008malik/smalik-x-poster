@@ -43,6 +43,7 @@ Use a different mix every time; never the same first scene twice in a row on a P
 | card, jar, number | credit card, savings jar, one huge number | `big`, `label` |
 
 `car` always shows a price sign: use it only with a verified price in `big` and what it is in `label`.
+**The picture must show what the words say**: `sixer` for a six, `stumps` only when a wicket falls, `crowd` and `stadium` only for a real ground (never for a gully story), `window` only when a window breaks. The same art at most twice in a reel, with another `mood`.
 Never write a brand, team logo or a real person's face into a scene; the renderer has none.
 
 ## Check before you finish
