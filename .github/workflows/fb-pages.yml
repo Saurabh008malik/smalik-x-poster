@@ -1,0 +1,59 @@
+name: Facebook Pages - look, hide, count views
+
+# 28 Dec 2026. Hand-started only. Never deletes anything. See tools/fb_pages.py.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "audit | apply | unhide | stats"
+        default: "stats"
+        type: string
+      limit:
+        description: "apply: only the first N"
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fb-pages
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/
+            /status/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          MONEY_FB_PAGE_ID: ${{ secrets.MONEY_FB_PAGE_ID }}
+          MONEY_FB_PAGE_TOKEN: ${{ secrets.MONEY_FB_PAGE_TOKEN }}
+          ADDA_FB_PAGE_ID: ${{ secrets.ADDA_FB_PAGE_ID }}
+          ADDA_FB_PAGE_TOKEN: ${{ secrets.ADDA_FB_PAGE_TOKEN }}
+          CREDIT_FB_PAGE_ID: ${{ secrets.CREDIT_FB_PAGE_ID }}
+          CREDIT_FB_PAGE_TOKEN: ${{ secrets.CREDIT_FB_PAGE_TOKEN }}
+          STORY_META_TOKEN: ${{ secrets.STORY_META_TOKEN }}
+          ACTION: ${{ inputs.action }}
+          LIMIT: ${{ inputs.limit }}
+        run: python tools/fb_pages.py "$ACTION" "$LIMIT"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "fb-pages-bot"; git config user.email "actions@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
+          git add -A status || true
+          git diff --cached --quiet || (git commit -m "Facebook Pages: ${{ inputs.action }}" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)
