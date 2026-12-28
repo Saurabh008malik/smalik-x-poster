@@ -1,0 +1,15 @@
+{
+ "text": "Vercel's AI Gateway can now pick the model per request (public beta since Saturday)\n→ Call \"vercel/auto\"; it rates difficulty, Light to Frontier\n→ No routing surcharge; standard per-token rates, plus the rating call\n→ Needs AI SDK 6+; no bring-your-own-key",
+ "image": "inf-2026-12-28-1430.png",
+ "created_at": "2026-12-28T19:35:21+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+  "https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing"
+ ],
+ "rules": "dec28",
+ "x_url": "https://x.com/TheInferenceHQ/status/2137633563314897172",
+ "posted_at": "2026-12-28T19:35:35.910728+00:00",
+ "confirmed_live": true
+}
