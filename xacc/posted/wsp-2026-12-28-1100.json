@@ -1,0 +1,14 @@
+{
+ "text": "$RCL falls nearly 4% as escalating US military action against Cuba hits travel stocks, per Yahoo Finance.\n\nAmerican, Delta, United, JetBlue: each down more than 2% early\nFAA banned US airlines from Cuban airspace until 2 p.m. ET\n\nMonday morning trading.",
+ "image": "wsp-2026-12-28-1100.png",
+ "created_at": "2026-12-28T16:04:39+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2137580521911963844",
+ "posted_at": "2026-12-28T16:04:49.753495+00:00",
+ "confirmed_live": true
+}
