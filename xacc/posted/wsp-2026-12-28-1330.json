@@ -1,0 +1,16 @@
+{
+ "text": "$MRNA falls about 8% on Monday with no company news cited, per TheStreet and Seeking Alpha.\n\nDown 8.2% at 12:36 p.m. ET, from a $250.86 close on Dec. 24.\nThe stock was up about 751% in 2026 before the drop.",
+ "image": "wsp-2026-12-28-1330.png",
+ "created_at": "2026-12-28T18:34:40+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://pro.thestreet.com/stock-market-today/2026-12-28",
+  "https://seekingalpha.com/news/4686941-moderna-loses-8-percent-as-one-month-gains-cool",
+  "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma/"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2137618273030025648",
+ "posted_at": "2026-12-28T18:34:50.344937+00:00",
+ "confirmed_live": true
+}
