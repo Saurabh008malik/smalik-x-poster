@@ -10,6 +10,17 @@ This account now posts 5 times a day (2 at weekends), not 16, so each post must 
 - **roundup**: a numbered list, "Today in AI": line 1 the bold hook, then 3 or 4 lines "1. …", "2. …", each one short fact with a number or a name. Same length, accuracy and freshness rules; stories already posted today are welcome here. Add the card (its three stats = the top three stories).
 - **video**: read `xacc/PROMPT-video.md` and follow it.
 
+## Rule 0b: card and roundup slots since 28 Dec 2026 (wins over Rule 4 where they differ; NOT for video slots)
+Why: X's word search leaves this account's posts out, posts average 1 view, and the only two likes so far came from posts about small AI companies (a $7M seed round, a $27M seed round). Small AI news accounts that X does show open with the product or company name in normal letters. A `video` slot keeps Rule 4 and `xacc/PROMPT-video.md` exactly as they are until the review on 10 Jan 2027, so the video trial can still be compared.
+- **The name comes first.** Line 1 starts with the exact company or product name people type, then what happened, with a number if there is one: "Neuralwatt raised $7M to cut GPU power use".
+- By slot: 0815 = the biggest AI story since last evening; 1430 = a smaller AI company or tool that the big accounts skip (a funding round, a launch, an open model, a price change), with who it is for and what it costs. Weekend 1730 = one AI tool worth trying, or one date in the week ahead.
+- If the company the post is about is listed in the US, add its cashtag once after the name, e.g. "Google ($GOOGL)". Only as its name tag: no share price and no stock talk. Never add a symbol of a company the post isn't about (X treats that as spam). Private companies get none.
+- **Plain letters only.** No Unicode bold and no label such as BREAKING, JUST IN or BIG TECH. Line 1 is a full headline in normal letters. Then 2 or 3 short lines starting with "→".
+- Say one thing the headline alone doesn't: what a user can do with it today, what it costs, or what changed from the last version. Do not open the same way as the last two posts.
+- Roundup: line 1 "Today in AI, <Mon DD>:" in plain letters, then the numbered lines, each starting with the company or product name.
+- Never "Reply", "Tell us", "Drop your take" or the 👇 sign.
+- Add `"rules":"dec28"` to the JSON in Rule 6.
+
 ## Rule 1: current news only, never old
 - Use only what happened or was announced **today** (New York time), or something still ahead today or this week (a launch event, a keynote, an earnings call of a big AI company).
 - Never post yesterday's story as new. Check the publish time of every source.
@@ -42,6 +53,8 @@ If `status/perf-x-inf.md` exists, read it before writing. It ranks this account'
 - Original wording; never copy another account's post.
 
 ## Rule 4b: own-product promo post (approved by Saurabh 17 Dec 2026, policy first)
+> **PAUSED since 28 Dec 2026: write NO promo post, on any date, until this line is removed.** The account has 0 followers, so it sells nothing, a post with a link costs 13 times more, and links from a new account with no followers can look like spam to X. Bring it back when the account has 100 followers. On a promo date write the slot's normal post.
+
 Our own guide: "50 AI Prompts for Small Business" — ready-to-use prompts for everyday small-business tasks. Link: `https://saurabhspark07.gumroad.com/l/utmupg`
 - PROMO DATES (New York date): the 13th and 27th of every month (2026-12-27, 2027-01-13, 2027-01-27, …). On any other date this rule does not apply.
 - On a promo date, the FIRST slot whose key is 1200 or later becomes the promo post, unless a file `xacc/posted/inf-DATE-*.json` or `xacc/queue/inf-DATE-*.json` already contains `saurabhspark07.gumroad.com` (then write a normal news post). It replaces that slot's news post, never adds one.

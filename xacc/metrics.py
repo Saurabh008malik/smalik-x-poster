@@ -72,7 +72,7 @@ def collect(acct):
         if when < cutoff:
             continue
         rows.append({"id": m.group(1), "text": d.get("text", ""), "when": when, "image": bool(d.get("image")),
-                     "video": bool(d.get("video")), "file": f.name})
+                     "video": bool(d.get("video")), "rules": d.get("rules"), "file": f.name})
     rows.sort(key=lambda r: r["when"], reverse=True)
     return rows
 
@@ -163,6 +163,13 @@ def write(acct, rows):
             lines.append(f"- {k}: {n} posts, {i:.0f} imp, {e:.1f} interactions")
         for k, n, i, e in group(rows, lambda r: "video" if r["video"] else "with card image" if r["image"] else "text only"):
             lines.append(f"- {k}: {n} posts, {i:.0f} imp, {e:.1f} interactions")
+        if acct != "smalik":   # 28 Dec 2026: what the 10 Jan 2027 review compares
+            for k, n, i, e in group(rows, lambda r: "one stock symbol" if re.search(r"(?<![\w$])\$[A-Za-z][A-Za-z.]{0,5}\b", r["text"])
+                                    else "no stock symbol"):
+                lines.append(f"- {k}: {n} posts, {i:.1f} imp, {e:.1f} interactions")
+            for k, n, i, e in group(rows, lambda r: "video (trial since 26 Dec)" if r["video"] else
+                                    "card, new rules (since 28 Dec)" if r["rules"] == "dec28" else "card or text, old rules"):
+                lines.append(f"- {k}: {n} posts, {i:.1f} imp, {e:.1f} interactions")
         lines += ["", f"## By hour (account local time, UTC{off // 60:+d}h)"]
         for k, n, i, e in group(rows, lambda r: f"{((r['when'] + dt.timedelta(minutes=off)).hour):02d}:00"):
             lines.append(f"- {k}: {n} posts, {i:.0f} imp, {e:.1f} interactions")

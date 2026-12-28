@@ -135,41 +135,33 @@ def credits_out():
         return False
 
 
+# 28 Dec 2026: plain letters, no "Reply" or "Best answers get a reply" lines (X counts asking for replies as low quality, and
+# nobody was there to answer), and no question about buying or selling. Used only when no news post could be written.
 FALLBACK = {
     "wsp": [
-        "𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 𝗢𝗙 𝗧𝗛𝗘 𝗗𝗔𝗬\n\nWhich stock are you watching most closely this week, and why?\n\nDrop the ticker below 👇",
-        "𝗣𝗢𝗟𝗟 𝗧𝗜𝗠𝗘\n\nWhat moves markets more right now:\n\n📈 Earnings\n🏦 The Fed\n🛢️ Oil\n🤖 AI spending\n\nReply with yours 👇",
-        "𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡\n\nAre you adding to stocks, holding cash, or waiting for a dip this month?\n\nTell us below 👇",
-        "𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘\n\nWhich sector wins the next 12 months: tech, energy, healthcare or banks?\n\nReply 👇",
+        "Earnings, the Fed, oil or AI spending: which one has moved markets most this month?",
+        "Tech, energy, healthcare or banks: which sector surprised you most this year?",
     ],
     "inf": [
-        "𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 𝗢𝗙 𝗧𝗛𝗘 𝗗𝗔𝗬\n\nWhich AI tool do you actually use every week?\n\nDrop it below 👇",
-        "𝗣𝗢𝗟𝗟 𝗧𝗜𝗠𝗘\n\nWhich AI assistant is your daily driver right now?\n\n→ ChatGPT\n→ Gemini\n→ Claude\n→ Something else\n\nReply 👇",
-        "𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡\n\nHas AI saved you real time at work this month? Yes, no, or not yet?\n\nTell us below 👇",
-        "𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘\n\nWhat will AI change first in your daily life: work, search, shopping or school?\n\nReply 👇",
+        "ChatGPT, Gemini, Claude or something else: which AI assistant do you open first in the morning?",
+        "Work, search, shopping or school: where has AI changed your day the most so far?",
     ],
 }
 
 
-# 19 Dec 2026: X refuses a post whose text it has seen before (403 duplicate content), so the 4 fixed
-# questions above ran out. Extra questions are built from templates x topics, and a question is never reused:
-# every text ever posted by the account (whole history, not only the last 20) is skipped.
+# 19 Dec 2026: X refuses a post whose text it has seen before (403 duplicate content), so the fixed questions above ran
+# out. Extra questions are built from templates x topics, and a question is never reused: every text ever posted by the
+# account (whole history, not only the last 20) is skipped.
 FALLBACK_TEMPLATES = {
     "wsp": [
-        ("𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 𝗢𝗙 𝗧𝗛𝗘 𝗗𝗔𝗬", "How are you thinking about {t} right now?", "Drop your take below 👇"),
-        ("𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘", "Bullish or bearish on {t} for the next 3 months?", "Reply with one word 👇"),
-        ("𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡", "What is the one number you check first about {t}?", "Tell us below 👇"),
-        ("𝗣𝗢𝗟𝗟 𝗧𝗜𝗠𝗘", "Is {t} the biggest market story of the month?\n\n→ Yes\n→ No\n→ Too early to say", "Reply 👇"),
-        ("𝗢𝗣𝗘𝗡 𝗙𝗟𝗢𝗢𝗥", "What is the market getting wrong about {t}?", "Best answers get a reply 👇"),
-        ("𝗟𝗢𝗡𝗚 𝗢𝗥 𝗦𝗛𝗢𝗥𝗧", "{T}: would you be adding, holding or trimming this week?", "Reply 👇"),
+        "What is the one number you check first about {t}?",
+        "What do most people get wrong about {t}?",
+        "{T}: the biggest market story of the month, or too early to say?",
     ],
     "inf": [
-        ("𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 𝗢𝗙 𝗧𝗛𝗘 𝗗𝗔𝗬", "How are you using {t} right now, if at all?", "Drop it below 👇"),
-        ("𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘", "Is {t} overhyped, underhyped or about right?", "Reply with one word 👇"),
-        ("𝗤𝗨𝗜𝗖𝗞 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡", "What is the one thing you want from {t} in 2027?", "Tell us below 👇"),
-        ("𝗣𝗢𝗟𝗟 𝗧𝗜𝗠𝗘", "Has {t} changed how you work this year?\n\n→ A lot\n→ A little\n→ Not yet", "Reply 👇"),
-        ("𝗢𝗣𝗘𝗡 𝗙𝗟𝗢𝗢𝗥", "What is everyone getting wrong about {t}?", "Best answers get a reply 👇"),
-        ("𝗕𝗘 𝗛𝗢𝗡𝗘𝗦𝗧", "Do you trust {t} with real work yet? Why or why not?", "Reply 👇"),
+        "{T}: overhyped, underhyped or about right?",
+        "What is the one thing you want from {t} in 2027?",
+        "Would you trust {t} with real work yet?",
     ],
 }
 FALLBACK_TOPICS = {
@@ -188,8 +180,8 @@ FALLBACK_TOPICS = {
 def fallback_options(acct):
     opts = list(FALLBACK[acct])
     for t in FALLBACK_TOPICS[acct]:
-        for h, q, end in FALLBACK_TEMPLATES[acct]:
-            opts.append(f"{h}\n\n{q.format(t=t, T=t[:1].upper() + t[1:])}\n\n{end}")
+        for q in FALLBACK_TEMPLATES[acct]:
+            opts.append(q.format(t=t, T=t[:1].upper() + t[1:]))
     return opts
 
 

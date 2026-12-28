@@ -10,6 +10,16 @@ This account now posts 5 times a day (2 at weekends), not 16, so each post must 
 - **roundup**: a numbered list, "Today in markets": line 1 the bold hook, then 3 or 4 lines "1. …", "2. …", each one short fact with a number or a name. Same length, accuracy and freshness rules; stories already posted today are welcome here. Add the card (its three stats = the top three stories).
 - **video**: read `xacc/PROMPT-video.md` and follow it.
 
+## Rule 0b: card slots since 28 Dec 2026 (wins over Rule 4 where they differ; NOT for video slots)
+Why: X's word search leaves this account's posts out, and posts with one stock symbol got about 5 times the views of the other cards (21 to 25 Dec: 11 posts, 6.5 views each, against 45 posts, 1.3 each). These rules are for `card` slots only. A `video` slot keeps Rule 4 and `xacc/PROMPT-video.md` exactly as they are until the review on 10 Jan 2027, so the video trial can still be compared.
+- **One company, one symbol.** The post is about one US-listed company and what just happened to it: a big move and its cause, results, a deal, guidance, a contract. Put its cashtag in line 1, e.g. "$LEN falls about 8% after hours: Lennar missed Q4 estimates". The company must be what the post is about; never add a symbol just to be seen (X treats that as spam).
+- By slot: 1100 = the biggest early mover and why; 1330 = a deal or company news of the day; 1900 = an after-hours mover, or the day's winner or loser. Weekend 1700 = one company with an event next week (results, a vote, a launch), with its date.
+- Skip the symbol only when the day's real story is the whole market (a Fed decision, jobs, CPI, a shutdown), at most one card a day. Then line 1 names it in the words people search ("November CPI", "Fed minutes").
+- **Plain letters only.** No Unicode bold and no label such as BREAKING or JUST IN. Line 1 is a full headline in normal letters: name, what happened, number. Then 1 to 3 short lines with the numbers, then the source.
+- Say one thing the headline alone doesn't: the reason, the size against last year, or what comes next with its date. Do not open the same way as the last two posts.
+- Never "Reply", "Tell us", "Drop your take" or the 👇 sign.
+- Add `"rules":"dec28"` to the JSON in Rule 6.
+
 ## Rule 1: current news only, never old
 - Use only what happened or was reported **today** (New York time), or something that is still ahead today or this week (a data release, an earnings report after the close, a Fed meeting).
 - Never post yesterday's story as new. Check the publish time of every source.
@@ -40,6 +50,8 @@ If `status/perf-x-wsp.md` exists, read it before writing. It ranks this account'
 - Original wording; never copy another account's post.
 
 ## Rule 4b: own-product promo post (approved by Saurabh 17 Dec 2026, policy first)
+> **PAUSED since 28 Dec 2026: write NO promo post, on any date, until this line is removed.** The account has 0 followers, so it sells nothing, a post with a link costs 13 times more, and links from a new account with no followers can look like spam to X. Bring it back when the account has 100 followers. On a promo date write the slot's normal post.
+
 Our own guide: "Read the Market in 15 Minutes a Day" — a short daily routine for following market news without the noise (education only, not financial advice). Link: `https://saurabhspark07.gumroad.com/l/ijecyk`
 - PROMO DATES (New York date): the 6th and 20th of every month (2026-12-20, 2027-01-06, 2027-01-20, …). On any other date this rule does not apply.
 - On a promo date, the FIRST slot whose key is 1200 or later becomes the promo post, unless a file `xacc/posted/wsp-DATE-*.json` or `xacc/queue/wsp-DATE-*.json` already contains `saurabhspark07.gumroad.com` (then write a normal news post). It replaces that slot's news post, never adds one.
