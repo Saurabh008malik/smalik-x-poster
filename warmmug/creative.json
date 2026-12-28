@@ -289,7 +289,8 @@
    "comment": "✏️ When did you guess what the line was drawing?\n\n☕ The full 34-minute mix is \"Desk Lamp On, Phone Off\". Tap the video link just above the title ⬆️",
    "ready": true,
    "video_id": "gQK1YhWgb4M",
-   "first_comment": "posted"
+   "first_comment": "posted",
+   "scheduled": true
   },
   {
    "id": "tide",
