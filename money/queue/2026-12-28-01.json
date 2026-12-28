@@ -1,0 +1,13 @@
+{
+  "caption": "$394. ⛽ That's about how much more a weekly 15-gallon fill-up costs than a year ago.\nAAA's national average is $3.34 a gallon, up from $2.84 last year. Gas is down from a month ago ($3.55), but still about 50 cents higher than last Christmas.\nHow many fill-ups do you do in a typical week?",
+  "first_comment": "Who in your house drives the most miles, and what does it cost you a month? 👇",
+  "sources": [
+    "https://gasprices.aaa.com/",
+    "pattern: big number hook (trends #5 / perf)"
+  ],
+  "instagram": {
+    "first_comment": "Rough guess: what do you spend on gas per month? @paychecktruths reads every reply 👇"
+  },
+  "video": "2026-12-28-01.mp4",
+  "publish_at": "2026-12-28T15:00:00+00:00"
+}

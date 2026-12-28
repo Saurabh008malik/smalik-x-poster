@@ -1,0 +1,14 @@
+{
+  "caption": "Medicare Part B is $209.40 a month in 2027. 🏥\nThat's up $6.50 from 2026 (3.2%), and the yearly deductible rises $9 to $292, per CMS.\nSmall on paper, but it comes out of fixed incomes every single month.\nDo you know what your parents or grandparents actually pay for health coverage?",
+  "first_comment": "Has anyone in your family been surprised by a Medicare cost? What was it? 👇",
+  "sources": [
+    "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+    "https://401kspecialistmag.com/2027-medicare-part-b-premium-increase-smaller-than-social-security-cola/",
+    "pattern: new news (test)"
+  ],
+  "instagram": {
+    "first_comment": "What health cost surprised your family most? @paychecktruths 👇"
+  },
+  "image": "2026-12-28-02.jpg",
+  "publish_at": "2026-12-28T12:00:00+00:00"
+}
