@@ -145,9 +145,11 @@ def stats():
                            "reel_views": sum(r.get("views") or 0 for r in reels),
                            "top": [[r["id"], r.get("views"), (r.get("description") or "")[:60], r.get("length")]
                                    for r in sorted(reels, key=lambda r: -(r.get("views") or 0))[:10]],
+                           "since_live": [[r["id"], r["created_time"][:16], r.get("views"), (r.get("description") or "")[:60], r.get("length")]
+                                          for r in reels if r.get("created_time", "") >= "2026-12-28T04"],   # posted after the app went live
                            "days": [[v["end_time"][:10], v["value"]] for m in day.get("data", []) for v in m["values"]],
                            "error": (day.get("error") or {}).get("message")}
-        print(k, {a: b for a, b in out["pages"][k].items() if a not in ("top", "days")})
+        print(k, {a: b for a, b in out["pages"][k].items() if a not in ("top", "days", "since_live")})
     save(f"fb_views/{now:%Y-%m-%d-%H%M}.json", out)
 
 

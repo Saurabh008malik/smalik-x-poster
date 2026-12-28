@@ -1,7 +1,9 @@
 name: Facebook Pages - look, hide, count views
 
-# 28 Dec 2026. Hand-started only. Never deletes anything. See tools/fb_pages.py.
+# 28 Dec 2026. Counts the views once a day until 14 Jan 2027 (the review with Saurabh is on 6 Jan); the rest is hand-started only. Never deletes anything. See tools/fb_pages.py.
 on:
+  schedule:
+    - cron: "40 9 * * *"   # 3:10 PM IST
   workflow_dispatch:
     inputs:
       action:
@@ -47,13 +49,15 @@ jobs:
           CREDIT_FB_PAGE_ID: ${{ secrets.CREDIT_FB_PAGE_ID }}
           CREDIT_FB_PAGE_TOKEN: ${{ secrets.CREDIT_FB_PAGE_TOKEN }}
           STORY_META_TOKEN: ${{ secrets.STORY_META_TOKEN }}
-          ACTION: ${{ inputs.action }}
+          ACTION: ${{ inputs.action || 'stats' }}
           LIMIT: ${{ inputs.limit }}
-        run: python tools/fb_pages.py "$ACTION" "$LIMIT"
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%Y%m%d)" -gt 20270114 ]; then echo "The daily count ended on 14 Jan 2027"; exit 0; fi
+          python tools/fb_pages.py "$ACTION" "$LIMIT"
       - name: Save
         if: always()
         run: |
           git config user.name "fb-pages-bot"; git config user.email "actions@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
           git add -A status || true
-          git diff --cached --quiet || (git commit -m "Facebook Pages: ${{ inputs.action }}" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)
+          git diff --cached --quiet || (git commit -m "Facebook Pages: ${{ inputs.action || 'stats' }}" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD)
