@@ -1,0 +1,16 @@
+{
+ "text": "𝗝𝗨𝗦𝗧 𝗜𝗡: PaperCut's emergency fix is due tonight, 6 pm ET\n→ NG/MF 26.0.8 and 25.0.15, at 23:00 UTC per PaperCut's notice\n→ Version 24 or older: no fix; move to 26 first\n→ Until then PaperCut says keep servers off the internet",
+ "image": "inf-2026-12-28-1200.png",
+ "video": "inf-2026-12-28-1200.mp4",
+ "created_at": "2026-12-28T17:05:46+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+  "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2137595918505664978",
+ "posted_at": "2026-12-28T17:06:00.584815+00:00",
+ "confirmed_live": true
+}
