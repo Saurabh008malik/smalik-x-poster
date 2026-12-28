@@ -1,8 +1,11 @@
 {
   "caption": "Quick confession round. 👀\n\nIf you opened your card app right now, could you say how much interest you paid last month without scrolling?\n\nMost of us know the balance. Far fewer know the cost of carrying it.\n\nDo you know your number?",
-  "first_comment": "",
+  "first_comment": "Has this happened to you? 👇",
   "sources": [
     "pattern: relatability"
   ],
-  "publish_at": "2026-12-28T14:00:00+00:00"
+  "publish_at": "2026-12-28T14:00:00+00:00",
+  "first_comment_default": true,
+  "facebook_skipped": "not on Facebook: 2 reels a day plan (fbplan.json)",
+  "done_at": "2026-12-28T14:07:22.854932+00:00"
 }
