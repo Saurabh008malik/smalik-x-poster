@@ -1,13 +1,13 @@
 {
  "about": "Creative Shorts, see creative.py",
- "week_from": "2026-12-29",
+ "week_from": "2026-12-28",
  "week_to": "2027-01-04",
  "per_day": 2,
  "shorts": [
   {
    "id": "wipers",
    "file": "wipers.mp4",
-   "slot_ist": "2026-12-29 00:30",
+   "slot_ist": "2026-12-28 19:00",
    "mix": "rain",
    "related_video_id": "2gDUgTOjBp4",
    "track": "Slow Raindrop Bass",
@@ -51,6 +51,69 @@
    "video_id": "x2CrGWEqbug",
    "first_comment": "posted",
    "scheduled": true
+  },
+  {
+   "id": "radio",
+   "file": "radio.mp4",
+   "slot_ist": "2026-12-29 00:30",
+   "mix": "snow",
+   "related_video_id": "TCCDJxhxN5I",
+   "track": "Hot Chocolate Keys",
+   "title": "Our radio only works when the cat is on it 📻🐈 #lofi #shorts",
+   "description": "We tried a book. We tried a plant. We tried another mug. The radio wants the cat.\n\n🎧 \"Hot Chocolate Keys\" is from our 34-minute mix \"Snowed In, Warm Inside\": https://youtu.be/TCCDJxhxN5I\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "📻 What should we have tried next?\n\n☕ The full 34-minute mix is \"Snowed In, Warm Inside\". Tap the video link just above the title ⬆️",
+   "ready": true
+  },
+  {
+   "id": "spoon",
+   "file": "spoon.mp4",
+   "slot_ist": "2026-12-30 00:30",
+   "mix": "autumn",
+   "related_video_id": "pHaQTOnswbQ",
+   "track": "First Cold Breeze Harp",
+   "title": "Tap the beat with the spoon. Then it stops ☕ #lofi #shorts",
+   "description": "A tiny rhythm test: tap with the spoon, keep going when it disappears, then keep going when the music does too.\n\n🎧 \"First Cold Breeze Harp\" is from our 34-minute mix \"Leaves Turning, Nothing to Prove\": https://youtu.be/pHaQTOnswbQ\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "☕ Were you still on the beat when the music came back? Be honest.\n\n☕ The full 34-minute mix is \"Leaves Turning, Nothing to Prove\". Tap the video link just above the title ⬆️",
+   "ready": false
+  },
+  {
+   "id": "birds",
+   "file": "birds.mp4",
+   "slot_ist": "2026-12-30 06:00",
+   "mix": "autumn",
+   "related_video_id": "pHaQTOnswbQ",
+   "track": "Clarinet by the Fence",
+   "title": "Birds on five wires wrote this song 🐦 #lofi #shorts",
+   "description": "Five wires, one evening. High bird, high note. And then somebody bigger landed.\n\n🎧 \"Clarinet by the Fence\" is from our 34-minute mix \"Leaves Turning, Nothing to Prove\": https://youtu.be/pHaQTOnswbQ\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "🐦 The pigeon is the bass section. Agree?\n\n☕ The full 34-minute mix is \"Leaves Turning, Nothing to Prove\". Tap the video link just above the title ⬆️",
+   "ready": false
   }
  ]
 }
