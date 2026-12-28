@@ -1,0 +1,15 @@
+{
+ "text": "Colorado's replacement AI law, SB 26-189, is due to start Jan 1\n→ Replaces the 2024 AI Act; drops mandatory risk programs and impact assessments\n→ Covers AI used in consequential decisions; only the AG enforces\n→ xAI's lawsuit could still delay it",
+ "image": "inf-2026-12-28-0815.png",
+ "created_at": "2026-12-28T13:49:16+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://www.hklaw.com/en/insights/publications/2026/05/colorado-governor-signs-sb-189",
+  "https://www.nortonrosefulbright.com/en-us/insights/publications/2026/05/colorado-enacts-revised-ai-law"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2137546452985434252",
+ "posted_at": "2026-12-28T13:49:27.217271+00:00",
+ "confirmed_live": true
+}
