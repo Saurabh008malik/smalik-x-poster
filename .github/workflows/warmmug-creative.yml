@@ -1,0 +1,84 @@
+name: Warm Mug Radio - upload creative Shorts ahead
+
+# Started by hand only. Sends the Shorts in warmmug/creative.json that have no video_id yet to YouTube as UNLISTED, with their
+# first comment. The schedule time and the Related video are then set in YouTube Studio.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "ids to upload, separated by spaces (empty = every one that is ready)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: warmmug
+  cancel-in-progress: false
+
+jobs:
+  creative:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      # 19 Dec 2026: GitHub itself sometimes fails for a few minutes (503 / cannot connect). The checkout is
+      # tried up to 3 times with waits, so a short GitHub hiccup no longer fails the run or skips a post.
+      - id: checkout1
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          # 23 Dec 2026: always the newest main. Without this a run that waited for another run used an old copy of the
+          # repo, did not see the post that had just gone out, and posted it a second time.
+          ref: main
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+      - name: GitHub hiccup - wait, then try the checkout again
+        if: steps.checkout1.outcome == 'failure'
+        run: sleep 120
+      - id: checkout2
+        if: steps.checkout1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+      - name: GitHub still down - wait longer, then a last checkout try
+        if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        run: sleep 240
+      - if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          # skip research/assets (13+ GB of video source zips): a full checkout took >10 min and timed out the posting jobs
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+
+      - name: Upload
+        env:
+          WARMMUG_HOOK: ${{ secrets.WARMMUG_HOOK }}
+          GH_TOKEN: ${{ github.token }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          pip install -q requests
+          python3 warmmug/creative.py upload "$IDS"
+
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "warm-mug-radio-bot"; git config user.email "actions@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; git config --local --unset-all credential.helper 2>/dev/null || true
+          git add warmmug/creative.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Warm Mug Radio: creative Shorts uploaded" && for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push origin HEAD:main && break || sleep 7; done; git diff --quiet origin/main HEAD

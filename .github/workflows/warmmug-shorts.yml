@@ -80,8 +80,12 @@ jobs:
           TODAY=$(TZ=Asia/Kolkata date +%F)
           SKIP=no
           DONE=$(grep -c "\"date\": \"$TODAY\"" warmmug/shorts.json 2>/dev/null || true)
-          if [ "$MODE" = "post" ] && [ "${DONE:-0}" -ge 1 ]; then
-            SKIP=yes; echo "1 Short already posted today ($TODAY)."; fi
+          # 28 Dec 2026 (Saurabh): 2 new creative Shorts a day (warmmug/creative.json, scheduled on YouTube itself). This automatic
+          # kind is only the backup: it posts when fewer Shorts than the day's target are already covered.
+          read TARGET COVER < <(python3 warmmug/creative.py cover "$TODAY" || echo "1 0")
+          echo "today: target ${TARGET:-1}, creative Shorts on schedule ${COVER:-0}, automatic Shorts posted ${DONE:-0}"
+          if [ "$MODE" = "post" ] && [ $(( ${DONE:-0} + ${COVER:-0} )) -ge "${TARGET:-1}" ]; then
+            SKIP=yes; echo "Enough Shorts for today ($TODAY)."; fi
           if [ "$MODE" = "post" ] && [ ! -f warmmug/secret/yt_token.enc ] && [ "$HAVE_HOOK" != "true" ]; then
             SKIP=yes; echo "YouTube not connected yet - add the WARMMUG_HOOK secret (Apps Script web app link) first." | tee -a "$GITHUB_STEP_SUMMARY"; fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"; echo "today=$TODAY" >> "$GITHUB_OUTPUT"; echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
