@@ -25,3 +25,13 @@ channel itself right before an upload (`tools/repeat_check.py`): same title, sam
 item is parked with `repeat_of`, a warning shows, the next item takes the slot. Replacing a video on purpose: `"replaces": "<old id>"`.
 Look for repeats: workflow `repeat-check.yml` (scan / test; changes nothing). Uploads by laptop or vidIQ do not pass this check:
 first search the channel's list in Studio for the title, the number and the file name, and skip the upload if it is there.
+
+## Copyright claims (28 Dec 2026, Saurabh: change the claimed part without asking, now and in future)
+- After every upload, long video or Short, and before it goes public: open the channel's Content list in Studio (his Chrome) and read
+  the Notices column. "Potential earning limitation" or "Copyright" means a claim: open it, note the time, picture or sound, claimant.
+- Then replace that part with something we may use (public domain with a clear source, or our own) while the video is still private.
+  Long videos: rebuild only the claimed picture slots, everything else stays frame for frame, then swap with `tools/replace_video.py`
+  (its first lines say how). The old version stays private, never deleted, and the two can never both be public.
+- A free old painting can still be claimed when a film shows the same one (Henry VIII by Holbein, Caravaggio's Conversion of Paul:
+  claimant "LDS"). Prefer less famous pictures, old prints, or our own drawings.
+- Disputes, counter-notices and every statement or box in YouTube's claim forms are Saurabh's. Never tick or send one.

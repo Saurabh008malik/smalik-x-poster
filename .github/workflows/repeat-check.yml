@@ -1,20 +1,24 @@
-name: YouTube - look for repeated videos (uploads and changes nothing)
+name: YouTube - look for repeated videos, or swap in a corrected one
 
 # 28 Dec 2026. By hand: "scan" lists every repeat on the channels, "test" proves that the check stops a video that is already there.
 on:
   workflow_dispatch:
     inputs:
       what:
-        description: "scan = list repeats; test = try the check with a known video"
+        description: "scan = list repeats; test = try the check with a known video (both change nothing); swap = tools/replace_video.py"
         default: "scan"
         type: choice
-        options: ["scan", "test"]
+        options: ["scan", "test", "swap"]
       channels:
-        description: "channels, separated by spaces"
+        description: "channels, separated by spaces (swap: one channel and the queue id, like: sleepy henry)"
         default: "sleepy lamplight laltain"
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: ytq
+  cancel-in-progress: false
 
 jobs:
   look:
@@ -29,6 +33,13 @@ jobs:
           sparse-checkout: |
             /tools/
             /warmmug/*.json
+            /sleepy/queue.json
+            /sleepy/README.md
+            /lamplight/queue.json
+            /lamplight/README.md
+            /ytq/shorts.json
+            /story/queue.json
+            /status/yt-buffer.json
       - env:
           SLEEPY_HOOK: ${{ secrets.SLEEPY_HOOK }}
           LAMPLIGHT_HOOK: ${{ secrets.LAMPLIGHT_HOOK }}
@@ -38,4 +49,11 @@ jobs:
         run: |
           pip install -q requests
           # shellcheck disable=SC2086
-          python tools/repeat_check.py "$WHAT" $CHANNELS
+          if [ "$WHAT" != "swap" ]; then python tools/repeat_check.py "$WHAT" $CHANNELS; exit 0; fi
+          # shellcheck disable=SC2086
+          python tools/replace_video.py $CHANNELS
+          git config user.name "ytq-bot"; git config user.email "actions@users.noreply.github.com"
+          git add sleepy lamplight ytq story status
+          git diff --cached --quiet && exit 0
+          git commit -qm "YouTube: corrected version takes the slot ($CHANNELS)"
+          for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push -q origin HEAD:main && break || sleep 5; done; git diff --quiet origin/main HEAD
