@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-27)
+# What performed best on this page (last 14 days, updated 2026-12-28)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 
@@ -18,5 +18,5 @@ Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Insta
 
 ## Average score by format
 
-- reel: 1.1 over 39 posts
-- card: 0.0 over 13 posts
+- reel: 1.0 over 42 posts
+- card: 0.0 over 14 posts
