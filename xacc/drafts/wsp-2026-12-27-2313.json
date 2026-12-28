@@ -1,0 +1,11 @@
+{
+ "text": "Explainer: Fed minutes are the written record of the December meeting, out three weeks later: Wed. Dec. 30, 2 p.m. ET.\n\nMarkets already price in at least two more 2027 hikes, per LSEG via Reuters.\nNov. core PCE: +3.4% y/y",
+ "image": "wsp-2026-12-27-2313.png",
+ "created_at": "2026-12-28T04:20:00+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+ ]
+}
