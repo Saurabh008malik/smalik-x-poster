@@ -25,7 +25,8 @@
    "comment": "🌧️ Admit it: you have waited for your wipers to match the song too.\n\n☕ The full 34-minute mix is \"Rain Against the Window and a Cup of Tea\". Tap the video link just above the title ⬆️",
    "ready": true,
    "video_id": "gqSDsMa2xWk",
-   "first_comment": "posted"
+   "first_comment": "posted",
+   "scheduled": true
   },
   {
    "id": "windows",
@@ -48,7 +49,8 @@
    "comment": "🌃 When did you guess the drawing? Tell me the second you got it.\n\n☕ The full 34-minute mix is \"Desk Lamp On, Phone Off\". Tap the video link just above the title ⬆️",
    "ready": true,
    "video_id": "x2CrGWEqbug",
-   "first_comment": "posted"
+   "first_comment": "posted",
+   "scheduled": true
   }
  ]
 }
