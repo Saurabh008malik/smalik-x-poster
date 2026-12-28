@@ -14,7 +14,7 @@ A reel is a card with a `voice` object. The renderer draws the scenes, speaks th
 Keep kicker, headline, sub and theme filled as before: if the voice fails, the old text reel is made from them, so no post is missed.
 
 ## The script
-- **5 to 8 scenes, 60 to 110 spoken words, 25 to 45 seconds.** One sentence or two short ones per scene. One idea in the whole reel.
+- **5 to 8 scenes, 60 to 110 spoken words, 25 to 45 seconds.** One sentence or two short ones per scene, at most about 14 words: a new picture every 3 to 5 seconds. One idea in the whole reel.
 - **Scene 1 is the hook**: the person, the number or the moment, at once. No greeting, no "did you know", no "in this video".
 - Then tension (what is odd, unfair, nearly lost), then the turn, then what it means for the viewer. **Last scene: one honest question or one line people would send to a friend.** The follow card comes by itself; never say "follow", "comment", "like", "share", "tag".
 - Talk like a person to a friend. Short words. Say numbers the way people say them.
