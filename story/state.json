@@ -239,6 +239,22 @@
    "slot": "laltain|instagram|2026-12-28|21:00",
    "posted_at": "2026-12-28T15:40:33+00:00",
    "comment_error": ""
+  },
+  "sleepy-c07-prism|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/1642866183812894",
+   "object_id": "1642866183812894",
+   "slot": "sleepy|facebook|2026-12-28|16:00",
+   "posted_at": "2026-12-28T21:23:17+00:00",
+   "comment_error": ""
+  },
+  "sleepy-c07-prism|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/DhgddNkBOCp/",
+   "object_id": "18137250209482534",
+   "slot": "sleepy|instagram|2026-12-28|16:00",
+   "posted_at": "2026-12-28T21:24:18+00:00",
+   "comment_error": ""
   }
  }
 }
