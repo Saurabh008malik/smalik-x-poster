@@ -169,7 +169,8 @@
    "comment": "☕ Which kitchen sound do you hear first every morning?\n\n☕ The full 34-minute mix is \"Coffee First, Everything Else Later\". Tap the video link just above the title ⬆️",
    "ready": true,
    "video_id": "pohi4EUw9oQ",
-   "first_comment": "posted"
+   "first_comment": "posted",
+   "scheduled": true
   },
   {
    "id": "fire",
