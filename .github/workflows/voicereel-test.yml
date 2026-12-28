@@ -23,6 +23,12 @@ jobs:
             /adda/reel2.py
             /money/music/
             /money/reel.py
+            /money/build.py
+            /money/cards/
+            /usfin/*.py
+            /usfin/pages.json
+            /fbplan.py
+            /fbplan.json
             /tools/
       - uses: actions/setup-python@v5
         with:
@@ -32,6 +38,19 @@ jobs:
           which ffmpeg || sudo apt-get install -y -qq ffmpeg
           bash tools/voicereel_setup.sh
       - run: time python3 design/voicereel/voicereel.py design/voicereel/samples/${{ matrix.brand }}.json /tmp/${{ matrix.brand }}.mp4 ${{ matrix.brand }}
+      - name: The whole day's build of the two money Pages, into /tmp (also with a broken script, which must give the old text reel)
+        if: matrix.brand != 'ckb'
+        run: |
+          pip install -q requests playwright && python -m playwright install --with-deps chromium >/dev/null
+          python3 - <<'PY'
+          import json
+          v = json.load(open("design/voicereel/samples/${{ matrix.brand }}.json"))
+          card = {"kicker": "TEST", "headline": "A test <em>reel</em>", "sub": "one line", "theme": "green"}
+          bad = {**card, "voice": {"scenes": [{"art": "nothing", "say": "x"}]}}
+          json.dump([{"caption": "t", "reel": True, "card": {**card, "voice": v}, "sources": []}, {"caption": "t2", "reel": True, "card": bad, "sources": []}], open("/tmp/posts.json", "w"))
+          PY
+          if [ "${{ matrix.brand }}" = "paycheck" ]; then python3 money/build.py /tmp/posts.json 2026-12-30 /tmp/day; else python3 usfin/build.py credit /tmp/posts.json 2026-12-30 /tmp/day; fi
+          ls -la /tmp/day; cat /tmp/day/*.json
       - name: Keep the result on the branch voicereel-test-<brand> (each run replaces the last)
         run: |
           mkdir -p /tmp/o && cp /tmp/${{ matrix.brand }}.mp4 /tmp/${{ matrix.brand }}-sheet.jpg /tmp/o/ && cd /tmp/o
