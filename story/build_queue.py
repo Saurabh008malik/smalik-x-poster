@@ -75,7 +75,7 @@ def english(chan, shorts, longs, cuts):
     c, out = CHAN[chan], []
     for num, body, ask, tags in table(chan):
         s = shorts[f"{chan}-{num}"]
-        lv = next(v for v in longs if s["link_title_contains"].lower() in v["title"].lower())
+        lv = next(v for v in longs if s["link_title_contains"].lower() in v["title"].lower() and not v["title"].startswith("OLD VERSION"))
         f = pathlib.Path(s["file"]).name
         n = len(tags.split())
         base = " ".join([tags] + c["tags"].split())

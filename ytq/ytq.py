@@ -144,8 +144,10 @@ class Chan:
         return self._videos
 
     def find(self, contains):
-        """Newest long video (not a Short) whose title contains the text."""
+        """Newest long video (not a Short) whose title contains the text; a replaced copy ("OLD VERSION, ...") never counts."""
         for v in self.videos():
+            if v["snippet"]["title"].startswith("OLD VERSION"):
+                continue
             if contains.lower() in v["snippet"]["title"].lower() and "#shorts" not in v["snippet"]["title"].lower():
                 return v
         return None
