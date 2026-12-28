@@ -26,6 +26,9 @@ from pathlib import Path
 
 import requests
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+import repeat_check  # noqa: E402  never the same video twice (28 Dec 2026)
+
 HERE = Path(__file__).resolve().parent
 QUEUE = HERE / "queue.json"
 API = "https://www.googleapis.com/youtube/v3"
@@ -226,6 +229,7 @@ def publish_one(it, token, queue=None):
     if it.get("schedule_at"):   # upload now as private, YouTube makes it public by itself at that time
         body["status"]["privacyStatus"] = "private"
         body["status"]["publishAt"] = it["schedule_at"]
+    repeat_check.guard(h, title, video, it, queue)   # 28 Dec 2026: never the same video twice
     vid = upload_video(h, video, body, size)
     notes = []
     if it.get("thumbnail"):
@@ -304,8 +308,10 @@ def publish():
             it["done"], it["video_id"], it["url"] = True, vid, f"https://youtu.be/{vid}"
             it["posted_at"] = now().isoformat(timespec="seconds")
             summary(f"✅ **{it['title']}** → https://youtu.be/{vid} ({', '.join(notes)})")
+        except repeat_check.RepeatUpload as e:
+            summary(repeat_check.settle(it, e, {o.get("video_id") for o in q}))
         except (RuntimeError, subprocess.CalledProcessError, SystemExit, requests.RequestException) as e:
-            it["attempts"] = it.get("attempts", 0) + 1
+            it["attempts"] = it.get("attempts", 0) + (0 if isinstance(e, repeat_check.CheckDown) else 1)
             it["last_error"] = str(e)[:300]
             summary(f"❌ **{it['title']}** failed (attempt {it['attempts']}): {e}")
         save(q)

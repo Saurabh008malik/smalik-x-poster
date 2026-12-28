@@ -27,6 +27,7 @@ import requests
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "sleepy"))
 from yt import upload_video  # noqa: E402  (resumable uploader already tested on the Sleepy channel)
+import repeat_check  # noqa: E402  (tools/, path added by yt; 28 Dec 2026: never the same video twice)
 
 API = "https://www.googleapis.com/youtube/v3"
 CHANNELS = {"lamplight": "LAMPLIGHT_HOOK", "sleepy": "SLEEPY_HOOK"}
@@ -242,7 +243,7 @@ def fetch_short(it, work):
     return dst
 
 
-def post_short(ch, it):
+def post_short(ch, it, queue=None):
     long_v = ch.find(it["link_title_contains"])
     if not long_v or long_v["status"]["privacyStatus"] != "public":
         return None, "long video not public yet, waiting"
@@ -270,10 +271,11 @@ def post_short(ch, it):
     body = {"snippet": {"title": title, "description": desc, "tags": it.get("tags", []), "categoryId": it.get("category", "27"),
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}}
+    it["long_url"] = f"https://youtu.be/{long_v['id']}"
+    repeat_check.guard(ch.h, title, path, it, queue)
     vid = upload_video(ch.h, path, body, path.stat().st_size)
     path.unlink(missing_ok=True)
     it["done"], it["video_id"], it["posted_at"] = True, vid, now().isoformat(timespec="seconds")
-    it["long_url"] = f"https://youtu.be/{long_v['id']}"
     try:
         summary("   " + comment_on_short(ch, it))
     except Exception as e:  # noqa: BLE001
@@ -281,7 +283,7 @@ def post_short(ch, it):
     return vid, "posted"
 
 
-def upload_early(ch, it):
+def upload_early(ch, it, queue=None):
     """Creative Short: uploaded now as private, YouTube itself makes it public at publish_after."""
     long_v = ch.find(it["link_title_contains"])
     if not long_v:
@@ -291,7 +293,7 @@ def upload_early(ch, it):
     path = work / Path(it["file"]).name
     t_ = it["title"].strip().lower()
     for v in ch.videos():  # a run that died after the upload must never upload the same file twice
-        if v["snippet"]["title"].lower().replace("#shorts", "").strip() == t_:
+        if v["snippet"]["title"].lower().replace("#shorts", "").strip() == t_ and v["id"] not in {x.get("video_id") for x in queue or []}:
             it["video_id"], it["long_title"], it["long_url"] = v["id"], long_v["snippet"]["title"], f"https://youtu.be/{long_v['id']}"
             return f"already on the channel ({v['id']}), nothing uploaded"
     url = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{it['branch']}/{it['file']}"
@@ -311,6 +313,7 @@ def upload_early(ch, it):
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": {"privacyStatus": "private", "publishAt": it["publish_after"], "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True, "embeddable": True}}
+    repeat_check.guard(ch.h, title, path, it, queue)
     it["video_id"] = upload_video(ch.h, path, body, path.stat().st_size)
     it["uploaded_at"], it["scheduled_for"] = now().isoformat(timespec="seconds"), it["publish_after"]
     path.unlink(missing_ok=True)
@@ -423,27 +426,35 @@ def run():
         due = sorted([s for s in mine if short_due(s) and (not s.get("reserve") or reserve_turn(name, shorts))], key=lambda s: s["publish_after"])
         if not due:
             continue
-        it = due[0]
-        try:
-            vid, msg = post_short(chan(name), it)
-            summary(f"🎬 {name}: {it['title']} -> {('https://youtube.com/shorts/' + vid) if vid else msg}")
-        except Exception as e:  # noqa: BLE001
-            it["attempts"] = it.get("attempts", 0) + 1
-            it["last_error"] = str(e)[:300]
-            summary(f"❌ short {name} / {it['id']} (attempt {it['attempts']}): {e}")
-        save(SHORTS, shorts)
+        for it in due[:3]:   # a repeat is parked and the next Short takes the slot, so no post is missed
+            try:
+                vid, msg = post_short(chan(name), it, shorts)
+                summary(f"🎬 {name}: {it['title']} -> {('https://youtube.com/shorts/' + vid) if vid else msg}")
+            except repeat_check.RepeatUpload as e:
+                summary(repeat_check.settle(it, e, {x.get("video_id") for x in shorts}))
+                save(SHORTS, shorts)
+                if not it.get("done"):
+                    continue
+            except Exception as e:  # noqa: BLE001
+                it["attempts"] = it.get("attempts", 0) + (0 if isinstance(e, repeat_check.CheckDown) else 1)
+                it["last_error"] = str(e)[:300]
+                summary(f"❌ short {name} / {it['id']} (attempt {it['attempts']}): {e}")
+            save(SHORTS, shorts)
+            break
     # creative Shorts for the coming days, after everything that is due today
     for name in CHANNELS:
         for it in sorted([s for s in shorts if s["channel"] == name and early_to_upload(s)],
                          key=lambda s: s["publish_after"])[:EARLY_PER_RUN]:
             try:
-                summary(f"\U0001F3A8 creative {it['id']}: {upload_early(chan(name), it)}")
+                summary(f"\U0001F3A8 creative {it['id']}: {upload_early(chan(name), it, shorts)}")
+            except repeat_check.RepeatUpload as e:   # a creative Short is never taken over here: that is done by title above
+                summary(repeat_check.settle(it, e, {e.video_id}))
             except Exception as e:  # noqa: BLE001
                 it["last_error"] = str(e)[:300]
                 summary(f"\u274c creative {it['id']}: {e}")
                 if any(k in str(e) for k in ("quotaExceeded", "uploadLimitExceeded", "exceeded your")):
                     break  # today's allowance is used up: the next run goes on, nothing is lost
-                it["attempts"] = it.get("attempts", 0) + 1
+                it["attempts"] = it.get("attempts", 0) + (0 if isinstance(e, repeat_check.CheckDown) else 1)
             save(SHORTS, shorts)
     save(COMMENTS, comments)
     save(SHORTS, shorts)

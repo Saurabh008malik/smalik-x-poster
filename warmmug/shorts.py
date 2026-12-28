@@ -50,6 +50,37 @@ HOOKS = [
     ("A slow song for a fast week", "morning"),
     ("Your late night study playlist", "night"),
     ("Warm drink, cold night, soft jazz", "winter"),
+    # 28 Dec 2026: fresh lines. A line is used once only (YouTube: no repeats). When they run out, write new ones here.
+    ("The rain is doing the talking tonight", "rain"),
+    ("One lamp, one cup, one more page", "night"),
+    ("First light, first sip, first song", "morning"),
+    ("The leaves know when to stop, do you?", "autumn"),
+    ("Nothing to catch up on in here", "winter"),
+    ("The kettle is on and the phone is off", "morning"),
+    ("Slow keys for a quick mind", "night"),
+    ("Wet streets, dry socks, good music", "rain"),
+    ("An hour with no one asking for anything", "night"),
+    ("The jacket weather playlist", "autumn"),
+    ("Frost on the glass, piano on low", "winter"),
+    ("Before the inbox wakes up", "morning"),
+    ("Your notes look nicer with this on", "night"),
+    ("Umbrella by the door, jazz by the window", "rain"),
+    ("Let the week land softly", "autumn"),
+    ("Two sugars and a saxophone", "morning"),
+    ("The last light on in the street", "night"),
+    ("Drizzle, drums and a second cup", "rain"),
+    ("A blanket made of piano", "winter"),
+    ("Paper leaves, brushed drums", "autumn"),
+    ("The quiet part of the morning", "morning"),
+    ("Half a page left, keep going", "night"),
+    ("Thunder far away, melody close by", "rain"),
+    ("Boots off, music on", "winter"),
+    ("A window seat for your ears", "rain"),
+    ("Golden hour, but make it last", "autumn"),
+    ("Small song for a big to-do list", "morning"),
+    ("The library is closed, this is open", "night"),
+    ("Cold hands, warm mug", "winter"),
+    ("Stay in, the music already did", "rain"),
 ]
 
 
@@ -97,7 +128,8 @@ def main():
 
     t, start = pick
 
-    hook, theme = HOOKS[len(log) % len(HOOKS)]
+    done = {e["title"] for e in log}
+    hook, theme = next(((h, t_) for h, t_ in HOOKS if f"{h} ☕ #lofi #shorts"[:100] not in done), HOOKS[len(log) % len(HOOKS)])
     sys.path.insert(0, str(HERE))
     import art
     frame = art.render_short(hook, theme, OUT, seed=len(log) + 3)

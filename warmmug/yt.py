@@ -18,6 +18,9 @@ from pathlib import Path
 
 import requests
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+import repeat_check  # noqa: E402
+
 HERE = Path(__file__).resolve().parent
 TOKEN_FILE = HERE / "secret" / "yt_token.enc"
 STATE = HERE / "work" / "device.json"
@@ -138,6 +141,12 @@ def upload(folder="out"):
     out = HERE / folder
     meta = json.loads((out / "meta.json").read_text())
     video = out / "video.mp4"
+    try:   # 28 Dec 2026: never the same video twice
+        repeat_check.guard_warmmug(meta["title"], meta)
+    except repeat_check.RepeatUpload as e:
+        summary(f"\U0001F6D1 {meta['title']}: {e}")
+        print(f"::warning title=Repeat stopped::{meta['title']}: {e}", flush=True)
+        raise SystemExit(str(e))
     if os.environ.get("WARMMUG_HOOK"):
         import base64
         if video.stat().st_size > 38 * 1024 * 1024:

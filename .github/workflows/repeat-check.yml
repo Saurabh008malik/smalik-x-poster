@@ -1,0 +1,41 @@
+name: YouTube - look for repeated videos (uploads and changes nothing)
+
+# 28 Dec 2026. By hand: "scan" lists every repeat on the channels, "test" proves that the check stops a video that is already there.
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: "scan = list repeats; test = try the check with a known video"
+        default: "scan"
+        type: choice
+        options: ["scan", "test"]
+      channels:
+        description: "channels, separated by spaces"
+        default: "sleepy lamplight laltain"
+
+permissions:
+  contents: read
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/
+            /warmmug/*.json
+      - env:
+          SLEEPY_HOOK: ${{ secrets.SLEEPY_HOOK }}
+          LAMPLIGHT_HOOK: ${{ secrets.LAMPLIGHT_HOOK }}
+          LALTAIN_HOOK: ${{ secrets.LALTAIN_HOOK }}
+          WHAT: ${{ inputs.what }}
+          CHANNELS: ${{ inputs.channels }}
+        run: |
+          pip install -q requests
+          # shellcheck disable=SC2086
+          python tools/repeat_check.py "$WHAT" $CHANNELS

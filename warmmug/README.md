@@ -50,3 +50,12 @@ Fourteen drawn-from-zero animated Shorts (18 to 22 s, seamless loop), each with 
 - `creative.py`: `upload` sends ready files from branch `wm-creative` as unlisted with the first comment; `cover <day>` tells the old daily job whether both slots are already filled.
 - `warmmug-creative.yml`: started by hand with the ids to upload. Slot time and Related video are then set in YouTube Studio; `scheduled: true` is written only after Studio shows it.
 - `warmmug-shorts.yml` (old 40 s Shorts) is only the backup: it posts nothing on a day that is covered, and takes over again when the week ends.
+
+## Never upload the same video twice (28 Dec 2026)
+Cause of the five double Shorts (27 Nov, 8 and 11 Dec): two upload runs in a row, the second worked from an old copy of the list and
+posted the same file minutes later. Closed 23 Dec (every run now takes the newest list). Since 28 Dec every uploader also asks the
+channel itself right before an upload (`tools/repeat_check.py`): same title, same file or same music cut = nothing is uploaded, the
+item is parked with `repeat_of`, a warning shows, the next item takes the slot. Replacing a video on purpose: `"replaces": "<old id>"`.
+Look for repeats: workflow `repeat-check.yml` (scan / test; changes nothing). Uploads by laptop or vidIQ do not pass this check:
+first search the channel's list in Studio for the title, the number and the file name, and skip the upload if it is there.
+Automatic Shorts: each line in `HOOKS` (shorts.py) is used once only; add new lines before they run out.
