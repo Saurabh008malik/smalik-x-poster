@@ -241,7 +241,8 @@
    "comment": "🛗 1 study, 2 rain, 3 autumn, 4 snow, 5 rooftop coffee. Which floor is yours?\n\n☕ The full 34-minute mix is \"Desk Lamp On, Phone Off\". Tap the video link just above the title ⬆️",
    "ready": true,
    "video_id": "WMHrVu01m_s",
-   "first_comment": "posted"
+   "first_comment": "posted",
+   "scheduled": true
   },
   {
    "id": "alarm",
