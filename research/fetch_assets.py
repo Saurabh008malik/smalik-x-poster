@@ -5,7 +5,7 @@ Writes research/assets/<name>/ (files, img/*.jpg, sources.json).
 import json, sys, pathlib, re, time, requests
 
 cfg = json.load(open(sys.argv[1])); out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
-H = {"User-Agent": "LamplightResearch/1.0 (contact: saurabh6041@gmail.com)"}
+H = {"User-Agent": "PublicDomainPictureFetch/1.0 (python-requests)"}   # 28 Dec 2026: no personal mail address in requests
 for name, url in cfg.get("urls", {}).items():
     try:
         r = requests.get(url, headers=H, timeout=120); r.raise_for_status()
