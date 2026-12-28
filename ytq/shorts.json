@@ -4790,7 +4790,11 @@
     "hook": "The Rainbow Newton Found in a Beam of Light",
     "source": "creative/sleepy-c07-prism",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Fall Asleep to the Secret Life of Isaac Newton | Biography for Sleep",
+    "long_url": "https://youtu.be/j41bLLSmiTI",
+    "video_id": "QfcGG6mNDKI",
+    "uploaded_at": "2026-12-28T02:57:13+00:00"
   },
   {
     "id": "sleepy-c09-overture",
@@ -4816,7 +4820,11 @@
     "hook": "Mozart Wrote This Overture the Night Before",
     "source": "creative/sleepy-c09-overture",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Mozart: The Boy Who Heard Music Everywhere | Biography for Sleep",
+    "long_url": "https://youtu.be/pbSha5et6q0",
+    "video_id": "_-b2DHwsEsw",
+    "uploaded_at": "2026-12-28T02:57:11+00:00"
   },
   {
     "id": "sleepy-c02-ring",
@@ -4932,7 +4940,11 @@
     "hook": "How Galileo Measured a Mountain on the Moon",
     "source": "creative/sleepy-c12-moon",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Galileo: The Man Who Looked Up at the Stars | Biography for Sleep",
+    "long_url": "https://youtu.be/VTprI35tpHI",
+    "video_id": "9Opgo22izY0",
+    "uploaded_at": "2026-12-28T02:57:24+00:00"
   },
   {
     "id": "sleepy-c06-sixty",
@@ -4988,7 +5000,11 @@
     "hook": "Andersen Cut Paper While Telling Stories",
     "source": "creative/sleepy-c05-scissors",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Hans Christian Andersen: The Storyteller of Winter Tales | Biography for Sleep",
+    "long_url": "https://youtu.be/CAJ_rk-E5-Y",
+    "video_id": "E5AQEhZmLDI",
+    "uploaded_at": "2026-12-28T02:57:07+00:00"
   },
   {
     "id": "sleepy-c13-foursights",
@@ -5014,7 +5030,11 @@
     "hook": "4 Glimpses of the Sun Saved Shackleton's Men",
     "source": "creative/sleepy-c13-foursights",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Shackleton's Endurance: Ice, Patience and the Long Way Home | Fall Asleep to History",
+    "long_url": "https://youtu.be/7zHiJOKWQnk",
+    "video_id": "rHSxShQbX4A",
+    "uploaded_at": "2026-12-28T02:57:28+00:00"
   },
   {
     "id": "sleepy-c11-hat",
@@ -5070,7 +5090,11 @@
     "hook": "Who Burned Queen Victoria's Diary?",
     "source": "creative/sleepy-c10-diary",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Queen Victoria: A Long Reign, a Quiet Heart | Biography for Sleep",
+    "long_url": "https://youtu.be/7Ndj1EozRC0",
+    "video_id": "DLH8OlSIZ1Q",
+    "uploaded_at": "2026-12-28T02:57:17+00:00"
   },
   {
     "id": "sleepy-c03-mirror",
@@ -5096,7 +5120,11 @@
     "hook": "Can You Read Leonardo's Mirror Writing?",
     "source": "creative/sleepy-c03-mirror",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Fall Asleep to the Life of Leonardo da Vinci | Biography for Sleep",
+    "long_url": "https://youtu.be/Bh4z_IDu52A",
+    "video_id": "gRJD5FCWigg",
+    "uploaded_at": "2026-12-28T02:57:20+00:00"
   },
   {
     "id": "lamplight-c01-twoboats",
@@ -5211,7 +5239,11 @@
     "hook": "276 People on Paul's Ship. How Many Lived?",
     "source": "creative/lamplight-c13-276",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/zw7yUkkCOP0",
+    "video_id": "zlC-1du727I",
+    "uploaded_at": "2026-12-28T02:56:37+00:00"
   },
   {
     "id": "lamplight-c08-esther",
@@ -5326,7 +5358,11 @@
     "hook": "What Did Jesus Write in the Dust?",
     "source": "creative/lamplight-c15-sand",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
+    "long_url": "https://youtu.be/fbGH7mIbtM0",
+    "video_id": "E63MN05Trgo",
+    "uploaded_at": "2026-12-28T02:56:58+00:00"
   },
   {
     "id": "lamplight-c11-temple",
@@ -5352,7 +5388,11 @@
     "hook": "Solomon's Temple Was About as Big as a Tennis Court",
     "source": "creative/lamplight-c11-temple",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Solomon for Sleep: Wisdom, the Temple and a Time for Everything | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/sZsh9Wq_Esw",
+    "video_id": "r-cT00iHhsM",
+    "uploaded_at": "2026-12-28T02:56:44+00:00"
   },
   {
     "id": "lamplight-c05-mustard",
@@ -5378,7 +5418,11 @@
     "hook": "This Dot Grows Taller Than You: The Mustard Seed",
     "source": "creative/lamplight-c05-mustard",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/hZnglj_9oUY",
+    "video_id": "BvQHoEzR_uU",
+    "uploaded_at": "2026-12-28T02:56:34+00:00"
   },
   {
     "id": "lamplight-c14-robe",
@@ -5404,7 +5448,11 @@
     "hook": "Hannah Had to Guess Her Son's Size Every Year",
     "source": "creative/lamplight-c14-robe",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night",
+    "long_url": "https://youtu.be/KOrz1B5pXMI",
+    "video_id": "gAgwhNk9Ie4",
+    "uploaded_at": "2026-12-28T02:57:01+00:00"
   },
   {
     "id": "lamplight-c06-coat",
@@ -5430,7 +5478,11 @@
     "hook": "Joseph's Coat May Not Have Been Colorful",
     "source": "creative/lamplight-c06-coat",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "The Story of Joseph: Fall Asleep to the Whole Story | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/Ct3CDo4hROU",
+    "video_id": "vGwXGPa2AH4",
+    "uploaded_at": "2026-12-28T02:56:48+00:00"
   },
   {
     "id": "lamplight-c10-swords",
@@ -5456,7 +5508,11 @@
     "hook": "The Bible Verse Outside the United Nations",
     "source": "creative/lamplight-c10-swords",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Isaiah for Sleep: Comfort, My People, and the Promise of Light | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/3ygFrqaJNeA",
+    "video_id": "bA0mufh_8-4",
+    "uploaded_at": "2026-12-28T02:56:52+00:00"
   },
   {
     "id": "lamplight-c07-daniel",
