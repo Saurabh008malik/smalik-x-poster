@@ -72,7 +72,7 @@ def slot(acct, dry=False):
     now = now_local(acct)
     date = now.strftime("%Y-%m-%d")
     if dry:
-        return out(date=date, key=now.strftime("%H%M"), skip="no", dry="true", format=os.environ.get("DRY_FORMAT") or "card", **{"try": 1})
+        return out(date=date, key=now.strftime("%H%M"), skip="no", dry="true", last="yes", format=os.environ.get("DRY_FORMAT") or "card", **{"try": 1})
     nowm = now.hour * 60 + now.minute
     # Rule (30 Nov 2026): X posts what is trending NOW. Only the current slot (at most 45 min old) is filled;
     # slots missed while posting was down are cancelled, never posted late or back-to-back.
