@@ -7,7 +7,6 @@
   NOTE 28 Dec 2026: Meta refuses to hide a Page's own posts (error 100), so "hide" does not work; "caption" does.
   python tools/fb_pages.py stats            -> status/fb_views/DATE.json: followers + views per reel, for the 6 Jan review
 """
-import concurrent.futures as cf
 import datetime as dt
 import json
 import os
@@ -85,9 +84,9 @@ def post(url, tok, **data):
         if r.ok:
             return True, ""
         code = (r.json().get("error") or {}).get("code")
-        if code not in (1, 2, 4, 17, 32):
+        if code not in (1, 2):
             break
-        time.sleep(20 * (i + 1))
+        time.sleep(5 * (i + 1))
     return False, r.text[:200]
 
 
@@ -107,9 +106,17 @@ def apply(limit=None):
             ok, err = post(f"{G}/{oid}", toks[page][1], **{"message" if "_" in oid else "description": j[3]})
         return f"{kind}|{oid}", {"page": page, "ok": ok, **({"error": err} if err else {})}
 
-    with cf.ThreadPoolExecutor(3) as ex:
-        for k, v in ex.map(one, jobs):
-            done[k] = v
+    t0, stop = time.time(), 0
+    for i, j in enumerate(jobs):   # one by one, saved as it goes: Meta slows down apps that edit too fast
+        k, v = one(j)
+        done[k] = v
+        stop = stop + 1 if not v["ok"] else 0
+        if i % 20 == 0:
+            print(i, k, v, round(time.time() - t0), "s", flush=True)
+            save("fb_actions_done.json", done)
+        if stop >= 5 or time.time() - t0 > 1500:
+            print("stopping: 5 failures in a row or 25 minutes", v)
+            break
     save("fb_actions_done.json", done)
     bad = [v for v in done.values() if not v["ok"]]
     print("done", len(done) - len(bad), "failed", len(bad), bad[:3])
