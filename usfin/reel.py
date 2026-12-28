@@ -19,6 +19,14 @@ BY_THEME = {"green": "calm", "gold": "uplift", "red": "focus", "blue": "focus"}
 
 
 def render(brand, card, out, slug=None):
+    if card.get("voice") and brand == "Credit Score Truths":   # voiced story reel (28 Dec 2026), design/voicereel/GUIDE.md
+        try:
+            sys.path.insert(0, str(ROOT / "design" / "voicereel"))
+            import voicereel
+            voicereel.render("credit", card, out)
+            return
+        except Exception as e:  # noqa: BLE001
+            print("VOICE REEL FAILED, making the old text reel instead. Reason:", e)
     track = MUSIC / f"{card.get('music') or BY_THEME.get(card.get('theme'), 'calm')}.mp3"
     if not track.exists():
         track = MUSIC / "calm.mp3"

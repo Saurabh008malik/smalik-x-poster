@@ -1,0 +1,46 @@
+name: Voiced reel test (posts nothing)
+
+on:
+  workflow_dispatch:
+    inputs:
+      brand:
+        description: "ckb, paycheck, credit or all"
+        default: "all"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        brand: [ckb, paycheck, credit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /design/
+            /adda/reel2.py
+            /money/music/
+            /money/reel.py
+            /tools/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          bash tools/apt_fast.sh || true
+          which ffmpeg || sudo apt-get install -y -qq ffmpeg
+          bash tools/voicereel_setup.sh
+      - run: time python3 design/voicereel/voicereel.py design/voicereel/samples/${{ matrix.brand }}.json /tmp/${{ matrix.brand }}.mp4 ${{ matrix.brand }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voicereel-${{ matrix.brand }}
+          path: |
+            /tmp/${{ matrix.brand }}.mp4
+            /tmp/${{ matrix.brand }}-sheet.jpg
+          retention-days: 3
