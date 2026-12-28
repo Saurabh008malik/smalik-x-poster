@@ -1,7 +1,7 @@
 {
  "about": "Creative Shorts, see creative.py",
  "week_from": "2026-12-28",
- "week_to": "2027-01-04",
+ "week_to": "2027-01-03",
  "per_day": 2,
  "shorts": [
   {
@@ -121,6 +121,90 @@
    "ready": true,
    "video_id": "CN_AOn4_Glk",
    "first_comment": "posted"
+  },
+  {
+   "id": "leak",
+   "file": "leak.mp4",
+   "slot_ist": "2026-12-31 00:30",
+   "mix": "rain",
+   "related_video_id": "2gDUgTOjBp4",
+   "track": "Gray Sky Keys",
+   "title": "The roof is leaking. In perfect time 🌧️ #lofi #shorts",
+   "description": "Every drip finds a mug, a pot or a jar, and every one of them has its own note. Nobody is fixing this roof.\n\n🎧 \"Gray Sky Keys\" is from our 34-minute mix \"Rain Against the Window and a Cup of Tea\": https://youtu.be/2gDUgTOjBp4\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "🌧️ Fix the roof, or keep the band? Tell us.\n\n☕ The full 34-minute mix is \"Rain Against the Window and a Cup of Tea\". Tap the video link just above the title ⬆️",
+   "ready": true
+  },
+  {
+   "id": "kitchen",
+   "file": "kitchen.mp4",
+   "slot_ist": "2026-12-31 06:00",
+   "mix": "morning",
+   "related_video_id": "tTOowgWCyqM",
+   "track": "Open Window Marimba",
+   "title": "This kitchen makes a beat. Wait for the toast 🍞 #lofi #shorts",
+   "description": "Drip goes the coffee, thump goes the lid, clink goes the spoon. Then the toast is ready and the song begins.\n\n🎧 \"Open Window Marimba\" is from our 34-minute mix \"Coffee First, Everything Else Later\": https://youtu.be/tTOowgWCyqM\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "☕ Which kitchen sound do you hear first every morning?\n\n☕ The full 34-minute mix is \"Coffee First, Everything Else Later\". Tap the video link just above the title ⬆️",
+   "ready": true
+  },
+  {
+   "id": "fire",
+   "file": "fire.mp4",
+   "slot_ist": "2027-01-01 00:30",
+   "mix": "fire",
+   "related_video_id": "FnE_w5jYipw",
+   "track": "Cocoa Window Celesta",
+   "title": "Fireworks for people who are staying in tonight 🎆 #lofi #shorts",
+   "description": "No crowds, no countdown, no bangs. Every firework is a note, and the last one is for you.\n\n🎧 \"Cocoa Window Celesta\" is from our 32-minute mix \"Fireplace Glow, Snow Outside\": https://youtu.be/FnE_w5jYipw\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "🎆 Going out tonight, or happily staying in?\n\n☕ The full 32-minute mix is \"Fireplace Glow, Snow Outside\". Tap the video link just above the title ⬆️",
+   "ready": true
+  },
+  {
+   "id": "zoom",
+   "file": "zoom.mp4",
+   "slot_ist": "2027-01-01 06:00",
+   "mix": "snow",
+   "related_video_id": "TCCDJxhxN5I",
+   "track": "Snowed In Celesta Piano",
+   "title": "Zoom out until you’re home again ❄️ #lofi #shorts",
+   "description": "A room, a cabin, a valley, a snow globe, and then somewhere you have already been. Watch where the end meets the start.\n\n🎧 \"Snowed In Celesta Piano\" is from our 34-minute mix \"Snowed In, Warm Inside\": https://youtu.be/TCCDJxhxN5I\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "❄️ Did you catch the moment it starts again?\n\n☕ The full 34-minute mix is \"Snowed In, Warm Inside\". Tap the video link just above the title ⬆️",
+   "ready": false
   }
  ]
 }
