@@ -9,6 +9,10 @@ Files: ytq/comments.json  first comments: posted COMMENT_DELAY_MIN minutes after
 Hooks (GitHub secrets): LAMPLIGHT_HOOK, SLEEPY_HOOK = Apps Script web app URL with ?k=KEY (lends a 1-hour token).
 Policy built in: altered/synthetic flag ON, never made for kids, one Short per channel per run, at least
 MIN_GAP_MIN minutes between two Shorts of a channel, max 1 Short per channel per UTC day.
+28 Dec 2026 (his ask: one creative Short + one cut from the long video a day): items with "early": true are the creative
+Shorts (creative/README.md). They are uploaded ahead as private with YouTube's own schedule time (publishAt), so the clickable
+Related video can be set in Studio before they go live (slots 01:30 and 19:30 UTC). The cut Shorts are "reserve": true. After the slot the run checks that
+YouTube really made them public, then posts the first comment. They never count against the slot of the cut Shorts.
 """
 import datetime as dt
 import json
@@ -28,6 +32,7 @@ API = "https://www.googleapis.com/youtube/v3"
 CHANNELS = {"lamplight": "LAMPLIGHT_HOOK", "sleepy": "SLEEPY_HOOK"}
 COMMENT_DELAY_MIN = 60
 MIN_GAP_MIN = 90
+EARLY_PER_RUN = 7        # creative Shorts uploaded ahead per channel and run
 MAX_SHORTS_PER_DAY = 1   # 13 Nov 2026: reduced from 3 (YouTube July 2026 repetitive-content policy); Saurabh: policy first
 COMMENTS = HERE / "comments.json"
 SHORTS = HERE / "shorts.json"
@@ -62,7 +67,30 @@ def comment_due(it):
 
 
 def short_due(it):
-    return (not it.get("done")) and it.get("attempts", 0) < 4 and ts(it["publish_after"]) <= now()
+    return (not it.get("early")) and (not it.get("done")) and it.get("attempts", 0) < 4 and ts(it["publish_after"]) <= now()
+
+
+SLOTS = (dt.time(1, 30), dt.time(19, 30))   # UTC, the two daily Shorts of each channel
+
+
+def reserve_turn(name, shorts):
+    """Cut Shorts in reserve go out only for a slot with no creative Short: none planned there, or one that missed it."""
+    t = now()
+    today = [s for s in shorts if s["channel"] == name and s.get("early") and s["publish_after"][:10] == t.date().isoformat()]
+    if any(not s.get("done") and ts(s["publish_after"]) + dt.timedelta(minutes=35) <= t for s in today):
+        return True
+    planned = {ts(s["publish_after"]).time().replace(tzinfo=None) for s in today}
+    return any(x not in planned and t.time() >= x for x in SLOTS)
+
+
+def early_to_upload(it):
+    return bool(it.get("early") and not it.get("done") and not it.get("video_id") and it.get("attempts", 0) < 4
+                and ts(it["publish_after"]) > now() + dt.timedelta(minutes=30))
+
+
+def early_to_check(it):
+    return bool(it.get("early") and not it.get("done") and it.get("video_id")
+                and ts(it["publish_after"]) + dt.timedelta(minutes=8) <= now())
 
 
 def hook(chan, action="token"):
@@ -253,6 +281,53 @@ def post_short(ch, it):
     return vid, "posted"
 
 
+def upload_early(ch, it):
+    """Creative Short: uploaded now as private, YouTube itself makes it public at publish_after."""
+    long_v = ch.find(it["link_title_contains"])
+    if not long_v:
+        return "long video not on the channel yet, waiting"
+    work = HERE / "work"
+    work.mkdir(exist_ok=True)
+    path = work / Path(it["file"]).name
+    t_ = it["title"].strip().lower()
+    for v in ch.videos():  # a run that died after the upload must never upload the same file twice
+        if v["snippet"]["title"].lower().replace("#shorts", "").strip() == t_:
+            it["video_id"], it["long_title"], it["long_url"] = v["id"], long_v["snippet"]["title"], f"https://youtu.be/{long_v['id']}"
+            return f"already on the channel ({v['id']}), nothing uploaded"
+    url = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{it['branch']}/{it['file']}"
+    with requests.get(url, stream=True, timeout=120) as r:
+        if r.status_code == 404:
+            return "file not in the repo yet, waiting"
+        r.raise_for_status()
+        with open(path, "wb") as f:
+            for c in r.iter_content(1 << 20):
+                f.write(c)
+    title = it["title"]
+    if "#shorts" not in title.lower():
+        title = (title[:88] + " #Shorts").strip()
+    it["long_title"], it["long_url"] = long_v["snippet"]["title"], f"https://youtu.be/{long_v['id']}"
+    body = {"snippet": {"title": title, "description": it["description"].replace("{LONG_URL}", it["long_url"]),
+                        "tags": it.get("tags", []), "categoryId": it.get("category", "27"),
+                        "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+            "status": {"privacyStatus": "private", "publishAt": it["publish_after"], "selfDeclaredMadeForKids": False,
+                       "containsSyntheticMedia": True, "embeddable": True}}
+    it["video_id"] = upload_video(ch.h, path, body, path.stat().st_size)
+    it["uploaded_at"] = now().isoformat(timespec="seconds")
+    path.unlink(missing_ok=True)
+    return f"uploaded, goes public {it['publish_after']}: https://youtube.com/shorts/{it['video_id']}"
+
+
+def check_early(ch, it):
+    r = requests.get(f"{API}/videos", params={"part": "status", "id": it["video_id"]}, headers=ch.h, timeout=30).json()
+    st = r["items"][0]["status"]["privacyStatus"] if r.get("items") else "not found"
+    if st != "public":
+        it["check_note"] = f"{st} at {now().isoformat(timespec='seconds')}"
+        return f"\u26a0\ufe0f still {st} after its slot"
+    it["done"], it["posted_at"] = True, it["publish_after"].replace("Z", "+00:00")
+    it.pop("check_note", None)
+    return "is public"
+
+
 def story_needs(branch):
     try:
         sys.path.insert(0, str(HERE.parent / "story"))
@@ -299,6 +374,13 @@ def run():
             summary(f"❌ comment {it['channel']} / {it['title_contains']}: {e}")
         save(COMMENTS, comments)
 
+    for it in [x for x in shorts if early_to_check(x)]:
+        try:
+            summary(f"\U0001F3A8 creative {it['id']}: {check_early(chan(it['channel']), it)}")
+        except Exception as e:  # noqa: BLE001
+            summary(f"\u274c creative check {it['id']}: {e}")
+        save(SHORTS, shorts)
+
     for it in [x for x in shorts if comment_pending(x)]:
         try:
             summary(f"\U0001F4AC short {it['id']}: {comment_on_short(chan(it['channel']), it)}")
@@ -310,13 +392,13 @@ def run():
     today = now().date().isoformat()
     for name in CHANNELS:
         mine = [s for s in shorts if s["channel"] == name]
-        done_today = [s for s in mine if s.get("done") and s.get("posted_at", "")[:10] == today]
+        done_today = [s for s in mine if s.get("done") and not s.get("early") and s.get("posted_at", "")[:10] == today]
         last = max((ts(s["posted_at"]) for s in mine if s.get("done") and s.get("posted_at")), default=None)
         if len(done_today) >= MAX_SHORTS_PER_DAY:
             continue
         if last and now() - last < dt.timedelta(minutes=MIN_GAP_MIN):
             continue
-        due = sorted([s for s in mine if short_due(s)], key=lambda s: s["publish_after"])
+        due = sorted([s for s in mine if short_due(s) and (not s.get("reserve") or reserve_turn(name, shorts))], key=lambda s: s["publish_after"])
         if not due:
             continue
         it = due[0]
@@ -328,13 +410,28 @@ def run():
             it["last_error"] = str(e)[:300]
             summary(f"❌ short {name} / {it['id']} (attempt {it['attempts']}): {e}")
         save(SHORTS, shorts)
+    # creative Shorts for the coming days, after everything that is due today
+    for name in CHANNELS:
+        for it in sorted([s for s in shorts if s["channel"] == name and early_to_upload(s)],
+                         key=lambda s: s["publish_after"])[:EARLY_PER_RUN]:
+            try:
+                summary(f"\U0001F3A8 creative {it['id']}: {upload_early(chan(name), it)}")
+            except Exception as e:  # noqa: BLE001
+                it["last_error"] = str(e)[:300]
+                summary(f"\u274c creative {it['id']}: {e}")
+                if any(k in str(e) for k in ("quotaExceeded", "uploadLimitExceeded", "exceeded your")):
+                    break  # today's allowance is used up: the next run goes on, nothing is lost
+                it["attempts"] = it.get("attempts", 0) + 1
+            save(SHORTS, shorts)
     save(COMMENTS, comments)
     save(SHORTS, shorts)
     delete_finished_branches(shorts)
 
 
 def due():
-    n = sum(1 for c in load(COMMENTS) if comment_due(c)) + sum(1 for s in load(SHORTS) if short_due(s) or comment_pending(s))
+    sh = load(SHORTS)
+    turn = {n: reserve_turn(n, sh) for n in CHANNELS}
+    n = sum(1 for c in load(COMMENTS) if comment_due(c)) + sum(1 for s in sh if (short_due(s) and (not s.get("reserve") or turn.get(s["channel"]))) or comment_pending(s) or early_to_upload(s) or early_to_check(s))
     print(n)
 
 

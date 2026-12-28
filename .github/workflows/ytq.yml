@@ -6,6 +6,7 @@ on:
     - cron: "10 2 * * *"
     - cron: "20 4 * * *"
     - cron: "40 18 * * *"
+    - cron: "45 19 * * *"   # 28 Dec 2026: first comment on the creative Short that YouTube makes public at 19:30 UTC (the 01:30 one: 02:10 run)
   workflow_dispatch:
     inputs:
       action:

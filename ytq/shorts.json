@@ -2913,7 +2913,8 @@
     "hook": "God Was Not in the Fire",
     "source": "elijah ch8",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-47",
@@ -2941,7 +2942,8 @@
     "hook": "Seven Times He Looked at the Sea",
     "source": "elijah ch6",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-48",
@@ -2969,7 +2971,8 @@
     "hook": "Why Would a General Wash Seven Times?",
     "source": "elijah ch12",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-46",
@@ -3062,7 +3065,8 @@
     "hook": "Why did he scratch out Napoleon?",
     "source": "beethoven ch7",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-49",
@@ -3089,7 +3093,8 @@
     "hook": "He could not hear the applause",
     "source": "beethoven ch11",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-49",
@@ -3117,7 +3122,8 @@
     "hook": "The Psalm Monks Sang Every Night",
     "source": "psalms s1",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-50",
@@ -3145,7 +3151,8 @@
     "hook": "There Is a Psalm on the Moon",
     "source": "psalms s2",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-51",
@@ -3173,7 +3180,8 @@
     "hook": "Fifteen Songs for the Road to Jerusalem",
     "source": "psalms s3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-52",
@@ -3201,7 +3209,8 @@
     "hook": "America's First Printed Book Was a Psalm Book",
     "source": "psalms s4",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-50",
@@ -3228,7 +3237,8 @@
     "hook": "Why Darwin Put a Beetle in His Mouth",
     "source": "darwin ch3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-51",
@@ -3255,7 +3265,8 @@
     "hook": "Each Island Had Its Own Tortoise",
     "source": "darwin ch8",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-52",
@@ -3282,7 +3293,8 @@
     "hook": "Seashells on Top of the Andes?",
     "source": "darwin ch7",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-53",
@@ -3309,7 +3321,8 @@
     "hook": "The 1858 Letter That Changed Darwin's Plans",
     "source": "darwin ch11",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-53",
@@ -3337,7 +3350,8 @@
     "hook": "Why did this father run?",
     "source": "parables s1",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-54",
@@ -3365,7 +3379,8 @@
     "hook": "The hero nobody expected",
     "source": "parables s2",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-55",
@@ -3393,7 +3408,8 @@
     "hook": "Even the wise ones fell asleep",
     "source": "parables s3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-56",
@@ -3421,7 +3437,8 @@
     "hook": "A parable about going to sleep",
     "source": "parables s4",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-54",
@@ -3448,7 +3465,8 @@
     "hook": "He Danced for a Star in His Socks",
     "source": "andersen ch3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-55",
@@ -3475,7 +3493,8 @@
     "hook": "Was the Ugly Duckling Really Andersen?",
     "source": "andersen ch8",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-56",
@@ -3502,7 +3521,8 @@
     "hook": "The Famous Line Added at the Last Minute",
     "source": "andersen ch7",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-57",
@@ -3529,7 +3549,8 @@
     "hook": "A Fortune Teller's Prediction Came True",
     "source": "andersen ch11",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-57",
@@ -3557,7 +3578,8 @@
     "hook": "A burning coal touched the prophet's lips",
     "source": "isaiah s1",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-58",
@@ -3585,7 +3607,8 @@
     "hook": "A stray goat, a cave, and Isaiah's scroll",
     "source": "isaiah s3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-59",
@@ -3613,7 +3636,8 @@
     "hook": "Messiah's first night was in Dublin",
     "source": "isaiah s4",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-58",
@@ -3640,7 +3664,8 @@
     "hook": "A storm hit halfway across the Delaware",
     "source": "washington ch8",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-59",
@@ -3667,7 +3692,8 @@
     "hook": "Nine thousand soldiers vanished in one night",
     "source": "washington ch7",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-60",
@@ -3694,7 +3720,8 @@
     "hook": "The drill master who needed help swearing",
     "source": "washington ch9",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-60",
@@ -3722,7 +3749,8 @@
     "hook": "One baby, two mothers, and a sword",
     "source": "solomon s1",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-61",
@@ -3750,7 +3778,8 @@
     "hook": "A temple built without one hammer heard?",
     "source": "solomon s2",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-62",
@@ -3778,7 +3807,8 @@
     "hook": "Why did a queen cross Arabia?",
     "source": "solomon s3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-63",
@@ -3806,7 +3836,8 @@
     "hook": "Solomon's name is on a psalm about sleep",
     "source": "solomon s4",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-61",
@@ -3833,7 +3864,8 @@
     "hook": "He watched his favourite ship sink",
     "source": "henry ch12",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-62",
@@ -3860,7 +3892,8 @@
     "hook": "A fountain here poured free wine",
     "source": "henry ch5",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-63",
@@ -3887,7 +3920,8 @@
     "hook": "Why are Henry's love letters in the Vatican?",
     "source": "henry ch6",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-64",
@@ -3915,7 +3949,8 @@
     "hook": "He slept on a stone and saw heaven",
     "source": "jacob s1",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-65",
@@ -3943,7 +3978,8 @@
     "hook": "Seven years felt like only a few days",
     "source": "jacob s2",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-66",
@@ -3971,7 +4007,8 @@
     "hook": "He wrestled a stranger until the sun rose",
     "source": "jacob s3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-67",
@@ -3999,7 +4036,8 @@
     "hook": "He feared his brother for twenty years",
     "source": "jacob s4",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-64",
@@ -4027,7 +4065,8 @@
     "hook": "He wrote down forbidden music from memory",
     "source": "mozart ch6",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-65",
@@ -4055,7 +4094,8 @@
     "hook": "A six-year-old climbed onto the Empress's lap",
     "source": "mozart ch3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-66",
@@ -4083,7 +4123,8 @@
     "hook": "Mozart's pet bird sang his concerto",
     "source": "mozart ch10",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-68",
@@ -4111,7 +4152,8 @@
     "hook": "She left Peter standing at the door",
     "source": "acts s1",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-69",
@@ -4139,7 +4181,8 @@
     "hook": "Who was reading on the desert road?",
     "source": "acts s2",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-70",
@@ -4167,7 +4210,8 @@
     "hook": "Why did no prisoner run away?",
     "source": "acts s3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-71",
@@ -4195,7 +4239,8 @@
     "hook": "Fourteen nights lost in a storm",
     "source": "acts s4",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-67",
@@ -4223,7 +4268,8 @@
     "hook": "What were the 'stars' beside Jupiter?",
     "source": "galileo ch7",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-68",
@@ -4251,7 +4297,8 @@
     "hook": "Venice saw its ships two hours early",
     "source": "galileo ch6",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-69",
@@ -4279,7 +4326,8 @@
     "hook": "What is the Milky Way really made of?",
     "source": "galileo ch7",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-70",
@@ -4307,7 +4355,8 @@
     "hook": "His daughter said his penance prayers for him",
     "source": "galileo ch11",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-72",
@@ -4335,7 +4384,8 @@
     "hook": "Why fill six stone jars to the brim?",
     "source": "john s1",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-73",
@@ -4363,7 +4413,8 @@
     "hook": "Who came to Jesus in the dark?",
     "source": "john s2",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-74",
@@ -4391,7 +4442,8 @@
     "hook": "The shortest verse has two words",
     "source": "john s3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-75",
@@ -4419,7 +4471,8 @@
     "hook": "Why did someone count 153 fish?",
     "source": "john s4",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-71",
@@ -4447,7 +4500,8 @@
     "hook": "Twenty-six years at sea. Never a wave like this.",
     "source": "shackleton ch11",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-72",
@@ -4475,7 +4529,8 @@
     "hook": "Why couldn't thousands of pounds buy one biscuit?",
     "source": "shackleton ch4",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-73",
@@ -4503,7 +4558,8 @@
     "hook": "Why did he smash four hundred of his photographs?",
     "source": "shackleton ch9",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "sleepy-74",
@@ -4531,7 +4587,8 @@
     "hook": "Thirty-six hours across the mountains. Then a whistle.",
     "source": "shackleton ch11",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-76",
@@ -4559,7 +4616,8 @@
     "hook": "A priest mistook her silent prayer for drunkenness.",
     "source": "samuel s1",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-77",
@@ -4587,7 +4645,8 @@
     "hook": "He heard his name three times in the dark.",
     "source": "samuel s2",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-78",
@@ -4615,7 +4674,8 @@
     "hook": "Two mother cows walked away from their calves.",
     "source": "samuel s3",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "reserve": true
   },
   {
     "id": "lamplight-79",
@@ -4642,6 +4702,732 @@
     ],
     "hook": "He went looking for donkeys and found a crown.",
     "source": "samuel s4",
+    "format": "anim-v3",
+    "done": false,
+    "reserve": true
+  },
+  {
+    "id": "sleepy-c01-bookdoor",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-1",
+    "file": "shorts/sleepy-c01-bookdoor.mp4",
+    "publish_after": "2026-12-29T01:30:00Z",
+    "link_title_contains": "Charles Dickens",
+    "title": "Charles Dickens Had a Secret Door Made of Fake Books",
+    "description": "When Dickens moved into Tavistock House in 1851, he hid a door behind painted book spines and made up every title himself.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "charles dickens",
+      "fake books",
+      "secret door",
+      "tavistock house",
+      "book lover",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "Charles Dickens Had a Secret Door Made of Fake Books",
+    "source": "creative/sleepy-c01-bookdoor",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c14-twobirthdays",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-1",
+    "file": "shorts/sleepy-c14-twobirthdays.mp4",
+    "publish_after": "2027-01-01T01:30:00Z",
+    "link_title_contains": "George Washington: The Quiet Farmer",
+    "title": "Why George Washington Had Two Birthdays",
+    "description": "In 1752 Britain and its colonies skipped 11 days and moved New Year's Day. Washington's birthday moved with them.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "george washington",
+      "new year",
+      "gregorian calendar",
+      "1752",
+      "lost days",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "Why George Washington Had Two Birthdays",
+    "source": "creative/sleepy-c14-twobirthdays",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c07-prism",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-1",
+    "file": "shorts/sleepy-c07-prism.mp4",
+    "publish_after": "2027-01-02T19:30:00Z",
+    "link_title_contains": "Isaac Newton",
+    "title": "The Rainbow Newton Found in a Beam of Light",
+    "description": "Two prisms, one dark room, and the test that showed the colours were in the light all along.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "isaac newton",
+      "prism",
+      "rainbow",
+      "light experiment",
+      "history of science",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "The Rainbow Newton Found in a Beam of Light",
+    "source": "creative/sleepy-c07-prism",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c09-overture",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-1",
+    "file": "shorts/sleepy-c09-overture.mp4",
+    "publish_after": "2027-01-02T01:30:00Z",
+    "link_title_contains": "Mozart: The Boy Who Heard Music",
+    "title": "Mozart Wrote This Overture the Night Before",
+    "description": "Prague, 1787: punch, fairy tales and an overture due by morning. The story comes from Constanze's own account, and part of it may be legend.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "mozart",
+      "don giovanni",
+      "constanze mozart",
+      "prague",
+      "overture",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "Mozart Wrote This Overture the Night Before",
+    "source": "creative/sleepy-c09-overture",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c02-ring",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-1",
+    "file": "shorts/sleepy-c02-ring.mp4",
+    "publish_after": "2026-12-30T01:30:00Z",
+    "link_title_contains": "Elizabeth I",
+    "title": "The Secret Portrait Inside Elizabeth I's Ring",
+    "description": "The Chequers Ring opens like a locket. One face is Elizabeth. The other is traditionally said to be her mother, Anne Boleyn, but nobody can prove it.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "elizabeth i",
+      "anne boleyn",
+      "chequers ring",
+      "tudor",
+      "queen elizabeth",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "The Secret Portrait Inside Elizabeth I's Ring",
+    "source": "creative/sleepy-c02-ring",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c08-watch",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-2",
+    "file": "shorts/sleepy-c08-watch.mp4",
+    "publish_after": "2026-12-31T01:30:00Z",
+    "link_title_contains": "Marie Antoinette",
+    "title": "The Watch Marie Antoinette Never Saw",
+    "description": "Ordered around 1783 with no limit on time or money, Breguet's No. 160 was finished in 1827, after both the queen and its maker had died.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "marie antoinette",
+      "breguet",
+      "watchmaking",
+      "pocket watch",
+      "versailles",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "The Watch Marie Antoinette Never Saw",
+    "source": "creative/sleepy-c08-watch",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c04-giftbag",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-2",
+    "file": "shorts/sleepy-c04-giftbag.mp4",
+    "publish_after": "2026-12-29T19:30:00Z",
+    "link_title_contains": "Charles Darwin: The Quiet Voyage",
+    "title": "Who Returned Darwin's Lost Notebooks?",
+    "description": "Two notebooks missing for more than twenty years came back to Cambridge University Library in 2022, in a pink gift bag.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "charles darwin",
+      "tree of life",
+      "cambridge library",
+      "lost notebooks",
+      "i think",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "Who Returned Darwin's Lost Notebooks?",
+    "source": "creative/sleepy-c04-giftbag",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c12-moon",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-2",
+    "file": "shorts/sleepy-c12-moon.mp4",
+    "publish_after": "2027-01-06T19:30:00Z",
+    "link_title_contains": "Galileo: The Man Who Looked Up",
+    "title": "How Galileo Measured a Mountain on the Moon",
+    "description": "Points of light in the dark part of the Moon, a sunrise on Earth, and one triangle.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "galileo",
+      "moon mountains",
+      "telescope",
+      "astronomy history",
+      "sidereus nuncius",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "How Galileo Measured a Mountain on the Moon",
+    "source": "creative/sleepy-c12-moon",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c06-sixty",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-2",
+    "file": "shorts/sleepy-c06-sixty.mp4",
+    "publish_after": "2026-12-30T19:30:00Z",
+    "link_title_contains": "Beethoven: Music Out of Silence",
+    "title": "Beethoven Counted 60 Beans for Every Coffee",
+    "description": "A visitor to Beethoven's rooms remembered the exact number, and that the beans were often counted out one by one.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "beethoven",
+      "coffee",
+      "sixty beans",
+      "composer habits",
+      "classical music",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "Beethoven Counted 60 Beans for Every Coffee",
+    "source": "creative/sleepy-c06-sixty",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c05-scissors",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-2",
+    "file": "shorts/sleepy-c05-scissors.mp4",
+    "publish_after": "2027-01-01T19:30:00Z",
+    "link_title_contains": "Hans Christian Andersen: The Storyteller",
+    "title": "Andersen Cut Paper While Telling Stories",
+    "description": "Hans Christian Andersen folded, snipped and talked, and only at the end did he unfold what he had made.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "hans christian andersen",
+      "papercut",
+      "paper cutting art",
+      "fairy tales",
+      "storytelling",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "Andersen Cut Paper While Telling Stories",
+    "source": "creative/sleepy-c05-scissors",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c13-foursights",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-3",
+    "file": "shorts/sleepy-c13-foursights.mp4",
+    "publish_after": "2027-01-09T19:30:00Z",
+    "link_title_contains": "Shackleton's Endurance: Ice, Patience",
+    "title": "4 Glimpses of the Sun Saved Shackleton's Men",
+    "description": "April 1916: Frank Worsley steered a lifeboat 800 miles to South Georgia with only four good sights of the sun.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "shackleton",
+      "frank worsley",
+      "james caird",
+      "navigation",
+      "south georgia",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "4 Glimpses of the Sun Saved Shackleton's Men",
+    "source": "creative/sleepy-c13-foursights",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c11-hat",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-3",
+    "file": "shorts/sleepy-c11-hat.mp4",
+    "publish_after": "2026-12-31T19:30:00Z",
+    "link_title_contains": "Abraham Lincoln",
+    "title": "What Lincoln Kept Inside His Hat",
+    "description": "Letters, notes and private papers: the tall hat was also a filing cabinet.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "abraham lincoln",
+      "stovepipe hat",
+      "american history",
+      "lincoln facts",
+      "presidents",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "What Lincoln Kept Inside His Hat",
+    "source": "creative/sleepy-c11-hat",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c10-diary",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-3",
+    "file": "shorts/sleepy-c10-diary.mp4",
+    "publish_after": "2027-01-03T01:30:00Z",
+    "link_title_contains": "Queen Victoria",
+    "title": "Who Burned Queen Victoria's Diary?",
+    "description": "Victoria wrote for 69 years. Her daughter Beatrice copied the journals, left things out, and destroyed most of the originals.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "queen victoria",
+      "princess beatrice",
+      "royal diary",
+      "journals",
+      "british history",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "Who Burned Queen Victoria's Diary?",
+    "source": "creative/sleepy-c10-diary",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "sleepy-c03-mirror",
+    "channel": "sleepy",
+    "early": true,
+    "branch": "feed-shorts-creative-sleepy-3",
+    "file": "shorts/sleepy-c03-mirror.mp4",
+    "publish_after": "2027-01-04T01:30:00Z",
+    "link_title_contains": "Leonardo",
+    "title": "Can You Read Leonardo's Mirror Writing?",
+    "description": "Right to left, every letter backwards. The likely reason is much simpler than a secret code.\n\nWatch the full bedtime biography, told slowly and calmly: {LONG_URL}\n\nSubscribe and turn on the notification bell for new bedtime biographies.\n\nIllustrated and animated by us for this story. Narration is AI-generated; the story is based on historical sources.\n\n#History #SleepStory #Shorts",
+    "tags": [
+      "leonardo da vinci",
+      "mirror writing",
+      "left handed",
+      "notebooks",
+      "renaissance",
+      "biography",
+      "history facts",
+      "the sleepy biographer",
+      "sleep story"
+    ],
+    "hook": "Can You Read Leonardo's Mirror Writing?",
+    "source": "creative/sleepy-c03-mirror",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c01-twoboats",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-1",
+    "file": "shorts/lamplight-c01-twoboats.mp4",
+    "publish_after": "2026-12-29T01:30:00Z",
+    "link_title_contains": "Exodus: Moses and the Sea",
+    "title": "Two Boats in the Bible Share One Rare Word",
+    "description": "Noah's ark and the basket of baby Moses are both called a tevah in Hebrew, and nothing else in the Bible is.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "moses",
+      "noahs ark",
+      "tevah",
+      "hebrew word",
+      "exodus",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "Two Boats in the Bible Share One Rare Word",
+    "source": "creative/lamplight-c01-twoboats",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c04-stars",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-1",
+    "file": "shorts/lamplight-c04-stars.mp4",
+    "publish_after": "2026-12-29T19:30:00Z",
+    "link_title_contains": "Book of Genesis",
+    "title": "Count the Stars: The Night Abram Believed",
+    "description": "Genesis 15: an old man with no children is taken outside and told to look up.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "abraham",
+      "genesis 15",
+      "stars",
+      "promise",
+      "bible night",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "Count the Stars: The Night Abram Believed",
+    "source": "creative/lamplight-c04-stars",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c03-goliath",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-1",
+    "file": "shorts/lamplight-c03-goliath.mp4",
+    "publish_after": "2026-12-31T01:30:00Z",
+    "link_title_contains": "The Life of David",
+    "title": "How Tall Was Goliath? The Oldest Copies Disagree",
+    "description": "Six cubits and a span, or four? The Dead Sea Scrolls and the old Greek Bible give a smaller number than most Bibles.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "david and goliath",
+      "goliath height",
+      "dead sea scrolls",
+      "1 samuel 17",
+      "bible facts",
+      "bible stories",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "How Tall Was Goliath? The Oldest Copies Disagree",
+    "source": "creative/lamplight-c03-goliath",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c13-276",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-1",
+    "file": "shorts/lamplight-c13-276.mp4",
+    "publish_after": "2027-01-02T01:30:00Z",
+    "link_title_contains": "The Book of Acts for Sleep",
+    "title": "276 People on Paul's Ship. How Many Lived?",
+    "description": "Acts 27: fourteen nights of storm, one promise, and a number worth counting twice.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "apostle paul",
+      "acts 27",
+      "shipwreck",
+      "malta",
+      "book of acts",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "276 People on Paul's Ship. How Many Lived?",
+    "source": "creative/lamplight-c13-276",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c08-esther",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-1",
+    "file": "shorts/lamplight-c08-esther.mp4",
+    "publish_after": "2026-12-30T01:30:00Z",
+    "link_title_contains": "Ruth and Esther",
+    "title": "The Bible Book That Never Says God",
+    "description": "167 verses in Hebrew without His name, and a king who can't sleep on exactly the right night.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "esther",
+      "book of esther",
+      "mordecai",
+      "hidden god",
+      "bible facts",
+      "bible stories",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "The Bible Book That Never Says God",
+    "source": "creative/lamplight-c08-esther",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c09-elijah",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-2",
+    "file": "shorts/lamplight-c09-elijah.mp4",
+    "publish_after": "2026-12-30T19:30:00Z",
+    "link_title_contains": "Elijah and Elisha",
+    "title": "When Elijah Said \"Enough,\" God Let Him Sleep",
+    "description": "1 Kings 19: warm bread, a jar of water, and a second nap before the long road.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "elijah",
+      "1 kings 19",
+      "rest",
+      "broom tree",
+      "bible encouragement",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "When Elijah Said \"Enough,\" God Let Him Sleep",
+    "source": "creative/lamplight-c09-elijah",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c02-selah",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-2",
+    "file": "shorts/lamplight-c02-selah.mp4",
+    "publish_after": "2027-01-01T01:30:00Z",
+    "link_title_contains": "The Psalms for Sleep",
+    "title": "Selah: The Bible Word Nobody Can Translate",
+    "description": "It appears 71 times in the Psalms. Nobody knows for certain what it meant, but it still works.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "selah",
+      "psalms",
+      "hebrew word",
+      "psalm 46",
+      "breathe",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "Selah: The Bible Word Nobody Can Translate",
+    "source": "creative/lamplight-c02-selah",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c15-sand",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-2",
+    "file": "shorts/lamplight-c15-sand.mp4",
+    "publish_after": "2027-01-07T19:30:00Z",
+    "link_title_contains": "The Gospel of John for Sleep",
+    "title": "What Did Jesus Write in the Dust?",
+    "description": "John 8 shows Jesus writing on the ground, twice, and never says what it was. Some of the oldest copies don't include the scene.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "jesus writing",
+      "john 8",
+      "first stone",
+      "gospel of john",
+      "bible mystery",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "What Did Jesus Write in the Dust?",
+    "source": "creative/lamplight-c15-sand",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c11-temple",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-2",
+    "file": "shorts/lamplight-c11-temple.mp4",
+    "publish_after": "2027-01-02T19:30:00Z",
+    "link_title_contains": "Solomon for Sleep",
+    "title": "Solomon's Temple Was About as Big as a Tennis Court",
+    "description": "Sixty cubits by twenty, cedar and gold, and one dark room shaped like a cube (1 Kings 6 and 8).\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "solomons temple",
+      "holy of holies",
+      "1 kings 6",
+      "cubits",
+      "bible history",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "Solomon's Temple Was About as Big as a Tennis Court",
+    "source": "creative/lamplight-c11-temple",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c05-mustard",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-2",
+    "file": "shorts/lamplight-c05-mustard.mp4",
+    "publish_after": "2027-01-01T19:30:00Z",
+    "link_title_contains": "The Parables of Jesus for Sleep",
+    "title": "This Dot Grows Taller Than You: The Mustard Seed",
+    "description": "A seed of one to three millimetres, and a plant that can pass ten feet beside the Jordan.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "mustard seed",
+      "parables of jesus",
+      "kingdom of god",
+      "matthew 13",
+      "bible plants",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "This Dot Grows Taller Than You: The Mustard Seed",
+    "source": "creative/lamplight-c05-mustard",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c14-robe",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-3",
+    "file": "shorts/lamplight-c14-robe.mp4",
+    "publish_after": "2027-01-10T19:30:00Z",
+    "link_title_contains": "Fall Asleep to the Story of Samuel",
+    "title": "Hannah Had to Guess Her Son's Size Every Year",
+    "description": "1 Samuel 2:19: a little robe, made new each year for a boy who lived far from home.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "hannah",
+      "samuel",
+      "1 samuel 2",
+      "mothers in the bible",
+      "little robe",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "Hannah Had to Guess Her Son's Size Every Year",
+    "source": "creative/lamplight-c14-robe",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c06-coat",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-3",
+    "file": "shorts/lamplight-c06-coat.mp4",
+    "publish_after": "2027-01-03T01:30:00Z",
+    "link_title_contains": "Story of Joseph",
+    "title": "Joseph's Coat May Not Have Been Colorful",
+    "description": "The Hebrew is ketonet passim, and nobody is certain what passim means. One other person in the Bible wears one.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "joseph",
+      "coat of many colors",
+      "ketonet passim",
+      "genesis 37",
+      "hebrew bible",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "Joseph's Coat May Not Have Been Colorful",
+    "source": "creative/lamplight-c06-coat",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c10-swords",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-3",
+    "file": "shorts/lamplight-c10-swords.mp4",
+    "publish_after": "2027-01-04T01:30:00Z",
+    "link_title_contains": "Isaiah for Sleep",
+    "title": "The Bible Verse Outside the United Nations",
+    "description": "\"They will beat their swords into plowshares\" (Isaiah 2:4), and the bronze man given in 1959 whose hammer is still in the air.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "isaiah",
+      "swords into plowshares",
+      "united nations",
+      "peace",
+      "isaiah 2",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "The Bible Verse Outside the United Nations",
+    "source": "creative/lamplight-c10-swords",
+    "format": "anim-v3",
+    "done": false
+  },
+  {
+    "id": "lamplight-c07-daniel",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-3",
+    "file": "shorts/lamplight-c07-daniel.mp4",
+    "publish_after": "2026-12-31T19:30:00Z",
+    "link_title_contains": "Daniel in Babylon",
+    "title": "Daniel Was an Old Man in the Lions' Den",
+    "description": "Taken as a boy around 605 BC, thrown to the lions after 539. The famous scene is not about a young hero.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "daniel",
+      "lions den",
+      "babylon",
+      "daniel 6",
+      "bible facts",
+      "bible stories",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "Daniel Was an Old Man in the Lions' Den",
+    "source": "creative/lamplight-c07-daniel",
     "format": "anim-v3",
     "done": false
   }
