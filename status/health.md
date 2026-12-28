@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-28T06:03:17Z (28 Dec, 11:33 AM IST)
+checked: 2026-12-28T09:35:08Z (28 Dec, 3:05 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
@@ -12,7 +12,7 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - @Smalik_wc: 11 of 11 posted
 
 ## Facebook and Instagram, last 24 hours
-- Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 6 Instagram (1 of 1 planned reels); all first comments in
+- Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 6 Instagram (2 of 2 planned reels); all first comments in
 - Paycheck Truths: 2 Facebook (2 of 2 planned reels), 6 Instagram; all first comments in
 - Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
 - Creator Adda: 2 Facebook (2 of 2 planned reels), 4 Instagram; all first comments in
@@ -21,8 +21,8 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 - Lamplight Shorts: 31 Jan 2027
 - Sleepy Shorts: 24 Jan 2027
 - Laltain Kahaniyan: 16 Jan 2027
-- Lamplight Scripture long videos: 15 Feb 2027
-- The Sleepy Biographer long videos: 15 Feb 2027
+- Lamplight Scripture long videos: 09 Jan 2027
+- The Sleepy Biographer long videos: 09 Jan 2027
 
 ## Meta access
 - Facebook and Instagram access runs until 25 Mar 2027 (87 days)
