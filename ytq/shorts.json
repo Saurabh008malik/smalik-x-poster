@@ -5626,7 +5626,12 @@
     "hook": "Why Henry VIII's Clock Shows the Tide",
     "source": "creative/sleepy-c16-clock",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Henry VIII: The Golden Prince and His Six Queens | Biography for Sleep",
+    "long_url": "https://youtu.be/8qbB5kDFWkc",
+    "video_id": "Cu4l7dapyyI",
+    "uploaded_at": "2026-12-28T03:20:29+00:00",
+    "scheduled_for": "2027-01-03T19:30:00Z"
   },
   {
     "id": "lamplight-c16-ears",
@@ -5652,7 +5657,12 @@
     "hook": "Isaac Heard the Lie and Blessed Him Anyway",
     "source": "creative/lamplight-c16-ears",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Jacob for Sleep: The Ladder, the Wrestling and the Road Home | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/wFfLGCXLoDU",
+    "video_id": "yxxq5Wbpkw0",
+    "uploaded_at": "2026-12-28T03:20:23+00:00",
+    "scheduled_for": "2027-01-03T19:30:00Z"
   },
   {
     "id": "lamplight-c17-magi",
@@ -5683,7 +5693,7 @@
     "long_url": "https://youtu.be/qhyRXECr3XU",
     "video_id": "dXd1y-Jj9YM",
     "uploaded_at": "2026-12-28T03:14:04+00:00",
-    "scheduled_for": "2027-01-02T19:30:00Z"
+    "scheduled_for": "2027-01-28T19:30:00Z"
   },
   {
     "id": "lamplight-c18-babel",
@@ -5709,6 +5719,11 @@
     "hook": "The Tower of Babel Was Glued With Tar",
     "source": "creative/lamplight-c18-babel",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Fall Asleep to the Book of Genesis: Creation to Abraham | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/dPbUTW_jKpo",
+    "video_id": "ifeXrZams-E",
+    "uploaded_at": "2026-12-28T03:20:20+00:00",
+    "scheduled_for": "2027-01-02T19:30:00Z"
   }
 ]
