@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "audit | apply | unhide | stats"
+        description: "audit | apply | unhide | stats | check (last 24 hours)"
         default: "stats"
         type: string
       limit:

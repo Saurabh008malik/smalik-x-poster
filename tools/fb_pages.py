@@ -153,6 +153,18 @@ def stats():
     save(f"fb_views/{now:%Y-%m-%d-%H%M}.json", out)
 
 
+def check():
+    """Read only: the reels of the last 24 hours with their caption, views and comments -> status/fb_last_reels.json"""
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M")
+    out = {}
+    for k, (pid, tok) in pages().items():
+        r = get(f"{pid}/video_reels", tok, limit=10, fields="id,created_time,views,description,length,comments.limit(5){message,created_time,from}")
+        out[k] = [x for x in r.get("data", []) if x.get("created_time", "") >= since] if "data" in r else r
+        for x in out[k] if isinstance(out[k], list) else [r]:
+            print(k, json.dumps(x, ensure_ascii=False)[:900])
+    save("fb_last_reels.json", out)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:] or ["audit"]
-    {"audit": audit, "apply": lambda: apply(int(a[1]) if len(a) > 1 and a[1] else None), "unhide": unhide, "stats": stats}[a[0]]()
+    {"audit": audit, "apply": lambda: apply(int(a[1]) if len(a) > 1 and a[1] else None), "unhide": unhide, "stats": stats, "check": check}[a[0]]()

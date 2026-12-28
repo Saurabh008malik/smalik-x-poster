@@ -28,7 +28,7 @@ Use a different mix every time; never the same first scene twice in a row on a P
 | art | shows | extra fields |
 |---|---|---|
 | gully, maidan, terrace | street, open ground and roof cricket | `mood`: dawn, day, dusk, night |
-| stadium, sixer, crowd | night match, the ball in the air, fans | |
+| stadium, sixer, crowd | night match, the ball in the air, fans | crowd: `"flag":"india"` ONLY when India plays; without it the flags are plain |
 | stumps | bowled, bails flying | `mood` |
 | tvroom, radio | family at the TV, commentary on the radio | |
 | scoreboard | old board with one number | `big` (max 8 letters), `label` (max 28) |

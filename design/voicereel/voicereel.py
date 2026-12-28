@@ -60,6 +60,18 @@ def speak(text, voice, rate, mp3, js):
     raise RuntimeError("voice-over failed: " + err)
 
 
+def loudness(path):
+    """integrated loudness in LUFS"""
+    e = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af", "ebur128", "-vn", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
+
+
+def level(src, out, target):
+    """one fixed gain for the whole file, peaks held under -1.5 dB (a moving loudness filter made some lines louder than others)"""
+    gain = max(-20.0, min(25.0, target - loudness(src)))
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:level=disabled", "-ar", "44100", str(out)], check=True)
+
+
 def _say_tokens(say):
     return [w for w in say.split() if re.search(r"[^\W_]", w)]
 
@@ -151,11 +163,12 @@ def render(brand, card, out):
             mp3 = tmp / f"v{i}.mp3"
             dur, bounds = speak(say, voice, b["rate"], mp3, tmp / f"v{i}.json")
             spoken = min(dur, (bounds[-1][2] + .18) if bounds else dur)     # the voice file has silence at its end
-            voices.append((mp3, t + LEAD))
+            level(mp3, tmp / f"n{i}.wav", -17)     # every line equally loud
+            voices.append((tmp / f"n{i}.wav", t + LEAD))
             show = re.sub(r"\*", "", s.get("show") or say)
             caps += _caps(_timed_words(show, say, bounds, spoken), t + LEAD)
             d = LEAD + spoken + GAP
-            scenes.append({**{k: s[k] for k in ("art", "title", "big", "label", "rows", "mood", "tone", "from") if s.get(k)},
+            scenes.append({**{k: s[k] for k in ("art", "title", "big", "label", "rows", "mood", "tone", "from", "flag") if s.get(k)},
                            "t0": round(t, 3), "t1": round(t + d, 3), "hook": i == 0, "kind": "scene"})
             t += d
         end_t = t
@@ -172,8 +185,9 @@ def render(brand, card, out):
             raise RuntimeError("drawing failed: " + r.stderr[-500:])
         cuts = [dict(kind="cut", t0=s["t0"]) for s in scenes] + [dict(kind="cut", t0=end_t)]
         mix_audio(cuts, voices, t, v.get("music") or card.get("music") or "calm", tmp, tmp / "mix.wav")
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / "v.mp4"), "-i", str(tmp / "mix.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
-                        "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+        level(tmp / "mix.wav", tmp / "final.wav", -15)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / "v.mp4"), "-i", str(tmp / "final.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+                        "-ar", "44100", "-shortest", "-movflags", "+faststart", str(out)], check=True)
     print(f"voice reel ok: {out} ({t:.1f}s, voice {voice}). Look at every scene in {sheet}")
     return t
 
