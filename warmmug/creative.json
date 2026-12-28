@@ -193,7 +193,8 @@
    "comment": "🎆 Going out tonight, or happily staying in?\n\n☕ The full 32-minute mix is \"Fireplace Glow, Snow Outside\". Tap the video link just above the title ⬆️",
    "ready": true,
    "video_id": "e50HZsfNi_k",
-   "first_comment": "posted"
+   "first_comment": "posted",
+   "scheduled": true
   },
   {
    "id": "zoom",
