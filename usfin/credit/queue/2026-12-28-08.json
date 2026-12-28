@@ -1,0 +1,19 @@
+{
+  "caption": "A score is only as right as the data behind it. 🔍\n\nThe Equifax glitch is a reminder that errors happen. Read your reports, all three, and dispute anything that looks off.\n\nWhat's the last thing you found on a report?",
+  "first_comment": "Found anything strange on a report before?",
+  "sources": [
+    "https://fortune.com/2026/12/15/equifax-credit-score-settlement-who-qualifies-how-to-get-paid/",
+    "pattern: reassurance"
+  ],
+  "instagram": {
+    "first_comment": "Free weekly reports are worth using. @creditscoretruths"
+  },
+  "card": {
+    "kicker": "SCORE TRUTH",
+    "headline": "A score is only as <em>right</em> as its data",
+    "sub": "Read your reports, dispute what's wrong",
+    "theme": "gold"
+  },
+  "image": "2026-12-28-08.jpg",
+  "publish_at": "2026-12-28T18:00:00+00:00"
+}

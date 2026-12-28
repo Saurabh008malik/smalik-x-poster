@@ -1,0 +1,22 @@
+{
+  "caption": "$100 million. Up to $280 each. And the claim window closes tonight. 💳\n\nA 2022 Equifax coding error may have thrown some scores off for about three weeks, in some cases by more than 20 points. Equifax denies wrongdoing, but agreed to settle.\n\nA notice alone doesn't pay you. You have to file by Dec. 28 (payouts are estimates, and a judge still has to give final approval).\n\nDid a notice with a Claim ID land in your inbox or mailbox?",
+  "first_comment": "Filing is free. Use only the official settlement site from your notice, and never pay anyone a fee to file. Did you get a notice?",
+  "sources": [
+    "https://fortune.com/2026/12/15/equifax-credit-score-settlement-who-qualifies-how-to-get-paid/",
+    "https://finance.yahoo.com/economy/policy/articles/equifax-settlement-deadline-monday-claim-160000566.html",
+    "pattern: big number hook"
+  ],
+  "instagram": {
+    "first_comment": "Never pay a fee to file a claim. Follow @creditscoretruths for daily credit truths."
+  },
+  "card": {
+    "big": "$100M",
+    "kicker": "NEWS",
+    "headline": "Equifax's score-glitch fund closes <em>tonight</em>",
+    "sub": "Estimated $95 to $280 per valid claim",
+    "theme": "blue",
+    "source": "Source: Fortune"
+  },
+  "video": "2026-12-28-01.mp4",
+  "publish_at": "2026-12-28T15:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "caption": "Settlement claims are a favorite scam bait. ⚠️\n\nReal administrators never charge a fee to file. Use only the website printed on your official notice, and keep your Claim ID and PIN private.\n\nHave you ever been messaged about a payout you didn't expect?",
+  "first_comment": "What was the most convincing scam message you've seen?",
+  "sources": [
+    "https://finance.yahoo.com/economy/policy/articles/equifax-settlement-deadline-monday-claim-160000566.html",
+    "pattern: practical tip"
+  ],
+  "instagram": {
+    "first_comment": "Stay safe out there. @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT HABIT",
+    "headline": "Never pay a <em>fee</em> to file a settlement claim",
+    "sub": "Use only the site on your official notice",
+    "theme": "green"
+  },
+  "image": "2026-12-28-06.jpg",
+  "publish_at": "2026-12-28T16:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "caption": "Closing a card does not raise your score. 🚫\n\nmyFICO says it never recommends closing a card just to boost a score. Your limit leaves your total available credit, so utilization can go up.\n\nThe account's age usually keeps counting until the bureaus drop it, often around 10 years.\n\nWhat's the oldest card you still have open?",
+  "first_comment": "Oldest card you still keep open, and how old is it?",
+  "sources": [
+    "https://www.myfico.com/credit-education/faq/cards/impact-of-closing-credit-card-account",
+    "pattern: myth-buster"
+  ],
+  "instagram": {
+    "first_comment": "Check your own situation before closing anything. @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "Closing a card <em>won't</em> boost your score",
+    "sub": "myFICO never advises closing just to raise it",
+    "theme": "red"
+  },
+  "video": "2026-12-28-03.mp4",
+  "publish_at": "2026-12-28T18:00:00+00:00"
+}

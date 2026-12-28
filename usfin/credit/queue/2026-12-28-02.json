@@ -1,0 +1,22 @@
+{
+  "caption": "Medical debt and your credit report: what actually applies right now. 🏥\n\nA federal court in Texas threw out the CFPB's medical-debt reporting rule in July 2025, so there is no federal ban on it appearing.\n\nThe bureaus' own policies still skip paid medical collections and balances under $500, and some states have their own protections.\n\nDo you know which rules your state follows?",
+  "first_comment": "Which state are you in, and do you know if it limits medical debt on credit reports?",
+  "sources": [
+    "https://library.nclc.org/article/latest-keeping-medical-debt-out-credit-reports",
+    "https://coveredusa.org/en/blog/medical-debt-credit-report-2026",
+    "pattern: new test"
+  ],
+  "instagram": {
+    "first_comment": "State rules differ a lot. More credit truths at @creditscoretruths."
+  },
+  "card": {
+    "big": "2025",
+    "kicker": "NEWS",
+    "headline": "A court <em>vacated</em> the CFPB medical-debt rule",
+    "sub": "Bureau policies and some states still limit it",
+    "theme": "blue",
+    "source": "Source: E.D. Texas ruling, July 2025"
+  },
+  "image": "2026-12-28-02.jpg",
+  "publish_at": "2026-12-28T12:00:00+00:00"
+}

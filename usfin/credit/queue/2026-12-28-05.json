@@ -1,0 +1,20 @@
+{
+  "caption": "The math nobody says out loud. 💸\n\nAt the 19.77% average card APR, a $10,000 balance racks up about $165 in interest in one month. That is before you touch the principal.\n\nSend this to someone who only looks at the minimum.\n\nWhat would you do with an extra $165 a month?",
+  "first_comment": "Rough math: $10,000 x 19.77% / 12 = about $165 for one month. Your own APR will differ.",
+  "sources": [
+    "https://www.bankrate.com/credit-cards/advice/current-interest-rates/",
+    "pattern: the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Check the APR on your statement. @creditscoretruths"
+  },
+  "card": {
+    "big": "$165",
+    "kicker": "CARD TRAP",
+    "headline": "<em>$10,000</em> on a card costs $165 a month",
+    "sub": "At the 19.77% average APR, interest alone",
+    "theme": "red"
+  },
+  "video": "2026-12-28-05.mp4",
+  "publish_at": "2026-12-28T22:00:00+00:00"
+}
