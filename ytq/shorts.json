@@ -5595,7 +5595,12 @@
     "hook": "Jane Austen Edited Her Novel With Pins",
     "source": "creative/sleepy-c15-pins",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Jane Austen: A Quiet Life of Ink and Wit | Biography for Sleep",
+    "long_url": "https://youtu.be/eQZi258bW8s",
+    "video_id": "eX72kxg7dMI",
+    "uploaded_at": "2026-12-28T03:14:09+00:00",
+    "scheduled_for": "2027-01-02T19:30:00Z"
   },
   {
     "id": "sleepy-c16-clock",
@@ -5673,6 +5678,11 @@
     "hook": "How Many Wise Men? The Bible Never Says Three",
     "source": "creative/lamplight-c17-magi",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "The First Christmas: The Nativity Story from Luke and Matthew | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/qhyRXECr3XU",
+    "video_id": "dXd1y-Jj9YM",
+    "uploaded_at": "2026-12-28T03:14:04+00:00",
+    "scheduled_for": "2027-01-02T19:30:00Z"
   }
 ]
