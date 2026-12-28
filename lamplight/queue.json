@@ -430,7 +430,7 @@
     "id": "acts",
     "kind": "long",
     "publish_after": "2026-12-21T11:30:41Z",
-    "schedule_at": "2027-02-15T00:00:00Z",
+    "schedule_at": "2027-01-02T00:00:00Z",
     "parts_branch": "backup-lamplight-acts-b",
     "parts_dir": "lamplight_v14b",
     "sha256": "123e55788a9eb2d219ee92f80f21d3028bd25d64f515083b51b705d2fc9a5689",
@@ -475,7 +475,8 @@
     ],
     "video_id": "kjwBhqiLeU4",
     "url": "https://youtu.be/kjwBhqiLeU4",
-    "posted_at": "2026-12-28T04:25:54+00:00"
+    "posted_at": "2026-12-28T04:25:54+00:00",
+    "old_title": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome | Bible Stories for Sleep"
   },
   {
     "id": "john",
