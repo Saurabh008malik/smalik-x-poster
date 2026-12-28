@@ -5660,7 +5660,7 @@
     "early": true,
     "branch": "feed-shorts-creative-lamplight-4",
     "file": "shorts/lamplight-c17-magi.mp4",
-    "publish_after": "2027-01-02T19:30:00Z",
+    "publish_after": "2027-01-28T19:30:00Z",
     "link_title_contains": "The First Christmas",
     "title": "How Many Wise Men? The Bible Never Says Three",
     "description": "Matthew 2 names three gifts, not three men. Old paintings show two, or four, and one tradition says twelve.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
@@ -5684,5 +5684,31 @@
     "video_id": "dXd1y-Jj9YM",
     "uploaded_at": "2026-12-28T03:14:04+00:00",
     "scheduled_for": "2027-01-02T19:30:00Z"
+  },
+  {
+    "id": "lamplight-c18-babel",
+    "channel": "lamplight",
+    "early": true,
+    "branch": "feed-shorts-creative-lamplight-4",
+    "file": "shorts/lamplight-c18-babel.mp4",
+    "publish_after": "2027-01-02T19:30:00Z",
+    "link_title_contains": "Book of Genesis",
+    "title": "The Tower of Babel Was Glued With Tar",
+    "description": "Genesis 11: bricks, tar, one shared language, and a morning when nobody understood the word for brick.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "tags": [
+      "tower of babel",
+      "genesis 11",
+      "languages",
+      "babel",
+      "bible story",
+      "bible stories",
+      "bible facts",
+      "lamplight scripture",
+      "bible for sleep"
+    ],
+    "hook": "The Tower of Babel Was Glued With Tar",
+    "source": "creative/lamplight-c18-babel",
+    "format": "anim-v3",
+    "done": false
   }
 ]
