@@ -20,8 +20,10 @@ YouTube end card for a page end card, `test_story.py` pretend runs. Key: secret 
 Lamplight are the new animated Shorts of `creative/`, the same day as on YouTube. Each has its own `slot` in `src/creative.tsv`
 (`day|time`, New York). Trimmed Shorts stay in the queue: they fill a slot only when no creative one is there, and go on by
 themselves after the week. Missed creative ones go out first after that. The last spoken line ("just above this title") only fits
-YouTube, so `cuts.json` ends the video before it and `endcard.py` (hq) adds the page end card.
-**More creative Shorts:** add lines to `src/creative.tsv` and cut times, run `build_queue.py`. Warm Mug Radio has no Page or Instagram.
+YouTube, so `creative.py` ends the
+video before it, adds the page end card, and the finished files wait on `story-media-creative-*` branches (`src/creative_media.json`).
+**More creative Shorts:** lines in `src/creative.tsv`, cut times in `cuts.json`, run `creative.py`, push the files, list them in
+`creative_media.json`, run `build_queue.py`. Warm Mug Radio has no Page or Instagram.
 
 **New videos (whoever makes the next episode or long video):**
 1. English Shorts: keep them in the `feed-shorts-*` branch, add a line to `src/<channel>.tsv` and the cut time (pause after the

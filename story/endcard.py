@@ -7,7 +7,7 @@ hq (creative Shorts, 28 Dec 2026): keeps the source's frame rate and sharpness; 
 import pathlib
 import subprocess
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 FONTS = pathlib.Path(__file__).resolve().parent.parent / "design" / "fonts"
 W, H, CARD = 1080, 1920, 3.4
@@ -61,13 +61,14 @@ def make(src, cut, out, handle, story_title, outro, line="is on YouTube", hq=Fal
           f"[0:a]atrim=0:{cut},asetpts=PTS-STARTPTS,afade=t=out:st={cut - 0.25}:d=0.25,apad=whole_dur={total},"
           "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]")
     fps, enc = "24", ["-preset", "veryfast", "-crf", "22", "-maxrate", "7M", "-bufsize", "14M", "-g", "48"]
-    if hq:
-        fps, enc = "30", ["-preset", "fast", "-crf", "18", "-maxrate", "14M", "-bufsize", "28M", "-g", "60"]
-        vf = (f"[0:v]trim=0:{cut},setpts=PTS-STARTPTS,fps=30,tpad=stop_mode=clone:stop_duration={CARD},split[v][b0];"
-              f"[b0]trim={cut},scale=108:192,gblur=sigma=7,scale={W}:{H}:flags=bicubic,format=yuva420p,fade=t=in:st={cut}:d=0.5:alpha=1[b];"
-              f"[1:v]format=rgba,fade=t=in:st={cut}:d=0.5:alpha=1[c];[v][b]overlay=0:0:eof_action=pass[vb];[vb][c]overlay=0:0:format=auto,format=yuv420p[o];"
-              f"[0:a]atrim=0:{cut},asetpts=PTS-STARTPTS,afade=t=out:st={cut - 0.4}:d=0.4,apad=whole_dur={total},"
-              "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]")
+    if hq:   # one opaque picture (blurred last frame + text); a second video branch in the filter would need 4 GB of memory
+        last = png.with_name(png.stem + "_last.png")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(cut - 0.1), "-i", str(src), "-frames:v", "1", str(last)], check=True, timeout=120)
+        back = Image.open(last).convert("RGBA").resize((W, H)).filter(ImageFilter.GaussianBlur(70))
+        Image.alpha_composite(back, Image.open(png).convert("RGBA")).save(png)
+        last.unlink()
+        fps, enc = "30", ["-preset", "veryfast", "-crf", "17", "-maxrate", "14M", "-bufsize", "28M", "-g", "60"]
+        vf = vf.replace("fps=24", "fps=30").replace(f"st={cut - 0.25}:d=0.25", f"st={cut - 0.4}:d=0.4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-loop", "1", "-framerate", fps, "-t", str(total), "-i", str(png),
                     "-filter_complex", vf, "-map", "[o]", "-map", "[a]", "-t", str(total), "-c:v", "libx264", *enc,
                     "-c:a", "aac", "-b:a", "160k",

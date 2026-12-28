@@ -409,42 +409,27 @@
   }
  },
  {
-  "id": "sleepy-c12-moon",
+  "id": "sleepy-c07-prism",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-2",
-  "file": "shorts/sleepy-c12-moon.mp4",
-  "cut": 34.78,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Galileo: The Man Who Looked Up at the Stars",
-   "outro": "True stories for quiet nights",
-   "line": "comes to YouTube on January 6"
-  },
-  "hq": true,
+  "branch": "story-media-creative-1",
+  "file": "sleepy-c07-prism.mp4",
   "slot": "2026-12-28|16:00",
   "not_before": "2026-12-28T00:00:00Z",
-  "key": "How Galileo Measured a Mountain on the Moon",
+  "key": "The Rainbow Newton Found in a Beam of Light",
   "facebook": {
-   "caption": "𝗛𝗼𝘄 𝗚𝗮𝗹𝗶𝗹𝗲𝗼 𝗠𝗲𝗮𝘀𝘂𝗿𝗲𝗱 𝗮 𝗠𝗼𝘂𝗻𝘁𝗮𝗶𝗻 𝗼𝗻 𝘁𝗵𝗲 𝗠𝗼𝗼𝗻\n\nPoints of light in the dark part of the Moon, a sunrise on Earth, and one triangle. That was all he needed.\n\n🌙 The full story, told slowly for sleep, comes to YouTube on January 6: https://www.youtube.com/@TheSleepyBiographerHQ\nNarration is AI-generated. The story is based on historical sources.\n\n#Galileo #Astronomy #BedtimeStories #SleepStory",
-   "comment": "Have you ever looked at the Moon through a telescope? 👇\n\nFull story on YouTube from January 6: https://www.youtube.com/@TheSleepyBiographerHQ"
+   "caption": "𝗧𝗵𝗲 𝗥𝗮𝗶𝗻𝗯𝗼𝘄 𝗡𝗲𝘄𝘁𝗼𝗻 𝗙𝗼𝘂𝗻𝗱 𝗶𝗻 𝗮 𝗕𝗲𝗮𝗺 𝗼𝗳 𝗟𝗶𝗴𝗵𝘁\n\nTwo prisms, one dark room, and the test that showed the colours were in the light all along.\n\n🌙 The full bedtime biography is on YouTube: https://www.youtube.com/@TheSleepyBiographerHQ\nNarration is AI-generated. The story is based on historical sources.\n\n#IsaacNewton #ScienceHistory #BedtimeStories #SleepStory",
+   "comment": "When did you last see a real rainbow? 👇\n\nFull story on YouTube: https://youtu.be/j41bLLSmiTI"
   },
   "instagram": {
-   "caption": "𝗛𝗼𝘄 𝗚𝗮𝗹𝗶𝗹𝗲𝗼 𝗠𝗲𝗮𝘀𝘂𝗿𝗲𝗱 𝗮 𝗠𝗼𝘂𝗻𝘁𝗮𝗶𝗻 𝗼𝗻 𝘁𝗵𝗲 𝗠𝗼𝗼𝗻\n\nPoints of light in the dark part of the Moon, a sunrise on Earth, and one triangle. That was all he needed.\n\n🌙 The full story comes to YouTube on January 6: @TheSleepyBiographerHQ\nSave this one for tonight.\nNarration is AI-generated. The story is based on historical sources.\n\n#Galileo #Astronomy #BedtimeStories #SleepStory",
-   "comment": "Have you ever looked at the Moon through a telescope? 💬 The full story comes to our YouTube channel on January 6, @TheSleepyBiographerHQ"
+   "caption": "𝗧𝗵𝗲 𝗥𝗮𝗶𝗻𝗯𝗼𝘄 𝗡𝗲𝘄𝘁𝗼𝗻 𝗙𝗼𝘂𝗻𝗱 𝗶𝗻 𝗮 𝗕𝗲𝗮𝗺 𝗼𝗳 𝗟𝗶𝗴𝗵𝘁\n\nTwo prisms, one dark room, and the test that showed the colours were in the light all along.\n\n🌙 Full bedtime biography on YouTube: @TheSleepyBiographerHQ\nSave this one for tonight.\nNarration is AI-generated. The story is based on historical sources.\n\n#IsaacNewton #ScienceHistory #BedtimeStories #SleepStory",
+   "comment": "When did you last see a real rainbow? 💬 The full story is on our YouTube channel, @TheSleepyBiographerHQ"
   }
  },
  {
   "id": "sleepy-c01-bookdoor",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-1",
-  "file": "shorts/sleepy-c01-bookdoor.mp4",
-  "cut": 33.49,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Charles Dickens and the Story of A Christmas Carol",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-1",
+  "file": "sleepy-c01-bookdoor.mp4",
   "slot": "2026-12-28|20:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Charles Dickens Had a Secret Door Made of Fake Books",
@@ -460,15 +445,8 @@
  {
   "id": "sleepy-c04-giftbag",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-2",
-  "file": "shorts/sleepy-c04-giftbag.mp4",
-  "cut": 34.1,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Charles Darwin: The Quiet Voyage of a Curious Mind",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-1",
+  "file": "sleepy-c04-giftbag.mp4",
   "slot": "2026-12-29|16:00",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Who Returned Darwin's Lost Notebooks?",
@@ -484,15 +462,8 @@
  {
   "id": "sleepy-c02-ring",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-1",
-  "file": "shorts/sleepy-c02-ring.mp4",
-  "cut": 34.33,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Elizabeth I: From the Tower to the Throne",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-2",
+  "file": "sleepy-c02-ring.mp4",
   "slot": "2026-12-29|20:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "The Secret Portrait Inside Elizabeth I's Ring",
@@ -508,15 +479,8 @@
  {
   "id": "sleepy-c06-sixty",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-2",
-  "file": "shorts/sleepy-c06-sixty.mp4",
-  "cut": 30.07,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Beethoven: Music Out of Silence",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-2",
+  "file": "sleepy-c06-sixty.mp4",
   "slot": "2026-12-30|16:00",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Beethoven Counted 60 Beans for Every Coffee",
@@ -532,15 +496,8 @@
  {
   "id": "sleepy-c08-watch",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-2",
-  "file": "shorts/sleepy-c08-watch.mp4",
-  "cut": 33.32,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Marie Antoinette: The Last Queen of Versailles",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-2",
+  "file": "sleepy-c08-watch.mp4",
   "slot": "2026-12-30|20:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "The Watch Marie Antoinette Never Saw",
@@ -556,15 +513,8 @@
  {
   "id": "sleepy-c11-hat",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-3",
-  "file": "shorts/sleepy-c11-hat.mp4",
-  "cut": 28.76,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Abraham Lincoln: From Log Cabin to the White House",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-3",
+  "file": "sleepy-c11-hat.mp4",
   "slot": "2026-12-31|16:00",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "What Lincoln Kept Inside His Hat",
@@ -580,15 +530,8 @@
  {
   "id": "sleepy-c14-twobirthdays",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-1",
-  "file": "shorts/sleepy-c14-twobirthdays.mp4",
-  "cut": 33.9,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "George Washington: The Quiet Farmer Who Crossed the Delaware",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-3",
+  "file": "sleepy-c14-twobirthdays.mp4",
   "slot": "2026-12-31|20:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Why George Washington Had Two Birthdays",
@@ -604,15 +547,8 @@
  {
   "id": "sleepy-c05-scissors",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-2",
-  "file": "shorts/sleepy-c05-scissors.mp4",
-  "cut": 28.8,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Hans Christian Andersen: The Storyteller of Winter Tales",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-3",
+  "file": "sleepy-c05-scissors.mp4",
   "slot": "2027-01-01|16:00",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Andersen Cut Paper While Telling Stories",
@@ -628,15 +564,8 @@
  {
   "id": "sleepy-c03-mirror",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-3",
-  "file": "shorts/sleepy-c03-mirror.mp4",
-  "cut": 28.37,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Fall Asleep to the Life of Leonardo da Vinci",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-4",
+  "file": "sleepy-c03-mirror.mp4",
   "slot": "2027-01-01|20:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Can You Read Leonardo's Mirror Writing?",
@@ -650,41 +579,27 @@
   }
  },
  {
-  "id": "sleepy-c07-prism",
+  "id": "sleepy-c15-pins",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-1",
-  "file": "shorts/sleepy-c07-prism.mp4",
-  "cut": 33.48,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Fall Asleep to the Secret Life of Isaac Newton",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-4",
+  "file": "sleepy-c15-pins.mp4",
   "slot": "2027-01-02|16:00",
   "not_before": "2026-12-28T00:00:00Z",
-  "key": "The Rainbow Newton Found in a Beam of Light",
+  "key": "Jane Austen Edited Her Novel With Pins",
   "facebook": {
-   "caption": "𝗧𝗵𝗲 𝗥𝗮𝗶𝗻𝗯𝗼𝘄 𝗡𝗲𝘄𝘁𝗼𝗻 𝗙𝗼𝘂𝗻𝗱 𝗶𝗻 𝗮 𝗕𝗲𝗮𝗺 𝗼𝗳 𝗟𝗶𝗴𝗵𝘁\n\nTwo prisms, one dark room, and the test that showed the colours were in the light all along.\n\n🌙 The full bedtime biography is on YouTube: https://www.youtube.com/@TheSleepyBiographerHQ\nNarration is AI-generated. The story is based on historical sources.\n\n#IsaacNewton #ScienceHistory #BedtimeStories #SleepStory",
-   "comment": "When did you last see a real rainbow? 👇\n\nFull story on YouTube: https://youtu.be/j41bLLSmiTI"
+   "caption": "𝗝𝗮𝗻𝗲 𝗔𝘂𝘀𝘁𝗲𝗻 𝗘𝗱𝗶𝘁𝗲𝗱 𝗛𝗲𝗿 𝗡𝗼𝘃𝗲𝗹 𝗪𝗶𝘁𝗵 𝗣𝗶𝗻𝘀\n\nAround 1804 her pages were full, so new passages went on cut pieces of paper, pinned into the manuscript of The Watsons.\n\n🌙 The full bedtime biography is on YouTube: https://www.youtube.com/@TheSleepyBiographerHQ\nNarration is AI-generated. The story is based on historical sources.\n\n#JaneAusten #BookLovers #BedtimeStories #SleepStory",
+   "comment": "Which Jane Austen book do you go back to? 👇\n\nFull story on YouTube: https://youtu.be/eQZi258bW8s"
   },
   "instagram": {
-   "caption": "𝗧𝗵𝗲 𝗥𝗮𝗶𝗻𝗯𝗼𝘄 𝗡𝗲𝘄𝘁𝗼𝗻 𝗙𝗼𝘂𝗻𝗱 𝗶𝗻 𝗮 𝗕𝗲𝗮𝗺 𝗼𝗳 𝗟𝗶𝗴𝗵𝘁\n\nTwo prisms, one dark room, and the test that showed the colours were in the light all along.\n\n🌙 Full bedtime biography on YouTube: @TheSleepyBiographerHQ\nSave this one for tonight.\nNarration is AI-generated. The story is based on historical sources.\n\n#IsaacNewton #ScienceHistory #BedtimeStories #SleepStory",
-   "comment": "When did you last see a real rainbow? 💬 The full story is on our YouTube channel, @TheSleepyBiographerHQ"
+   "caption": "𝗝𝗮𝗻𝗲 𝗔𝘂𝘀𝘁𝗲𝗻 𝗘𝗱𝗶𝘁𝗲𝗱 𝗛𝗲𝗿 𝗡𝗼𝘃𝗲𝗹 𝗪𝗶𝘁𝗵 𝗣𝗶𝗻𝘀\n\nAround 1804 her pages were full, so new passages went on cut pieces of paper, pinned into the manuscript of The Watsons.\n\n🌙 Full bedtime biography on YouTube: @TheSleepyBiographerHQ\nSave this one for tonight.\nNarration is AI-generated. The story is based on historical sources.\n\n#JaneAusten #BookLovers #BedtimeStories #SleepStory",
+   "comment": "Which Jane Austen book do you go back to? 💬 The full story is on our YouTube channel, @TheSleepyBiographerHQ"
   }
  },
  {
   "id": "sleepy-c10-diary",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-3",
-  "file": "shorts/sleepy-c10-diary.mp4",
-  "cut": 32.75,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Queen Victoria: A Long Reign, a Quiet Heart",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-4",
+  "file": "sleepy-c10-diary.mp4",
   "slot": "2027-01-02|20:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Who Burned Queen Victoria's Diary?",
@@ -698,42 +613,27 @@
   }
  },
  {
-  "id": "sleepy-c13-foursights",
+  "id": "sleepy-c16-clock",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-3",
-  "file": "shorts/sleepy-c13-foursights.mp4",
-  "cut": 33.23,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Shackleton's Endurance: Ice, Patience and the Long Way Home",
-   "outro": "True stories for quiet nights",
-   "line": "comes to YouTube on January 9"
-  },
-  "hq": true,
+  "branch": "story-media-creative-5",
+  "file": "sleepy-c16-clock.mp4",
   "slot": "2027-01-03|16:00",
   "not_before": "2026-12-28T00:00:00Z",
-  "key": "4 Glimpses of the Sun Saved Shackleton's Men",
+  "key": "Why Henry VIII's Clock Shows the Tide",
   "facebook": {
-   "caption": "𝟰 𝗚𝗹𝗶𝗺𝗽𝘀𝗲𝘀 𝗼𝗳 𝘁𝗵𝗲 𝗦𝘂𝗻 𝗦𝗮𝘃𝗲𝗱 𝗦𝗵𝗮𝗰𝗸𝗹𝗲𝘁𝗼𝗻'𝘀 𝗠𝗲𝗻\n\nApril 1916. Frank Worsley steered a lifeboat 800 miles to South Georgia with only four good sights of the sun.\n\n🌙 The full story, told slowly for sleep, comes to YouTube on January 9: https://www.youtube.com/@TheSleepyBiographerHQ\nNarration is AI-generated. The story is based on historical sources.\n\n#Shackleton #Antarctica #BedtimeStories #SleepStory",
-   "comment": "Would you have got into that boat? 👇\n\nFull story on YouTube from January 9: https://www.youtube.com/@TheSleepyBiographerHQ"
+   "caption": "𝗪𝗵𝘆 𝗛𝗲𝗻𝗿𝘆 𝗩𝗜𝗜𝗜'𝘀 𝗖𝗹𝗼𝗰𝗸 𝗦𝗵𝗼𝘄𝘀 𝘁𝗵𝗲 𝗧𝗶𝗱𝗲\n\nThe Hampton Court clock of 1540: the hour, the month, the moon, the zodiac, and high water at London Bridge.\n\n🌙 The full bedtime biography is on YouTube: https://www.youtube.com/@TheSleepyBiographerHQ\nNarration is AI-generated. The story is based on historical sources.\n\n#HenryVIII #TudorHistory #BedtimeStories #SleepStory",
+   "comment": "Which would you check first, the hour or the tide? 👇\n\nFull story on YouTube: https://youtu.be/8qbB5kDFWkc"
   },
   "instagram": {
-   "caption": "𝟰 𝗚𝗹𝗶𝗺𝗽𝘀𝗲𝘀 𝗼𝗳 𝘁𝗵𝗲 𝗦𝘂𝗻 𝗦𝗮𝘃𝗲𝗱 𝗦𝗵𝗮𝗰𝗸𝗹𝗲𝘁𝗼𝗻'𝘀 𝗠𝗲𝗻\n\nApril 1916. Frank Worsley steered a lifeboat 800 miles to South Georgia with only four good sights of the sun.\n\n🌙 The full story comes to YouTube on January 9: @TheSleepyBiographerHQ\nSave this one for tonight.\nNarration is AI-generated. The story is based on historical sources.\n\n#Shackleton #Antarctica #BedtimeStories #SleepStory",
-   "comment": "Would you have got into that boat? 💬 The full story comes to our YouTube channel on January 9, @TheSleepyBiographerHQ"
+   "caption": "𝗪𝗵𝘆 𝗛𝗲𝗻𝗿𝘆 𝗩𝗜𝗜𝗜'𝘀 𝗖𝗹𝗼𝗰𝗸 𝗦𝗵𝗼𝘄𝘀 𝘁𝗵𝗲 𝗧𝗶𝗱𝗲\n\nThe Hampton Court clock of 1540: the hour, the month, the moon, the zodiac, and high water at London Bridge.\n\n🌙 Full bedtime biography on YouTube: @TheSleepyBiographerHQ\nSave this one for tonight.\nNarration is AI-generated. The story is based on historical sources.\n\n#HenryVIII #TudorHistory #BedtimeStories #SleepStory",
+   "comment": "Which would you check first, the hour or the tide? 💬 The full story is on our YouTube channel, @TheSleepyBiographerHQ"
   }
  },
  {
   "id": "sleepy-c09-overture",
   "channel": "sleepy",
-  "branch": "feed-shorts-creative-sleepy-1",
-  "file": "shorts/sleepy-c09-overture.mp4",
-  "cut": 35.18,
-  "card": {
-   "handle": "@TheSleepyBiographerHQ",
-   "story": "Mozart: The Boy Who Heard Music Everywhere",
-   "outro": "True stories for quiet nights"
-  },
-  "hq": true,
+  "branch": "story-media-creative-5",
+  "file": "sleepy-c09-overture.mp4",
   "slot": "2027-01-03|20:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Mozart Wrote This Overture the Night Before",
@@ -747,42 +647,61 @@
   }
  },
  {
-  "id": "lamplight-c15-sand",
-  "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-2",
-  "file": "shorts/lamplight-c15-sand.mp4",
-  "cut": 38.73,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World",
-   "outro": "Bible stories for a quiet night",
-   "line": "comes to YouTube on January 6"
-  },
-  "hq": true,
-  "slot": "2026-12-28|16:30",
+  "id": "sleepy-c13-foursights",
+  "channel": "sleepy",
+  "branch": "story-media-creative-5",
+  "file": "sleepy-c13-foursights.mp4",
+  "slot": "2027-01-09|16:00",
   "not_before": "2026-12-28T00:00:00Z",
-  "key": "What Did Jesus Write in the Dust?",
+  "key": "4 Glimpses of the Sun Saved Shackleton's Men",
   "facebook": {
-   "caption": "𝗪𝗵𝗮𝘁 𝗗𝗶𝗱 𝗝𝗲𝘀𝘂𝘀 𝗪𝗿𝗶𝘁𝗲 𝗶𝗻 𝘁𝗵𝗲 𝗗𝘂𝘀𝘁?\n\nJohn 8 shows Jesus writing on the ground, twice, and never says what it was. Some of the oldest copies don't include the scene.\n\n🕯️ The full story, told slowly for sleep, comes to YouTube on January 6: https://www.youtube.com/@LamplightScriptureHQ\nScripture: World English Bible. Narration is AI-generated.\n\n#GospelOfJohn #Jesus #BibleStories #BedtimePrayer",
-   "comment": "What do you think He wrote? 👇\n\nFull story on YouTube from January 6: https://www.youtube.com/@LamplightScriptureHQ"
+   "caption": "𝟰 𝗚𝗹𝗶𝗺𝗽𝘀𝗲𝘀 𝗼𝗳 𝘁𝗵𝗲 𝗦𝘂𝗻 𝗦𝗮𝘃𝗲𝗱 𝗦𝗵𝗮𝗰𝗸𝗹𝗲𝘁𝗼𝗻'𝘀 𝗠𝗲𝗻\n\nApril 1916. Frank Worsley steered a lifeboat 800 miles to South Georgia with only four good sights of the sun.\n\n🌙 The full bedtime biography is on YouTube: https://www.youtube.com/@TheSleepyBiographerHQ\nNarration is AI-generated. The story is based on historical sources.\n\n#Shackleton #Antarctica #BedtimeStories #SleepStory",
+   "comment": "Would you have got into that boat? 👇\n\nFull story on YouTube: https://youtu.be/7zHiJOKWQnk"
   },
   "instagram": {
-   "caption": "𝗪𝗵𝗮𝘁 𝗗𝗶𝗱 𝗝𝗲𝘀𝘂𝘀 𝗪𝗿𝗶𝘁𝗲 𝗶𝗻 𝘁𝗵𝗲 𝗗𝘂𝘀𝘁?\n\nJohn 8 shows Jesus writing on the ground, twice, and never says what it was. Some of the oldest copies don't include the scene.\n\n🕯️ The full story comes to YouTube on January 6: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#GospelOfJohn #Jesus #BibleStories #BedtimePrayer",
-   "comment": "What do you think He wrote? 💬 The full story comes to our YouTube channel on January 6, @LamplightScriptureHQ"
+   "caption": "𝟰 𝗚𝗹𝗶𝗺𝗽𝘀𝗲𝘀 𝗼𝗳 𝘁𝗵𝗲 𝗦𝘂𝗻 𝗦𝗮𝘃𝗲𝗱 𝗦𝗵𝗮𝗰𝗸𝗹𝗲𝘁𝗼𝗻'𝘀 𝗠𝗲𝗻\n\nApril 1916. Frank Worsley steered a lifeboat 800 miles to South Georgia with only four good sights of the sun.\n\n🌙 Full bedtime biography on YouTube: @TheSleepyBiographerHQ\nSave this one for tonight.\nNarration is AI-generated. The story is based on historical sources.\n\n#Shackleton #Antarctica #BedtimeStories #SleepStory",
+   "comment": "Would you have got into that boat? 💬 The full story is on our YouTube channel, @TheSleepyBiographerHQ"
+  }
+ },
+ {
+  "id": "sleepy-c12-moon",
+  "channel": "sleepy",
+  "branch": "story-media-creative-6",
+  "file": "sleepy-c12-moon.mp4",
+  "slot": "2027-01-10|16:00",
+  "not_before": "2026-12-28T00:00:00Z",
+  "key": "How Galileo Measured a Mountain on the Moon",
+  "facebook": {
+   "caption": "𝗛𝗼𝘄 𝗚𝗮𝗹𝗶𝗹𝗲𝗼 𝗠𝗲𝗮𝘀𝘂𝗿𝗲𝗱 𝗮 𝗠𝗼𝘂𝗻𝘁𝗮𝗶𝗻 𝗼𝗻 𝘁𝗵𝗲 𝗠𝗼𝗼𝗻\n\nPoints of light in the dark part of the Moon, a sunrise on Earth, and one triangle. That was all he needed.\n\n🌙 The full bedtime biography is on YouTube: https://www.youtube.com/@TheSleepyBiographerHQ\nNarration is AI-generated. The story is based on historical sources.\n\n#Galileo #Astronomy #BedtimeStories #SleepStory",
+   "comment": "Have you ever looked at the Moon through a telescope? 👇\n\nFull story on YouTube: https://youtu.be/VTprI35tpHI"
+  },
+  "instagram": {
+   "caption": "𝗛𝗼𝘄 𝗚𝗮𝗹𝗶𝗹𝗲𝗼 𝗠𝗲𝗮𝘀𝘂𝗿𝗲𝗱 𝗮 𝗠𝗼𝘂𝗻𝘁𝗮𝗶𝗻 𝗼𝗻 𝘁𝗵𝗲 𝗠𝗼𝗼𝗻\n\nPoints of light in the dark part of the Moon, a sunrise on Earth, and one triangle. That was all he needed.\n\n🌙 Full bedtime biography on YouTube: @TheSleepyBiographerHQ\nSave this one for tonight.\nNarration is AI-generated. The story is based on historical sources.\n\n#Galileo #Astronomy #BedtimeStories #SleepStory",
+   "comment": "Have you ever looked at the Moon through a telescope? 💬 The full story is on our YouTube channel, @TheSleepyBiographerHQ"
+  }
+ },
+ {
+  "id": "lamplight-c11-temple",
+  "channel": "lamplight",
+  "branch": "story-media-creative-1",
+  "file": "lamplight-c11-temple.mp4",
+  "slot": "2026-12-28|16:30",
+  "not_before": "2026-12-28T00:00:00Z",
+  "key": "Solomon's Temple Was About as Big as a Tennis Court",
+  "facebook": {
+   "caption": "𝗦𝗼𝗹𝗼𝗺𝗼𝗻'𝘀 𝗧𝗲𝗺𝗽𝗹𝗲 𝗪𝗮𝘀 𝗔𝗯𝗼𝘂𝘁 𝗮𝘀 𝗕𝗶𝗴 𝗮𝘀 𝗮 𝗧𝗲𝗻𝗻𝗶𝘀 𝗖𝗼𝘂𝗿𝘁\n\nSixty cubits by twenty, cedar and gold, and one dark room shaped like a cube. (1 Kings 6 and 8)\n\n🕯️ The full story, told slowly for sleep, is on YouTube: https://www.youtube.com/@LamplightScriptureHQ\nScripture: World English Bible. Narration is AI-generated.\n\n#Solomon #BibleHistory #BibleStories #BedtimePrayer",
+   "comment": "Did you picture it bigger? 👇\n\nFull story on YouTube: https://youtu.be/sZsh9Wq_Esw"
+  },
+  "instagram": {
+   "caption": "𝗦𝗼𝗹𝗼𝗺𝗼𝗻'𝘀 𝗧𝗲𝗺𝗽𝗹𝗲 𝗪𝗮𝘀 𝗔𝗯𝗼𝘂𝘁 𝗮𝘀 𝗕𝗶𝗴 𝗮𝘀 𝗮 𝗧𝗲𝗻𝗻𝗶𝘀 𝗖𝗼𝘂𝗿𝘁\n\nSixty cubits by twenty, cedar and gold, and one dark room shaped like a cube. (1 Kings 6 and 8)\n\n🕯️ Full story for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#Solomon #BibleHistory #BibleStories #BedtimePrayer",
+   "comment": "Did you picture it bigger? 💬 The full story is on our YouTube channel, @LamplightScriptureHQ"
   }
  },
  {
   "id": "lamplight-c01-twoboats",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-1",
-  "file": "shorts/lamplight-c01-twoboats.mp4",
-  "cut": 30.48,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "Exodus: Moses and the Sea",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-1",
+  "file": "lamplight-c01-twoboats.mp4",
   "slot": "2026-12-28|21:15",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Two Boats in the Bible Share One Rare Word",
@@ -798,15 +717,8 @@
  {
   "id": "lamplight-c04-stars",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-1",
-  "file": "shorts/lamplight-c04-stars.mp4",
-  "cut": 27.69,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "Fall Asleep to the Book of Genesis: Creation to Abraham",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-1",
+  "file": "lamplight-c04-stars.mp4",
   "slot": "2026-12-29|16:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Count the Stars: The Night Abram Believed",
@@ -822,15 +734,8 @@
  {
   "id": "lamplight-c08-esther",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-1",
-  "file": "shorts/lamplight-c08-esther.mp4",
-  "cut": 32.16,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "Ruth and Esther: Two Women of Quiet Courage",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-2",
+  "file": "lamplight-c08-esther.mp4",
   "slot": "2026-12-29|21:15",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "The Bible Book That Never Says God",
@@ -846,15 +751,8 @@
  {
   "id": "lamplight-c09-elijah",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-2",
-  "file": "shorts/lamplight-c09-elijah.mp4",
-  "cut": 36.2,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "Elijah and Elisha: Fire on the Mountain and a Still Small Voice",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-2",
+  "file": "lamplight-c09-elijah.mp4",
   "slot": "2026-12-30|16:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "When Elijah Said \"Enough,\" God Let Him Sleep",
@@ -870,15 +768,8 @@
  {
   "id": "lamplight-c03-goliath",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-1",
-  "file": "shorts/lamplight-c03-goliath.mp4",
-  "cut": 28.79,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "The Life of David: Shepherd, Poet and King",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-2",
+  "file": "lamplight-c03-goliath.mp4",
   "slot": "2026-12-30|21:15",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "How Tall Was Goliath? The Oldest Copies Disagree",
@@ -894,15 +785,8 @@
  {
   "id": "lamplight-c07-daniel",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-3",
-  "file": "shorts/lamplight-c07-daniel.mp4",
-  "cut": 32.37,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "Daniel in Babylon: The Furnace, the Wall and the Lions",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-3",
+  "file": "lamplight-c07-daniel.mp4",
   "slot": "2026-12-31|16:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Daniel Was an Old Man in the Lions' Den",
@@ -918,15 +802,8 @@
  {
   "id": "lamplight-c02-selah",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-2",
-  "file": "shorts/lamplight-c02-selah.mp4",
-  "cut": 29.95,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-3",
+  "file": "lamplight-c02-selah.mp4",
   "slot": "2026-12-31|21:15",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Selah: The Bible Word Nobody Can Translate",
@@ -942,15 +819,8 @@
  {
   "id": "lamplight-c05-mustard",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-2",
-  "file": "shorts/lamplight-c05-mustard.mp4",
-  "cut": 29.68,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-3",
+  "file": "lamplight-c05-mustard.mp4",
   "slot": "2027-01-01|16:30",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "This Dot Grows Taller Than You: The Mustard Seed",
@@ -966,15 +836,8 @@
  {
   "id": "lamplight-c10-swords",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-3",
-  "file": "shorts/lamplight-c10-swords.mp4",
-  "cut": 33.57,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "Isaiah for Sleep: Comfort, My People, and the Promise of Light",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-4",
+  "file": "lamplight-c10-swords.mp4",
   "slot": "2027-01-01|21:15",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "The Bible Verse Outside the United Nations",
@@ -988,41 +851,27 @@
   }
  },
  {
-  "id": "lamplight-c11-temple",
+  "id": "lamplight-c17-magi",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-2",
-  "file": "shorts/lamplight-c11-temple.mp4",
-  "cut": 30.51,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "Solomon for Sleep: Wisdom, the Temple and a Time for Everything",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-4",
+  "file": "lamplight-c17-magi.mp4",
   "slot": "2027-01-02|16:30",
   "not_before": "2026-12-28T00:00:00Z",
-  "key": "Solomon's Temple Was About as Big as a Tennis Court",
+  "key": "How Many Wise Men? The Bible Never Says Three",
   "facebook": {
-   "caption": "𝗦𝗼𝗹𝗼𝗺𝗼𝗻'𝘀 𝗧𝗲𝗺𝗽𝗹𝗲 𝗪𝗮𝘀 𝗔𝗯𝗼𝘂𝘁 𝗮𝘀 𝗕𝗶𝗴 𝗮𝘀 𝗮 𝗧𝗲𝗻𝗻𝗶𝘀 𝗖𝗼𝘂𝗿𝘁\n\nSixty cubits by twenty, cedar and gold, and one dark room shaped like a cube. (1 Kings 6 and 8)\n\n🕯️ The full story, told slowly for sleep, is on YouTube: https://www.youtube.com/@LamplightScriptureHQ\nScripture: World English Bible. Narration is AI-generated.\n\n#Solomon #BibleHistory #BibleStories #BedtimePrayer",
-   "comment": "Did you picture it bigger? 👇\n\nFull story on YouTube: https://youtu.be/sZsh9Wq_Esw"
+   "caption": "𝗛𝗼𝘄 𝗠𝗮𝗻𝘆 𝗪𝗶𝘀𝗲 𝗠𝗲𝗻? 𝗧𝗵𝗲 𝗕𝗶𝗯𝗹𝗲 𝗡𝗲𝘃𝗲𝗿 𝗦𝗮𝘆𝘀 𝗧𝗵𝗿𝗲𝗲\n\nMatthew 2 names three gifts, not three men. Old paintings show two, or four, and one tradition says twelve.\n\n🕯️ The full story, told slowly for sleep, is on YouTube: https://www.youtube.com/@LamplightScriptureHQ\nScripture: World English Bible. Narration is AI-generated.\n\n#Epiphany #WiseMen #BibleStories #BedtimePrayer",
+   "comment": "How many have you always pictured? 👇\n\nFull story on YouTube: https://youtu.be/qhyRXECr3XU"
   },
   "instagram": {
-   "caption": "𝗦𝗼𝗹𝗼𝗺𝗼𝗻'𝘀 𝗧𝗲𝗺𝗽𝗹𝗲 𝗪𝗮𝘀 𝗔𝗯𝗼𝘂𝘁 𝗮𝘀 𝗕𝗶𝗴 𝗮𝘀 𝗮 𝗧𝗲𝗻𝗻𝗶𝘀 𝗖𝗼𝘂𝗿𝘁\n\nSixty cubits by twenty, cedar and gold, and one dark room shaped like a cube. (1 Kings 6 and 8)\n\n🕯️ Full story for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#Solomon #BibleHistory #BibleStories #BedtimePrayer",
-   "comment": "Did you picture it bigger? 💬 The full story is on our YouTube channel, @LamplightScriptureHQ"
+   "caption": "𝗛𝗼𝘄 𝗠𝗮𝗻𝘆 𝗪𝗶𝘀𝗲 𝗠𝗲𝗻? 𝗧𝗵𝗲 𝗕𝗶𝗯𝗹𝗲 𝗡𝗲𝘃𝗲𝗿 𝗦𝗮𝘆𝘀 𝗧𝗵𝗿𝗲𝗲\n\nMatthew 2 names three gifts, not three men. Old paintings show two, or four, and one tradition says twelve.\n\n🕯️ Full story for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#Epiphany #WiseMen #BibleStories #BedtimePrayer",
+   "comment": "How many have you always pictured? 💬 The full story is on our YouTube channel, @LamplightScriptureHQ"
   }
  },
  {
   "id": "lamplight-c06-coat",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-3",
-  "file": "shorts/lamplight-c06-coat.mp4",
-  "cut": 34.75,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "The Story of Joseph: Fall Asleep to the Whole Story",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-4",
+  "file": "lamplight-c06-coat.mp4",
   "slot": "2027-01-02|21:15",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "Joseph's Coat May Not Have Been Colorful",
@@ -1036,42 +885,27 @@
   }
  },
  {
-  "id": "lamplight-c14-robe",
+  "id": "lamplight-c16-ears",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-3",
-  "file": "shorts/lamplight-c14-robe.mp4",
-  "cut": 33.22,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night",
-   "outro": "Bible stories for a quiet night",
-   "line": "comes to YouTube on January 9"
-  },
-  "hq": true,
+  "branch": "story-media-creative-5",
+  "file": "lamplight-c16-ears.mp4",
   "slot": "2027-01-03|16:30",
   "not_before": "2026-12-28T00:00:00Z",
-  "key": "Hannah Had to Guess Her Son's Size Every Year",
+  "key": "Isaac Heard the Lie and Blessed Him Anyway",
   "facebook": {
-   "caption": "𝗛𝗮𝗻𝗻𝗮𝗵 𝗛𝗮𝗱 𝘁𝗼 𝗚𝘂𝗲𝘀𝘀 𝗛𝗲𝗿 𝗦𝗼𝗻'𝘀 𝗦𝗶𝘇𝗲 𝗘𝘃𝗲𝗿𝘆 𝗬𝗲𝗮𝗿\n\n1 Samuel 2:19: a little robe, made new each year for a boy who lived far from home.\n\n🕯️ The full story, told slowly for sleep, comes to YouTube on January 9: https://www.youtube.com/@LamplightScriptureHQ\nScripture: World English Bible. Narration is AI-generated.\n\n#Hannah #Samuel #BibleStories #BedtimePrayer",
-   "comment": "Who made something by hand for you? 👇\n\nFull story on YouTube from January 9: https://www.youtube.com/@LamplightScriptureHQ"
+   "caption": "𝗜𝘀𝗮𝗮𝗰 𝗛𝗲𝗮𝗿𝗱 𝘁𝗵𝗲 𝗟𝗶𝗲 𝗮𝗻𝗱 𝗕𝗹𝗲𝘀𝘀𝗲𝗱 𝗛𝗶𝗺 𝗔𝗻𝘆𝘄𝗮𝘆\n\nGenesis 27: touch, taste and smell were fooled. Only his ears knew.\n\n🕯️ The full story, told slowly for sleep, is on YouTube: https://www.youtube.com/@LamplightScriptureHQ\nScripture: World English Bible. Narration is AI-generated.\n\n#Isaac #Genesis #BibleStories #BedtimePrayer",
+   "comment": "Do you think Isaac knew? 👇\n\nFull story on YouTube: https://youtu.be/wFfLGCXLoDU"
   },
   "instagram": {
-   "caption": "𝗛𝗮𝗻𝗻𝗮𝗵 𝗛𝗮𝗱 𝘁𝗼 𝗚𝘂𝗲𝘀𝘀 𝗛𝗲𝗿 𝗦𝗼𝗻'𝘀 𝗦𝗶𝘇𝗲 𝗘𝘃𝗲𝗿𝘆 𝗬𝗲𝗮𝗿\n\n1 Samuel 2:19: a little robe, made new each year for a boy who lived far from home.\n\n🕯️ The full story comes to YouTube on January 9: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#Hannah #Samuel #BibleStories #BedtimePrayer",
-   "comment": "Who made something by hand for you? 💬 The full story comes to our YouTube channel on January 9, @LamplightScriptureHQ"
+   "caption": "𝗜𝘀𝗮𝗮𝗰 𝗛𝗲𝗮𝗿𝗱 𝘁𝗵𝗲 𝗟𝗶𝗲 𝗮𝗻𝗱 𝗕𝗹𝗲𝘀𝘀𝗲𝗱 𝗛𝗶𝗺 𝗔𝗻𝘆𝘄𝗮𝘆\n\nGenesis 27: touch, taste and smell were fooled. Only his ears knew.\n\n🕯️ Full story for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#Isaac #Genesis #BibleStories #BedtimePrayer",
+   "comment": "Do you think Isaac knew? 💬 The full story is on our YouTube channel, @LamplightScriptureHQ"
   }
  },
  {
   "id": "lamplight-c13-276",
   "channel": "lamplight",
-  "branch": "feed-shorts-creative-lamplight-1",
-  "file": "shorts/lamplight-c13-276.mp4",
-  "cut": 32.64,
-  "card": {
-   "handle": "@LamplightScriptureHQ",
-   "story": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome",
-   "outro": "Bible stories for a quiet night"
-  },
-  "hq": true,
+  "branch": "story-media-creative-5",
+  "file": "lamplight-c13-276.mp4",
   "slot": "2027-01-03|21:15",
   "not_before": "2026-12-28T00:00:00Z",
   "key": "276 People on Paul's Ship. How Many Lived?",
@@ -1082,6 +916,40 @@
   "instagram": {
    "caption": "𝟮𝟳𝟲 𝗣𝗲𝗼𝗽𝗹𝗲 𝗼𝗻 𝗣𝗮𝘂𝗹'𝘀 𝗦𝗵𝗶𝗽. 𝗛𝗼𝘄 𝗠𝗮𝗻𝘆 𝗟𝗶𝘃𝗲𝗱?\n\nActs 27: fourteen nights of storm, one promise, and a number worth counting twice.\n\n🕯️ Full story for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#ApostlePaul #BookOfActs #BibleStories #BedtimePrayer",
    "comment": "Would you have held on to a plank or swum for it? 💬 The full story is on our YouTube channel, @LamplightScriptureHQ"
+  }
+ },
+ {
+  "id": "lamplight-c15-sand",
+  "channel": "lamplight",
+  "branch": "story-media-creative-5",
+  "file": "lamplight-c15-sand.mp4",
+  "slot": "2027-01-09|16:30",
+  "not_before": "2026-12-28T00:00:00Z",
+  "key": "What Did Jesus Write in the Dust?",
+  "facebook": {
+   "caption": "𝗪𝗵𝗮𝘁 𝗗𝗶𝗱 𝗝𝗲𝘀𝘂𝘀 𝗪𝗿𝗶𝘁𝗲 𝗶𝗻 𝘁𝗵𝗲 𝗗𝘂𝘀𝘁?\n\nJohn 8 shows Jesus writing on the ground, twice, and never says what it was. Some of the oldest copies don't include the scene.\n\n🕯️ The full story, told slowly for sleep, is on YouTube: https://www.youtube.com/@LamplightScriptureHQ\nScripture: World English Bible. Narration is AI-generated.\n\n#GospelOfJohn #Jesus #BibleStories #BedtimePrayer",
+   "comment": "What do you think He wrote? 👇\n\nFull story on YouTube: https://youtu.be/fbGH7mIbtM0"
+  },
+  "instagram": {
+   "caption": "𝗪𝗵𝗮𝘁 𝗗𝗶𝗱 𝗝𝗲𝘀𝘂𝘀 𝗪𝗿𝗶𝘁𝗲 𝗶𝗻 𝘁𝗵𝗲 𝗗𝘂𝘀𝘁?\n\nJohn 8 shows Jesus writing on the ground, twice, and never says what it was. Some of the oldest copies don't include the scene.\n\n🕯️ Full story for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#GospelOfJohn #Jesus #BibleStories #BedtimePrayer",
+   "comment": "What do you think He wrote? 💬 The full story is on our YouTube channel, @LamplightScriptureHQ"
+  }
+ },
+ {
+  "id": "lamplight-c14-robe",
+  "channel": "lamplight",
+  "branch": "story-media-creative-6",
+  "file": "lamplight-c14-robe.mp4",
+  "slot": "2027-01-10|16:30",
+  "not_before": "2026-12-28T00:00:00Z",
+  "key": "Hannah Had to Guess Her Son's Size Every Year",
+  "facebook": {
+   "caption": "𝗛𝗮𝗻𝗻𝗮𝗵 𝗛𝗮𝗱 𝘁𝗼 𝗚𝘂𝗲𝘀𝘀 𝗛𝗲𝗿 𝗦𝗼𝗻'𝘀 𝗦𝗶𝘇𝗲 𝗘𝘃𝗲𝗿𝘆 𝗬𝗲𝗮𝗿\n\n1 Samuel 2:19: a little robe, made new each year for a boy who lived far from home.\n\n🕯️ The full story, told slowly for sleep, is on YouTube: https://www.youtube.com/@LamplightScriptureHQ\nScripture: World English Bible. Narration is AI-generated.\n\n#Hannah #Samuel #BibleStories #BedtimePrayer",
+   "comment": "Who made something by hand for you? 👇\n\nFull story on YouTube: https://youtu.be/KOrz1B5pXMI"
+  },
+  "instagram": {
+   "caption": "𝗛𝗮𝗻𝗻𝗮𝗵 𝗛𝗮𝗱 𝘁𝗼 𝗚𝘂𝗲𝘀𝘀 𝗛𝗲𝗿 𝗦𝗼𝗻'𝘀 𝗦𝗶𝘇𝗲 𝗘𝘃𝗲𝗿𝘆 𝗬𝗲𝗮𝗿\n\n1 Samuel 2:19: a little robe, made new each year for a boy who lived far from home.\n\n🕯️ Full story for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.\nScripture: World English Bible. Narration is AI-generated.\n\n#Hannah #Samuel #BibleStories #BedtimePrayer",
+   "comment": "Who made something by hand for you? 💬 The full story is on our YouTube channel, @LamplightScriptureHQ"
   }
  },
  {

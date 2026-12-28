@@ -92,10 +92,10 @@ def english(chan, shorts, longs, cuts):
     return mixed(chan, out)
 
 
-def creative(shorts, cuts):
+def creative(shorts):
     """The new animated Shorts (his ask, 28 Dec 2026): each has its own slot, the same day as on YouTube. Trimmed ones wait.
     src/creative.tsv: id, slot, text, question, tags, day the long video comes out (only when it is not public yet)"""
-    out = []
+    out, media = [], load("src/creative_media.json", {})
     for fid, slot, body, ask, tags, soon in table("creative"):
         chan = fid.split("-")[0]
         c, s = CHAN[chan], shorts[fid]
@@ -107,10 +107,8 @@ def creative(shorts, cuts):
             fb = f"{icon} The full story, told slowly for sleep, comes to YouTube on {soon}: {yt}"
             ig = f"{icon} The full story comes to YouTube on {soon}: {c['handle']}\nSave this one for tonight."
         out.append({
-            "id": fid, "channel": chan, "branch": s["branch"], "file": s["file"], "cut": cuts[pathlib.Path(s["file"]).name],
-            "card": {"handle": c["handle"], "story": s["long_title"].split("|")[0].strip(), "outro": c["outro"],
-                     **({"line": f"comes to YouTube on {soon}"} if soon else {})},
-            "hq": True, "slot": slot, "not_before": "2026-12-28T00:00:00Z", "key": s["title"],
+            "id": fid, "channel": chan, "branch": media.get(fid), "file": f"{fid}.mp4",   # finished files, made by creative.py
+            "slot": slot, "not_before": "2026-12-28T00:00:00Z", "key": s["title"],
             "facebook": {"caption": f"{bold(s['title'])}\n\n{body}\n\n{fb}\n{c['ai']}\n\n{base}",
                          "comment": f"{ask} 👇\n\n" + (f"Full story on YouTube from {soon}: {yt}" if soon else f"Full story on YouTube: {s['long_url']}")},
             "instagram": {"caption": f"{bold(s['title'])}\n\n{body}\n\n{ig}\n{c['ai']}\n\n{base}",
@@ -159,7 +157,7 @@ def main():
     cuts = load("src/cuts.json")
     q = laltain({v["id"]: v for v in j("laltain/queue.json")})
     longs = {chan: [v for v in j(f"{chan}/queue.json") if v["kind"] == "long"] for chan in ("sleepy", "lamplight")}
-    q += creative(shorts, cuts)
+    q += creative(shorts)
     for chan in longs:
         q += english(chan, shorts, longs[chan], cuts)
     ids, keys = [i["id"] for i in q], [(i["channel"], i["key"]) for i in q]
