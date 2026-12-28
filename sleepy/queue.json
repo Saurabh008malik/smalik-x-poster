@@ -406,12 +406,15 @@
     ],
     "playlist": "Kings & Queens for Sleep",
     "category": "27",
-    "done": false,
+    "done": true,
     "promo_desc": true,
     "replaces": "8qbB5kDFWkc",
     "replaced_note": "28 Dec 2026: claimed picture changed",
     "slot": "2026-12-30T00:00:00Z",
-    "attempts": 0
+    "attempts": 0,
+    "video_id": "DCXDMiubPWA",
+    "url": "https://youtu.be/DCXDMiubPWA",
+    "posted_at": "2026-12-28T04:20:56+00:00"
   },
   {
     "id": "mozart",
