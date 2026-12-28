@@ -73,7 +73,8 @@
    "comment": "📻 What should we have tried next?\n\n☕ The full 34-minute mix is \"Snowed In, Warm Inside\". Tap the video link just above the title ⬆️",
    "ready": true,
    "video_id": "ylEueXQOa4k",
-   "first_comment": "posted"
+   "first_comment": "posted",
+   "scheduled": true
   },
   {
    "id": "spoon",
