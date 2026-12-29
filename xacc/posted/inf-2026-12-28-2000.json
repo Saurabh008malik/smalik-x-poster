@@ -1,0 +1,16 @@
+{
+ "text": "Today in AI, Dec 28:\n1. AI chip export bill: Trump won't sign it, so it becomes law without him\n2. OpenAI Codex Cloud: live iPhone app previews for Plus, Pro, Business\n3. Wyoming: cyber emergency after attacks officials call AI-assisted",
+ "image": "inf-2026-12-28-2000.png",
+ "created_at": "2026-12-29T01:04:52+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+  "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2137716478254231644",
+ "posted_at": "2026-12-29T01:05:04.373823+00:00",
+ "confirmed_live": true
+}
