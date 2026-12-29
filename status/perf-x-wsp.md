@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-28T19:26:00.774831+00:00 -->
-# X performance - wsp (last 28 days, 68 posts, each read once at 2 days old)
+<!-- generated_at: 2026-12-29T22:26:08.192034+00:00 -->
+# X performance - wsp (last 28 days, 70 posts, each read once at 2 days old)
 
 Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -20,28 +20,28 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗚𝗢𝗟𝗗: Spot gold was down 1.1% at $3,655 an ounce Friday, heading for a...
 
 ## By format (average impressions / interactions per post)
-- other news / text: 62 posts, 2 imp, 0.0 interactions
+- other news / text: 64 posts, 2 imp, 0.0 interactions
 - weekly recap: 2 posts, 2 imp, 0.0 interactions
 - question / poll: 3 posts, 1 imp, 0.0 interactions
 - news with → bullets: 1 posts, 1 imp, 0.0 interactions
-- with card image: 62 posts, 2 imp, 0.0 interactions
-- video: 1 posts, 1 imp, 0.0 interactions
+- video: 2 posts, 2 imp, 0.0 interactions
+- with card image: 63 posts, 2 imp, 0.0 interactions
 - text only: 5 posts, 1 imp, 0.0 interactions
 - one stock symbol: 11 posts, 6.5 imp, 0.0 interactions
-- no stock symbol: 57 posts, 1.3 imp, 0.0 interactions
-- card or text, old rules: 67 posts, 2.2 imp, 0.0 interactions
-- video (trial since 26 Dec): 1 posts, 1.0 imp, 0.0 interactions
+- no stock symbol: 59 posts, 1.4 imp, 0.0 interactions
+- video (trial since 26 Dec): 2 posts, 2.5 imp, 0.0 interactions
+- card or text, old rules: 68 posts, 2.2 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
 - 15:00: 8 posts, 5 imp, 0.0 interactions
 - 07:00: 7 posts, 3 imp, 0.0 interactions
-- 17:00: 4 posts, 3 imp, 0.0 interactions
+- 17:00: 5 posts, 3 imp, 0.0 interactions
 - 22:00: 4 posts, 2 imp, 0.0 interactions
 - 09:00: 5 posts, 2 imp, 0.0 interactions
 - 14:00: 1 posts, 2 imp, 0.0 interactions
 - 13:00: 3 posts, 2 imp, 0.0 interactions
+- 10:00: 10 posts, 2 imp, 0.0 interactions
 - 21:00: 4 posts, 2 imp, 0.0 interactions
-- 10:00: 9 posts, 2 imp, 0.0 interactions
 - 19:00: 5 posts, 1 imp, 0.0 interactions
 - 18:00: 4 posts, 1 imp, 0.0 interactions
 - 12:00: 4 posts, 1 imp, 0.0 interactions
