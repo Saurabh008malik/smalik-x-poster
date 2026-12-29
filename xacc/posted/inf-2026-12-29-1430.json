@@ -1,0 +1,15 @@
+{
+ "text": "Google ($GOOGL) doubles Gemini 3.8 Flash API prices on Jan 1\n→ Input $0.75 → $1.50, output $3.75 → $7.50 per 1M tokens\n→ Same for 3.6 Flash; 3.8 Flash TTS models double too\n→ Free tier stays free, per Google's pricing page",
+ "image": "inf-2026-12-29-1430.png",
+ "created_at": "2026-12-29T19:34:45+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://aistudio.google.com/docs/pricing",
+  "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2137995789439844707",
+ "posted_at": "2026-12-29T19:34:57.295285+00:00",
+ "confirmed_live": true
+}
