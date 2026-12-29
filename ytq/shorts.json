@@ -4730,12 +4730,14 @@
     "hook": "Charles Dickens Had a Secret Door Made of Fake Books",
     "source": "creative/sleepy-c01-bookdoor",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Charles Dickens and the Story of A Christmas Carol | Biography for Sleep",
     "long_url": "https://youtu.be/vxKCRzAq-A0",
     "video_id": "8oU1KmdrMQg",
     "uploaded_at": "2026-12-28T02:51:29+00:00",
-    "scheduled_for": "2026-12-29T01:30:00Z"
+    "scheduled_for": "2026-12-29T01:30:00Z",
+    "posted_at": "2026-12-29T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c14-twobirthdays",
@@ -5166,12 +5168,14 @@
     "hook": "Two Boats in the Bible Share One Rare Word",
     "source": "creative/lamplight-c01-twoboats",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Exodus: Moses and the Sea | Fall Asleep to the Whole Story | Bible Stories for Sleep",
     "long_url": "https://youtu.be/1oOxYrNFf9A",
     "video_id": "UBzCN2zVT4Y",
     "uploaded_at": "2026-12-28T02:51:04+00:00",
-    "scheduled_for": "2026-12-29T01:30:00Z"
+    "scheduled_for": "2026-12-29T01:30:00Z",
+    "posted_at": "2026-12-29T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c04-stars",
