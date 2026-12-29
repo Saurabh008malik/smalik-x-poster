@@ -1,0 +1,16 @@
+{
+ "text": "𝗬𝗜𝗘𝗟𝗗𝗦: The 10-year Treasury yield is 5.04%, up from 4.19% on Jan. 2. The 2-year is 4.85%, from 3.47%.\n\nThe 2-year rose faster, so the gap narrowed.\n\nFed minutes: Wed, 2 p.m. ET. January hike odds: 82% (CME FedWatch, via Yahoo).",
+ "image": "wsp-2026-12-29-0830.png",
+ "video": "wsp-2026-12-29-0830.mp4",
+ "created_at": "2026-12-29T13:35:33+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "sources": [
+  "https://fred.stlouisfed.org/series/DGS10",
+  "https://fred.stlouisfed.org/series/DGS2",
+  "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2137905424166797633",
+ "posted_at": "2026-12-29T13:35:52.517608+00:00",
+ "confirmed_live": true
+}
