@@ -1,0 +1,15 @@
+{
+ "text": "$NVDA falls about 3% in extended trading Monday as the China chip export bill weighs on chip stocks, per CNBC.\n\nMicron -3.7%, AMD -3%, Broadcom -1.3%.\nTrump said Sunday he will let the bill become law without his signature.",
+ "image": "wsp-2026-12-28-1900.png",
+ "created_at": "2026-12-29T00:05:09+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+  "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2137701457012969492",
+ "posted_at": "2026-12-29T00:05:22.997120+00:00",
+ "confirmed_live": true
+}
