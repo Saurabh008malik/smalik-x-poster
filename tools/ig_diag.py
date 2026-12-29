@@ -34,3 +34,10 @@ for name, i, t in accts:
         n += 1
         if not after:
             break
+    # 29 Dec 2026: the newest 12 live posts with their comments, to check reels and first comments (read-only)
+    m = requests.get(f"{G}/{ig}/media", params={"fields": "timestamp,media_product_type,permalink,comments_count,comments.limit(5){text,username,timestamp}",
+                                                "limit": 12, "access_token": tok}, timeout=30)
+    print("  LIVE", m.status_code, "" if m.ok else m.text[:200])
+    for x in (m.json().get("data") or []) if m.ok else []:
+        c = [f"{k.get('username')}: {k.get('text')}" for k in (x.get("comments") or {}).get("data", [])]
+        print("  LIVE", x["timestamp"], x.get("media_product_type"), x["permalink"], x.get("comments_count"), c)
