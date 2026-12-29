@@ -1,0 +1,32 @@
+{
+  "text": "",
+  "created_at": "2026-12-29T03:20:09+00:00",
+  "platforms": [
+    "facebook"
+  ],
+  "facebook": {
+    "caption": "𝗖𝗛𝗔𝗔𝗟𝗘𝗘𝗦 𝗦𝗔𝗔𝗟 𝗞𝗔 𝗜𝗡𝗧𝗘𝗭𝗔𝗔𝗥! 🇳🇿🏏\n\n👉 NZ ne Australia ke khilaf aakhri series 1985 mein jeeti thi\n👉 MCG Test mein 374 banakar 146 ki badhat\n👉 Rachin Ravindra ka 4-14 is Test ka turning point raha\n\nAapne zindagi mein sabse lamba intezaar kis cheez ka kiya hai? 🤔\n\n#CricketKiBaat #AUSvNZ #Cricket",
+    "first_comment": "Aisi kahaniyan roz sunne ke liye Cricket Ki Baat ke saath bane rahiye 🏏",
+    "video": "2026-12-29-morning-reel.mp4"
+  },
+  "voice_script": [
+    "tvroom: Kuch intezaar itne lambe hote hain ki peedhiyan badal jaati hain",
+    "scoreboard: NZ ne Australia ke khilaf aakhri series 1985 mein jeeti thi",
+    "stadium: Ab Melbourne mein woh pehli baar darwaze par khade hain",
+    "stumps: Ravindra ne chaar wicket sirf chaudah run dekar liye the",
+    "scoreboard: NZ ne 374 banakar 146 ki badhat li",
+    "rain: Test cricket mein aakhri din tak kuch bhi tay nahin hota",
+    "gully: Aapne kaun sa intezaar sabse lamba kiya hai?"
+  ],
+  "instagram": {
+    "first_comment": "Roz ek nayi cricket kahani: @realcricketkibaat 🎙️"
+  },
+  "sources": [
+    "https://www.icc-cricket.com/tournaments/world-test-championship/news/mcg-arm-wrestle-has-series-and-race-for-wtc27-final-wide-open",
+    "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
+    "pattern: Emotional quote on a big moment"
+  ],
+  "posted_at": "2026-12-29T08:54:36.130065+05:30",
+  "facebook_url": "https://www.facebook.com/reel/1956153068882003",
+  "instagram_url": "https://www.instagram.com/reel/DhhGqL1I0mc/"
+}

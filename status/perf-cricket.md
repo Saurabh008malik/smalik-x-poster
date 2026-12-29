@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-28)
+# What performed best on this page (last 14 days, updated 2026-12-29)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 
@@ -12,9 +12,9 @@ Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Insta
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗠𝗨𝗠𝗕𝗔𝗜 𝗞𝗔 𝟯𝟴𝟳/𝟴! 🔥🏏 | 2026-12-14-evening
-- [reel] score 0.0 | 𝗧𝗛𝗔𝗞𝗨𝗥 𝗞𝗘 𝟰/𝟯𝟰! 😳🔥 | 2026-12-14-evening-reel
-- [card] score 0.0 | 𝗞𝗜𝗦𝗛𝗔𝗡 𝗞𝗔 𝗙𝗜𝗧𝗡𝗘𝗦𝗦 𝗧𝗘𝗦𝗧! 🏏🇮🇳 | 2026-12-14-flash-2100
+- [card] score 0.0 | 𝗘𝗗𝗪𝗔𝗥𝗗𝗦 𝗞𝗔 𝟭𝟱 𝗚𝗘𝗡𝗗 𝗞𝗔 𝗙𝗜𝗙𝗧𝗬! 🔥🏏 | 2026-12-15-evening
+- [reel] score 0.0 | 𝟱𝟬 𝗦𝗜𝗥𝗙 𝟭𝟱 𝗚𝗘𝗡𝗗 𝗠𝗘𝗜𝗡! 😳🔥 | 2026-12-15-evening-reel
+- [card] score 0.0 | 𝗙𝗜𝗡𝗡 𝗔𝗟𝗟𝗘𝗡 𝗞𝗔 𝗧𝗨𝗙𝗔𝗔𝗡! 🔥🏏 | 2026-12-15-flash-0900
 
 ## Average score by format
 
