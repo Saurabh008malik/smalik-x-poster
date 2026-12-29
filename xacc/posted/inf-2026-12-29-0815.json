@@ -1,0 +1,16 @@
+{
+ "text": "Chinese payment firms: 50+ hit by a hack Caixin says used AI\n→ Attackers reportedly broke into settlement accounts and forged bank transfer orders\n→ One firm lost millions of yuan; latest wave was Dec 24\n→ The AI role is unconfirmed, per unnamed sources",
+ "image": "inf-2026-12-29-0815.png",
+ "created_at": "2026-12-29T13:19:53+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+  "https://www.brecorder.com/news/40455486",
+  "https://www.aiaffairs.com/audio/2026-12-28/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2137901462956998804",
+ "posted_at": "2026-12-29T13:20:08.138871+00:00",
+ "confirmed_live": true
+}
