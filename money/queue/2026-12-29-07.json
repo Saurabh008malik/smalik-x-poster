@@ -1,0 +1,21 @@
+{
+  "caption": "92.2. 🧾 That's the Conference Board's consumer confidence score for December, down 10.2 points in one month.\nThe survey points to stock market losses, higher rates signaled by the Fed, stubborn prices and a softer job market. Falling gas prices helped a little.\nWhich bill at your kitchen table are you watching most right now?",
+  "first_comment": "Which one worries you most going into January: rent, groceries, insurance or debt? 👇",
+  "sources": [
+    "https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026",
+    "pattern: Paycheck relatability / one kitchen table"
+  ],
+  "instagram": {
+    "first_comment": "Your biggest bill right now? @paychecktruths"
+  },
+  "video": "2026-12-29-07.mp4",
+  "voice_script": [
+    "kitchen: Picture a couple at a kitchen table, with the holiday bills spread out.",
+    "number: A big survey asked Americans how they feel about money. The score: 92.2.",
+    "phone: That's a drop of ten points in a single month.",
+    "receipt: Stock losses, higher rates, stubborn prices, a softer job market.",
+    "kitchen: Cheaper gas helped a little. But it comes down to whether the next bill fits.",
+    "mailbox: Which bill at your table are you watching most right now?"
+  ],
+  "publish_at": "2026-12-30T01:00:00+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "caption": "How much do you need to make to rent the average American apartment? About $55,000. 🏠\nApartment List puts the national median rent at $1,375 a month. Rent × 12 ÷ 0.30 (the common 30%-of-pay rule of thumb) gives $55,000.\nThe median full-time worker makes about $64,000 a year. A full-time $15/hour job pays $31,200.\nWhat share of your pay goes to rent right now?",
+  "first_comment": "Rough guess: is your rent closer to 25%, 35% or 50% of your pay? 👇",
+  "sources": [
+    "https://themortgagereports.com/138076/rents-fall-november-2026-apartment-list",
+    "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm",
+    "pattern: How much do you need to + the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Your rent-to-pay number? @paychecktruths"
+  },
+  "video": "2026-12-29-03.mp4",
+  "voice_script": [
+    "apartment: How much do you have to make to rent the average apartment?",
+    "number: The national median rent is $1,375 a month, says Apartment List.",
+    "receipt: 12 months is $16,500. A common rule: rent is 30% of pay.",
+    "number: So you need about $55,000 a year, before taxes.",
+    "receipt: Median full-time pay is about $64,000. A $15 an hour job pays $31,200.",
+    "apartment: So the middle worker clears the bar. Minimum wage doesn't.",
+    "payday: What share of your pay goes to rent right now?"
+  ],
+  "publish_at": "2026-12-29T18:00:00+00:00"
+}

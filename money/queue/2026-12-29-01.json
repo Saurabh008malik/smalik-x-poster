@@ -1,0 +1,22 @@
+{
+  "caption": "$18. 😳 That's the raise the typical full-time worker got per week over the past year.\nBLS says median weekly pay went from $1,214 to $1,232 (+1.5%). Prices rose 3.5% over the same stretch.\nSo the paycheck grew, but it bought less.\nDid your last raise beat what your own bills went up?",
+  "first_comment": "Be honest: did your pay go up more or less than your rent and groceries this year? 👇",
+  "sources": [
+    "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm",
+    "pattern: Paycheck relatability + the math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Raise vs. bills: who won in your house this year? @paychecktruths"
+  },
+  "video": "2026-12-29-01.mp4",
+  "voice_script": [
+    "number: The typical full-time worker got an $18 a week raise this year.",
+    "receipt: Last year: $1,214 a week. Now: $1,232.",
+    "phone: That's 1.5% more.",
+    "phone: But prices went up 3.5%.",
+    "payday: So the paycheck grew, but it bought less.",
+    "kitchen: If your raise feels like nothing, it's not in your head.",
+    "office: Did your last raise beat what your bills went up?"
+  ],
+  "publish_at": "2026-12-29T15:00:00+00:00"
+}
