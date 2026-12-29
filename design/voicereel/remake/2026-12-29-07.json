@@ -1,0 +1,64 @@
+{
+ "brand": "paycheck",
+ "out": "money/queue/2026-12-29-07.mp4",
+ "voice": {
+  "music": "calm",
+  "scenes": [
+   {
+    "art": "kitchen",
+    "title": "One *kitchen table,* December",
+    "say": "Picture a couple at a kitchen table, with the holiday bills spread out.",
+    "show": "Picture a couple at a kitchen table, with the holiday bills spread out."
+   },
+   {
+    "art": "number",
+    "big": "92.2",
+    "label": "confidence score",
+    "say": "A big survey asked Americans how they feel about money. The score: ninety-two point two.",
+    "show": "A big survey asked Americans how they feel about money. The score: 92.2."
+   },
+   {
+    "art": "phone",
+    "big": "-10.2",
+    "label": "In one month",
+    "tone": "bad",
+    "say": "That's a drop of ten points in a single month.",
+    "show": "That's a drop of ten points in a single month."
+   },
+   {
+    "art": "receipt",
+    "label": "What people named",
+    "rows": [
+     [
+      "Stocks",
+      "Losses"
+     ],
+     [
+      "Rates",
+      "Higher"
+     ],
+     [
+      "Prices",
+      "Stubborn"
+     ],
+     [
+      "Job market",
+      "Softer"
+     ]
+    ],
+    "say": "Stock losses, higher rates, stubborn prices, a softer job market.",
+    "show": "Stock losses, higher rates, stubborn prices, a softer job market."
+   },
+   {
+    "art": "kitchen",
+    "say": "Cheaper gas helped a little. But it comes down to whether the next bill fits.",
+    "show": "Cheaper gas helped a little. But it comes down to whether the next bill fits."
+   },
+   {
+    "art": "mailbox",
+    "say": "Which bill at your table are you watching most right now?",
+    "show": "Which bill at your table are you watching most right now?"
+   }
+  ]
+ }
+}

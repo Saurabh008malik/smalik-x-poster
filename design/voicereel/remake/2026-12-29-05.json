@@ -1,0 +1,66 @@
+{
+ "brand": "paycheck",
+ "out": "money/queue/2026-12-29-05.mp4",
+ "voice": {
+  "music": "calm",
+  "scenes": [
+   {
+    "art": "payday",
+    "label": "Before it lands",
+    "title": "Plan it *before* payday",
+    "say": "Your paycheck needs a plan before payday, not after.",
+    "show": "Your paycheck needs a plan before payday, not after."
+   },
+   {
+    "art": "receipt",
+    "label": "Say $2,000",
+    "rows": [
+     [
+      "Needs 50%",
+      "$1,000"
+     ],
+     [
+      "Wants 30%",
+      "$600"
+     ],
+     [
+      "Savings, debt 20%",
+      "$400"
+     ]
+    ],
+    "say": "Say your check is two thousand dollars. One rule of thumb splits it three ways.",
+    "show": "Say your check is $2,000. One rule of thumb splits it three ways."
+   },
+   {
+    "art": "jar",
+    "big": "$400",
+    "say": "The last bucket is the one that pays you later.",
+    "show": "The last bucket is the one that pays you later."
+   },
+   {
+    "art": "office",
+    "title": "Bend it, *keep* it",
+    "say": "In an expensive city, needs may take sixty percent. That's fine. Bend it.",
+    "show": "In an expensive city, needs may take 60%. That's fine. Bend it."
+   },
+   {
+    "art": "payday",
+    "label": "Sunday check",
+    "say": "Then take ten minutes each Sunday. List what's due before the next payday.",
+    "show": "Then take ten minutes each Sunday. List what's due before the next payday."
+   },
+   {
+    "art": "number",
+    "big": "10 min",
+    "label": "a week",
+    "say": "Ten minutes, once a week. That's the whole reset.",
+    "show": "Ten minutes, once a week. That's the whole reset."
+   },
+   {
+    "art": "kitchen",
+    "say": "Which of the three buckets is hardest for you right now?",
+    "show": "Which of the three buckets is hardest for you right now?"
+   }
+  ]
+ }
+}

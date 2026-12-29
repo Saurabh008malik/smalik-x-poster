@@ -1,0 +1,52 @@
+name: Voiced reel remake (posts nothing)
+# 29 Dec 2026: makes a queued reel's video again from design/voicereel/remake/<name>.json and puts it back in the queue.
+# It touches only a video that is still waiting in the queue; a posted one is left alone.
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "file name in design/voicereel/remake, without .json"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  remake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NAME: ${{ inputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /design/
+            /adda/reel2.py
+            /money/music/
+            /tools/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          bash tools/apt_fast.sh || true
+          which ffmpeg || sudo apt-get install -y -qq ffmpeg
+          bash tools/voicereel_setup.sh
+      - run: |
+          S="design/voicereel/remake/$NAME.json"
+          python3 design/voicereel/voicereel.py "$S" /tmp/new.mp4 "$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1]))["brand"])' "$S")"
+      - name: Put it in the queue, and the sheet on the branch voicereel-remake
+        run: |
+          OUT=$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1]))["out"])' "design/voicereel/remake/$NAME.json")
+          git config user.name "voicereel-bot"; git config user.email "actions@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard FETCH_HEAD
+            git cat-file -e "HEAD:$OUT" || { echo "not in the queue any more: $OUT"; exit 1; }
+            mkdir -p "$(dirname "$OUT")" && cp /tmp/new.mp4 "$OUT" && git add --sparse -f "$OUT"
+            git commit -qm "Voiced reel made again: $OUT" && git push -q origin HEAD:main && break || sleep 5
+          done
+          mkdir -p /tmp/o && cp /tmp/new-sheet.jpg /tmp/o/ && cd /tmp/o && git init -q -b t && git config user.name bot && git config user.email actions@users.noreply.github.com
+          git add . && git commit -qm sheet && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voicereel-remake-$NAME"

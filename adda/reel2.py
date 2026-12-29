@@ -13,6 +13,7 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import subprocess
 import tempfile
 import wave
@@ -185,7 +186,10 @@ def render(browser, spec, page_html, out_mp4):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", str(FPS), "-i", str(frames / "f%05d.jpg"),
                         "-i", str(tmp / "mix.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
-                        str(out_mp4)], check=True)
+                        str(tmp / "o.mp4")], check=True)
+        part = pathlib.Path(out_mp4).with_name(f".{pathlib.Path(out_mp4).name}.{os.getpid()}")   # in place in one step: two builds at once must never mix one file
+        shutil.copyfile(tmp / "o.mp4", part)
+        os.replace(part, out_mp4)
     return total
 
 

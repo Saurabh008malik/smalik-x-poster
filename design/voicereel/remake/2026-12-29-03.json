@@ -1,0 +1,81 @@
+{
+ "brand": "paycheck",
+ "out": "money/queue/2026-12-29-03.mp4",
+ "voice": {
+  "music": "focus",
+  "scenes": [
+   {
+    "art": "apartment",
+    "title": "Rent the *average* place",
+    "say": "How much do you have to make to rent the average apartment?",
+    "show": "How much do you have to make to rent the average apartment?"
+   },
+   {
+    "art": "number",
+    "big": "$1,375",
+    "label": "median rent, Nov",
+    "say": "The national median rent is thirteen hundred seventy-five dollars a month, says Apartment List.",
+    "show": "The national median rent is $1,375 a month, says Apartment List."
+   },
+   {
+    "art": "receipt",
+    "label": "The math",
+    "rows": [
+     [
+      "Rent x 12",
+      "$16,500"
+     ],
+     [
+      "Divide by",
+      "0.30"
+     ],
+     [
+      "You need",
+      "$55,000"
+     ]
+    ],
+    "say": "Twelve months is sixteen thousand five hundred dollars. A common rule: rent is thirty percent of pay.",
+    "show": "12 months is $16,500. A common rule: rent is 30% of pay."
+   },
+   {
+    "art": "number",
+    "big": "$55,000",
+    "label": "a year, before taxes",
+    "title": "You need *about*",
+    "say": "So you need about fifty-five thousand dollars a year, before taxes.",
+    "show": "So you need about $55,000 a year, before taxes."
+   },
+   {
+    "art": "receipt",
+    "label": "Full-time pay",
+    "rows": [
+     [
+      "The middle worker",
+      "$64,000"
+     ],
+     [
+      "You need",
+      "$55,000"
+     ],
+     [
+      "$15 an hour",
+      "$31,200"
+     ]
+    ],
+    "say": "Median full-time pay is about sixty-four thousand dollars. A fifteen dollar an hour job pays thirty-one thousand two hundred.",
+    "show": "Median full-time pay is about $64,000. A $15 an hour job pays $31,200."
+   },
+   {
+    "art": "apartment",
+    "say": "So the middle worker clears the bar. Minimum wage doesn't.",
+    "show": "So the middle worker clears the bar. Minimum wage doesn't."
+   },
+   {
+    "art": "payday",
+    "label": "Rent day",
+    "say": "What share of your pay goes to rent right now?",
+    "show": "What share of your pay goes to rent right now?"
+   }
+  ]
+ }
+}

@@ -47,7 +47,7 @@ Use a different mix every time; never the same first scene twice in a row on a P
 Never write a brand, team logo or a real person's face into a scene; the renderer has none.
 
 ## Check before you finish
-The render prints the length and the path of a picture with every scene. **Open that picture with Read**: nothing cut off, the number right, captions readable, the scene fits the words. If it says VOICE REEL FAILED, read why, fix the script and render again.
+The render prints the length and the path of a picture with every scene. **Open that picture with Read**: nothing cut off, the number right, captions readable, the scene fits the words. Run the build once and wait until it ends (it takes some minutes; give the command a long time limit), never start a second one beside it. If it says VOICE REEL FAILED, read why, fix the script and render again.
 
 ## Cricket Ki Baat
 - Voice: Hindi, as people speak at home. `say` in Devanagari with cricket words in Latin letters or common Hindi spelling; `show` in Roman Hinglish, same word count. Always "aap", never "tu/tum".

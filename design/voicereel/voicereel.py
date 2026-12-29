@@ -8,8 +8,10 @@ text reel is made from the same card, so no post is ever missed.
 Test a script without posting: python3 design/voicereel/voicereel.py script.json out.mp4 [ckb|paycheck|credit]
 """
 import json
+import os
 import pathlib
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -70,6 +72,17 @@ def level(src, out, target):
     """one fixed gain for the whole file, peaks held under -1.5 dB (a moving loudness filter made some lines louder than others)"""
     gain = max(-20.0, min(25.0, target - loudness(src)))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:level=disabled", "-ar", "44100", str(out)], check=True)
+
+
+def put(src, out):
+    """check that the finished video plays to its end, then put it in place in one step (29 Dec 2026: two builds
+    that ran at the same time wrote into the same file, and three reels in the queue could not be played)"""
+    e = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-f", "null", "-"], capture_output=True, text=True).stderr
+    if e.strip():
+        raise RuntimeError("the finished video does not play: " + e[:300])
+    part = pathlib.Path(out).with_name(f".{pathlib.Path(out).name}.{os.getpid()}")
+    shutil.copyfile(src, part)
+    os.replace(part, out)
 
 
 def _say_tokens(say):
@@ -187,7 +200,8 @@ def render(brand, card, out):
         mix_audio(cuts, voices, t, v.get("music") or card.get("music") or "calm", tmp, tmp / "mix.wav")
         level(tmp / "mix.wav", tmp / "final.wav", -15)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / "v.mp4"), "-i", str(tmp / "final.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
-                        "-ar", "44100", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+                        "-ar", "44100", "-shortest", "-movflags", "+faststart", str(tmp / "o.mp4")], check=True)
+        put(tmp / "o.mp4", out)
     print(f"voice reel ok: {out} ({t:.1f}s, voice {voice}). Look at every scene in {sheet}")
     return t
 
