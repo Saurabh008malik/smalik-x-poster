@@ -1,0 +1,16 @@
+{
+ "text": "$MRNA rises as much as 7% on Tuesday after a Federal Circuit ruling spares Moderna a possible $1.3B payment to Arbutus and Genevant, per CNBC and Yahoo Finance.\n\nArbutus fell about 24% intraday.\nIts separate case against Pfizer and BioNTech is still open.",
+ "image": "wsp-2026-12-29-1330.png",
+ "created_at": "2026-12-29T18:35:28+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+  "https://finance.yahoo.com/markets/stocks/articles/moderna-soars-7-appeals-court-165409950.html",
+  "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2137980857801679046",
+ "posted_at": "2026-12-29T18:35:37.252822+00:00",
+ "confirmed_live": true
+}
