@@ -14,9 +14,10 @@ Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Insta
 
 - [card] score 0.0 | 𝗘𝗗𝗪𝗔𝗥𝗗𝗦 𝗞𝗔 𝟭𝟱 𝗚𝗘𝗡𝗗 𝗞𝗔 𝗙𝗜𝗙𝗧𝗬! 🔥🏏 | 2026-12-15-evening
 - [reel] score 0.0 | 𝟱𝟬 𝗦𝗜𝗥𝗙 𝟭𝟱 𝗚𝗘𝗡𝗗 𝗠𝗘𝗜𝗡! 😳🔥 | 2026-12-15-evening-reel
-- [card] score 0.0 | 𝗙𝗜𝗡𝗡 𝗔𝗟𝗟𝗘𝗡 𝗞𝗔 𝗧𝗨𝗙𝗔𝗔𝗡! 🔥🏏 | 2026-12-15-flash-0900
+- [card] score 0.0 | 𝗜𝗡𝗗𝗜𝗔 𝗨-𝟭𝟵 𝗔𝗕 𝗦𝗘𝗠𝗜𝗦 𝗠𝗘𝗜𝗡! 🇮🇳🏏 | 2026-12-15-flash-2100
 
 ## Average score by format
 
-- reel: 0.7 over 74 posts
-- card: 0.0 over 119 posts
+- reel: 0.7 over 72 posts
+- card: 0.0 over 120 posts
+- text: 0.0 over 1 posts

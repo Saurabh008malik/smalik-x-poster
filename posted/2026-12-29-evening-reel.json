@@ -1,0 +1,32 @@
+{
+  "text": "",
+  "created_at": "2026-12-29T14:20:23+00:00",
+  "platforms": [
+    "facebook"
+  ],
+  "facebook": {
+    "caption": "𝗕𝗘𝗡𝗖𝗛 𝗦𝗘 𝗕𝗟𝗔𝗦𝗧! 🔥🏏\n\n👉 Teen T20I mein mauka nahin mila\n👉 Aaj Ranchi mein 102 off 51, nau chhakke\n👉 Bengal ka sabse tez Vijay Hazare shatak\n\nAapko kya lagta hai, Shahbaz ko agla mauka milna chahiye?\n\n#CricketKiBaat #ShahbazAhmed #VijayHazareTrophy",
+    "first_comment": "Aisi kahaniyon ke liye Cricket Ki Baat ko Follow kijiye 🏏",
+    "video": "2026-12-29-evening-reel.mp4"
+  },
+  "voice_script": [
+    "kitbag: Sri Lanka ke khilaf teeno T20 mein Shahbaz Ahmed ko khelne ka mauka nahin mila",
+    "scoreboard: Aaj Ranchi mein woh Bengal ke captain the, aur team ne banaye 452 run",
+    "sixer: Pachas gend mein shatak, aur poori paari mein nau chhakke",
+    "scoreboard: Scoreboard par likha tha 102, sirf 51 gend par",
+    "stadium: Aakhri das over mein Bengal ne 148 run jode",
+    "trophy: Vijay Hazare Trophy mein kisi Bengal ballebaaz ka ye sabse tez shatak hai",
+    "kitbag: Kai baar balla hi sabse accha jawab ban jata hai. Shahbaz ko agla mauka milna chahiye?"
+  ],
+  "instagram": {
+    "first_comment": "Roz ek nayi cricket kahani @realcricketkibaat par 🏏"
+  },
+  "sources": [
+    "https://thesportstak.com/cricket/story/benched-for-t20is-vs-sri-lanka-shahbaz-ahmed-smashes-51-ball-102-in-bengal-4527-vs-assam-arste-3573714-2026-12-29",
+    "https://www.india.com/sports/cricket/shahbaz-ahmed-smashes-fastest-hundred-by-bengal-batter-in-vijay-hazare-trophy-history-8557815/",
+    "pattern: comeback / player story"
+  ],
+  "posted_at": "2026-12-29T19:50:45.024256+05:30",
+  "facebook_url": "https://www.facebook.com/reel/2656720798155992",
+  "instagram_url": "https://www.instagram.com/reel/DhiRxNFQ9uf/"
+}
