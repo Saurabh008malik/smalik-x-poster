@@ -4920,12 +4920,14 @@
     "hook": "Who Returned Darwin's Lost Notebooks?",
     "source": "creative/sleepy-c04-giftbag",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Charles Darwin: The Quiet Voyage of a Curious Mind | Biography for Sleep",
     "long_url": "https://youtu.be/6zQ_dv5dl1E",
     "video_id": "950q_OnjHtI",
     "uploaded_at": "2026-12-28T02:51:32+00:00",
-    "scheduled_for": "2026-12-29T19:30:00Z"
+    "scheduled_for": "2026-12-29T19:30:00Z",
+    "posted_at": "2026-12-29T19:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c12-moon",
@@ -5201,12 +5203,14 @@
     "hook": "Count the Stars: The Night Abram Believed",
     "source": "creative/lamplight-c04-stars",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Fall Asleep to the Book of Genesis: Creation to Abraham | Bible Stories for Sleep",
     "long_url": "https://youtu.be/dPbUTW_jKpo",
     "video_id": "s6VZOIpea1M",
     "uploaded_at": "2026-12-28T02:51:07+00:00",
-    "scheduled_for": "2026-12-29T19:30:00Z"
+    "scheduled_for": "2026-12-29T19:30:00Z",
+    "posted_at": "2026-12-29T19:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c03-goliath",
