@@ -287,6 +287,22 @@
    "slot": "sleepy|instagram|2026-12-28|20:30",
    "posted_at": "2026-12-29T01:40:57+00:00",
    "comment_error": ""
+  },
+  "lamplight-c01-twoboats|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/2408007003317121",
+   "object_id": "2408007003317121",
+   "slot": "lamplight|facebook|2026-12-28|21:15",
+   "posted_at": "2026-12-29T02:23:08+00:00",
+   "comment_error": ""
+  },
+  "lamplight-c01-twoboats|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/Dhg_xbpgo7W/",
+   "object_id": "18004193457029165",
+   "slot": "lamplight|instagram|2026-12-28|21:15",
+   "posted_at": "2026-12-29T02:24:07+00:00",
+   "comment_error": ""
   }
  }
 }
