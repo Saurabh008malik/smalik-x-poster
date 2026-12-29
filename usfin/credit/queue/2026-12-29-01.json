@@ -1,0 +1,80 @@
+{
+  "caption": "One hard inquiry. Under 5 points for most people. 😮‍💨\n\nIt can sit on your report for 2 years, but FICO only counts it for the first 12 months.\n\nA lender pulling your credit is not the end of your score. Your own score checks are soft pulls and cost nothing.\n\nWhat credit worry keeps you up at night?",
+  "first_comment": "Everyone's file is different, so check your own report for the details. What would you like explained next?",
+  "sources": [
+    "https://www.myfico.com/credit-education/credit-reports/manage-credit-inquiries",
+    "https://www.myfico.com/credit-education/credit-reports/does-checking-credit-score-lower-it",
+    "pattern: then-vs-now / reassurance list"
+  ],
+  "card": {
+    "big": "<5",
+    "kicker": "CREDIT MYTH",
+    "headline": "One hard inquiry costs most people <em>under 5 points</em>",
+    "sub": "On your report 2 years, in your score 1",
+    "theme": "blue",
+    "source": "Source: myFICO",
+    "voice": {
+      "music": "calm",
+      "scenes": [
+        {
+          "art": "mailbox",
+          "title": "A letter says: *we checked* your credit",
+          "say": "Say a letter arrives. A lender pulled your credit last week.",
+          "show": "Say a letter arrives. A lender pulled your credit last week."
+        },
+        {
+          "art": "phone",
+          "big": "?",
+          "label": "Is my score ruined?",
+          "tone": "bad",
+          "say": "Your stomach drops. Did that one check just wreck your score?",
+          "show": "Your stomach drops. Did that one check just wreck your score?"
+        },
+        {
+          "art": "number",
+          "big": "<5",
+          "label": "Points, for most people",
+          "title": "One inquiry: *under* five points",
+          "say": "Here is the calm answer. For most people, one inquiry costs under five points.",
+          "show": "Here is the calm answer. For most people, one inquiry costs under five points."
+        },
+        {
+          "art": "number",
+          "big": "2 yrs",
+          "label": "On your report",
+          "say": "It can stay on your report for up to two years.",
+          "show": "It can stay on your report for up to two years."
+        },
+        {
+          "art": "number",
+          "big": "12 mo",
+          "label": "Counted in FICO",
+          "title": "But the score counts it *one* year",
+          "say": "But FICO scores generally count it for only twelve months.",
+          "show": "But FICO scores generally count it for only twelve months."
+        },
+        {
+          "art": "kitchen",
+          "say": "Checking your own score is a soft pull. That never costs you anything.",
+          "show": "Checking your own score is a soft pull. That never costs you anything."
+        },
+        {
+          "art": "mailbox",
+          "say": "What credit worry keeps you up at night?",
+          "show": "What credit worry keeps you up at night?"
+        }
+      ]
+    }
+  },
+  "video": "2026-12-29-01.mp4",
+  "voice_script": [
+    "mailbox: Say a letter arrives. A lender pulled your credit last week.",
+    "phone: Your stomach drops. Did that one check just wreck your score?",
+    "number: Here is the calm answer. For most people, one inquiry costs under five points.",
+    "number: It can stay on your report for up to two years.",
+    "number: But FICO scores generally count it for only twelve months.",
+    "kitchen: Checking your own score is a soft pull. That never costs you anything.",
+    "mailbox: What credit worry keeps you up at night?"
+  ],
+  "publish_at": "2026-12-29T15:00:00+00:00"
+}

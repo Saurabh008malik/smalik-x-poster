@@ -1,0 +1,92 @@
+{
+  "caption": "What really happens when you pay a credit card bill late? ⏰\n\nCreditors generally don't report it to the bureaus until it is 30 days past due. Fees and interest can still apply from day one.\n\nOnce it is reported, an accurate late payment can stay on your report for up to 7 years. How much it hurts depends on your whole file.\n\nDid you know the 30-day line?",
+  "first_comment": "This is general education, not advice for your situation. Your card agreement and your own credit report have the details. Did the 30-day rule surprise you?",
+  "sources": [
+    "https://www.capitalone.com/learn-grow/money-management/how-long-do-late-payments-stay-on-your-credit-report/",
+    "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+    "pattern: what really happens when"
+  ],
+  "card": {
+    "big": "30 days",
+    "kicker": "SCORE TRUTH",
+    "headline": "What happens when a bill is <em>late</em>?",
+    "sub": "Usually reported only at 30 days past due",
+    "theme": "gold",
+    "source": "Source: CFPB, Capital One",
+    "voice": {
+      "music": "focus",
+      "scenes": [
+        {
+          "art": "payday",
+          "label": "Bill past due",
+          "title": "Your bill was due *Tuesday*",
+          "say": "Your card bill was due Tuesday. You forgot.",
+          "show": "Your card bill was due Tuesday. You forgot."
+        },
+        {
+          "art": "phone",
+          "big": "Day 1",
+          "label": "Payment missed",
+          "tone": "bad",
+          "say": "Day one. A late fee can show up. Interest keeps running.",
+          "show": "Day one. A late fee can show up. Interest keeps running."
+        },
+        {
+          "art": "payday",
+          "label": "Day 10",
+          "say": "Day ten. Most lenders have not told the credit bureaus yet.",
+          "show": "Day ten. Most lenders have not told the credit bureaus yet."
+        },
+        {
+          "art": "number",
+          "big": "30",
+          "label": "Days past due",
+          "title": "The line is *thirty* days",
+          "say": "The line is thirty days past due. That is usually when it gets reported.",
+          "show": "The line is thirty days past due. That is usually when it gets reported."
+        },
+        {
+          "art": "receipt",
+          "label": "If reported",
+          "rows": [
+            [
+              "Score",
+              "Can drop"
+            ],
+            [
+              "On report",
+              "Up to 7 yrs"
+            ]
+          ],
+          "say": "Once reported, an accurate late payment can stay up to seven years.",
+          "show": "Once reported, an accurate late payment can stay up to seven years."
+        },
+        {
+          "art": "card",
+          "big": "Pay now",
+          "label": "Then set autopay",
+          "say": "So pay as soon as you notice, and set autopay for the minimum.",
+          "show": "So pay as soon as you notice, and set autopay for the minimum."
+        },
+        {
+          "art": "jar",
+          "big": "?",
+          "label": "Did you know?",
+          "say": "Did you know about the thirty day line?",
+          "show": "Did you know about the thirty day line?"
+        }
+      ]
+    }
+  },
+  "video": "2026-12-29-05.mp4",
+  "voice_script": [
+    "payday: Your card bill was due Tuesday. You forgot.",
+    "phone: Day one. A late fee can show up. Interest keeps running.",
+    "payday: Day ten. Most lenders have not told the credit bureaus yet.",
+    "number: The line is thirty days past due. That is usually when it gets reported.",
+    "receipt: Once reported, an accurate late payment can stay up to seven years.",
+    "card: So pay as soon as you notice, and set autopay for the minimum.",
+    "jar: Did you know about the thirty day line?"
+  ],
+  "publish_at": "2026-12-29T22:00:00+00:00"
+}
