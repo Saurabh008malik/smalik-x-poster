@@ -1,0 +1,15 @@
+{
+ "text": "Microsoft ($MSFT) AI chief Suleyman posted 15 AI predictions for 2027 on Tuesday\n→ A major cyberattack could push leaders to pause AI\n→ Most desk tasks automated by August; 100,000+ humanoid robots\n→ Self-funding agents should be banned\nForecasts, not facts.",
+ "image": "inf-2026-12-30-0815.png",
+ "created_at": "2026-12-30T13:21:11+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.ibtimes.com/mustafa-suleyman-ai-predictions-2027-superintelligence-3811410",
+  "https://www.benzinga.com/markets/tech/26/12/64497203/microsoft-ai-ceo-predicts-disaster-will-force-world-leaders-to-pause-ai"
+ ],
+ "rules": "dec28",
+ "x_url": "https://x.com/TheInferenceHQ/status/2138264172139876773",
+ "posted_at": "2026-12-30T13:21:24.799520+00:00",
+ "confirmed_live": true
+}
