@@ -424,7 +424,9 @@
     "promo_desc": true,
     "video_id": "wFfLGCXLoDU",
     "url": "https://youtu.be/wFfLGCXLoDU",
-    "posted_at": "2026-12-17T11:08:10+00:00"
+    "posted_at": "2026-12-17T11:08:10+00:00",
+    "promo_tries": 1,
+    "promo_comment": true
   },
   {
     "id": "acts",
