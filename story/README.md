@@ -18,8 +18,8 @@ YouTube end card for a page end card, `test_story.py` pretend runs. Key: secret 
 
 **Creative week (his ask, 28 Dec 2026):** from the 28 Dec 4 PM New York slot to 3 Jan (New York dates) both daily posts of Sleepy and
 Lamplight are the new animated Shorts of `creative/`, the same day as on YouTube. Each has its own `slot` in `src/creative.tsv`
-(`day|time`, New York). Trimmed Shorts stay in the queue: they fill a slot only when no creative one is there, and go on by
-themselves after the week. Missed creative ones go out first after that. The last spoken line ("just above this title") only fits
+(`day|time`, New York). **31 Dec 2026, his word:** trimmed Shorts are over here too: the 54 left were
+taken out and their files deleted. Add no trimmed Short again; from 5 Jan only new creative ones. Missed creative ones go out first after that. The last spoken line ("just above this title") only fits
 YouTube, so `creative.py` ends the
 video before it, adds the page end card, and the finished files wait on `story-media-creative-*` branches (`src/creative_media.json`).
 **More creative Shorts:** lines in `src/creative.tsv`, cut times in `cuts.json`, run `creative.py`, push the files, list them in
