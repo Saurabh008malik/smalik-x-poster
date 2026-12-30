@@ -367,6 +367,22 @@
    "slot": "sleepy|instagram|2026-12-29|20:30",
    "posted_at": "2026-12-30T01:41:19+00:00",
    "comment_error": ""
+  },
+  "lamplight-c08-esther|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/4722617144733232",
+   "object_id": "4722617144733232",
+   "slot": "lamplight|facebook|2026-12-29|21:15",
+   "posted_at": "2026-12-30T02:35:02+00:00",
+   "comment_error": ""
+  },
+  "lamplight-c08-esther|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/Dhjl7rQpyz_/",
+   "object_id": "18139523254665742",
+   "slot": "lamplight|instagram|2026-12-29|21:15",
+   "posted_at": "2026-12-30T02:36:04+00:00",
+   "comment_error": ""
   }
  }
 }
