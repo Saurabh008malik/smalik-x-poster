@@ -1,0 +1,22 @@
+{
+  "caption": "Full-coverage car insurance averages about $2,697 a year, per Bankrate. 🚗\nThat's roughly $225 a month.\nAt $15 an hour, that's 15 hours of work every month, just to be allowed to drive.\nHow many hours of your month go to car insurance?",
+  "first_comment": "Did your car insurance go up this year, or stay flat? 👇",
+  "sources": [
+    "https://www.bankrate.com/insurance/car/rates/",
+    "pattern: Then vs Now / hours of life cost"
+  ],
+  "instagram": {
+    "first_comment": "How many hours does your car insurance cost you? @paychecktruths"
+  },
+  "video": "2026-12-30-05.mp4",
+  "voice_script": [
+    "car: Car insurance has a price in hours, not just dollars.",
+    "number: Full coverage averages about $2,697 a year, says Bankrate.",
+    "phone: That's roughly $225 every month.",
+    "office: Say you earn fifteen dollars an hour.",
+    "receipt: $225 divided by fifteen is fifteen hours of work.",
+    "payday: Almost two full workdays, every month, before the car moves an inch.",
+    "kitchen: When did you last shop around for your rate?"
+  ],
+  "publish_at": "2026-12-30T22:00:00+00:00"
+}

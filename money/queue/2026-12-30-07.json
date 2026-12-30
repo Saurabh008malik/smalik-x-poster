@@ -1,0 +1,23 @@
+{
+  "caption": "The Social Security tax stops at $192,300 of pay in 2027. 🧾\nSo the most anyone pays is $11,922.60. Someone earning $200,000 pays the same.\nFor most workers it changes nothing, since it's 6.2% of every paycheck either way.\nWhen did you last read your own pay stub?",
+  "first_comment": "Have you ever read the deductions line on your pay stub? 👇",
+  "sources": [
+    "https://newsweek.com/the-laws-changing-for-millions-of-americans-on-january-1-12798271",
+    "https://money.com/social-security-changes-2027/",
+    "pattern: The math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "Do you read your pay stub? @paychecktruths"
+  },
+  "video": "2026-12-30-07.mp4",
+  "voice_script": [
+    "kitchen: Picture a couple at the kitchen table, reading a pay stub.",
+    "receipt: One line takes 6.2 percent for Social Security.",
+    "number: In 2027, that tax applies to the first $192,300 of pay.",
+    "phone: The most any worker pays is $11,922.",
+    "payday: Earn more than the limit, and that line stops once you reach it.",
+    "office: For most people, nothing changes. The 6.2 percent just comes out of each check.",
+    "mailbox: When did you last read every line of your pay stub?"
+  ],
+  "publish_at": "2026-12-31T01:00:00+00:00"
+}

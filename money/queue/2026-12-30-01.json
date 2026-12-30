@@ -1,0 +1,23 @@
+{
+  "caption": "Social Security gets a 3.6% raise in 2027. That's about $75 a month on the average check. 📬\nBut Medicare Part B goes up $6.50, so about $68.50 actually lands.\nIt's better than last year, when the premium ate nearly a third of the raise.\nIf you or a parent are on Social Security, what bill do you watch first?",
+  "first_comment": "Which bill takes the biggest bite of your monthly check? 👇",
+  "sources": [
+    "https://401kspecialistmag.com/2027-medicare-part-b-premium-increase-smaller-than-social-security-cola/",
+    "https://money.com/social-security-changes-2027/",
+    "pattern: Paycheck relatability"
+  ],
+  "instagram": {
+    "first_comment": "What eats your raise first? @paychecktruths"
+  },
+  "video": "2026-12-30-01.mp4",
+  "voice_script": [
+    "mailbox: Social Security just announced a raise for next year.",
+    "number: It's 3.6 percent.",
+    "phone: On the average check, that's $75 more a month.",
+    "receipt: But the Medicare premium goes up $6.50.",
+    "phone: So about $68.50 actually lands in the account.",
+    "kitchen: Last year the premium ate nearly a third of the raise. This year it's about 9 percent.",
+    "mailbox: If a parent lives on one check, which bill do they watch first?"
+  ],
+  "publish_at": "2026-12-30T15:00:00+00:00"
+}

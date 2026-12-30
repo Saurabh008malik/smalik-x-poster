@@ -1,0 +1,22 @@
+{
+  "caption": "Michigan's minimum wage goes from $13.73 to $15.00 on January 1. 💵\nThat's $1.27 more an hour. Full time, it adds up to about $2,640 a year before taxes.\nNot life-changing, but it's real money for rent or a car repair.\nWould that extra $50 a week change your month?",
+  "first_comment": "What would an extra $50 a week cover for you? 👇",
+  "sources": [
+    "https://newsweek.com/the-laws-changing-for-millions-of-americans-on-january-1-12798271",
+    "pattern: Simple formula / how much math"
+  ],
+  "instagram": {
+    "first_comment": "Would $50 a week change your month? @paychecktruths"
+  },
+  "video": "2026-12-30-03.mp4",
+  "voice_script": [
+    "payday: How much is $1.27 an hour?",
+    "office: Picture a full-time worker in Michigan, forty hours a week.",
+    "receipt: On January first, the minimum wage there goes from $13.73 to $15.",
+    "phone: That's about fifty dollars more every week.",
+    "number: Over a year, about $2,640, before taxes.",
+    "kitchen: Not a fortune. But it's a car repair, or two months of groceries on a tight budget.",
+    "payday: If you got an extra fifty a week, what would it cover first?"
+  ],
+  "publish_at": "2026-12-30T18:00:00+00:00"
+}
