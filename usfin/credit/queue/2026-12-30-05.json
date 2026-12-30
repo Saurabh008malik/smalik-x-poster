@@ -1,0 +1,99 @@
+{
+  "caption": "What really happens when you close your oldest credit card? 🗂️\n\nExperian says an account closed in good standing generally stays on your report for 10 years, so the history doesn't vanish that day.\n\nThe quicker risk is utilization: you lose that card's limit.\n\nAny card you've been afraid to close?",
+  "first_comment": "Which card have you kept just for its age? 👇",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/will-closing-a-credit-card-hurt-your-credit/",
+    "https://www.experian.com/blogs/ask-experian/length-of-credit-history-affect-credit-scores",
+    "pattern: What really happens when / one number"
+  ],
+  "instagram": {
+    "first_comment": "Would you keep or close it? @creditscoretruths"
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "Closing a card? Watch <em>utilization</em> first.",
+    "sub": "Closed in good standing: ~10 years on report",
+    "theme": "green",
+    "source": "Source: Experian",
+    "voice": {
+      "music": "focus",
+      "scenes": [
+        {
+          "art": "number",
+          "big": "10",
+          "label": "years on your report",
+          "title": "What *really* happens when you close a card",
+          "say": "What really happens when you close your oldest credit card?",
+          "show": "What really happens when you close your oldest credit card?"
+        },
+        {
+          "art": "payday",
+          "label": "Closing day",
+          "say": "Many people think the history disappears that same day.",
+          "show": "Many people think the history disappears that same day."
+        },
+        {
+          "art": "number",
+          "big": "10",
+          "label": "years",
+          "say": "Experian says a card closed in good standing usually stays on your report for ten years.",
+          "show": "Experian says a card closed in good standing usually stays on your report for ten years."
+        },
+        {
+          "art": "receipt",
+          "label": "Say you have two cards",
+          "rows": [
+            [
+              "Card A limit",
+              "$3,000"
+            ],
+            [
+              "Card B limit",
+              "$2,000"
+            ],
+            [
+              "Balance",
+              "$1,000"
+            ],
+            [
+              "Utilization",
+              "20%"
+            ]
+          ],
+          "say": "Say you have two cards. Limits of three thousand and two thousand, and a balance of one thousand.",
+          "show": "Say you have two cards. Limits of three thousand and two thousand, and a balance of one thousand."
+        },
+        {
+          "art": "number",
+          "big": "50%",
+          "label": "Same balance, one card",
+          "say": "Close the three thousand card, and that same balance is suddenly fifty percent of your limit.",
+          "show": "Close the three thousand card, and that same balance is suddenly fifty percent of your limit."
+        },
+        {
+          "art": "card",
+          "big": "15%",
+          "label": "Length of history",
+          "say": "Length of history is about fifteen percent of a typical FICO score. Closing the oldest card can shorten the average over time.",
+          "show": "Length of history is about fifteen percent of a typical FICO score. Closing the oldest card can shorten the average over time."
+        },
+        {
+          "art": "jar",
+          "say": "Is there an old card you keep only because of its age?",
+          "show": "Is there an old card you keep only because of its age?"
+        }
+      ]
+    }
+  },
+  "video": "2026-12-30-05.mp4",
+  "voice_script": [
+    "number: What really happens when you close your oldest credit card?",
+    "payday: Many people think the history disappears that same day.",
+    "number: Experian says a card closed in good standing usually stays on your report for ten years.",
+    "receipt: Say you have two cards. Limits of three thousand and two thousand, and a balance of one thousand.",
+    "number: Close the three thousand card, and that same balance is suddenly fifty percent of your limit.",
+    "card: Length of history is about fifteen percent of a typical FICO score. Closing the oldest card can shorten the average over time.",
+    "jar: Is there an old card you keep only because of its age?"
+  ],
+  "publish_at": "2026-12-30T22:00:00+00:00"
+}

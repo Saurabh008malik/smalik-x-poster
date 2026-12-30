@@ -1,0 +1,93 @@
+{
+  "caption": "Say a mom adds her daughter to her credit card. Whose score does it touch? 💳\n\nExperian says it leaves late payments off an authorized user's report. But the balance and limit still show up, so a high balance can push utilization up.\n\nOther bureaus and score models can treat it differently, so check with the issuer.\n\nIf you were added to a card years ago, did you ever look at how it shows on your report?",
+  "first_comment": "If you have a card you were added to, how does it show on your report? 👇",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/will-being-an-authorized-user-help-my-credit",
+    "https://www.experian.com/blogs/ask-experian/does-missed-payment-hurt-authorized-users-credit/",
+    "pattern: story with one person"
+  ],
+  "instagram": {
+    "first_comment": "What would you check first on a card you share? @creditscoretruths"
+  },
+  "card": {
+    "kicker": "SCORE TRUTH",
+    "headline": "Added to a parent's card? The <em>balance</em> still shows.",
+    "sub": "Experian leaves late payments off AU reports",
+    "theme": "blue",
+    "source": "Source: Experian",
+    "voice": {
+      "music": "calm",
+      "scenes": [
+        {
+          "art": "kitchen",
+          "title": "Mom added her to *the card*",
+          "say": "Picture a mom who adds her daughter to her credit card.",
+          "show": "Picture a mom who adds her daughter to her credit card."
+        },
+        {
+          "art": "phone",
+          "label": "Daughter's report",
+          "big": "New",
+          "tone": "good",
+          "say": "The daughter is nineteen. She has no credit of her own yet.",
+          "show": "The daughter is nineteen. She has no credit of her own yet."
+        },
+        {
+          "art": "mailbox",
+          "say": "Most big issuers report that card to all three bureaus, but not every issuer does.",
+          "show": "Most big issuers report that card to all three bureaus, but not every issuer does."
+        },
+        {
+          "art": "receipt",
+          "label": "What shows up",
+          "rows": [
+            [
+              "Credit limit",
+              "Yes"
+            ],
+            [
+              "Balance",
+              "Yes"
+            ],
+            [
+              "Late payments",
+              "Varies"
+            ]
+          ],
+          "say": "The limit and the balance show up. Experian leaves late payments off an authorized user's report.",
+          "show": "The limit and the balance show up. Experian leaves late payments off an authorized user's report."
+        },
+        {
+          "art": "number",
+          "big": "Higher",
+          "label": "Utilization can rise",
+          "say": "But a high balance can push utilization up, and that can pull a score down.",
+          "show": "But a high balance can push utilization up, and that can pull a score down."
+        },
+        {
+          "art": "card",
+          "big": "1",
+          "label": "Ask the issuer",
+          "say": "Other bureaus and newer scoring models may treat it differently. Ask the issuer what it reports.",
+          "show": "Other bureaus and newer scoring models may treat it differently. Ask the issuer what it reports."
+        },
+        {
+          "art": "jar",
+          "say": "If you share a card with someone, would you know what it shows on your report?",
+          "show": "If you share a card with someone, would you know what it shows on your report?"
+        }
+      ]
+    }
+  },
+  "video": "2026-12-30-01.mp4",
+  "voice_script": [
+    "kitchen: Picture a mom who adds her daughter to her credit card.",
+    "phone: The daughter is nineteen. She has no credit of her own yet.",
+    "mailbox: Most big issuers report that card to all three bureaus, but not every issuer does.",
+    "receipt: The limit and the balance show up. Experian leaves late payments off an authorized user's report.",
+    "number: But a high balance can push utilization up, and that can pull a score down.",
+    "card: Other bureaus and newer scoring models may treat it differently. Ask the issuer what it reports.",
+    "jar: If you share a card with someone, would you know what it shows on your report?"
+  ],
+  "publish_at": "2026-12-30T15:00:00+00:00"
+}
