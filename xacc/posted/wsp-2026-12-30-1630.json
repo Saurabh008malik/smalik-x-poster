@@ -1,0 +1,16 @@
+{
+ "text": "Stocks fall after the Fed minutes: the Dow closes down 0.98% at 49,962.51, the S&P 500 down 0.84%, the Nasdaq down 0.83%, per Yahoo Finance.\n\nAlmost all officials saw more rate hikes as likely appropriate.\n\nMarkets are shut Friday for New Year's Day.",
+ "image": "wsp-2026-12-30-1630.png",
+ "video": "wsp-2026-12-30-1630.mp4",
+ "created_at": "2026-12-30T21:35:14+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+  "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2138388520951488525",
+ "posted_at": "2026-12-30T21:35:31.774979+00:00",
+ "confirmed_live": true
+}
