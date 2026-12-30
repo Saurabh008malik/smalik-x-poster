@@ -351,6 +351,22 @@
    "slot": "lamplight|instagram|2026-12-29|16:30",
    "posted_at": "2026-12-29T21:42:43+00:00",
    "comment_error": ""
+  },
+  "sleepy-c02-ring|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/1042565302234394",
+   "object_id": "1042565302234394",
+   "slot": "sleepy|facebook|2026-12-29|20:30",
+   "posted_at": "2026-12-30T01:40:19+00:00",
+   "comment_error": ""
+  },
+  "sleepy-c02-ring|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/DhjfqUHP2jJ/",
+   "object_id": "17980039580965149",
+   "slot": "sleepy|instagram|2026-12-29|20:30",
+   "posted_at": "2026-12-30T01:41:19+00:00",
+   "comment_error": ""
   }
  }
 }
