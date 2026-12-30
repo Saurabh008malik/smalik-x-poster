@@ -13,6 +13,8 @@ MIN_GAP_MIN minutes between two Shorts of a channel, max 1 Short per channel per
 Shorts (creative/README.md). They are uploaded ahead as private with YouTube's own schedule time (publishAt), so the clickable
 Related video can be set in Studio before they go live (slots 01:30 and 19:30 UTC). The cut Shorts are "reserve": true. After the slot the run checks that
 YouTube really made them public, then posts the first comment. They never count against the slot of the cut Shorts.
+31 Dec 2026 (his word): Shorts cut from the long videos are over on YouTube. The 61 left carry "cancelled" and are never uploaded;
+their lines and files stay only because story/ (Facebook, Instagram) still reads them.
 """
 import datetime as dt
 import json
@@ -68,7 +70,7 @@ def comment_due(it):
 
 
 def short_due(it):
-    return (not it.get("early")) and (not it.get("done")) and it.get("attempts", 0) < 4 and ts(it["publish_after"]) <= now()
+    return (not it.get("cancelled")) and (not it.get("early")) and (not it.get("done")) and it.get("attempts", 0) < 4 and ts(it["publish_after"]) <= now()
 
 
 SLOTS = (dt.time(1, 30), dt.time(19, 30))   # UTC, the two daily Shorts of each channel

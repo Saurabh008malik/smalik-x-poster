@@ -52,10 +52,10 @@ Facebook up to 90 seconds, from chapters the Shorts don't use), and add the new 
 
 ## Upgrade 28 Dec 2026 (his plan): creative Shorts, two a day
 Read `creative/README.md` first. In short:
-- 28 Dec to 3 Jan (New York dates) both daily Shorts of Lamplight Scripture are creative ones, drawn in code from zero. They are uploaded ahead
+- Since 28 Dec both daily Shorts of Lamplight Scripture are creative ones, drawn in code from zero. They are uploaded ahead
   (private, YouTube's own schedule), slots 01:30 and 19:30 UTC.
-- Do NOT cut new Shorts from the long videos while that week runs. The ones already in the queue are `"reserve": true`: nothing is
-  deleted, and one goes out only when a slot has no creative Short. After the week he decides whether they come back.
+- **31 Dec 2026, his decision: the creative Shorts stay for good, and Shorts cut from the long videos are cancelled.** Never cut, queue or
+  upload one again, also where older parts of this file say so. New batches follow the monthly review on the 1st (`creative/README.md`).
 - This replaces "max 1 Short a day" above for creative Shorts only: each has its own idea, look, music and pictures.
 - Related video is set by hand in Studio and can only point to a long video that is already public.
 

@@ -3,7 +3,7 @@ import json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 Q = ROOT / "ytq/shorts.json"
 A, B = "T01:30:00Z", "T19:30:00Z"   # A = 8:30 PM New York the evening before, B = 7:30 PM London / 2:30 PM New York
-# 28 Dec 2026, his plan: 29 Dec to 4 Jan both daily Shorts of each channel are creative ones; the cut Shorts are the reserve.
+# 28 Dec 2026, his plan: 29 Dec to 4 Jan both daily Shorts of each channel are creative ones; since 31 Dec 2026 the cut Shorts are cancelled (his word).
 S = [  # date, id, long video (part of its title), title, what the Short is about, tags
 ("2026-12-29"+A,"sleepy-c01-bookdoor","Charles Dickens","Charles Dickens Had a Secret Door Made of Fake Books","When Dickens moved into Tavistock House in 1851, he hid a door behind painted book spines and made up every title himself.",["charles dickens","fake books","secret door","tavistock house","book lover"]),
 ("2027-01-01"+A,"sleepy-c14-twobirthdays","George Washington: The Quiet Farmer","Why George Washington Had Two Birthdays","In 1752 Britain and its colonies skipped 11 days and moved New Year's Day. Washington's birthday moved with them.",["george washington","new year","gregorian calendar","1752","lost days"]),
@@ -57,9 +57,6 @@ def main():
               "hook": title, "source": "creative/" + id_, "format": "anim-v3", "done": False}
         if old: old.clear(); old.update(it)
         else: q.append(it)
-    for i in q:  # the cut Shorts wait in reserve: used on a day with no creative Short, or if one fails to go public
-        if i["channel"] in ("sleepy", "lamplight") and not i.get("early") and not i.get("done"):
-            i["reserve"] = True
     Q.write_text(json.dumps(q, indent=2, ensure_ascii=False) + "\n")
     print(sum(1 for i in q if i.get("early")), "creative Shorts in the queue")
 if __name__ == "__main__":

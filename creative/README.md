@@ -1,8 +1,10 @@
 # Creative Shorts (The Sleepy Biographer + Lamplight Scripture), since 28 Dec 2026
 
-His plan, 28 Dec: from 28 Dec to 3 Jan (New York dates) both daily Shorts of each channel are creative ones. The Shorts cut from the long
-videos stay in `ytq/shorts.json` as `"reserve": true`. They go out only on a day with no creative Short, or when a creative
-one missed its slot. After the week he decides whether they come back.
+**His word, 31 Dec 2026: this method stays for good.** Two new creative Shorts a day on each channel (as far as usage allows), quality
+first, YouTube's repetition rules first. Shorts cut from the long videos are cancelled: never cut, queue or upload one again. The 61
+that were left carry `"cancelled"` in `ytq/shorts.json` and never go out. A slot with no creative Short stays empty.
+Before a new batch, read the monthly review (1st of each month: own views and how many stay, competitors, trend, audio people like)
+and choose ideas and sound from it.
 
 ## What a creative Short is
 - One idea from the long video, drawn and animated from zero in code. No clip, photo or picture from the long video.
