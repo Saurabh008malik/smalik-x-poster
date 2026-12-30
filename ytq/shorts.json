@@ -4858,12 +4858,14 @@
     "hook": "The Secret Portrait Inside Elizabeth I's Ring",
     "source": "creative/sleepy-c02-ring",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Elizabeth I: From the Tower to the Throne | Biography for Sleep",
     "long_url": "https://youtu.be/44Z7e4HlDmw",
     "video_id": "Kf60NfbWZo4",
     "uploaded_at": "2026-12-28T02:51:35+00:00",
-    "scheduled_for": "2026-12-30T01:30:00Z"
+    "scheduled_for": "2026-12-30T01:30:00Z",
+    "posted_at": "2026-12-30T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c08-watch",
@@ -5296,12 +5298,14 @@
     "hook": "The Bible Book That Never Says God",
     "source": "creative/lamplight-c08-esther",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Ruth and Esther: Two Women of Quiet Courage | Bible Stories for Sleep",
     "long_url": "https://youtu.be/hXCAfrkJnsY",
     "video_id": "CnBwaI7RyiM",
     "uploaded_at": "2026-12-28T02:51:10+00:00",
-    "scheduled_for": "2026-12-30T01:30:00Z"
+    "scheduled_for": "2026-12-30T01:30:00Z",
+    "posted_at": "2026-12-30T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c09-elijah",
