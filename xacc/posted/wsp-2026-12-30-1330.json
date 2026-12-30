@@ -1,0 +1,17 @@
+{
+ "text": "$OKTA jumps 7.6% to $260.92 at 1:35 p.m. ET as cybersecurity stocks rally, after Alphabet disclosed a hacker stole code from two of its AI models, per Investing.com.\n\nCrowdStrike is up 4.8%.\nAlphabet said it found no sign customer data was compromised.",
+ "image": "wsp-2026-12-30-1330.png",
+ "created_at": "2026-12-30T18:35:54+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://ca.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5031837",
+  "https://finance.yahoo.com/quote/OKTA/",
+  "https://finance.yahoo.com/quote/CRWD/",
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2138343356833092035",
+ "posted_at": "2026-12-30T18:36:03.825208+00:00",
+ "confirmed_live": true
+}
