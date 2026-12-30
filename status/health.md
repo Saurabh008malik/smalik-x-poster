@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-30T12:28:27Z (30 Dec, 5:58 PM IST)
+checked: 2026-12-30T15:35:25Z (30 Dec, 9:05 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 
@@ -9,13 +9,13 @@ ACTION: the Instagram account of Credit Score Truths is not linked to its Facebo
 ## X slots, last 24 hours
 - Wall St Pulse: 5 of 5 posted
 - The Inference: 5 of 5 posted
-- @Smalik_wc: 12 of 12 posted
+- @Smalik_wc: 11 of 11 posted
 
 ## Facebook and Instagram, last 24 hours
-- Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
-- Paycheck Truths: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
-- Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
-- Creator Adda: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
+- Cricket Ki Baat: 2 Facebook (1 of 1 planned reels), 3 Instagram (2 of 2 planned reels); all first comments in
+- Paycheck Truths: 2 Facebook (1 of 1 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
+- Credit Score Truths: 2 Facebook (1 of 1 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
+- Creator Adda: 2 Facebook (2 of 2 planned reels), 3 Instagram (2 of 2 planned reels); all first comments in
 
 ## YouTube, ready until
 - Lamplight Shorts: 31 Jan 2027
