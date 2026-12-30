@@ -4990,12 +4990,14 @@
     "hook": "Beethoven Counted 60 Beans for Every Coffee",
     "source": "creative/sleepy-c06-sixty",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Beethoven: Music Out of Silence | Biography for Sleep",
     "long_url": "https://youtu.be/_ykFuFHfXrI",
     "video_id": "sd92Rsj7xzU",
     "uploaded_at": "2026-12-28T02:51:37+00:00",
-    "scheduled_for": "2026-12-30T19:30:00Z"
+    "scheduled_for": "2026-12-30T19:30:00Z",
+    "posted_at": "2026-12-30T19:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c05-scissors",
@@ -5338,12 +5340,14 @@
     "hook": "When Elijah Said \"Enough,\" God Let Him Sleep",
     "source": "creative/lamplight-c09-elijah",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Elijah and Elisha: Fire on the Mountain and a Still Small Voice | Bible Stories for Sleep",
     "long_url": "https://youtu.be/PeMZ_B16JsA",
     "video_id": "Nrbid5O5Y0Q",
     "uploaded_at": "2026-12-28T02:51:14+00:00",
-    "scheduled_for": "2026-12-30T19:30:00Z"
+    "scheduled_for": "2026-12-30T19:30:00Z",
+    "posted_at": "2026-12-30T19:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c02-selah",
