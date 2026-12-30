@@ -1,12 +1,6 @@
 name: Warm Mug Radio - post a Short
 
 on:
-  schedule:
-    - cron: "52 0 * * *"    # backup only: 6:22 AM IST (main trigger is the 6 AM money job) - Short 1 of 2
-    - cron: "40 13 * * *"   # backup only: 7:10 PM IST (main trigger is the hourly money publish job) - Short 2 of 2
-  push:
-    branches: [main]
-    paths: ["warmmug/post-short.txt"]   # Claude can start a post by changing this file
   workflow_dispatch:
     inputs:
       mode:
@@ -79,13 +73,9 @@ jobs:
           MODE="${{ inputs.mode }}"; [ -z "$MODE" ] && MODE=post
           TODAY=$(TZ=Asia/Kolkata date +%F)
           SKIP=no
-          DONE=$(grep -c "\"date\": \"$TODAY\"" warmmug/shorts.json 2>/dev/null || true)
-          # 28 Dec 2026 (Saurabh): 2 new creative Shorts a day (warmmug/creative.json, scheduled on YouTube itself). This automatic
-          # kind is only the backup: it posts when fewer Shorts than the day's target are already covered.
-          read TARGET COVER < <(python3 warmmug/creative.py cover "$TODAY" || echo "1 0")
-          echo "today: target ${TARGET:-1}, creative Shorts on schedule ${COVER:-0}, automatic Shorts posted ${DONE:-0}"
-          if [ "$MODE" = "post" ] && [ $(( ${DONE:-0} + ${COVER:-0} )) -ge "${TARGET:-1}" ]; then
-            SKIP=yes; echo "Enough Shorts for today ($TODAY)."; fi
+          # 31 Dec 2026 (Saurabh): this old automatic kind is cancelled for good; the channel gets only the new creative Shorts
+          # (warmmug/creative.json, scheduled on YouTube itself). Preview still works by hand; post never publishes.
+          if [ "$MODE" = "post" ]; then SKIP=yes; echo "The old automatic Shorts are switched off (31 Dec 2026)."; fi
           if [ "$MODE" = "post" ] && [ ! -f warmmug/secret/yt_token.enc ] && [ "$HAVE_HOOK" != "true" ]; then
             SKIP=yes; echo "YouTube not connected yet - add the WARMMUG_HOOK secret (Apps Script web app link) first." | tee -a "$GITHUB_STEP_SUMMARY"; fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"; echo "today=$TODAY" >> "$GITHUB_OUTPUT"; echo "skip=$SKIP" >> "$GITHUB_OUTPUT"

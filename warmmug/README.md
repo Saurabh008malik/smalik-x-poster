@@ -49,7 +49,7 @@ Fourteen drawn-from-zero animated Shorts (18 to 22 s, seamless loop), each with 
 - `creative.json`: the list (slot in IST, title, description, comment, matching long mix, video id, `scheduled`).
 - `creative.py`: `upload` sends ready files from branch `wm-creative` as unlisted with the first comment; `cover <day>` tells the old daily job whether both slots are already filled.
 - `warmmug-creative.yml`: started by hand with the ids to upload. Slot time and Related video are then set in YouTube Studio; `scheduled: true` is written only after Studio shows it.
-- `warmmug-shorts.yml` (old 40 s Shorts) is only the backup: it posts nothing on a day that is covered, and takes over again when the week ends.
+- `warmmug-shorts.yml` (old 40 s Shorts): switched off for good on 31 Dec 2026 (Saurabh). It never posts any more; the channel gets only creative Shorts.
 
 ## Never upload the same video twice (28 Dec 2026)
 Cause of the five double Shorts (27 Nov, 8 and 11 Dec): two upload runs in a row, the second worked from an old copy of the list and
