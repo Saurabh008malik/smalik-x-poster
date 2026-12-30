@@ -4737,7 +4737,8 @@
     "uploaded_at": "2026-12-28T02:51:29+00:00",
     "scheduled_for": "2026-12-29T01:30:00Z",
     "posted_at": "2026-12-29T01:30:00+00:00",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true
   },
   {
     "id": "sleepy-c14-twobirthdays",
@@ -4801,7 +4802,8 @@
     "uploaded_at": "2026-12-28T02:57:13+00:00",
     "scheduled_for": "2026-12-28T19:30:00Z",
     "posted_at": "2026-12-28T19:30:00+00:00",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true
   },
   {
     "id": "sleepy-c09-overture",
@@ -4865,7 +4867,8 @@
     "uploaded_at": "2026-12-28T02:51:35+00:00",
     "scheduled_for": "2026-12-30T01:30:00Z",
     "posted_at": "2026-12-30T01:30:00+00:00",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true
   },
   {
     "id": "sleepy-c08-watch",
@@ -4929,7 +4932,8 @@
     "uploaded_at": "2026-12-28T02:51:32+00:00",
     "scheduled_for": "2026-12-29T19:30:00Z",
     "posted_at": "2026-12-29T19:30:00+00:00",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true
   },
   {
     "id": "sleepy-c12-moon",
@@ -5179,7 +5183,8 @@
     "uploaded_at": "2026-12-28T02:51:04+00:00",
     "scheduled_for": "2026-12-29T01:30:00Z",
     "posted_at": "2026-12-29T01:30:00+00:00",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true
   },
   {
     "id": "lamplight-c04-stars",
@@ -5212,7 +5217,8 @@
     "uploaded_at": "2026-12-28T02:51:07+00:00",
     "scheduled_for": "2026-12-29T19:30:00Z",
     "posted_at": "2026-12-29T19:30:00+00:00",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true
   },
   {
     "id": "lamplight-c03-goliath",
@@ -5305,7 +5311,8 @@
     "uploaded_at": "2026-12-28T02:51:10+00:00",
     "scheduled_for": "2026-12-30T01:30:00Z",
     "posted_at": "2026-12-30T01:30:00+00:00",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true
   },
   {
     "id": "lamplight-c09-elijah",
@@ -5431,7 +5438,8 @@
     "uploaded_at": "2026-12-28T02:56:44+00:00",
     "scheduled_for": "2026-12-28T19:30:00Z",
     "posted_at": "2026-12-28T19:30:00+00:00",
-    "comment_done": true
+    "comment_done": true,
+    "related_done": true
   },
   {
     "id": "lamplight-c05-mustard",
