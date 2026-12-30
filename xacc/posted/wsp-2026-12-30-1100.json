@@ -1,0 +1,15 @@
+{
+ "text": "$SHAZ announces a $920M, 4.75-year GPU compute deal and a $330M private placement anchored by Oaktree, per Investing.com.\n\nThe customer, a US AI company, must prepay 25% (about $230M).\nPlacement: 8.65M units at $38.14, each with a warrant at $61.02.",
+ "image": "wsp-2026-12-30-1100.png",
+ "created_at": "2026-12-30T16:06:12+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://finance.yahoo.com/markets/stocks/articles/sharon-ai-stock-soars-fresh-131059264.html",
+  "https://www.investing.com/news/stock-market-news/sharon-ai-stock-soars-on-fresh-funding-920-million-compute-deal-5107287"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2138305687730131370",
+ "posted_at": "2026-12-30T16:06:22.782837+00:00",
+ "confirmed_live": true
+}
