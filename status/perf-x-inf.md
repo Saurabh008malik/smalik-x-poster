@@ -1,5 +1,5 @@
-<!-- generated_at: 2026-12-29T22:26:08.412415+00:00 -->
-# X performance - inf (last 28 days, 69 posts, each read once at 2 days old)
+<!-- generated_at: 2026-12-30T22:29:07.698175+00:00 -->
+# X performance - inf (last 28 days, 72 posts, each read once at 2 days old)
 
 Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + quotes + bookmarks).
 
@@ -8,10 +8,10 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 7 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗗𝗘𝗔𝗟: Palo Alto Networks to buy AI security startup Terra (announced D...
 - 6 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | video | 𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: PaperCut's AI-assisted attacks, still running
 - 6 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗝𝗨𝗦𝗧 𝗜𝗡: Ivanti's cloud ITSM is still offline after an AI-assisted att...
+- 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | text | 𝗢𝗨𝗥 𝗚𝗨𝗜𝗗𝗘: one AI habit to start in 2027
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | video | 𝗧𝗛𝗜𝗦 𝗪𝗘𝗘𝗞 𝗜𝗡 𝗔𝗜: three stories to know
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗧𝗢𝗗𝗔𝗬 𝗜𝗡 𝗔𝗜: Christmas recap
 - 5 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗔𝗜 𝗧𝗢𝗢𝗟: ChatGPT reportedly adds a 30-day goal challenge, from Dec 25
-- 4 imp | 0 likes, 0 replies, 0 reposts, 0 saves | 0.0% | card | 𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: AI helped find an exploited iPhone zero-day (patched Dec 22...
 
 ## Weakest posts - do NOT repeat these angles or formats
 - 0 imp | 0 interactions | 𝗬𝗢𝗨𝗥 𝗧𝗔𝗞𝗘
@@ -20,26 +20,28 @@ Average per post: 2 impressions, 0.0 interactions (likes + replies + reposts + q
 - 0 imp | 0 interactions | 𝗢𝗣𝗘𝗡 𝗙𝗟𝗢𝗢𝗥
 
 ## By format (average impressions / interactions per post)
+- other news / text: 1 posts, 5 imp, 0.0 interactions
 - weekly recap: 1 posts, 5 imp, 0.0 interactions
-- news with → bullets: 55 posts, 2 imp, 0.0 interactions
+- news with → bullets: 57 posts, 2 imp, 0.0 interactions
 - question / poll: 13 posts, 1 imp, 0.0 interactions
-- video: 2 posts, 6 imp, 0.0 interactions
-- with card image: 53 posts, 2 imp, 0.0 interactions
-- text only: 14 posts, 1 imp, 0.0 interactions
-- no stock symbol: 69 posts, 1.6 imp, 0.0 interactions
-- video (trial since 26 Dec): 2 posts, 5.5 imp, 0.0 interactions
-- card or text, old rules: 67 posts, 1.4 imp, 0.0 interactions
+- video: 3 posts, 5 imp, 0.0 interactions
+- with card image: 54 posts, 2 imp, 0.0 interactions
+- text only: 15 posts, 1 imp, 0.0 interactions
+- no stock symbol: 72 posts, 1.6 imp, 0.0 interactions
+- video (trial since 26 Dec): 3 posts, 4.7 imp, 0.0 interactions
+- card, new rules (since 28 Dec): 1 posts, 2.0 imp, 0.0 interactions
+- card or text, old rules: 68 posts, 1.5 imp, 0.0 interactions
 
 ## By hour (account local time, UTC-5h)
-- 17:00: 5 posts, 4 imp, 0.0 interactions
+- 17:00: 6 posts, 4 imp, 0.0 interactions
 - 11:00: 9 posts, 3 imp, 0.0 interactions
 - 13:00: 5 posts, 2 imp, 0.0 interactions
 - 22:00: 1 posts, 2 imp, 0.0 interactions
+- 12:00: 5 posts, 2 imp, 0.0 interactions
 - 20:00: 5 posts, 2 imp, 0.0 interactions
 - 18:00: 5 posts, 2 imp, 0.0 interactions
+- 14:00: 5 posts, 2 imp, 0.0 interactions
 - 16:00: 5 posts, 2 imp, 0.0 interactions
-- 14:00: 4 posts, 2 imp, 0.0 interactions
-- 12:00: 4 posts, 2 imp, 0.0 interactions
 - 21:00: 4 posts, 1 imp, 0.0 interactions
 - 08:00: 8 posts, 1 imp, 0.0 interactions
 - 19:00: 6 posts, 0 imp, 0.0 interactions
