@@ -1,0 +1,16 @@
+{
+ "text": "Today in AI, Dec 29:\n1. Meta: AI chief Alexandr Wang reportedly said privately that AI could hollow out the economy (NYT); he apologized\n2. XPeng: CEO says humanoid robots may out-earn its cars in 3-4 years\n3. Ramp: AI token use up 89% since summer, spend flat",
+ "image": "inf-2026-12-29-2000.png",
+ "created_at": "2026-12-30T01:05:38+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2138079065324036161",
+ "posted_at": "2026-12-30T01:05:51.784671+00:00",
+ "confirmed_live": true
+}
