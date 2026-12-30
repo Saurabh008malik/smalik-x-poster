@@ -1,0 +1,14 @@
+{
+ "text": "Rerun raised a $36M Series A for robotics data tools, led by Spark Capital\n→ $185M valuation, per Ventureburn\n→ Open-source SDK replays what a robot saw and decided; database in open beta\n→ Used by Hugging Face's LeRobot, Google, Meta, NVIDIA, Unitree",
+ "image": "inf-2026-12-30-1430.png",
+ "created_at": "2026-12-30T20:04:42+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://ventureburn.com/rerun-raises-36-million-for-robotics-physical-ai-data/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2138365703392551329",
+ "posted_at": "2026-12-30T20:04:51.621113+00:00",
+ "confirmed_live": true
+}
