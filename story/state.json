@@ -393,8 +393,12 @@
    "comment_error": ""
   },
   "lk-short-1222|instagram": {
-   "attempts": 2,
-   "error": "Instagram upload: 400 code None/None {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "attempts": 3,
+   "url": "https://www.instagram.com/reel/DhlHXzatU8b/",
+   "object_id": "18146445748567099",
+   "slot": "laltain|instagram|2026-12-30|21:00",
+   "posted_at": "2026-12-30T16:47:41+00:00",
+   "comment_error": ""
   }
  }
 }
