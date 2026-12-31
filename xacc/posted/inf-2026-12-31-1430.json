@@ -1,0 +1,16 @@
+{
+ "text": "Sand.ai released the open weights of its MAGI-2 video model on Tuesday\n→ 482B parameters; makes video and audio together, 540p or 720p, up to 30 seconds\n→ Needs 8 GPUs with about 240 GB each\n→ Free for non-commercial use; commercial needs a license",
+ "image": "inf-2026-12-31-1430.png",
+ "created_at": "2026-12-31T19:34:59+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://github.com/SandAI-org/MAGI-2",
+  "https://finance.biggo.com/news/e07933c5-c294-4653-812f-902cac072e2b",
+  "https://explainx.ai/blog/sand-ai-magi-2-482b-open-weights-audio-video-8-gpus-non-commercial-license-december-2026"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2138720638172828103",
+ "posted_at": "2026-12-31T19:35:14.707531+00:00",
+ "confirmed_live": true
+}
