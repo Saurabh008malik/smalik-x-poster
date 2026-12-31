@@ -5087,12 +5087,14 @@
     "hook": "What Lincoln Kept Inside His Hat",
     "source": "creative/sleepy-c11-hat",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Abraham Lincoln: From Log Cabin to the White House | Biography for Sleep",
     "long_url": "https://youtu.be/E_GCDAMON5Q",
     "video_id": "7yf-AJtsEMY",
     "uploaded_at": "2026-12-28T02:51:56+00:00",
-    "scheduled_for": "2026-12-31T19:30:00Z"
+    "scheduled_for": "2026-12-31T19:30:00Z",
+    "posted_at": "2026-12-31T19:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c10-diary",
@@ -5601,12 +5603,14 @@
     "hook": "Daniel Was an Old Man in the Lions' Den",
     "source": "creative/lamplight-c07-daniel",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Daniel in Babylon: The Furnace, the Wall and the Lions | Bible Stories for Sleep",
     "long_url": "https://youtu.be/S74uiT-KpWI",
     "video_id": "EtE07_HbAm0",
     "uploaded_at": "2026-12-28T02:51:19+00:00",
-    "scheduled_for": "2026-12-31T19:30:00Z"
+    "scheduled_for": "2026-12-31T19:30:00Z",
+    "posted_at": "2026-12-31T19:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c15-pins",
