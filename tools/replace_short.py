@@ -103,6 +103,7 @@ def show(chan, ids):
     for i in ids:
         v = video(h, i)
         st = v["status"]
+        print("processing:", rc._get("videos", h, {"part": "processingDetails,suggestions", "id": i})["items"][0])
         print(i, "|", v["snippet"]["title"], "|", st["privacyStatus"], st.get("publishAt", "no schedule"), st["uploadStatus"],
               v["contentDetails"]["duration"], "| thumb", "maxres" in v["snippet"]["thumbnails"], "|", v["snippet"]["description"].split("\n\nSubscribe")[0][:420].replace("\n", " / "))
 
