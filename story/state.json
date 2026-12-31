@@ -431,6 +431,22 @@
    "slot": "lamplight|instagram|2026-12-30|16:30",
    "posted_at": "2026-12-30T21:37:46+00:00",
    "comment_error": ""
+  },
+  "sleepy-c08-watch|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/2223133161893677",
+   "object_id": "2223133161893677",
+   "slot": "sleepy|facebook|2026-12-30|20:30",
+   "posted_at": "2026-12-31T01:41:08+00:00",
+   "comment_error": ""
+  },
+  "sleepy-c08-watch|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/DhmEjcpMhrS/",
+   "object_id": "18008502128808341",
+   "slot": "sleepy|instagram|2026-12-30|20:30",
+   "posted_at": "2026-12-31T01:42:10+00:00",
+   "comment_error": ""
   }
  }
 }
