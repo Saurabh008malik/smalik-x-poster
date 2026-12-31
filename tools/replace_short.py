@@ -6,6 +6,7 @@ In ytq/shorts.json the item carries "fix":
   "new"   the corrected file is on it["branch"]/it["file"]. The old video leaves its schedule first (private, renamed "OLD VERSION, keep
           private: ...", never deleted, read back), and only then the corrected file is uploaded into the same slot (publish_after).
           So the two can never both go public. A run that broke off can simply be started again.
+  python tools/replace_short.py show <channel> <video id> ...   reads title, schedule and first lines back, changes nothing
   "text"  same video, only title and description are changed to what the item says.
 """
 import datetime as dt
@@ -97,6 +98,18 @@ def fix(iid):
     save(q)
 
 
+def show(chan, ids):
+    h = rc._headers(chan)
+    for i in ids:
+        v = video(h, i)
+        st = v["status"]
+        print(i, "|", v["snippet"]["title"], "|", st["privacyStatus"], st.get("publishAt", "no schedule"), st["uploadStatus"],
+              v["contentDetails"]["duration"], "| thumb", "maxres" in v["snippet"]["thumbnails"], "|", v["snippet"]["description"].split("\n\nSubscribe")[0][:420].replace("\n", " / "))
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["show"]:
+        show(sys.argv[2], sys.argv[3:])
+        sys.exit()
     for i in sys.argv[1:]:
         fix(i)
