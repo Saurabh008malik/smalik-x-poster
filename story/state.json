@@ -477,7 +477,7 @@
    "error": "Instagram upload: 400 code None/None {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "lk-full-ep1|instagram": {
-   "attempts": 1,
+   "attempts": 2,
    "error": "Instagram upload: 400 code None/None {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  }
