@@ -1,0 +1,21 @@
+{
+  "caption": "$625. 💰 That's what filling an IRA takes in 2027, since the $7,500 limit stays the same.\nPaid every two weeks, that's about $288 a check.\nFor a lot of households the limit is a ceiling, not a goal.\nWhat number could you set aside without feeling it?",
+  "first_comment": "What would be a number you could set aside without feeling it? 👇",
+  "sources": [
+    "https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+    "pattern: The math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "What number works for you? @paychecktruths"
+  },
+  "video": "2026-12-31-03.mp4",
+  "voice_script": [
+    "jar: How much would you need to set aside each month to fill an IRA in 2027?",
+    "number: The limit stays at $7,500. That is $625 a month.",
+    "receipt: Paid every two weeks, it is $288 a check. Weekly, $144.",
+    "payday: Now picture rent, the car and groceries coming out of that same paycheck first.",
+    "office: For many people the limit is a ceiling, not a goal. Most people never get near it, and that is normal.",
+    "apartment: What is a number you could set aside without feeling it?"
+  ],
+  "publish_at": "2026-12-31T18:00:00+00:00"
+}

@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-30)
+# What performed best on this page (last 14 days, updated 2026-12-31)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 
@@ -12,12 +12,12 @@ Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Insta
 
 ## Weakest — avoid repeating these patterns
 
-- [reel] score 0.0 | 58%. 🎄 | 2026-12-15-07
-- [reel] score 0.0 | -6,000. 📉 | 2026-12-16-01
-- [card] score 0.0 | The Fed raised rates again. 🏦 | 2026-12-16-02
+- [reel] score 0.0 | -0.7%. 💸 | 2026-12-16-07
+- [reel] score 0.0 | $209.40. 🏥 That's the standard Medicare Part B premium for 2027, up from $202.90. | 2026-12-17-01
+- [card] score 0.0 | Retail sales were flat in November. 🛒 But gas is hiding the real story. | 2026-12-17-02
 
 ## Average score by format
 
 - reel: 0.0 over 56 posts
-- card: 0.0 over 39 posts
-- text: 0.0 over 13 posts
+- card: 0.0 over 36 posts
+- text: 0.0 over 12 posts

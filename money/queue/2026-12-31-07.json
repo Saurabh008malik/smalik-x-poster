@@ -1,0 +1,22 @@
+{
+  "caption": "$3.34. ⛽ Gas is down about 5% from a month ago and up about 18% from a year ago.\nA 15-gallon fill-up is about $50 today, $42.51 a year ago.\nFour fill-ups a month is roughly $30 more than last year.\nWhich do you feel more, the drop or the climb?",
+  "first_comment": "Which one do you feel more at the pump? 👇",
+  "sources": [
+    "https://gasprices.aaa.com/",
+    "pattern: The math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "The drop or the climb? @paychecktruths"
+  },
+  "video": "2026-12-31-07.mp4",
+  "voice_script": [
+    "car: Gas is $3.34 a gallon. Both things you have heard about it are true.",
+    "receipt: Picture a 15 gallon tank. A month ago, about $53. Today, about $50. A year ago, $42.50.",
+    "number: Down almost five percent from a month ago.",
+    "number: But up almost eighteen percent from a year ago.",
+    "payday: Four fill-ups a month is about $30 more than last year.",
+    "kitchen: So at one kitchen table it feels like relief. At another, it is still a bigger bill than last year.",
+    "apartment: Which one do you feel more, the drop or the climb?"
+  ],
+  "publish_at": "2027-01-01T01:00:00+00:00"
+}

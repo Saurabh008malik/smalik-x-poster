@@ -1,0 +1,22 @@
+{
+  "caption": "$16,600. 🧾 That's how much of your 2027 pay skips federal income tax if you file single.\nIt's the new standard deduction, up from $16,100. Married couples filing jointly get $33,200.\nSocial Security and Medicare tax still apply from dollar one.\nDo you know how much of your own pay is actually taxed?",
+  "first_comment": "Did you check your withholding for the new year? 👇",
+  "sources": [
+    "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+    "pattern: Paycheck relatability / Simple formula"
+  ],
+  "instagram": {
+    "first_comment": "Do you know your withholding? @paychecktruths"
+  },
+  "video": "2026-12-31-01.mp4",
+  "voice_script": [
+    "payday: The first $16,600 you earn in 2027 skips federal income tax.",
+    "office: That is the new standard deduction for a single filer. This year it was $16,100.",
+    "receipt: Say you make $25 an hour. That is about 664 hours of work.",
+    "number: Roughly 17 full-time weeks of pay that federal income tax does not touch.",
+    "mailbox: Social Security and Medicare tax still come out from the very first dollar.",
+    "phone: Married couples filing together get $33,200.",
+    "kitchen: Do you know how much of your own pay is actually taxed?"
+  ],
+  "publish_at": "2026-12-31T15:00:00+00:00"
+}

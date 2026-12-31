@@ -1,0 +1,22 @@
+{
+  "caption": "$205 more a month. 🏠 Same $300,000 loan, one year apart.\nAt 6.18% a year ago the payment was $1,834. At 7.21% now, $2,038.\nThat's principal and interest only, before taxes and insurance.\nWould a payment like that change what you search for?",
+  "first_comment": "Has the rate changed what you look for in a home? 👇",
+  "sources": [
+    "https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
+    "pattern: Then vs Now"
+  ],
+  "instagram": {
+    "first_comment": "Would the payment change your search? @paychecktruths"
+  },
+  "video": "2026-12-31-05.mp4",
+  "voice_script": [
+    "house: Picture a $300,000 loan. Same house, same bank, one year apart.",
+    "receipt: A year ago, at 6.18%, the payment was $1,834 a month. Now, at 7.21%, it is $2,038.",
+    "number: That is $205 more, every single month.",
+    "payday: Over a year, about $2,459. For the same walls.",
+    "mailbox: That is only principal and interest, before taxes and insurance.",
+    "office: 7.21% is what Freddie Mac reported on December 24.",
+    "apartment: Would a payment like that change what you search for?"
+  ],
+  "publish_at": "2026-12-31T22:00:00+00:00"
+}
