@@ -1,0 +1,94 @@
+{
+  "caption": "A $400 ER bill goes to collections. Does it wreck your score? 📬\n\nExperian says the three bureaus' own policy is to leave out medical collections under $500, and to wait a year before a medical collection can show up. Paid ones are removed.\n\nThose are voluntary bureau policies, not laws, and bigger unpaid bills can still hurt.\n\nHave you ever checked your report for a medical bill you didn't know about?",
+  "first_comment": "Free reports are at annualcreditreport.com, so you can look at your own file. Have you ever found something you didn't expect?",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/what-happens-when-medical-bills-go-collections/",
+    "https://www.experian.com/blogs/ask-experian/can-medical-bills-affect-credit-report/",
+    "pattern: story with one number (hook number + small story)"
+  ],
+  "card": {
+    "big": "$500",
+    "kicker": "CREDIT MYTH",
+    "headline": "Small medical bills may stay <em>off</em> your report.",
+    "sub": "Bureau policy, not a law",
+    "theme": "blue",
+    "source": "Source: Experian",
+    "voice": {
+      "music": "calm",
+      "scenes": [
+        {
+          "art": "apartment",
+          "mood": "night",
+          "title": "A *$400* bill. Then a letter.",
+          "say": "Picture a four hundred dollar emergency room bill. Then a letter from a collection agency.",
+          "show": "Picture a $400 emergency room bill. Then a letter from a collection agency."
+        },
+        {
+          "art": "phone",
+          "big": "?",
+          "label": "Is my score ruined?",
+          "tone": "bad",
+          "say": "Your stomach drops. Is your score ruined?",
+          "show": "Your stomach drops. Is your score ruined?"
+        },
+        {
+          "art": "number",
+          "big": "1 year",
+          "label": "Wait before it can show",
+          "say": "Experian says the bureaus wait a full year before a medical collection can even appear.",
+          "show": "Experian says the bureaus wait a full year before a medical collection can even appear."
+        },
+        {
+          "art": "number",
+          "big": "$500",
+          "label": "Medical collections under this",
+          "say": "And medical collections under five hundred dollars are left off your reports.",
+          "show": "And medical collections under five hundred dollars are left off your reports."
+        },
+        {
+          "art": "receipt",
+          "label": "Bureau policy",
+          "rows": [
+            [
+              "Paid medical collection",
+              "Removed"
+            ],
+            [
+              "Under $500",
+              "Left off"
+            ],
+            [
+              "Wait period",
+              "1 year"
+            ]
+          ],
+          "say": "Paid medical collections are removed too.",
+          "show": "Paid medical collections are removed too."
+        },
+        {
+          "art": "card",
+          "big": "Policy",
+          "label": "Not a law",
+          "say": "But these are voluntary bureau policies, not laws. A bigger unpaid bill can still hurt.",
+          "show": "But these are voluntary bureau policies, not laws. A bigger unpaid bill can still hurt."
+        },
+        {
+          "art": "mailbox",
+          "say": "When did you last look at your own credit report?",
+          "show": "When did you last look at your own credit report?"
+        }
+      ]
+    }
+  },
+  "video": "2026-12-31-01.mp4",
+  "voice_script": [
+    "apartment: Picture a $400 emergency room bill. Then a letter from a collection agency.",
+    "phone: Your stomach drops. Is your score ruined?",
+    "number: Experian says the bureaus wait a full year before a medical collection can even appear.",
+    "number: And medical collections under five hundred dollars are left off your reports.",
+    "receipt: Paid medical collections are removed too.",
+    "card: But these are voluntary bureau policies, not laws. A bigger unpaid bill can still hurt.",
+    "mailbox: When did you last look at your own credit report?"
+  ],
+  "publish_at": "2026-12-31T15:00:00+00:00"
+}

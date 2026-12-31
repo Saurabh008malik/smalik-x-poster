@@ -1,0 +1,96 @@
+{
+  "caption": "What really happens when you freeze your credit? 🧊\n\nThe FTC says it's free and it doesn't change your score. A freeze just blocks most new lenders from looking at your file.\n\nYour score can still move, though: if a creditor reports a late payment while you're frozen, it still counts.\n\nHave you ever frozen your credit, or been afraid it would be a hassle?",
+  "first_comment": "You can lift a freeze for a short window when you apply for a loan. Has a freeze ever surprised you?",
+  "sources": [
+    "https://consumer.ftc.gov/credit-freeze-or-fraud-alert-right-you",
+    "https://consumer.ftc.gov/consumer-alerts/2018/10/new-credit-law-faqs",
+    "pattern: What really happens when... (one question, one number)"
+  ],
+  "card": {
+    "big": "$0",
+    "kicker": "SCORE TRUTH",
+    "headline": "A credit freeze is <em>free</em>. And it won't touch your score.",
+    "sub": "Source: FTC",
+    "theme": "green",
+    "source": "Source: FTC",
+    "voice": {
+      "music": "uplift",
+      "scenes": [
+        {
+          "art": "number",
+          "big": "$0",
+          "label": "Cost to freeze",
+          "title": "What happens when you *freeze* your credit?",
+          "say": "What really happens when you freeze your credit?",
+          "show": "What really happens when you freeze your credit?"
+        },
+        {
+          "art": "payday",
+          "label": "Since 2018",
+          "say": "Since September 2018, federal law makes it free at all three bureaus.",
+          "show": "Since September 2018, federal law makes it free at all three bureaus."
+        },
+        {
+          "art": "gauge",
+          "big": "720",
+          "label": "Score after a freeze",
+          "say": "The FTC says a freeze does not change your score.",
+          "show": "The FTC says a freeze does not change your score."
+        },
+        {
+          "art": "card",
+          "big": "Locked",
+          "label": "New lenders",
+          "say": "It just stops most new lenders from opening your file. That blocks someone using your name.",
+          "show": "It just stops most new lenders from opening your file. That blocks someone using your name."
+        },
+        {
+          "art": "phone",
+          "big": "1 hr",
+          "label": "To lift it online",
+          "tone": "good",
+          "say": "Applying for a loan? Lift it online, and the bureau must do it within one hour.",
+          "show": "Applying for a loan? Lift it online, and the bureau must do it within one hour."
+        },
+        {
+          "art": "receipt",
+          "label": "One catch",
+          "rows": [
+            [
+              "Freeze",
+              "Free"
+            ],
+            [
+              "Your score",
+              "Unchanged"
+            ],
+            [
+              "Late payments",
+              "Still count"
+            ]
+          ],
+          "say": "One catch. A freeze does not freeze your score. A late payment reported later still counts.",
+          "show": "One catch. A freeze does not freeze your score. A late payment reported later still counts."
+        },
+        {
+          "art": "jar",
+          "big": "?",
+          "label": "Frozen or not",
+          "say": "Is your credit frozen right now, or would you have to check?",
+          "show": "Is your credit frozen right now, or would you have to check?"
+        }
+      ]
+    }
+  },
+  "video": "2026-12-31-05.mp4",
+  "voice_script": [
+    "number: What really happens when you freeze your credit?",
+    "payday: Since September 2018, federal law makes it free at all three bureaus.",
+    "gauge: The FTC says a freeze does not change your score.",
+    "card: It just stops most new lenders from opening your file. That blocks someone using your name.",
+    "phone: Applying for a loan? Lift it online, and the bureau must do it within one hour.",
+    "receipt: One catch. A freeze does not freeze your score. A late payment reported later still counts.",
+    "jar: Is your credit frozen right now, or would you have to check?"
+  ],
+  "publish_at": "2026-12-31T22:00:00+00:00"
+}
