@@ -4894,12 +4894,14 @@
     "hook": "The Watch Marie Antoinette Never Saw",
     "source": "creative/sleepy-c08-watch",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Marie Antoinette: The Last Queen of Versailles | Biography for Sleep",
     "long_url": "https://youtu.be/p6Pcj3JMjEE",
     "video_id": "ZJMRbMnyMis",
     "uploaded_at": "2026-12-28T02:51:40+00:00",
-    "scheduled_for": "2026-12-31T01:30:00Z"
+    "scheduled_for": "2026-12-31T01:30:00Z",
+    "posted_at": "2026-12-31T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c04-giftbag",
@@ -5245,12 +5247,14 @@
     "hook": "How Tall Was Goliath? The Oldest Copies Disagree",
     "source": "creative/lamplight-c03-goliath",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "The Life of David: Shepherd, Poet and King | Bible Stories for Sleep",
     "long_url": "https://youtu.be/jeLfxY9kcGE",
     "video_id": "Q_moIsNo3Qg",
     "uploaded_at": "2026-12-28T02:51:17+00:00",
-    "scheduled_for": "2026-12-31T01:30:00Z"
+    "scheduled_for": "2026-12-31T01:30:00Z",
+    "posted_at": "2026-12-31T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c13-276",
