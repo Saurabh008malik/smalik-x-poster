@@ -7,7 +7,9 @@ Before a new batch, read the monthly review (1st of each month: own views and ho
 and choose ideas and sound from it.
 
 ## What a creative Short is
-- One idea from the long video, drawn and animated from zero in code. No clip, photo or picture from the long video.
+- One idea from the long video. **From the 5 Jan 2027 batch (his word, 31 Dec):** build it mostly from the most animated part of the long
+  video, or the part watched the most (retention in Studio). Never a plain trim: new hook, new edit, own music, extra drawing in code.
+  (The first 33 were drawn from zero, with nothing taken from the long video.)
 - 32 to 46 seconds. The object or person and the question are on screen in the first frame, and the first words name it.
 - Every Short has its own look, world, opening, music and colours (stained glass, embroidery, linocut, papercut, sand...).
   Never reuse a scene file as a template: YouTube bars interchangeable videos (Help 1311392).
