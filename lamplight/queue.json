@@ -483,11 +483,11 @@
   {
     "id": "john",
     "kind": "long",
-    "publish_after": "2026-12-24T11:44:45Z",
-    "schedule_at": "2027-01-06T00:00:00Z",
-    "parts_branch": "backup-lamplight-john",
+    "publish_after": "2026-12-31T11:14:52Z",
+    "schedule_at": "2027-02-23T00:00:00Z",
+    "parts_branch": "backup-lamplight-john-v2",
     "parts_dir": "lamplight_v15",
-    "sha256": "9f280ae5d8b22b159794545e9727b16af2cb834cafb8d834ece98ca6a0d8c471",
+    "sha256": "888ddb03887d653d48cbc7af26f1be6844ff4ebae1cf4d7a379cca31de9b04cc",
     "video": "lamplight_v15_john.mp4",
     "thumbnail": "thumbnail.jpg",
     "thumbnail_main": "lamplight/v15/thumbnail.jpg",
@@ -517,11 +517,13 @@
     ],
     "playlist": "Bible Stories for Sleep",
     "category": "27",
-    "done": true,
+    "done": false,
     "promo_desc": true,
     "video_id": "fbGH7mIbtM0",
     "url": "https://youtu.be/fbGH7mIbtM0",
-    "posted_at": "2026-12-24T11:48:25+00:00"
+    "posted_at": "2026-12-24T11:48:25+00:00",
+    "replaces": "fbGH7mIbtM0",
+    "slot": "2027-01-06T00:00:00Z"
   },
   {
     "id": "samuel",
