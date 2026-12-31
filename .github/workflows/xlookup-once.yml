@@ -1,0 +1,47 @@
+name: X - check a list of public accounts (one time)
+
+# 31 Dec 2026: one read-only lookup, to check that suggested accounts exist and post. It follows, likes and posts nothing.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/research/assets/
+      - run: pip install -q requests requests-oauthlib cryptography
+      - env:
+          X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
+          X_CONSUMER_SECRET: ${{ secrets.X_CONSUMER_SECRET }}
+        run: |
+          python3 - <<'PY'
+          import sys, requests, datetime as dt
+          sys.path.insert(0, "xacc")
+          import run
+          H = ("NYSE Nasdaq SECGov federalreserve BLS_gov CNBC YahooFinance MarketWatch WSJmarkets markets Barchart Stocktwits "
+               "eWhispers LizAnnSonders bespokeinvest RyanDetrick charliebilello KobeissiLetter awealthofcs michaelbatnick "
+               "Schuldensuehner CMEGroup TheTranscript_ StonkSentry "
+               "OpenAI AnthropicAI GoogleDeepMind AIatMeta MistralAI huggingface perplexity_ai cohere NVIDIAAI TheRundownAI "
+               "rowancheung bensbites simonw emollick karpathy AndrewYNg swyx EpochAIResearch ArtificialAnlys StanfordHAI "
+               "natolambert testingcatalog TechCrunch deepseek_ai").split()
+          assert len(H) <= 50
+          r = requests.get(f"{run.API}/2/users/by", auth=run.auth("inf"), timeout=30, params={"usernames": ",".join(H),
+                           "user.fields": "public_metrics,most_recent_tweet_id,protected,name"})
+          j = r.json(); print("status", r.status_code, "" if r.ok else r.text[:300])
+          now = dt.datetime.now(dt.timezone.utc)
+          for u in j.get("data", []):
+              m = u.get("most_recent_tweet_id")
+              age = f"{(now.timestamp()*1000 - ((int(m) >> 22) + 1288834974657))/3.6e6:.0f}h" if m else "?"
+              p = u["public_metrics"]
+              print("ROW", u["username"], "|", u["name"], "|", p["followers_count"], "| follows", p["following_count"], "| last", age, "| locked", u.get("protected"))
+          for e in j.get("errors", []): print("MISSING", e.get("value"), e.get("title"))
+          PY
