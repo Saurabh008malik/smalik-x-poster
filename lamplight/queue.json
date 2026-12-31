@@ -484,7 +484,7 @@
     "id": "john",
     "kind": "long",
     "publish_after": "2026-12-31T11:14:52Z",
-    "schedule_at": "2027-02-23T00:00:00Z",
+    "schedule_at": "2027-01-06T00:00:00Z",
     "parts_branch": "backup-lamplight-john-v2",
     "parts_dir": "lamplight_v15",
     "sha256": "888ddb03887d653d48cbc7af26f1be6844ff4ebae1cf4d7a379cca31de9b04cc",
@@ -523,7 +523,8 @@
     "url": "https://youtu.be/aTWtTw62Fo8",
     "posted_at": "2026-12-31T11:21:03+00:00",
     "replaces": "fbGH7mIbtM0",
-    "slot": "2027-01-06T00:00:00Z"
+    "slot": "2027-01-06T00:00:00Z",
+    "old_title": "The Gospel of John for Sleep: The Word, the Wedding at Cana and the Light of the World"
   },
   {
     "id": "samuel",
