@@ -1,0 +1,30 @@
+{
+  "text": "",
+  "created_at": "2026-12-31T14:25:47+00:00",
+  "platforms": [
+    "facebook"
+  ],
+  "facebook": {
+    "caption": "𝗔𝗔𝗞𝗛𝗥𝗜 𝗚𝗘𝗡𝗗, 𝗖𝗛𝗛𝗔𝗧 𝗣𝗔𝗥! 🏏🌆\n\n👉 Saal ki aakhri shaam, ek purana balla\n👉 Padosi ki khidki aur mummy ki awaaz yaad hai?\n👉 Har gend mein poori duniya ki jeet hoti thi\n\nAapki chhat ki aakhri gend kaun si thi?\n\n#CricketKiBaat #GullyCricket #NewYearsEve",
+    "first_comment": "Naye saal mein bhi roz ki cricket kahaniyon ke liye Cricket Ki Baat ke saath bane rahiye 🏏✨",
+    "video": "2026-12-31-evening-reel.mp4"
+  },
+  "voice_script": [
+    "terrace: Aaj saal ki aakhri shaam hai, aur chhat par ab bhi ek gend baaki hai.",
+    "kitbag: Wahi purana balla, jiska handle tape se bandha hai.",
+    "window: Yaad hai, ek shot aur padosi ki khidki toot gayi thi?",
+    "terrace: Andhera ho gaya, par koi neeche jaane ko taiyaar nahin.",
+    "radio: Neeche se mummy ki awaaz aayi, bas aakhri gend.",
+    "scoreboard: Aur us ek gend mein poori duniya ki jeet hoti thi.",
+    "gully: Aapki chhat ki aakhri gend kaun si thi, aur kisne phenki thi?"
+  ],
+  "instagram": {
+    "first_comment": "Naya saal mubarak! Aur kahaniyon ke liye @realcricketkibaat 🏏"
+  },
+  "sources": [
+    "pattern: emotional memory story (own reel pattern)"
+  ],
+  "posted_at": "2026-12-31T19:57:20.385306+05:30",
+  "facebook_url": "https://www.facebook.com/reel/1655554812480963",
+  "instagram_url": "https://www.instagram.com/reel/DhncF8diHEW/"
+}
