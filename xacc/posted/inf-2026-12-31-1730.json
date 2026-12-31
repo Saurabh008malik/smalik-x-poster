@@ -1,0 +1,15 @@
+{
+ "text": "𝗘𝗫𝗣𝗟𝗔𝗜𝗡𝗘𝗥: Anthropic and OpenAI found weak spots in internet encryption\n→ Separately, in unreleased models; both told the government\n→ NSA and others urge a faster move to post-quantum crypto\n→ Officials: no active widespread threat, per CBS",
+ "image": "inf-2026-12-31-1730.png",
+ "video": "inf-2026-12-31-1730.mp4",
+ "created_at": "2026-12-31T22:37:33+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/",
+  "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2138766573410095467",
+ "posted_at": "2026-12-31T22:37:46.448844+00:00",
+ "confirmed_live": true
+}
