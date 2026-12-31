@@ -1,0 +1,16 @@
+{
+ "text": "SpaceX reportedly used Anthropic's Claude to help train Grok for over a year, per the NYT\n→ Anthropic complained last month; Grok staff lost access\n→ Musk says the Claude data was \"microscopic\"\n→ Both firms' terms bar training rivals on outputs",
+ "image": "inf-2026-12-31-0815.png",
+ "created_at": "2026-12-31T13:21:14+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+  "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+  "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2138626558755590171",
+ "posted_at": "2026-12-31T13:21:24.506563+00:00",
+ "confirmed_live": true
+}
