@@ -25,3 +25,10 @@ and choose ideas and sound from it.
 - Slots: 01:30 UTC (8:30 PM New York) and 19:30 UTC (7:30 PM London). A Short whose long video is not public yet waits.
 - To change a date: edit `creative/meta.py` and the item's `publish_after` in `ytq/shorts.json`; the next run moves it on YouTube
   (`scheduled_for` shows what YouTube has). A 404 on the file means its branch is not pushed yet: the run waits, no attempt is lost.
+
+## Correcting a Short that is already scheduled (31 Dec 2026)
+Put the corrected file on a feed branch, change title/description in `ytq/shorts.json`, add `"fix": "new"` (new file) or `"fix": "text"`,
+push, then run `repeat-check.yml` with what = short and the ids as channels (`tools/replace_short.py`). The old one leaves its schedule
+first and stays private as "OLD VERSION, keep private: ...". Facebook/Instagram: new file on a `story-media-creative-<n>` branch, then
+creative_media.json, cuts.json, creative.tsv, `story/build_queue.py`. Set the Related video again on the new video id.
+Scene and narration files of the three corrected Shorts (c13, c15, c16) are in the engine backup.
