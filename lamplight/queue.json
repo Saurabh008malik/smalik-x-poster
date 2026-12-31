@@ -530,7 +530,7 @@
     "id": "samuel",
     "kind": "long",
     "publish_after": "2026-12-31T11:09:14Z",
-    "schedule_at": "2027-02-22T00:00:00Z",
+    "schedule_at": "2027-01-09T00:00:00Z",
     "parts_branch": "backup-lamplight-samuel-v2",
     "parts_dir": "lamplight_v16",
     "sha256": "c730a7aa8c941200c18778ac47a379206d72700c7dee5dcb524aedfe660ab77b",
@@ -569,6 +569,7 @@
     "url": "https://youtu.be/9kn-GUGYfNc",
     "posted_at": "2026-12-31T11:14:27+00:00",
     "replaces": "KOrz1B5pXMI",
-    "slot": "2027-01-09T00:00:00Z"
+    "slot": "2027-01-09T00:00:00Z",
+    "old_title": "Fall Asleep to the Story of Samuel: A Lamp in the Temple and a Voice in the Night"
   }
 ]
