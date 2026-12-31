@@ -1,0 +1,16 @@
+{
+ "text": "$FRMI falls about 16% to $1.74 at Wednesday's close after announcing a 605 MW data center sublease with an unnamed hyperscaler, per StockTitan.\nThe customer can still terminate if extra terms aren't agreed by March 31, 2027.\nRent and term are undisclosed.",
+ "image": "wsp-2026-12-30-1900.png",
+ "created_at": "2026-12-31T00:05:35+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "sources": [
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+  "https://www.benzinga.com/trading-ideas/movers/26/12/64511416/fermi-secures-ai-data-center-customer-for-texas-campus",
+  "https://ca.investing.com/news/stock-market-news/fermi-reverses-early-gains-as-analyst-warns-project-matador-is-not-derisked-5032167"
+ ],
+ "rules": "dec28",
+ "x_url": "https://x.com/WallStPulseHQ/status/2138426335500407251",
+ "posted_at": "2026-12-31T00:05:47.464801+00:00",
+ "confirmed_live": true
+}
