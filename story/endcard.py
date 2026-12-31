@@ -29,11 +29,11 @@ def _lines(d, text, font, width):
     return out + [cur]
 
 
-def card(path, handle, story_title, outro, line="is on YouTube", back=255):
+def card(path, handle, story_title, outro, line="is on YouTube", back=255, head="The full story"):
     img = Image.new("RGBA", (W, H), (14, 11, 9, back))
     d = ImageDraw.Draw(img)
     gold, cream = (232, 190, 110, 255), (247, 241, 230, 255)
-    rows = [("The full story", _font("InstrumentSerif-Regular.ttf", 128), cream, 20)]
+    rows = [(head, _font("InstrumentSerif-Regular.ttf", 128), cream, 20)]
     small = _font("InstrumentSerif-Italic.ttf", 62)
     title = _lines(d, story_title, small, 860)
     for width in range(420, 860, 20):   # even lines, no single word left over
@@ -52,9 +52,9 @@ def card(path, handle, story_title, outro, line="is on YouTube", back=255):
     img.save(path)
 
 
-def make(src, cut, out, handle, story_title, outro, line="is on YouTube", hq=False):
+def make(src, cut, out, handle, story_title, outro, line="is on YouTube", hq=False, head="The full story"):
     png = pathlib.Path(out).with_suffix(".png")
-    card(png, handle, story_title, outro, line, 165 if hq else 255)
+    card(png, handle, story_title, outro, line, 165 if hq else 255, head)
     total = cut + CARD
     vf = (f"[0:v]trim=0:{cut},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={CARD},fps=24[v];"
           f"[1:v]format=rgba,fade=t=in:st={cut}:d=0.5:alpha=1[c];[v][c]overlay=0:0:format=auto,format=yuv420p[o];"

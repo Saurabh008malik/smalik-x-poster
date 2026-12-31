@@ -5260,12 +5260,12 @@
     "id": "lamplight-c13-276",
     "channel": "lamplight",
     "early": true,
-    "branch": "feed-shorts-creative-lamplight-1",
+    "branch": "feed-shorts-creative-lamplight-5",
     "file": "shorts/lamplight-c13-276.mp4",
     "publish_after": "2027-01-04T01:30:00Z",
     "link_title_contains": "The Book of Acts for Sleep",
     "title": "276 People on Paul's Ship. How Many Lived?",
-    "description": "Acts 27: fourteen nights of storm, one promise, and a number worth counting twice.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "description": "Acts 27: fourteen nights of storm, one promise, and everyone safe on land.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
     "tags": [
       "apostle paul",
       "acts 27",
@@ -5285,7 +5285,9 @@
     "long_url": "https://youtu.be/kjwBhqiLeU4",
     "video_id": "zlC-1du727I",
     "uploaded_at": "2026-12-28T02:56:37+00:00",
-    "scheduled_for": "2027-01-04T01:30:00Z"
+    "scheduled_for": "2027-01-04T01:30:00Z",
+    "fix": "new",
+    "replaces": "zlC-1du727I"
   },
   {
     "id": "lamplight-c08-esther",
@@ -5388,12 +5390,12 @@
     "id": "lamplight-c15-sand",
     "channel": "lamplight",
     "early": true,
-    "branch": "feed-shorts-creative-lamplight-2",
+    "branch": "feed-shorts-creative-lamplight-5",
     "file": "shorts/lamplight-c15-sand.mp4",
     "publish_after": "2027-01-09T19:30:00Z",
     "link_title_contains": "The Gospel of John for Sleep",
     "title": "What Did Jesus Write in the Dust?",
-    "description": "John 8 shows Jesus writing on the ground, twice, and never says what it was. Some of the oldest copies don't include the scene.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "description": "John 8 shows Jesus writing on the ground, twice, and never says what it was. Some of the oldest copies don't include the scene.\n\nHear more of the Gospel of John, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
     "tags": [
       "jesus writing",
       "john 8",
@@ -5413,7 +5415,9 @@
     "long_url": "https://youtu.be/fbGH7mIbtM0",
     "video_id": "E63MN05Trgo",
     "uploaded_at": "2026-12-28T02:56:58+00:00",
-    "scheduled_for": "2027-01-09T19:30:00Z"
+    "scheduled_for": "2027-01-09T19:30:00Z",
+    "fix": "new",
+    "replaces": "E63MN05Trgo"
   },
   {
     "id": "lamplight-c11-temple",
@@ -5488,8 +5492,8 @@
     "file": "shorts/lamplight-c14-robe.mp4",
     "publish_after": "2027-01-10T19:30:00Z",
     "link_title_contains": "Fall Asleep to the Story of Samuel",
-    "title": "Hannah Had to Guess Her Son's Size Every Year",
-    "description": "1 Samuel 2:19: a little robe, made new each year for a boy who lived far from home.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "title": "The Little Robe Hannah Made for Samuel Every Year",
+    "description": "1 Samuel 2:19: a little robe, made new each year for a boy who lived far from home. The Bible doesn't say how she judged his size. The guessing is how we picture it.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
     "tags": [
       "hannah",
       "samuel",
@@ -5501,7 +5505,7 @@
       "lamplight scripture",
       "bible for sleep"
     ],
-    "hook": "Hannah Had to Guess Her Son's Size Every Year",
+    "hook": "The Little Robe Hannah Made for Samuel Every Year",
     "source": "creative/lamplight-c14-robe",
     "format": "anim-v3",
     "done": false,
@@ -5509,7 +5513,8 @@
     "long_url": "https://youtu.be/KOrz1B5pXMI",
     "video_id": "gAgwhNk9Ie4",
     "uploaded_at": "2026-12-28T02:57:01+00:00",
-    "scheduled_for": "2027-01-10T19:30:00Z"
+    "scheduled_for": "2027-01-10T19:30:00Z",
+    "fix": "text"
   },
   {
     "id": "lamplight-c06-coat",
@@ -5669,12 +5674,12 @@
     "id": "lamplight-c16-ears",
     "channel": "lamplight",
     "early": true,
-    "branch": "feed-shorts-creative-lamplight-3",
+    "branch": "feed-shorts-creative-lamplight-5",
     "file": "shorts/lamplight-c16-ears.mp4",
     "publish_after": "2027-01-03T19:30:00Z",
     "link_title_contains": "Jacob",
-    "title": "Isaac Heard the Lie and Blessed Him Anyway",
-    "description": "Genesis 27: touch, taste and smell were fooled. Only his ears knew.\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
+    "title": "Isaac Heard Jacob's Voice but Blessed Him as Esau",
+    "description": "Genesis 27: Isaac noticed the voice, but he did not recognize Jacob (verse 23).\n\nListen to the whole story, told slowly for sleep: {LONG_URL}\n\nSubscribe and turn on the notification bell for new Bible stories.\n\nIllustrated and animated by us for this story. Scripture is based on the World English Bible. Narration is AI-generated.\n\n#BibleStories #Bible #Shorts",
     "tags": [
       "jacob and esau",
       "isaac",
@@ -5686,7 +5691,7 @@
       "lamplight scripture",
       "bible for sleep"
     ],
-    "hook": "Isaac Heard the Lie and Blessed Him Anyway",
+    "hook": "Isaac Heard Jacob's Voice but Blessed Him as Esau",
     "source": "creative/lamplight-c16-ears",
     "format": "anim-v3",
     "done": false,
@@ -5694,7 +5699,9 @@
     "long_url": "https://youtu.be/wFfLGCXLoDU",
     "video_id": "yxxq5Wbpkw0",
     "uploaded_at": "2026-12-28T03:20:23+00:00",
-    "scheduled_for": "2027-01-03T19:30:00Z"
+    "scheduled_for": "2027-01-03T19:30:00Z",
+    "fix": "new",
+    "replaces": "yxxq5Wbpkw0"
   },
   {
     "id": "lamplight-c17-magi",

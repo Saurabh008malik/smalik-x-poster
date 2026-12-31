@@ -5,12 +5,12 @@ on:
   workflow_dispatch:
     inputs:
       what:
-        description: "scan = list repeats; test = try the check with a known video (both change nothing); swap = tools/replace_video.py"
+        description: "scan = list repeats; test = try the check with a known video (both change nothing); swap = tools/replace_video.py; short = tools/replace_short.py"
         default: "scan"
         type: choice
-        options: ["scan", "test", "swap"]
+        options: ["scan", "test", "swap", "short"]
       channels:
-        description: "channels, separated by spaces (swap: one channel and the queue id, like: sleepy henry)"
+        description: "channels, separated by spaces (swap: one channel and the queue id, like: sleepy henry; short: ids from ytq/shorts.json)"
         default: "sleepy lamplight laltain"
 
 permissions:
@@ -35,6 +35,8 @@ jobs:
             /warmmug/*.json
             /sleepy/queue.json
             /sleepy/README.md
+            /sleepy/yt.py
+            /promo/
             /lamplight/queue.json
             /lamplight/README.md
             /ytq/shorts.json
@@ -44,16 +46,17 @@ jobs:
           SLEEPY_HOOK: ${{ secrets.SLEEPY_HOOK }}
           LAMPLIGHT_HOOK: ${{ secrets.LAMPLIGHT_HOOK }}
           LALTAIN_HOOK: ${{ secrets.LALTAIN_HOOK }}
+          PYTHONDONTWRITEBYTECODE: "1"
           WHAT: ${{ inputs.what }}
           CHANNELS: ${{ inputs.channels }}
         run: |
           pip install -q requests
           # shellcheck disable=SC2086
-          if [ "$WHAT" != "swap" ]; then python tools/repeat_check.py "$WHAT" $CHANNELS; exit 0; fi
+          if [ "$WHAT" = "scan" ] || [ "$WHAT" = "test" ]; then python tools/repeat_check.py "$WHAT" $CHANNELS; exit 0; fi
           # shellcheck disable=SC2086
-          python tools/replace_video.py $CHANNELS
+          if [ "$WHAT" = "short" ]; then python tools/replace_short.py $CHANNELS || FAILED=1; else python tools/replace_video.py $CHANNELS; fi
           git config user.name "ytq-bot"; git config user.email "actions@users.noreply.github.com"
           git add sleepy lamplight ytq story status
-          git diff --cached --quiet && exit 0
+          git diff --cached --quiet && exit ${FAILED:-0}
           git commit -qm "YouTube: corrected version takes the slot ($CHANNELS)"
-          for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push -q origin HEAD:main && break || sleep 5; done; git diff --quiet origin/main HEAD
+          for i in 1 2 3 4 5 6 7 8; do bash tools/gitpull.sh && git push -q origin HEAD:main && break || sleep 5; done; git diff --quiet origin/main HEAD && exit ${FAILED:-0}

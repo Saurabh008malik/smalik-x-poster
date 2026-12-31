@@ -35,6 +35,12 @@ FULL = {  # the whole story in one vertical video; Instagram only until Facebook
               "आपने पहली पतंग किसके साथ उड़ाई थी?"),
 }
 
+MORE = {"lamplight-c15-sand": {
+    "head": "Hear more of", "line": "on YouTube",   # end card, creative.py
+    "fb": "🕯️ More of the Gospel of John, told slowly for sleep, is on YouTube: ",
+    "ig": "🕯️ More of the Gospel of John for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.",
+    "comment": "More of the Gospel of John on YouTube", "ig_comment": "More of the Gospel of John is on our YouTube channel, @LamplightScriptureHQ"}}
+
 
 def bold(s):
     o = []
@@ -102,6 +108,9 @@ def creative(shorts):
         base = " ".join([tags] + c["tags"].split())
         yt = "https://www.youtube.com/" + c["handle"]
         fb, ig = c["fb_cta"], c["ig_cta"]
+        full = "Full story on YouTube"
+        if fid in MORE:   # the long video does not tell this very scene (fact check, 31 Dec 2026)
+            fb, ig, full = MORE[fid]["fb"] + yt, MORE[fid]["ig"], MORE[fid]["comment"]
         if soon:   # teaser: the long video is not public yet, so nothing may say "is on YouTube"
             icon = fb.split()[0]
             fb = f"{icon} The full story, told slowly for sleep, comes to YouTube on {soon}: {yt}"
@@ -110,9 +119,9 @@ def creative(shorts):
             "id": fid, "channel": chan, "branch": media.get(fid), "file": f"{fid}.mp4",   # finished files, made by creative.py
             "slot": slot, "not_before": "2026-12-28T00:00:00Z", "key": s["title"],
             "facebook": {"caption": f"{bold(s['title'])}\n\n{body}\n\n{fb}\n{c['ai']}\n\n{base}",
-                         "comment": f"{ask} 👇\n\n" + (f"Full story on YouTube from {soon}: {yt}" if soon else f"Full story on YouTube: {s['long_url']}")},
+                         "comment": f"{ask} 👇\n\n" + (f"Full story on YouTube from {soon}: {yt}" if soon else f"{full}: {s['long_url']}")},
             "instagram": {"caption": f"{bold(s['title'])}\n\n{body}\n\n{ig}\n{c['ai']}\n\n{base}",
-                          "comment": f"{ask} 💬 " + (f"The full story comes to our YouTube channel on {soon}, {c['handle']}" if soon else f"The full story is on our YouTube channel, {c['handle']}")},
+                          "comment": f"{ask} 💬 " + (f"The full story comes to our YouTube channel on {soon}, {c['handle']}" if soon else MORE[fid]["ig_comment"] if fid in MORE else f"The full story is on our YouTube channel, {c['handle']}")},
         })
     assert len({(i["channel"], i["slot"]) for i in out}) == len(out), "two creative Shorts share a slot"
     return out

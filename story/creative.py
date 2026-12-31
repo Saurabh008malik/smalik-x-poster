@@ -9,7 +9,7 @@ import pathlib
 import sys
 
 import endcard
-from build_queue import CHAN, table
+from build_queue import CHAN, MORE, table
 from common import HERE, load
 
 
@@ -22,7 +22,8 @@ def main():
             continue
         c = CHAN[fid.split("-")[0]]
         endcard.make(src / f"{fid}.mp4", cuts[f"{fid}.mp4"], out / f"{fid}.mp4", c["handle"], shorts[fid]["long_title"].split("|")[0].strip(),
-                     c["outro"], line=f"comes to YouTube on {soon}" if soon else "is on YouTube", hq=True)
+                     c["outro"], line=MORE[fid]["line"] if fid in MORE else f"comes to YouTube on {soon}" if soon else "is on YouTube", hq=True,
+                     head=MORE.get(fid, {}).get("head", "The full story"))
         print(fid, flush=True)
 
 
