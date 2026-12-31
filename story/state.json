@@ -447,6 +447,22 @@
    "slot": "sleepy|instagram|2026-12-30|20:30",
    "posted_at": "2026-12-31T01:42:10+00:00",
    "comment_error": ""
+  },
+  "lamplight-c03-goliath|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/1058204454028018",
+   "object_id": "1058204454028018",
+   "slot": "lamplight|facebook|2026-12-30|21:15",
+   "posted_at": "2026-12-31T02:35:28+00:00",
+   "comment_error": ""
+  },
+  "lamplight-c03-goliath|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/DhmLNBrsuYQ/",
+   "object_id": "18105653585533887",
+   "slot": "lamplight|instagram|2026-12-30|21:15",
+   "posted_at": "2026-12-31T02:40:15+00:00",
+   "comment_error": ""
   }
  }
 }
