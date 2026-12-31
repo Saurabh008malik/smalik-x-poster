@@ -14,6 +14,7 @@ and choose ideas and sound from it.
 - Every Short has its own look, world, opening, music and colours (stained glass, embroidery, linocut, papercut, sand...).
   Never reuse a scene file as a template: YouTube bars interchangeable videos (Help 1311392).
 - Every fact is read at a source first. Bible text from the World English Bible. Say "may", "nobody knows" when that is true.
+  Fact rule (Saurabh, 31 Dec 2026, every long video and Short, religious ones above all): check every fact at a reliable source BEFORE writing the script and again before narration. No fake facts, no misreading or misquoting a scripture, a festival or a tradition, nothing presented as fact that only a later legend says. If a claim can't be confirmed, cut it or say plainly that it is uncertain. Never upload a video or Short with a fact that hasn't been checked; this needs no permission from him, it is always part of the work. Scripture lines: check book, chapter and verse against the World English Bible text before rendering.
 - Ends by sending viewers to the video link just above the title (the Related video), with a small cue at the lower left.
 
 ## How

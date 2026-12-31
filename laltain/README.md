@@ -9,6 +9,11 @@
 - queue.json item: {"id", "kind": "long"|"short", "publish_after", "schedule_at", "release" or "parts_branch"+"parts_dir",
   "video", "thumbnail"/"thumbnail_main", "title", "description", "tags", "comment", "playlist"}
 
+## Fact rule (Saurabh, 31 Dec 2026, every episode and Short)
+- Stories are original fiction, but every real-world fact in them must be checked at a reliable source before the script is final: festivals and their customs, religious texts or rituals, history, health and safety advice (for example the glass-manjha warning), laws and places.
+- No fake facts, no misreading of any religion, festival or tradition, and nothing that mocks a faith. If something can't be confirmed, leave it out.
+- This check needs no permission from him: it is always part of making the episode and its Shorts.
+
 ## Thumbnail style (28 Dec 2026, every long episode)
 - 1280x720 JPG, under 2 MB, kept on main in laltain/thumbs/<id>.jpg (set "thumbnail_main" on new queue items).
 - One big emotional face from the episode art on the right (mirror if needed), saturation and contrast up, sharp.
