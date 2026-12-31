@@ -526,7 +526,9 @@
     "url": "https://youtu.be/ecXLTSw5Sos",
     "posted_at": "2026-12-20T10:02:42+00:00",
     "related_done": true,
-    "related_video_id": "ZwwFh52N-Sc"
+    "related_video_id": "ZwwFh52N-Sc",
+    "comment_done": true,
+    "comment_posted_at": "2026-12-31T14:34:26+00:00"
   },
   {
     "id": "ep003",
