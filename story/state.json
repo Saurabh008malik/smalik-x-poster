@@ -463,6 +463,18 @@
    "slot": "lamplight|instagram|2026-12-30|21:15",
    "posted_at": "2026-12-31T02:40:15+00:00",
    "comment_error": ""
+  },
+  "lk-short-1223|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/1692113472611663",
+   "object_id": "1692113472611663",
+   "slot": "laltain|facebook|2026-12-31|21:00",
+   "posted_at": "2026-12-31T15:37:50+00:00",
+   "comment_error": ""
+  },
+  "lk-short-1223|instagram": {
+   "attempts": 1,
+   "error": "Instagram upload: 400 code None/None {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  }
 }
