@@ -1,0 +1,14 @@
+{
+ "text": "$FCX was up 14% in extended trading after the Trump administration announced a 15% tariff on refined copper imports, per CNBC at 6:22 a.m. ET.\n\nThe tariff starts Jan. 1 and rises to 30% on Jan. 1, 2028.\nThe administration cited national security.",
+ "image": "wsp-2026-12-31-1100.png",
+ "created_at": "2026-12-31T16:05:14.091607+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2138667831222792526",
+ "posted_at": "2026-12-31T16:05:24.592245+00:00",
+ "confirmed_live": true
+}
