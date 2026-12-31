@@ -1,0 +1,17 @@
+{
+ "text": "Today in AI, Dec 30:\n1. Google: calls the Gemini code theft \"material\"; weights unconfirmed\n2. Microsoft: Suleyman posted 15 AI predictions for 2027\n3. Rerun: $36M Series A for robotics data\n4. Google Docs: Gemini pop-ups can be turned off",
+ "image": "inf-2026-12-30-2000.png",
+ "created_at": "2026-12-31T01:36:27+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+  "https://www.ibtimes.com/mustafa-suleyman-ai-predictions-2027-superintelligence-3811410",
+  "https://ventureburn.com/rerun-raises-36-million-for-robotics-physical-ai-data/",
+  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2138449198672744722",
+ "posted_at": "2026-12-31T01:36:38.447800+00:00",
+ "confirmed_live": true
+}
