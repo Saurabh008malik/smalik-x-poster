@@ -473,7 +473,7 @@
    "comment_error": ""
   },
   "lk-short-1223|instagram": {
-   "attempts": 2,
+   "attempts": 3,
    "error": "Instagram upload: 400 code None/None {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  }
