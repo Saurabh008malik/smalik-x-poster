@@ -495,6 +495,22 @@
    "slot": "sleepy|instagram|2026-12-31|16:00",
    "posted_at": "2026-12-31T21:12:12+00:00",
    "comment_error": ""
+  },
+  "lamplight-c07-daniel|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/1515267417224747",
+   "object_id": "1515267417224747",
+   "slot": "lamplight|facebook|2026-12-31|16:30",
+   "posted_at": "2026-12-31T21:41:45+00:00",
+   "comment_error": ""
+  },
+  "lamplight-c07-daniel|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/DhoODm2pP8Y/",
+   "object_id": "17925120099539370",
+   "slot": "lamplight|instagram|2026-12-31|16:30",
+   "posted_at": "2026-12-31T21:43:54+00:00",
+   "comment_error": ""
   }
  }
 }
