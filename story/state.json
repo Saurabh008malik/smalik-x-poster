@@ -575,6 +575,22 @@
    "slot": "sleepy|instagram|2027-01-01|16:00",
    "posted_at": "2027-01-01T21:13:23+00:00",
    "comment_error": ""
+  },
+  "lamplight-c05-mustard|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/1171509655718128",
+   "object_id": "1171509655718128",
+   "slot": "lamplight|facebook|2027-01-01|16:30",
+   "posted_at": "2027-01-01T21:41:11+00:00",
+   "comment_error": ""
+  },
+  "lamplight-c05-mustard|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/DhqyrpOOtsz/",
+   "object_id": "18177771226473064",
+   "slot": "lamplight|instagram|2027-01-01|16:30",
+   "posted_at": "2027-01-01T21:42:13+00:00",
+   "comment_error": ""
   }
  }
 }
