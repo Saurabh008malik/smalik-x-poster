@@ -1,0 +1,23 @@
+{
+  "caption": "One streaming bill is going to $89.99 a month. 📺\nTwo years ago it was $72.99. That's $17 more a month, about $204 a year.\nAt $15 an hour, a year at the new price is about 72 hours of work.\nWhich bill would you cut first?",
+  "first_comment": "Genre plans are not changing price. Has a price hike ever made you cancel something?",
+  "sources": [
+    "https://www.thewrap.com/industry-news/business/youtube-tv-base-plan-price-increase-december-2026/",
+    "https://www.droid-life.com/2026/12/03/youtube-tv-price-hike-rate-goes-up-to-89-month/",
+    "pattern: Paycheck relatability (hours of life)"
+  ],
+  "instagram": {
+    "first_comment": "Which bill would you cut first? @paychecktruths 📺"
+  },
+  "video": "2027-01-01-07.mp4",
+  "voice_script": [
+    "kitchen: One streaming bill is about to cost $89.99 a month.",
+    "phone: The base YouTube TV plan goes up $7, for existing members from January 6.",
+    "receipt: Two years ago, $72.99. Through last year, $82.99. Now $89.99.",
+    "number: That is $17 more a month than two years ago. About $204 a year.",
+    "payday: At $15 an hour, a year at the new price is about 72 hours of work.",
+    "mailbox: The smaller genre plans are not changing price.",
+    "apartment: Which bill would you cut first?"
+  ],
+  "publish_at": "2027-01-02T01:00:00+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "caption": "How big does your raise need to be just to stay even? 🤔\nPrices are up 3.7% over the last year. On a $60,000 salary, that's $2,220 a year, about $185 a month.\nA 3% raise would still leave you about $420 short.\nWhat raise would actually feel like a raise to you?",
+  "first_comment": "Did your last raise beat 3.7%? Curious how it worked out for you.",
+  "sources": [
+    "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+    "pattern: Simple formula in steps / math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "What raise would feel real to you? @paychecktruths 💵"
+  },
+  "video": "2027-01-01-03.mp4",
+  "voice_script": [
+    "office: How big does your raise need to be just to stay even this year?",
+    "number: Prices are up 3.7% over the last twelve months, the government says.",
+    "receipt: Say you make $60,000. 3.7% of that is $2,220 a year.",
+    "payday: That is about $185 a month, or $1.07 an hour.",
+    "number: A 3% raise is $1,800. Still about $420 short.",
+    "phone: Your own prices may move differently, so check what your bills did.",
+    "apartment: What raise would actually feel like a raise to you?"
+  ],
+  "publish_at": "2027-01-01T18:00:00+00:00"
+}

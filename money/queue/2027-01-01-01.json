@@ -1,0 +1,23 @@
+{
+  "caption": "$800 of groceries a year ago costs about $825 today. 🛒\nFood at home is up 3.1% over the year, and tomatoes are up 24%.\nSay you spend $800 a month: that's roughly $298 more over a year.\nWhich grocery item did you notice first?",
+  "first_comment": "Be honest: what is the one item you stopped buying because of the price?",
+  "sources": [
+    "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+    "https://grocerydive.com/news/grocery-inflation-november-2026-tomatoes-lettuce/877222",
+    "pattern: Paycheck relatability / math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "What grocery item jumped most for you? Follow @paychecktruths 🛒"
+  },
+  "video": "2027-01-01-01.mp4",
+  "voice_script": [
+    "grocery: $800 of groceries a year ago costs about $825 today.",
+    "number: Grocery prices are up 3.1% over the last twelve months.",
+    "receipt: Tomatoes are up 24%. Lettuce, almost 12. Fruits and vegetables together, 6.7.",
+    "payday: Say you spend $800 a month. That is about $25 more a month.",
+    "number: Close to $300 more over a full year, for the same cart.",
+    "kitchen: Eating out rose even faster, 3.9%. So neither side got a break.",
+    "apartment: Which grocery item did you notice first?"
+  ],
+  "publish_at": "2027-01-01T15:00:00+00:00"
+}

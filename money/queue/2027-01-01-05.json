@@ -1,0 +1,22 @@
+{
+  "caption": "Say your rent moved with housing prices this year. That's about 33 extra hours of work. 🏠\nHousing costs are up 3.7% over the last 12 months.\nOn $1,500 a month, that's about $55 more each month, $666 a year.\nHow many extra hours is your housing costing you?",
+  "first_comment": "At $20 an hour, a year of that increase is about 33 hours. What is your number?",
+  "sources": [
+    "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+    "pattern: Then vs Now / paycheck in hours of life"
+  ],
+  "instagram": {
+    "first_comment": "How many extra hours is your rent costing you? @paychecktruths 🏠"
+  },
+  "video": "2027-01-01-05.mp4",
+  "voice_script": [
+    "apartment: Say your rent moved with housing prices. That is 33 extra hours of work this year.",
+    "receipt: Say rent was $1,500 a year ago. Up 3.7%, it is $55 more.",
+    "payday: $666 extra a year. At $20 an hour, that is about 33 hours.",
+    "number: Most of a full work week, just to stay in the same place.",
+    "mailbox: Shelter costs, which include rent and owning a home, rose 3.7%.",
+    "house: Your own rent may have moved more, or less, than that.",
+    "jar: How many extra hours is your housing costing you this year?"
+  ],
+  "publish_at": "2027-01-01T22:00:00+00:00"
+}
