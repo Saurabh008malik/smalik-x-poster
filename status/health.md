@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2027-01-01T04:04:28Z (01 Jan, 9:34 AM IST)
+checked: 2027-01-01T07:05:29Z (01 Jan, 12:35 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 ACTION: Laltain Kahaniyan Instagram missed its 31 Dec 9:00 PM IST post
@@ -11,10 +11,10 @@ ACTION: story channels gave up on lk-short-1223|instagram
 ## X slots, last 24 hours
 - Wall St Pulse: 5 of 5 posted
 - The Inference: 5 of 5 posted
-- @Smalik_wc: 10 of 10 posted
+- @Smalik_wc: 11 of 11 posted
 
 ## Facebook and Instagram, last 24 hours
-- Cricket Ki Baat: 2 Facebook (1 of 1 planned reels), 3 Instagram (2 of 2 planned reels); all first comments in
+- Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
 - Paycheck Truths: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
 - Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
 - Creator Adda: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
