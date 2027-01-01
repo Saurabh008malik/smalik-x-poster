@@ -4764,12 +4764,14 @@
     "hook": "Why George Washington Had Two Birthdays",
     "source": "creative/sleepy-c14-twobirthdays",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "George Washington: The Quiet Farmer Who Crossed the Delaware | Biography for Sleep",
     "long_url": "https://youtu.be/vGWo1R_6IoQ",
     "video_id": "ylB1Nf6WSTI",
     "uploaded_at": "2026-12-28T02:51:59+00:00",
-    "scheduled_for": "2027-01-01T01:30:00Z"
+    "scheduled_for": "2027-01-01T01:30:00Z",
+    "posted_at": "2027-01-01T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c07-prism",
@@ -5381,12 +5383,14 @@
     "hook": "Selah: The Bible Word Nobody Can Translate",
     "source": "creative/lamplight-c02-selah",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace | Bible Stories for Sleep",
     "long_url": "https://youtu.be/LIgZQbIbd90",
     "video_id": "pvGHi2Zx-vE",
     "uploaded_at": "2026-12-28T02:51:23+00:00",
-    "scheduled_for": "2027-01-01T01:30:00Z"
+    "scheduled_for": "2027-01-01T01:30:00Z",
+    "posted_at": "2027-01-01T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c15-sand",
