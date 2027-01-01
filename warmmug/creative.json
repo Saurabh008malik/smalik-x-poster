@@ -1,7 +1,7 @@
 {
  "about": "Creative Shorts, see creative.py",
  "week_from": "2026-12-28",
- "week_to": "2027-01-03",
+ "week_to": "2027-01-06",
  "per_day": 2,
  "shorts": [
   {
@@ -339,6 +339,90 @@
    "video_id": "4hJ7gLg2q1U",
    "first_comment": "posted",
    "scheduled": true
+  },
+  {
+   "id": "cups",
+   "file": "cups.mp4",
+   "slot_ist": "2027-01-05 00:30",
+   "mix": "snow",
+   "related_video_id": "TCCDJxhxN5I",
+   "track": "Quiet Cabin Fingerpicking",
+   "title": "Follow the cookie. The cups move on the beat 🍪 #lofi #shorts",
+   "description": "Three cups, one gingerbread man, ten swaps, and every swap lands with the music. Keep your eyes on him.\n\n🎧 \"Quiet Cabin Fingerpicking\" is from our 34-minute mix \"Snowed In, Warm Inside\": https://youtu.be/TCCDJxhxN5I\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "🍪 Did you keep up to the end, or where did you lose him?\n\n☕ The full 34-minute mix is \"Snowed In, Warm Inside\". Tap the video link just above the title ⬆️",
+   "ready": true
+  },
+  {
+   "id": "order",
+   "file": "order.mp4",
+   "slot_ist": "2027-01-05 06:00",
+   "mix": "study",
+   "related_video_id": "e8qwrRUsTEA",
+   "track": "Marimba Margin Notes",
+   "title": "Can you remember five colors in a row? ❤️💛💙💚 #lofi #shorts",
+   "description": "A small memory game with a slow song behind it. Three colors first, then five. Say them out loud.\n\n🎧 \"Marimba Margin Notes\" is from our 34-minute mix \"Desk Lamp On, Phone Off\": https://youtu.be/e8qwrRUsTEA\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "🧠 All five, or did it fall apart at number four?\n\n☕ The full 34-minute mix is \"Desk Lamp On, Phone Off\". Tap the video link just above the title ⬆️",
+   "ready": true
+  },
+  {
+   "id": "stare",
+   "file": "stare.mp4",
+   "slot_ist": "2027-01-06 00:30",
+   "mix": "newyear",
+   "related_video_id": "DE4J_hNqGJ8",
+   "track": "Tidy Room Nylon",
+   "title": "Staring contest with a cat. Don’t blink 👀🐈 #lofi #shorts",
+   "description": "He is calm, he is patient and he does not care about snowflakes. Can you outlast him?\n\n🎧 \"Tidy Room Nylon\" is from our 27-minute mix \"Last Pages of the Year\": https://youtu.be/DE4J_hNqGJ8\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "👀 Be honest: who blinked first, you or the cat?\n\n☕ The full 27-minute mix is \"Last Pages of the Year\". Tap the video link just above the title ⬆️",
+   "ready": true
+  },
+  {
+   "id": "spill",
+   "file": "spill.mp4",
+   "slot_ist": "2027-01-06 06:00",
+   "mix": "rain",
+   "related_video_id": "2gDUgTOjBp4",
+   "track": "Tea Steam Afternoon",
+   "title": "Say stop before the tea spills 🫖 #lofi #shorts",
+   "description": "One pour on every beat, all the way up to the rim. When would you have said stop?\n\n🎧 \"Tea Steam Afternoon\" is from our 34-minute mix \"Rain Against the Window and a Cup of Tea\": https://youtu.be/2gDUgTOjBp4\n\nCozy lofi and jazz hop for studying, driving and slow evenings. No lyrics.\n\nMusic and animation made with AI tools and curated by hand.\n\n#lofi #jazzhop #cozy #shorts",
+   "tags": [
+    "lofi",
+    "lofi animation",
+    "jazz hop",
+    "study music",
+    "cozy music",
+    "chill beats",
+    "warm mug radio"
+   ],
+   "comment": "🫖 Where did you say stop? Halfway, or at the very last drop?\n\n☕ The full 34-minute mix is \"Rain Against the Window and a Cup of Tea\". Tap the video link just above the title ⬆️",
+   "ready": true
   }
  ]
 }
