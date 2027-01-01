@@ -6,6 +6,6 @@
 - 2026-12-29: $0.62
 - 2026-12-30: $0.52
 - 2026-12-31: $0.92
-- 2027-01-01: $0.46
+- 2027-01-01: $0.66
 
-Average over 157 hours: $0.64 a day, about $19 a month
+Average over 166 hours: $0.64 a day, about $19 a month
