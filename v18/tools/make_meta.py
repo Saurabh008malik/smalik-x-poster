@@ -10,29 +10,30 @@ lines = []; t = tl['lead']
 for n in range(1, 13):
     lines.append(f"{'0:00' if n == 1 else ts(t)} {n}. {names[n-1]}"); t += durs[n]
 mins = round(tl['total'] / 60)
-title = "Shackleton's Endurance: Ice, Patience and the Long Way Home | Fall Asleep to History"
-desc = f"""Listen to the ice. On the evening of 27 October 1915, twenty-eight men climbed down from a crushed wooden ship onto a floating field of ice in the Weddell Sea, and their leader, Ernest Shackleton, wrote that the task now was to reach land with all of them. This slow, calm story begins on that night, goes back to his childhood in County Kildare, his years at sea, the Discovery expedition with Scott, his own Nimrod expedition and his turn back just 97 miles from the South Pole on 9 January 1909, and then follows the Endurance into the ice: the long winter in the Ritz, Ocean Camp and Patience Camp, the boats to Elephant Island, the 800-mile voyage of the James Caird, the walk across South Georgia, and the rescue of every man. It ends quietly at Grytviken and with the ship found upright on the sea floor in 2022. About {mins} minutes of gentle narration over a quiet fireside sound, with calm animated chapter cards, quote cards and a drift map that grows as the story goes on.
+title = "Nikola Tesla in Twelve Places | A Calm History Story to Fall Asleep To"
+desc = f"""A park in Budapest at sunset, a stick, and lines drawn in the sand: that is where this story of Nikola Tesla begins. Instead of running from birth to death, it visits twelve places he knew, one chapter each: the parish house in Smiljan, Gospić and Karlovac, the lecture hall in Graz, Paris and a station in Strasbourg, the Edison works in New York, his own laboratory on Liberty Street, the White City of the 1893 Chicago fair, Niagara Falls, the wooden laboratory in Colorado Springs, the tower at Wardenclyffe, and at last room 3327 of the Hotel New Yorker, with pigeons on the ledge. Along the way it asks one quiet question: what did it mean to carry your whole workshop inside your head? It also looks honestly at the legends: who really invented radio, what the Supreme Court decided in 1943, the fifty-thousand-dollar story, the signals from Mars and the "death ray". About {mins} minutes of gentle narration over a soft fireside sound, with a calm animated opening, chapter cards, quote cards in Tesla's own words, and a map of his life that lights up place by place.
 
 🌙 CHAPTERS
 """ + "\n".join(lines) + """
 
 📚 SOURCES
-- Ernest Shackleton, South: The Story of Shackleton's Last Expedition 1914-1917 (1919, public domain; quotations on screen are his own words); The Heart of the Antarctic (1909)
-- Hugh Robert Mill, The Life of Sir Ernest Shackleton (1923), including Frank Wild's diary of 31 January 1909
-- Scott Polar Research Institute (Cambridge); Royal Museums Greenwich; James Caird Society; Endurance22 (Falklands Maritime Heritage Trust); Cool Antarctica; Encyclopaedia Britannica
-- The famous "Men wanted for hazardous journey" advertisement is discussed as a story: no copy from 1914 has ever been found; its earliest known printing is in Carl Hopkins Elmore's Quit You Like Men (1944).
-Stories that come from later or single accounts are told as stories, and imagined moments are framed as imagined.
+- Nikola Tesla, My Inventions (Electrical Experimenter, 1919, public domain; every quotation on screen is his own words from it)
+- Tesla Science Center at Wardenclyffe; Nikola Tesla Memorial Centre, Smiljan; Nikola Tesla Museum, Belgrade; Graz University of Technology (Tesla at TU Graz); Tesla Universe timeline
+- PBS American Experience and PBS Tesla: Master of Lightning; Library of Congress; Encyclopaedia Britannica
+- US Supreme Court, Marconi Wireless Telegraph Co. of America v. United States, 320 U.S. 1 (21 June 1943)
+- John J. O'Neill, Prodigal Genius (1944), for the pigeon stories, told here as his account
+Stories that come from Tesla's own later memories or from single accounts (the midnight storm, the fifty-thousand-dollar joke, the Colorado blackout, the white pigeon) are told as stories, and imagined moments are framed as imagined.
 
 🎙 Narration: AI-generated voice (Kokoro, open source). Research, script writing, fact-checking and production: The Sleepy Biographer. This video is labelled as altered/synthetic content. No music recordings are used: the only sound under the voice is a fireside sound synthesized by us.
-🖼 Images: public-domain photographs by Frank Hurley and other expedition members, paintings and prints from Wikimedia Commons, the State Library of New South Wales, the Library of Congress and other open collections. Animated title, chapter cards, quote cards and the drift map (coastlines from Natural Earth, public domain): made by us.
+🖼 Images: public-domain photographs, patent drawings, engravings and paintings from Wikimedia Commons and the open collections it draws on (Library of Congress and others). Animated title, chapter cards, quote cards and the map of his life (coastlines and borders from Natural Earth, public domain): made by us.
 
 This is a calm history story for rest and sleep. It is not medical, legal or financial advice.
 
 New calm history every Tuesday and Friday. Subscribe for more stories to fall asleep to.
 
-#HistoryForSleep #Shackleton #Antarctica"""
-tags = "shackleton, ernest shackleton, endurance, shackleton endurance, endurance expedition, antarctica history, james caird, elephant island, south georgia, frank hurley, polar exploration, explorers for sleep, history for sleep, fall asleep to history, sleep story for adults, bedtime history, calm biography, boring history for sleep"
-comment = "Goodnight, and welcome aboard. 🌙 On 9 January 1909, 118 years ago today, Shackleton turned back 97 miles from the South Pole rather than risk his men. Would you have turned back? And which explorer or life should we tell slowly next?"
+#HistoryForSleep #NikolaTesla #SleepStory"""
+tags = "nikola tesla, tesla biography, tesla for sleep, nikola tesla story, history of electricity, alternating current, war of the currents, wardenclyffe tower, tesla coil, inventors for sleep, scientists for sleep, history for sleep, fall asleep to history, sleep story for adults, bedtime history, calm biography, boring history for sleep, the sleepy biographer"
+comment = "Goodnight, and thank you for listening. 🌙 Tesla died 84 years ago this month, in room 3327 of the Hotel New Yorker. Of the twelve places tonight, which would you most like to stand in for one evening: the park in Budapest, the barn in Colorado, or the tower by the sea? And whose life should we visit next?"
 meta = f"""TITLE
 {title}
 
@@ -46,21 +47,21 @@ FIRST COMMENT (post from the channel 60 minutes after it goes public; pin it by 
 {comment}
 
 PLAYLIST
-Explorers & Adventurers for Sleep
+Scientists & Inventors for Sleep
 
 UPLOAD CHECKLIST
-- Visibility: Schedule, Sat 9 Jan 2027 05:30 IST (= Fri 8 Jan 2027 7:00 PM New York = 2027-01-09T00:00:00Z)
+- Visibility: Schedule, Wed 13 Jan 2027 05:30 IST (= Tue 12 Jan 2027 7:00 PM New York = 2027-01-13T00:00:00Z)
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Education; Language: English
 - Thumbnail: thumbnail.jpg (variant B for Test & compare: thumbnail_b.jpg)
-- Playlist: Explorers & Adventurers for Sleep
+- Playlist: Scientists & Inventors for Sleep
 - Chapters: on (first at 0:00)
 - End screen: Subscribe + best video
 - Pin the first comment by hand after it is posted
 
 SLOT
-2027-01-09 (Sat 05:30 IST), The Sleepy Biographer
+2027-01-13 (Wed 05:30 IST), The Sleepy Biographer
 """
 open(B + '/metadata.txt', 'w').write(meta)
 json.dump({'title': title, 'description': desc, 'tags': [t.strip() for t in tags.split(',')], 'comment': comment}, open(B + '/meta_out.json', 'w'), indent=1, ensure_ascii=False)

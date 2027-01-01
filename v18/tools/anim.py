@@ -7,10 +7,10 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 W, H, FPS = 1920, 1080, 24
 FD = '/home/claude/fonts/'
-GLOOCK = FD + 'Gloock-Regular.ttf'
+GLOOCK = FD + 'CormorantGaramond-SemiBold.ttf'
 CRIM = FD + 'CrimsonPro.ttf'
 CRIMI = FD + 'CrimsonPro-Italic.ttf'
-GOLD = (232, 196, 128); CREAM = (234, 242, 250); DIM = (150, 176, 198); ICE = (176, 210, 236)
+GOLD = (196, 214, 255); CREAM = (240, 238, 252); DIM = (166, 160, 206); ICE = (186, 176, 250)
 
 def ease(t):
     t = min(max(t, 0.0), 1.0); return t * t * (3 - 2 * t)
@@ -33,15 +33,15 @@ def bg_from_image(path, dim=0.30, blur=18, scale=1.12):
     l, t = (im.width - BW) // 2, int((im.height - BH) * 0.35)
     im = im.crop((l, t, l + BW, t + BH)).filter(ImageFilter.GaussianBlur(blur))
     im = ImageEnhance.Color(im).enhance(0.7)
-    a = np.asarray(im).astype(np.float32) * np.array([0.84, 0.94, 1.04]) * dim
+    a = np.asarray(im).astype(np.float32) * np.array([0.90, 0.84, 1.10]) * dim
     return a
 
-def bg_plain(scale=1.12, warm=(22, 40, 62)):
+def bg_plain(scale=1.12, warm=(36, 24, 70)):
     BW, BH = int(W * scale), int(H * scale)
     yy, xx = np.mgrid[0:BH, 0:BW].astype(np.float32)
     d = np.sqrt(((xx - BW / 2) / (BW / 2)) ** 2 + ((yy - BH * 0.55) / (BH / 2)) ** 2)
     g = np.clip(1.0 - 0.6 * d, 0, 1)[..., None] * np.array(warm, np.float32)
-    return g + np.array([6, 9, 14], np.float32)
+    return g + np.array([8, 6, 16], np.float32)
 
 _vig = None
 def vignette():
@@ -102,7 +102,7 @@ def comp(base, layer, alpha, dy=0):
 def finish(frame, t, dust, grain_rng):
     f = frame * vignette()
     if dust is not None:
-        f = f + dust.layer(t) * np.array([235, 244, 255], np.float32) * 0.55
+        f = f + dust.layer(t) * np.array([220, 226, 255], np.float32) * 0.55
     f = f + grain_rng.normal(0, 3.2, (H // 4, W // 4, 1)).repeat(4, 0).repeat(4, 1)
     return f
 
@@ -173,16 +173,16 @@ def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, s
     P = lambda lon, lat: (ox + (lon - lon0) * kx * s, oy + (lat1 - lat) * s)
     # parchment base
     rng = np.random.default_rng(5)
-    base = bg_plain(scale=1.0, warm=(24, 44, 70)) + rng.normal(0, 3, (H, W, 1))
+    base = bg_plain(scale=1.0, warm=(30, 22, 62)) + rng.normal(0, 3, (H, W, 1))
     bim = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
     d = ImageDraw.Draw(bim)
-    d.rectangle((mx - 30, my - 30, mx + mw + 30, my + mh + 30), outline=(96, 124, 150), width=2)
-    d.rectangle((mx - 40, my - 40, mx + mw + 40, my + mh + 40), outline=(64, 86, 108), width=1)
+    d.rectangle((mx - 30, my - 30, mx + mw + 30, my + mh + 30), outline=(112, 100, 170), width=2)
+    d.rectangle((mx - 40, my - 40, mx + mw + 40, my + mh + 40), outline=(72, 62, 118), width=1)
     if land:
         ll = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(ll)
         for ring in land:
             pts_ = [P(*q) for q in ring]
-            if len(pts_) > 2: ld.polygon(pts_, fill=(196, 210, 224, 255), outline=(236, 244, 252, 255))
+            if len(pts_) > 2: ld.polygon(pts_, fill=(58, 48, 104, 255), outline=(132, 120, 200, 255))
         mask = Image.new('L', (W, H), 0); ImageDraw.Draw(mask).rectangle((mx - 28, my - 28, mx + mw + 28, my + mh + 28), fill=255)
         ll.putalpha(Image.fromarray(np.minimum(np.asarray(ll.getchannel('A')), np.asarray(mask))))
         bim = Image.alpha_composite(bim.convert('RGBA'), ll).convert('RGB'); d = ImageDraw.Draw(bim)
@@ -236,6 +236,8 @@ def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, s
             if al <= 0 or not nm: continue
             x, y = pts[k]; big = k in (0, len(stops) - 1)
             r = 10 if big else 7
+            for gr, ga in ((34, 40), (22, 70), (14, 110)):
+                d.ellipse((x - gr, y - gr, x + gr, y + gr), fill=(200, 216, 255, int(ga * al)))
             d.ellipse((x - r, y - r, x + r, y + r), fill=CREAM + (int(255 * al),), outline=GOLD + (int(255 * al),), width=2)
             side = (label_side or {}).get(nm, 'r')
             f = fnm if big else fsm; tw = d.textlength(nm, font=f)
@@ -243,7 +245,7 @@ def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, s
             ty = y - 22 if side in 'rl' else (y + 14 if side == 'b' else y - 52)
             d.text((tx, ty), nm, font=f, fill=CREAM + (int(255 * al),))
         if prog > 0 and t < draw_t1 + 0.5:
-            hx, hy = head; d.ellipse((hx - 12, hy - 12, hx + 12, hy + 12), fill=(255, 226, 160, 90))
+            hx, hy = head; d.ellipse((hx - 12, hy - 12, hx + 12, hy + 12), fill=(210, 226, 255, 120))
         fr = np.asarray(im).astype(np.float32)
         fr = finish(fr, t, dust, rng)
         g = min(ease(t / 1.2), ease((secs - t) / 1.4))
