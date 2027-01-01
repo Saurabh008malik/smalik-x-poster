@@ -5797,7 +5797,12 @@
     "hook": "A Secret Message Was Hidden Inside Lincoln's Watch",
     "source": "creative/sleepy-c17-lincolnwatch",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Abraham Lincoln: From Log Cabin to the White House | Biography for Sleep",
+    "long_url": "https://youtu.be/E_GCDAMON5Q",
+    "video_id": "vkTqx5RwAbo",
+    "uploaded_at": "2027-01-01T11:06:18+00:00",
+    "scheduled_for": "2027-01-04T19:30:00Z"
   },
   {
     "id": "sleepy-c18-starling",
@@ -5823,7 +5828,12 @@
     "hook": "Mozart's Pet Bird Sang His Concerto Almost Right",
     "source": "creative/sleepy-c18-starling",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Mozart: The Boy Who Heard Music Everywhere | Biography for Sleep",
+    "long_url": "https://youtu.be/pbSha5et6q0",
+    "video_id": "X1k2NE55lfY",
+    "uploaded_at": "2027-01-01T11:06:22+00:00",
+    "scheduled_for": "2027-01-05T01:30:00Z"
   },
   {
     "id": "sleepy-c20-armonica",
@@ -5849,7 +5859,12 @@
     "hook": "Benjamin Franklin's Machine That Made Glass Sing",
     "source": "creative/sleepy-c20-armonica",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Benjamin Franklin: The Printer Who Lit Up the World | Biography for Sleep",
+    "long_url": "https://youtu.be/IRC1F38kdto",
+    "video_id": "MwmM3wW0U1U",
+    "uploaded_at": "2027-01-01T11:06:25+00:00",
+    "scheduled_for": "2027-01-05T19:30:00Z"
   },
   {
     "id": "sleepy-c19-appletree",
@@ -5875,7 +5890,12 @@
     "hook": "Newton's Apple Tree Fell Down and Grew Back",
     "source": "creative/sleepy-c19-appletree",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Fall Asleep to the Secret Life of Isaac Newton | Biography for Sleep",
+    "long_url": "https://youtu.be/j41bLLSmiTI",
+    "video_id": "v_eSiGPWhBg",
+    "uploaded_at": "2027-01-01T11:06:27+00:00",
+    "scheduled_for": "2027-01-06T01:30:00Z"
   },
   {
     "id": "lamplight-c19-sermon",
@@ -5901,7 +5921,12 @@
     "hook": "He Fell Asleep During Paul's Sermon | Acts 20",
     "source": "creative/lamplight-c19-sermon",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "The Book of Acts for Sleep: Peter, Paul and the Road to Rome | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/kjwBhqiLeU4",
+    "video_id": "ns9bUN_7qhs",
+    "uploaded_at": "2027-01-01T11:06:01+00:00",
+    "scheduled_for": "2027-01-04T19:30:00Z"
   },
   {
     "id": "lamplight-c21-alphabet",
@@ -5926,7 +5951,12 @@
     "hook": "The Longest Bible Chapter Is an Alphabet",
     "source": "creative/lamplight-c21-alphabet",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "The Psalms for Sleep: Songs of Rest, Trust and Quiet Peace | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/LIgZQbIbd90",
+    "video_id": "aSyVcGvfAV4",
+    "uploaded_at": "2027-01-01T11:06:04+00:00",
+    "scheduled_for": "2027-01-05T01:30:00Z"
   },
   {
     "id": "lamplight-c22-scroll",
@@ -5952,7 +5982,12 @@
     "hook": "The 24-Foot Bible Scroll Found in a Cave",
     "source": "creative/lamplight-c22-scroll",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "Isaiah for Sleep: Comfort, My People, and the Promise of Light | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/3ygFrqaJNeA",
+    "video_id": "3un1im1Fvdo",
+    "uploaded_at": "2027-01-01T11:06:08+00:00",
+    "scheduled_for": "2027-01-05T19:30:00Z"
   },
   {
     "id": "lamplight-c20-bread",
@@ -5977,6 +6012,11 @@
     "hook": "How Much Bread Did Jesus Mean? Three Measures",
     "source": "creative/lamplight-c20-bread",
     "format": "anim-v3",
-    "done": false
+    "done": false,
+    "long_title": "The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs | Bible Stories for Sleep",
+    "long_url": "https://youtu.be/hZnglj_9oUY",
+    "video_id": "4i_mwG8w3u4",
+    "uploaded_at": "2027-01-01T11:06:12+00:00",
+    "scheduled_for": "2027-01-06T01:30:00Z"
   }
 ]
