@@ -1,0 +1,92 @@
+{
+  "caption": "What really happens when you use buy now, pay later? 🛍️\n\nExperian says some BNPL providers don't report your plan to the credit bureaus at all. If it isn't on your report, it can't move your score.\n\nFICO now has two BNPL-aware models, but a lender has to use one.\n\nDo you know if your BNPL plans are on your report?",
+  "first_comment": "Your free reports are at AnnualCreditReport.com. Check what is actually listed for you. 👇",
+  "sources": [
+    "https://www.experian.com/blogs/ask-experian/fico-10-score-changes-what-it-means-to-your-credit/",
+    "pattern: What really happens when"
+  ],
+  "instagram": {
+    "first_comment": "Would your BNPL plan show up? Check your own report. More at @creditscoretruths"
+  },
+  "card": {
+    "kicker": "SCORE TRUTH",
+    "headline": "Does buy now, pay later <em>hit</em> your score?",
+    "sub": "Only if it gets reported.",
+    "theme": "blue",
+    "source": "Source: Experian",
+    "voice": {
+      "music": "focus",
+      "scenes": [
+        {
+          "art": "receipt",
+          "label": "Four easy payments",
+          "rows": [
+            [
+              "Sneakers",
+              "$100"
+            ],
+            [
+              "4 payments",
+              "$25 each"
+            ]
+          ],
+          "title": "What happens with *buy now, pay later*?",
+          "say": "What really happens when you split a purchase into four payments?",
+          "show": "What really happens when you split a purchase into four payments?"
+        },
+        {
+          "art": "kitchen",
+          "say": "Most people assume it shows up on their credit report.",
+          "show": "Most people assume it shows up on their credit report."
+        },
+        {
+          "art": "number",
+          "big": "Some",
+          "label": "do not report",
+          "say": "Experian says some providers never report your plan to the bureaus.",
+          "show": "Experian says some providers never report your plan to the bureaus."
+        },
+        {
+          "art": "card",
+          "say": "If it is not on your report, it cannot affect your score.",
+          "show": "If it is not on your report, it cannot affect your score."
+        },
+        {
+          "art": "number",
+          "big": "2",
+          "label": "BNPL-aware models",
+          "say": "FICO has two newer models that count these plans, when the data is there.",
+          "show": "FICO has two newer models that count these plans, when the data is there."
+        },
+        {
+          "art": "payday",
+          "label": "Lender must use it",
+          "say": "But a lender has to choose to use one of those models.",
+          "show": "But a lender has to choose to use one of those models."
+        },
+        {
+          "art": "mailbox",
+          "say": "A missed payment on a reported plan can still matter.",
+          "show": "A missed payment on a reported plan can still matter."
+        },
+        {
+          "art": "jar",
+          "say": "Do you know if your plans are on your report?",
+          "show": "Do you know if your plans are on your report?"
+        }
+      ]
+    }
+  },
+  "video": "2027-01-01-05.mp4",
+  "voice_script": [
+    "receipt: What really happens when you split a purchase into four payments?",
+    "kitchen: Most people assume it shows up on their credit report.",
+    "number: Experian says some providers never report your plan to the bureaus.",
+    "card: If it is not on your report, it cannot affect your score.",
+    "number: FICO has two newer models that count these plans, when the data is there.",
+    "payday: But a lender has to choose to use one of those models.",
+    "mailbox: A missed payment on a reported plan can still matter.",
+    "jar: Do you know if your plans are on your report?"
+  ],
+  "publish_at": "2027-01-01T22:00:00+00:00"
+}

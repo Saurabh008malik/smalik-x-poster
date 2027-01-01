@@ -1,0 +1,94 @@
+{
+  "caption": "A letter from a debt collector. You don't recognize the debt. 📬\n\nThe CFPB says a collector must say who the creditor is, how much you owe and how to dispute it. If it can't, it could be a scam.\n\nYou generally have 30 days after being contacted to ask for certain information. Asking later is still worthwhile.\n\nDo you know where you'd keep a letter like this?",
+  "first_comment": "This is general education, not legal advice. Keep copies of every letter and check your own situation with a professional. 👇",
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-validation-notice-en-1695/",
+    "pattern: small story, calm answer"
+  ],
+  "instagram": {
+    "first_comment": "Save this for the day a strange collection letter shows up. More calm credit answers at @creditscoretruths"
+  },
+  "card": {
+    "kicker": "DEBT REALITY",
+    "headline": "Got a collector's letter? <em>30 days</em> matter.",
+    "sub": "Ask for the details in writing.",
+    "theme": "red",
+    "source": "Source: CFPB",
+    "voice": {
+      "music": "calm",
+      "scenes": [
+        {
+          "art": "office",
+          "title": "A collector calls. You *don't* know the debt.",
+          "say": "Picture a voicemail about a debt you do not recognize.",
+          "show": "Picture a voicemail about a debt you do not recognize."
+        },
+        {
+          "art": "mailbox",
+          "say": "Then a letter arrives. Your first thought is to panic.",
+          "show": "Then a letter arrives. Your first thought is to panic."
+        },
+        {
+          "art": "receipt",
+          "label": "The CFPB says it must name",
+          "rows": [
+            [
+              "Creditor",
+              "Who"
+            ],
+            [
+              "Amount",
+              "How much"
+            ],
+            [
+              "Dispute",
+              "How to"
+            ]
+          ],
+          "say": "The CFPB says a collector must tell you the creditor, the amount, and how to dispute it.",
+          "show": "The CFPB says a collector must tell you the creditor, the amount, and how to dispute it."
+        },
+        {
+          "art": "number",
+          "big": "30",
+          "label": "days to ask",
+          "title": "You have about *30 days*",
+          "say": "In certain cases you have thirty days after they contact you to ask for information.",
+          "show": "In certain cases you have thirty days after they contact you to ask for information."
+        },
+        {
+          "art": "card",
+          "say": "Ask in writing, and keep a copy of everything you send.",
+          "show": "Ask in writing, and keep a copy of everything you send."
+        },
+        {
+          "art": "kitchen",
+          "say": "Miss the window? Asking later is still worthwhile.",
+          "show": "Miss the window? Asking later is still worthwhile."
+        },
+        {
+          "art": "mailbox",
+          "say": "And if a collector cannot say who you owe, the CFPB warns it could be a scam.",
+          "show": "And if a collector cannot say who you owe, the CFPB warns it could be a scam."
+        },
+        {
+          "art": "jar",
+          "say": "Would you know where to file a letter like that?",
+          "show": "Would you know where to file a letter like that?"
+        }
+      ]
+    }
+  },
+  "video": "2027-01-01-01.mp4",
+  "voice_script": [
+    "office: Picture a voicemail about a debt you do not recognize.",
+    "mailbox: Then a letter arrives. Your first thought is to panic.",
+    "receipt: The CFPB says a collector must tell you the creditor, the amount, and how to dispute it.",
+    "number: In certain cases you have thirty days after they contact you to ask for information.",
+    "card: Ask in writing, and keep a copy of everything you send.",
+    "kitchen: Miss the window? Asking later is still worthwhile.",
+    "mailbox: And if a collector cannot say who you owe, the CFPB warns it could be a scam.",
+    "jar: Would you know where to file a letter like that?"
+  ],
+  "publish_at": "2027-01-01T15:00:00+00:00"
+}
