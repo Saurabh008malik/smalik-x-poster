@@ -35,7 +35,12 @@ FULL = {  # the whole story in one vertical video; Instagram only until Facebook
               "आपने पहली पतंग किसके साथ उड़ाई थी?"),
 }
 
-MORE = {"lamplight-c15-sand": {
+MORE = {"lamplight-c21-alphabet": {
+    "head": "Hear more of", "line": "on YouTube",
+    "fb": "🕯️ Other psalms, read slowly for sleep, are on YouTube: ",
+    "ig": "🕯️ Other psalms for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.",
+    "comment": "More psalms on YouTube", "ig_comment": "More psalms are on our YouTube channel, @LamplightScriptureHQ"},
+        "lamplight-c15-sand": {
     "head": "Hear more of", "line": "on YouTube",   # end card, creative.py
     "fb": "🕯️ More of the Gospel of John, told slowly for sleep, is on YouTube: ",
     "ig": "🕯️ More of the Gospel of John for sleep on YouTube: @LamplightScriptureHQ\nSave this one for tonight.",
