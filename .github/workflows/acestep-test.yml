@@ -1,0 +1,70 @@
+name: ACE-Step CPU test (test branch only, no posting)
+# Tools-radar test, 1 Jan 2027. Runs only on pushes to branch test/acestep-cpu.
+# Makes sample music files as an artifact; it never touches inbox.json, YouTube or any live job.
+on:
+  push:
+    branches: [test/acestep-cpu]
+    paths: [".github/workflows/acestep-test.yml", "tools/acestep_test/**"]
+permissions:
+  contents: read
+concurrency:
+  group: acestep-test
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      ACE_SHA: 2e59c9d00d62c86ddb3d3b779203a20663f001f7
+      TRACK_SECONDS: "150"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Free disk
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL; df -h /
+      - name: Get ACE-Step at pinned commit
+        run: |
+          git clone -q https://github.com/ACE-Music/ACE-Step-1.5 ace
+          cd ace && git checkout -q "$ACE_SHA" && git log -1 --format='%H %cd'
+      - name: Install (CPU torch, no CUDA/flash-attn/training extras)
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libsndfile1 >/dev/null
+          pip install -q torch==2.10.0 torchaudio==2.10.0 torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cpu
+          grep -vE '^(--extra-index-url|torch|torchvision|torchaudio|flash-attn|triton|mlx|peft|lycoris|lightning|tensorboard)' ace/requirements.txt > req.txt
+          pip install -q -r req.txt
+          pip list 2>/dev/null | grep -iE '^(torch|transformers|diffusers|torchao|torchcodec) '
+      - name: Download model (turbo DiT only)
+        run: cd ace && python -c "from acestep.model_downloader import download_main_model; download_main_model()" ; du -sh checkpoints/* || true
+      - name: Generate
+        run: |
+          nproc; free -g
+          python tools/acestep_test/gen.py ace out 2>&1 | tail -80
+      - name: Analyse
+        if: always()
+        run: |
+          mkdir -p out/ref
+          python - <<'EOF'
+          import json, urllib.request
+          d = json.load(open("warmmug/inbox.json"))
+          urllib.request.urlretrieve(d[0]["url"], "out/ref/vidiq_ref.wav")
+          EOF
+          for f in $(find out -name '*.wav'); do
+            echo "== $f"
+            ffprobe -v error -show_entries format=duration:stream=sample_rate,channels -of compact "$f"
+            ffmpeg -hide_banner -nostats -i "$f" -af ebur128=peak=true -f null - 2>&1 | tail -12 | grep -E 'I:|LRA:|Peak:'
+            ffmpeg -hide_banner -nostats -i "$f" -af silencedetect=n=-45dB:d=2 -f null - 2>&1 | grep -c silence_start || true
+            ffmpeg -hide_banner -loglevel error -y -i "$f" -lavfi showspectrumpic=s=1200x400:legend=0 "${f%.wav}_spec.png"
+            ffmpeg -hide_banner -loglevel error -y -i "$f" -b:a 192k "${f%.wav}.mp3"
+          done
+          cat out/report.json || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: acestep-test
+          path: |
+            out/**/*.mp3
+            out/**/*.png
+            out/report.json
+          retention-days: 14
