@@ -1,0 +1,35 @@
+## Chapter 1: The Park at Sunset
+
+The sun is low over Budapest. It is late in the winter of eighteen eighty-two, and the trees of the City Park are bare and dark against a sky the colour of embers. Two young men are walking slowly along a path. One of them is tall and very thin, with a high forehead and deep-set eyes, and he is talking, half to his friend and half to the evening. He is reciting poetry from memory. Whole pages of it.
+
+His name is Nikola Tesla. He is twenty-five years old. And in a few minutes, by his own account, he will stop on that path, pick up a stick, and begin to draw lines in the sand.
+
+Good evening, and welcome. This is The Sleepy Biographer, and the voice you are hearing is a calm, computer-made narrator. There is nothing you need to do tonight except listen, or half listen, or drift away whenever you are ready. The story will keep walking on without you, quite happily.
+
+Tonight's story is told through places. Each chapter is a room, a village, a laboratory or a city that Nikola Tesla knew: a parsonage in the mountains, a school by a river, a telephone office, a crowded ship, a cellar workshop in New York, a white city of lamps, a great waterfall, a wooden barn under the Colorado sky, a tower by the sea, and at last a small hotel room high above Manhattan, with pigeons on the window ledge. We will visit them one by one, slowly, the way you might walk through an old house with a candle.
+
+And there is one idea that will follow us through every room. It is this. Tesla's real workshop was inside his own head. Long before he built a machine in copper and iron, he built it in his imagination, turned it over, ran it, listened to it, and changed it. He described this himself, many years later, in a set of articles called My Inventions, published in nineteen nineteen. When he got an idea, he wrote, he started at once building it up in his imagination. He changed the construction, made improvements, and operated the device in his mind. That inward workshop gave the world some of its most useful machines. It also, in the end, left him rather alone. We will see both sides of it as the night goes on.
+
+But for now, we are still in the park.
+
+Tesla had come to Budapest the year before, in eighteen eighty-one, to work at the new telephone exchange. The telephone was only a few years old then, and the city's exchange was one of the early ones in Europe. Tesla was a clever, restless young engineer with no degree and very little money, and the work suited him. He repaired equipment, improved it, and by his own telling invented a small amplifier for the lines.
+
+Then, for a time, he became ill. In My Inventions he describes a strange, exhausting period in Budapest when his senses seemed to sharpen beyond bearing. He writes that he could hear a watch ticking three rooms away, that the rumble of a passing cart shook his body, that ordinary sunlight pressed on his head. We cannot check what he felt. We have only his word for it, written nearly forty years afterwards. But it is clear that he was worn out, and that his friends worried about him.
+
+One of those friends, a young man whom later biographers name as Antal Szigeti, an athletic fellow who liked to be outdoors, began to take him walking. Slow walks, in the fresh air, in the evenings. And that is why the two of them are here, in the City Park, as the sun goes down.
+
+Tesla had been carrying a problem in his mind for years. We will learn where it began in a later chapter, in a lecture hall in Austria. For now, it is enough to know the shape of it. The electric motors of that time, the ones that ran on direct current, needed a part called a commutator, a ring of copper pieces with brushes pressing against it, which switched the current back and forth as the motor turned. Commutators sparked. They wore down. They were fussy. Tesla believed that a motor could be made to run on alternating current, the kind that flows one way and then the other, many times a second, with no commutator at all. One of his teachers had told him, in front of a whole class, that it could not be done. He could not let it go.
+
+So they walk, and the light fades, and Tesla recites. The poem was Goethe's Faust, which he loved and knew by heart. The lines he spoke, as he remembered them, were about the setting sun, moving on to bring a new day to other lands, and about the wish to have wings and follow it.
+
+And then, he writes, as he said those words, the idea came like a flash of lightning, and in an instant the truth was revealed.
+
+What he saw, in his mind, was a magnetic field that turned. Imagine two streams of alternating current, or three, fed into coils set around a circle, each stream a little behind the one before it, like the voices in a round that start one after another. Together they make a magnetism that does not simply push and pull. It rotates. It moves around the circle like the hand of a clock, smoothly, without anyone switching anything. And anything made of iron, or any coil of wire, placed inside that turning field will be drawn around with it. A motor, with no commutator, no brushes, no sparks. Just a quiet, steady turning.
+
+Tesla says he took a stick and drew the diagrams in the sand, there on the path, and that his friend understood them perfectly. He says they were the same diagrams he would show six years later, in New York, to the American Institute of Electrical Engineers.
+
+It is worth pausing here to say something gently. This story, the sunset, the poem, the stick in the sand, comes to us from Tesla himself, written down in nineteen nineteen. His friend left no account of his own that we can read. The date, too, is not in Tesla's words. Most biographers place it in February of eighteen eighty-two, but that is their careful estimate. So we hold the scene lightly, as a memory that an old man treasured, and that he may have polished a little over the years, as all of us polish our best memories. What we can say for certain is that the idea was real, that he did later build such motors, and that the patents and the lecture in New York are all on record.
+
+The sun has gone now. The sand on the path is cooling, and the lines the stick drew are already blurring under the footsteps of other walkers. Somewhere across the city, the new telephone wires are humming. Tesla and his friend turn for home, and Tesla is quiet for once, because the machine is already running, steadily, in the only workshop he has.
+
+To understand how a young man came to be walking in a park in Budapest with a turning magnet in his head, we need to go back a long way. Back, to the mountains, and to a small village, and to a wooden house beside a church.

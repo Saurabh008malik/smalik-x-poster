@@ -1,0 +1,33 @@
+## Chapter 7: A Room on Liberty Street
+
+Liberty Street runs down through the narrow canyons of lower Manhattan, a few minutes' walk from Wall Street. In the spring of eighteen eighty-seven, at number eighty-nine, a small laboratory opened its doors. It had benches, a lathe, coils of copper wire, iron cores, a steam engine or a dynamo for power, and a tall young man with dark hair, parted in the middle, who seemed never to sleep.
+
+The company was called the Tesla Electric Company. Behind it were two men. One was Alfred S. Brown, a manager at the Western Union telegraph company, who knew a good deal about electricity. The other was Charles F. Peck, a lawyer from New Jersey. Between them they put up money and gave Tesla something he had never had before: a room of his own, with the freedom to build what was in his head. They agreed to share whatever came of it.
+
+And now, at last, the machines came out of his mind and into the world. In a few months he built motor after motor, and the ways to feed them: two-phase, three-phase, different windings, different cores. Each was the kind of thing he had run a hundred times in his imagination. He filed for patents, carefully, one after another, describing a whole system for making, sending and using alternating current. A professor from Cornell University, William Anthony, came to test the motors, and reported that they worked very well indeed.
+
+On the first of May, eighteen eighty-eight, the first of Tesla's great motor patents were granted. And two weeks later, on the sixteenth of May, he stood before the American Institute of Electrical Engineers, at Columbia College in New York, and gave a lecture called A New System of Alternate Current Motors and Transformers. He showed the diagrams. They were, he said, the same ones he had drawn with a stick in the sand of a park in Budapest, six years before.
+
+You can imagine the room, if you like. Gaslight and electric light together. Rows of men in dark suits and stiff collars, engineers, professors, company men. At the front, a slender figure speaking English with a soft accent, showing drawings of coils around a circle, and explaining, calmly, how a magnetic field could be made to turn.
+
+One man who heard of it, and moved quickly, was George Westinghouse.
+
+Westinghouse was a big, bearded, energetic man from Pittsburgh, who had made his fortune inventing the air brake for railway trains. He had become convinced that alternating current was the future of electric power, because it could be stepped up to high voltage with a transformer, sent a long way over thin wires, and stepped down again near the people who would use it. His company already made lighting systems that worked this way. What it lacked was a good motor. And here was one.
+
+In July of eighteen eighty-eight, Westinghouse agreed to license Tesla's patents. The deal gave Tesla and his partners a large sum, tens of thousands of dollars, and a royalty on every horsepower of motors sold. Tesla went to Pittsburgh to help the company's engineers turn his motor into a product.
+
+Pittsburgh then was a city of steel, smoke and rivers, with the furnaces glowing along the banks at night. Tesla spent about a year there. It was not, for him, a happy year. He was used to working alone, in his own way, and now he had to work with a team of practical engineers who had their own ideas. There were arguments about details: how fast the current should alternate, how the motors should be wound. He said afterwards that he had not felt free there, and that he was glad to return to New York and his own laboratory. But the work was done. Slowly, the Tesla motor became a Westinghouse motor, and the Westinghouse system grew.
+
+Those were also the years when the quarrel between the two kinds of current turned bitter and public. Edison's side warned that alternating current, at high voltage, was deadly. Westinghouse's side said it could be made safe and was far more useful. There were newspaper campaigns, fierce letters, and some dark episodes that we need not dwell on tonight. It has come to be called the war of the currents. Tesla himself, for the most part, stayed out of the public shouting. His part had been to give alternating current its motor. The rest was a fight between companies.
+
+Back in New York, with money in his pocket for the first time, Tesla moved into better rooms, dressed beautifully, and dined at the best restaurants. And he kept working. He had become fascinated by currents that alternate not a hundred times a second, but many thousands of times, and by what they could do. From those experiments came a device that still bears his name, the Tesla coil, a kind of transformer that can build up enormous voltages and throw long, crackling sparks into the air. He patented it in eighteen ninety-one.
+
+That same year, on the thirtieth of July, eighteen ninety-one, he became a citizen of the United States. He was proud of it all his life.
+
+He became, too, a performer. In his lectures, in New York, then in London and Paris early in eighteen ninety-two, he stood in darkened halls and held glass tubes in his bare hands that lit up with a soft glow, with no wires attached at all, because the air around him was filled with rapidly changing electric fields. He let currents of very high frequency pass over the surface of his body, harmlessly, and sparks flickered around him. Audiences were amazed. Scientists in London, at the Royal Institution, gave him a warm welcome. He was, for a season, one of the most talked-about men in the scientific world.
+
+Then a message reached him in Paris. His mother was very ill.
+
+He went home at once, all the way across Europe to Gospić, and was with her in her last days. Đuka Tesla died in April of eighteen ninety-two. In My Inventions, Tesla wrote about a dream, or a vision, he had on the night she died, in which he saw a cloud of angelic figures, and woke knowing she was gone. He was a man of science, and he spent years afterwards trying to explain the experience in ordinary terms, and in the end he believed he had found an ordinary cause for it, in a painting he had once seen. He did not claim it as a miracle. But he never forgot it.
+
+He stayed for a few weeks with his family, quiet, ill himself for a time, in the town by the river where he had once fixed a fire hose and read through the night. Then he returned to New York, to his work. And very soon his alternating current was going to light a city. Not a real city, exactly, but a city of white palaces, built beside a lake, for one summer only.
