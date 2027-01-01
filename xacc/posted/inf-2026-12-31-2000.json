@@ -1,0 +1,18 @@
+{
+ "text": "Today in AI, Dec 31:\n1. SpaceX: reportedly used Claude to help train Grok, per NYT\n2. TechCrunch: 183 new unicorns in 2026, most tied to AI\n3. Sand.ai: open weights for its 482B MAGI-2 video model\n4. New York: RAISE Act starts Jan 1, 72-hour incident reports",
+ "image": "inf-2026-12-31-2000.png",
+ "created_at": "2027-01-01T01:05:19+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+  "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+  "https://github.com/SandAI-org/MAGI-2",
+  "https://letsdatascience.com/news/new-yorks-raise-act-takes-effect-with-72-hour-incident-repor-aea8ec7f",
+  "https://www.joneswalker.com/en/insights/blogs/ai-law-blog/new-yorks-raise-act-what-frontier-model-developers-need-to-know.html"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2138803758452593080",
+ "posted_at": "2027-01-01T01:05:32.110253+00:00",
+ "confirmed_live": true
+}
