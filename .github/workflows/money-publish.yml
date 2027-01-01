@@ -105,6 +105,17 @@ jobs:
           FINEPRINT_FB_PAGE_ID: ${{ secrets.FINEPRINT_FB_PAGE_ID }}
           FINEPRINT_FB_PAGE_TOKEN: ${{ secrets.FINEPRINT_FB_PAGE_TOKEN }}
         run: python usfin/poster.py
+      - name: Start Warm Mug Radio's creative Short at its slot (12:30 AM and 6 AM IST; it skips itself when nothing is due)
+        if: always() && (inputs.mode == '' || inputs.mode == 'post')
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(date -u +%H)
+          if [ "$H" = "19" ] || [ "$H" = "20" ] || [ "$H" = "00" ] || [ "$H" = "01" ]; then
+            gh api -X POST repos/${{ github.repository }}/actions/workflows/warmmug-creative.yml/dispatches \
+              -f ref=main -f 'inputs[ids]=due' || echo "Could not start Warm Mug creative Short"
+          fi
       - name: Save
         if: always()
         run: |

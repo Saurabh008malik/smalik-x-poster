@@ -1,6 +1,7 @@
 name: Warm Mug Radio - upload creative Shorts ahead
 
-# 1 Jan 2027: the timers are a safety net. At each slot (12:30 AM and 6 AM IST) a ready Short that is not on YouTube yet is posted
+# 1 Jan 2027: main trigger is the hourly money-publish job (ids = due); GitHub's own timers here often run hours late and are only backup.
+# They are a safety net. At each slot (12:30 AM and 6 AM IST) a ready Short that is not on YouTube yet is posted
 # public, so a day is never missed when the laptop is closed. Shorts already scheduled in Studio are left alone.
 # Started by hand: sends the Shorts in warmmug/creative.json that have no video_id yet to YouTube as UNLISTED, with their
 # first comment. The schedule time and the Related video are then set in YouTube Studio.
@@ -79,7 +80,7 @@ jobs:
           IDS: ${{ inputs.ids }}
         run: |
           pip install -q requests
-          if [ "${{ github.event_name }}" = "schedule" ]; then python3 warmmug/creative.py due; else python3 warmmug/creative.py upload "$IDS"; fi
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "$IDS" = "due" ]; then python3 warmmug/creative.py due; else python3 warmmug/creative.py upload "$IDS"; fi
 
       - name: Save
         if: always()
