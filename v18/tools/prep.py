@@ -17,6 +17,8 @@ for f in sorted({f for v in out.values() for f in v}):
     x=src[f]; dst='imgt/'+f
     if not os.path.exists(dst):
         im=Image.open(f"raw/{x['asset_set']}/img/{f}"); im=ImageOps.exif_transpose(im).convert('RGB')
+        if f.startswith('8d_') or f=='8f_011.jpg':
+            W0,H0=im.size; im=im.crop((int(W0*0.10),int(H0*0.14),int(W0*0.485),int(H0*0.86))); x['note']='left half of a stereo card'
         if min(im.size)<1500:
             a=cv2.cvtColor(__import__('numpy').asarray(im),cv2.COLOR_RGB2BGR); a=sr.upsample(a)
             im=Image.fromarray(cv2.cvtColor(a,cv2.COLOR_BGR2RGB)); x['upscaled']='FSRCNN x2'

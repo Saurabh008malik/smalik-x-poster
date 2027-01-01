@@ -23,7 +23,7 @@ def europe(out):
     side={'Smiljan':'b','Karlovac':'r','Graz':'l','Maribor':'r','Prague':'t','Budapest':'r','Paris':'l','Strasbourg':'t'}
     return anim.journey_map(out,'Europe, 1856 to 1884','From the valley of Smiljan to Paris and Strasbourg (lines simplified)',st,b,land=R_for(b),secs=20.0,label_side=side)
 def atlantic(out):
-    b=(-80.0,14.0,34.0,56.0)
+    b=(-80.0,24.0,34.0,58.0)
     st=[('Paris',)+P['Paris'],('',-5.0,48.5),('',-30.0,46.0),('',-55.0,42.5),('New York',)+P['New York']]
     side={'Paris':'r','New York':'b'}
     prior=[P[n] for n in ['Smiljan','Karlovac','Graz','Maribor','Prague','Budapest','Paris','Strasbourg','Paris']]

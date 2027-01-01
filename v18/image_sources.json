@@ -26,19 +26,6 @@
   "h2": 3200
  },
  {
-  "file": "2a_002.jpg",
-  "title": "File:Anthony's photographic bulletin for (1896) (14595202930).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Anthony's_photographic_bulletin_for_(1896)_(14595202930).jpg",
-  "license": "No restrictions",
-  "artist": "Internet Archive Book Images",
-  "query": "Nikola Tesla portrait",
-  "width": 1586,
-  "height": 3160,
-  "asset_set": "tes2",
-  "w2": 1606,
-  "h2": 3200
- },
- {
   "file": "2a_003.jpg",
   "title": "File:Experiments with Alternate Currents of High Potential and High Frequency - Frontispiece.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Experiments_with_Alternate_Currents_of_High_Potential_and_High_Frequency_-_Frontispiece.jpg",
@@ -167,6 +154,19 @@
   "asset_set": "tes2",
   "w2": 2560,
   "h2": 1946
+ },
+ {
+  "file": "2d_016.jpg",
+  "title": "File:Muzejski multimedijalni postav u rodnoj ku\u0107i Nikole Tesle u Smiljanu.3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Muzejski_multimedijalni_postav_u_rodnoj_ku\u0107i_Nikole_Tesle_u_Smiljanu.3.jpg",
+  "license": "CC0",
+  "artist": "Silverije",
+  "query": "Smiljan",
+  "width": 2592,
+  "height": 1944,
+  "asset_set": "tes2",
+  "w2": 2560,
+  "h2": 1920
  },
  {
   "file": "2e_018.jpg",
@@ -323,19 +323,6 @@
   "asset_set": "tes2",
   "w2": 2560,
   "h2": 1920
- },
- {
-  "file": "2i_038.jpg",
-  "title": "File:Axel Helsted - Paris' Dom - 1885.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Axel_Helsted_-_Paris'_Dom_-_1885.jpg",
-  "license": "Public domain",
-  "artist": "Axel Helsted",
-  "query": "Paris 1885 photograph",
-  "width": 7190,
-  "height": 4875,
-  "asset_set": "tes2",
-  "w2": 2560,
-  "h2": 1736
  },
  {
   "file": "2i_039.jpg",
@@ -789,7 +776,6 @@
   "width": 2017,
   "height": 1503,
   "asset_set": "tes5",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2385
  },
@@ -816,7 +802,6 @@
   "width": 2816,
   "height": 1326,
   "asset_set": "tes5",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 1507
  },
@@ -856,7 +841,6 @@
   "width": 8595,
   "height": 6008,
   "asset_set": "tes5",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2237
  },
@@ -870,7 +854,6 @@
   "width": 8595,
   "height": 6270,
   "asset_set": "tes5",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2335
  },
@@ -897,7 +880,6 @@
   "width": 1536,
   "height": 1240,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 2560,
   "h2": 2066
  },
@@ -911,7 +893,6 @@
   "width": 1536,
   "height": 1252,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 2560,
   "h2": 2086
  },
@@ -925,7 +906,6 @@
   "width": 1536,
   "height": 1255,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 2560,
   "h2": 2092
  },
@@ -939,7 +919,6 @@
   "width": 1536,
   "height": 1240,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 2560,
   "h2": 2066
  },
@@ -953,7 +932,6 @@
   "width": 1536,
   "height": 1263,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 2560,
   "h2": 2104
  },
@@ -980,7 +958,6 @@
   "width": 4832,
   "height": 3572,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2365
  },
@@ -996,19 +973,6 @@
   "asset_set": "tes7",
   "w2": 1920,
   "h2": 1539
- },
- {
-  "file": "7b_010.jpg",
-  "title": "File:Richard Wilson - Classic Italy.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Richard_Wilson_-_Classic_Italy.jpg",
-  "license": "No restrictions",
-  "artist": "Internet Archive Book Images",
-  "query": "Fifth Avenue 1900s",
-  "width": 4400,
-  "height": 3596,
-  "asset_set": "tes7",
-  "w2": 1920,
-  "h2": 1569
  },
  {
   "file": "7b_011.jpg",
@@ -1046,7 +1010,6 @@
   "width": 2368,
   "height": 1168,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 1578
  },
@@ -1060,7 +1023,6 @@
   "width": 6144,
   "height": 4096,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2133
  },
@@ -1087,7 +1049,6 @@
   "width": 3328,
   "height": 2494,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2398
  },
@@ -1101,23 +1062,8 @@
   "width": 2416,
   "height": 1706,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2260
- },
- {
-  "file": "7e_024.jpg",
-  "title": "File:Pussy wants a corner in this book, which reviews the delights of the World's fair and contains a series of articles depicting the pleasures of field sports (1894) (14727159706).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Pussy_wants_a_corner_in_this_book,_which_reviews_the_delights_of_the_World's_fair_and_contains_a_series_of_articles_depicting_the_pleasures_of_field_sports_(1894)_(14727159706).jpg",
-  "license": "No restrictions",
-  "artist": "Internet Archive Book Images",
-  "query": "Pikes Peak 1890s",
-  "width": 2276,
-  "height": 1620,
-  "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
-  "w2": 3200,
-  "h2": 2278
  },
  {
   "file": "7e_026.jpg",
@@ -1129,9 +1075,21 @@
   "width": 2144,
   "height": 1338,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 1997
+ },
+ {
+  "file": "7e_027.jpg",
+  "title": "File:The Colorado Collegian Oct. 1896-June 1899 (1896) (14594072318).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Colorado_Collegian_Oct._1896-June_1899_(1896)_(14594072318).jpg",
+  "license": "No restrictions",
+  "artist": "Internet Archive Book Images",
+  "query": "Pikes Peak 1890s",
+  "width": 2024,
+  "height": 1284,
+  "asset_set": "tes7",
+  "w2": 3200,
+  "h2": 2030
  },
  {
   "file": "7f_028.jpg",
@@ -1143,7 +1101,6 @@
   "width": 4080,
   "height": 3060,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2400
  },
@@ -1157,7 +1114,6 @@
   "width": 4080,
   "height": 3060,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2400
  },
@@ -1171,7 +1127,6 @@
   "width": 4080,
   "height": 3060,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2400
  },
@@ -1185,7 +1140,6 @@
   "width": 4080,
   "height": 3060,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2400
  },
@@ -1199,7 +1153,6 @@
   "width": 13866,
   "height": 9299,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2147
  },
@@ -1213,7 +1166,6 @@
   "width": 12551,
   "height": 9000,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2295
  },
@@ -1227,7 +1179,6 @@
   "width": 9825,
   "height": 7344,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2392
  },
@@ -1241,7 +1192,6 @@
   "width": 7296,
   "height": 4323,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 1897
  },
@@ -1255,7 +1205,6 @@
   "width": 6025,
   "height": 4079,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2167
  },
@@ -1269,22 +1218,8 @@
   "width": 3844,
   "height": 2489,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2072
- },
- {
-  "file": "7i_038.jpg",
-  "title": "File:Budapest kunst 0063.tif",
-  "page": "https://commons.wikimedia.org/wiki/File:Budapest_kunst_0063.tif",
-  "license": "Public domain",
-  "artist": "John Opie",
-  "query": "Budapest 19th century painting",
-  "width": 2538,
-  "height": 3028,
-  "asset_set": "tes7",
-  "w2": 1920,
-  "h2": 2291
  },
  {
   "file": "7l_041.jpg",
@@ -1296,7 +1231,6 @@
   "width": 11952,
   "height": 8432,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2258
  },
@@ -1310,7 +1244,6 @@
   "width": 10427,
   "height": 7163,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2198
  },
@@ -1324,7 +1257,6 @@
   "width": 6000,
   "height": 3815,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2035
  },
@@ -1390,7 +1322,6 @@
   "width": 5000,
   "height": 3193,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2043
  },
@@ -1404,7 +1335,6 @@
   "width": 4000,
   "height": 2611,
   "asset_set": "tes7",
-  "upscaled": "FSRCNN x2",
   "w2": 3200,
   "h2": 2088
  },
@@ -1420,6 +1350,344 @@
   "asset_set": "tes7",
   "w2": 1920,
   "h2": 2277
+ },
+ {
+  "file": "8d_000.jpg",
+  "title": "File:De Karelsbrug gezien richting Mal\u00e1 Strana, Praag Autriche. - Boh\u00eame. Tour du pont et la Kleinseite, \u00e0 Prague Osterreich. - B\u00f6hmen. Der Br\u00fccke Thurm und die Kleinseite in Prague (titel op object), RP-F-F12809.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:De_Karelsbrug_gezien_richting_Mal\u00e1_Strana,_Praag_Autriche._-_Boh\u00eame._Tour_du_pont_et_la_Kleinseite,_\u00e0_Prague_Osterreich._-_B\u00f6hmen._Der_Br\u00fccke_Thurm_und_die_Kleinseite_in_Prague_(titel_op_object),_RP-F-F12809.jpg",
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "query": "Prague Charles Bridge 19th century",
+  "width": 7016,
+  "height": 3494,
+  "asset_set": "tes8",
+  "w2": 1478,
+  "h2": 1378
+ },
+ {
+  "file": "8d_001.jpg",
+  "title": "File:Gezicht op Praag met de Karelsbrug op de voorgrond Panorama de Prague (titel op object), RP-F-F12790.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Praag_met_de_Karelsbrug_op_de_voorgrond_Panorama_de_Prague_(titel_op_object),_RP-F-F12790.jpg",
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "query": "Prague Charles Bridge 19th century",
+  "width": 6944,
+  "height": 3352,
+  "asset_set": "tes8",
+  "w2": 1478,
+  "h2": 1336
+ },
+ {
+  "file": "8d_002.jpg",
+  "title": "File:De Karelsburg en het monument voor keizer Karel IV, Praag Pont de Prague, Boh\u00eame (titel op object), RP-F-F12810.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:De_Karelsburg_en_het_monument_voor_keizer_Karel_IV,_Praag_Pont_de_Prague,_Boh\u00eame_(titel_op_object),_RP-F-F12810.jpg",
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "query": "Prague Charles Bridge 19th century",
+  "width": 6860,
+  "height": 3334,
+  "asset_set": "tes8",
+  "w2": 1478,
+  "h2": 1344
+ },
+ {
+  "file": "8d_003.jpg",
+  "title": "File:Gezicht op Praag Panorama de Prague (titel op object), RP-F-F12782.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Praag_Panorama_de_Prague_(titel_op_object),_RP-F-F12782.jpg",
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "query": "Prague Charles Bridge 19th century",
+  "width": 6834,
+  "height": 3274,
+  "asset_set": "tes8",
+  "w2": 1478,
+  "h2": 1326
+ },
+ {
+  "file": "8d_005.jpg",
+  "title": "File:De Karelsbrug of Karl\u016fv most in Praag, gezien vanaf de oostzijde Pont de Prague (titel op object), RP-F-F12786.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:De_Karelsbrug_of_Karl\u016fv_most_in_Praag,_gezien_vanaf_de_oostzijde_Pont_de_Prague_(titel_op_object),_RP-F-F12786.jpg",
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "query": "Prague Charles Bridge 19th century",
+  "width": 6804,
+  "height": 3296,
+  "asset_set": "tes8",
+  "w2": 1478,
+  "h2": 1338
+ },
+ {
+  "file": "8e_006.jpg",
+  "title": "File:T5- d487 - Fig. 410. \u2014 Machine Gramme pour l'affinage du cuivre.png",
+  "page": "https://commons.wikimedia.org/wiki/File:T5-_d487_-_Fig._410._\u2014_Machine_Gramme_pour_l'affinage_du_cuivre.png",
+  "license": "Public domain",
+  "artist": "Louis Figuier",
+  "query": "Gramme machine",
+  "width": 3290,
+  "height": 1967,
+  "asset_set": "tes8",
+  "w2": 3200,
+  "h2": 1913
+ },
+ {
+  "file": "8e_008.jpg",
+  "title": "File:GrammeMachine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GrammeMachine.jpg",
+  "license": "Public domain",
+  "artist": "Tamorlan",
+  "query": "Gramme machine",
+  "width": 2592,
+  "height": 3888,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 2880
+ },
+ {
+  "file": "8e_009.jpg",
+  "title": "File:T5- d449 - Fig. 382. \u2014 Machine Gramme \u00e0 courants alternatifs.png",
+  "page": "https://commons.wikimedia.org/wiki/File:T5-_d449_-_Fig._382._\u2014_Machine_Gramme_\u00e0_courants_alternatifs.png",
+  "license": "Public domain",
+  "artist": "Louis Figuier",
+  "query": "Gramme machine",
+  "width": 2538,
+  "height": 1729,
+  "asset_set": "tes8",
+  "w2": 3200,
+  "h2": 2180
+ },
+ {
+  "file": "8e_010.jpg",
+  "title": "File:The Science record; a compendium of scientific progress and discovery (1874) (14595564590).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Science_record;_a_compendium_of_scientific_progress_and_discovery_(1874)_(14595564590).jpg",
+  "license": "No restrictions",
+  "artist": "Internet Archive Book Images",
+  "query": "Gramme machine",
+  "width": 2340,
+  "height": 2220,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 1822
+ },
+ {
+  "file": "8f_011.jpg",
+  "title": "File:Budapest, Sz\u00e9chenyi Istv\u00e1n (Ferenc J\u00f3zsef) t\u00e9r, Sz\u00e9chenyi Istv\u00e1n szobra (Engel J\u00f3zsef, 1880.), h\u00e1tt\u00e9rben a Magyar Tudom\u00e1nyos Akad\u00e9mia, 1894-ben. Fortepan 93396.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Sz\u00e9chenyi_Istv\u00e1n_(Ferenc_J\u00f3zsef)_t\u00e9r,_Sz\u00e9chenyi_Istv\u00e1n_szobra_(Engel_J\u00f3zsef,_1880.),_h\u00e1tt\u00e9rben_a_Magyar_Tudom\u00e1nyos_Akad\u00e9mia,_1894-ben._Fortepan_93396.jpg",
+  "license": "Public domain",
+  "artist": "FOTO:Fortepan \u2014 ID 93396: Adom\u00e1nyoz\u00f3/Donor: Kiss L\u00e1szl\u00f3.",
+  "query": "Budapest 1880",
+  "width": 7947,
+  "height": 3895,
+  "asset_set": "tes8",
+  "w2": 1478,
+  "h2": 1356
+ },
+ {
+  "file": "8f_012.jpg",
+  "title": "File:Budapest, Sz\u00e9chenyi Istv\u00e1n (Ferenc J\u00f3zsef) t\u00e9r, Sz\u00e9chenyi Istv\u00e1n szobra (Engel J\u00f3zsef, 1880.). - Fortepan 82606.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Sz\u00e9chenyi_Istv\u00e1n_(Ferenc_J\u00f3zsef)_t\u00e9r,_Sz\u00e9chenyi_Istv\u00e1n_szobra_(Engel_J\u00f3zsef,_1880.)._-_Fortepan_82606.jpg",
+  "license": "Public domain",
+  "artist": "FOTO:Fortepan \u2014 ID 82606: Adom\u00e1nyoz\u00f3/Donor: Budapest F\u0151v\u00e1ros Lev\u00e9lt\u00e1ra. archive copy at the Wayback Machine",
+  "query": "Budapest 1880",
+  "width": 6086,
+  "height": 4730,
+  "asset_set": "tes8",
+  "w2": 3200,
+  "h2": 2487
+ },
+ {
+  "file": "8f_013.jpg",
+  "title": "File:Budapest, Sz\u00e9chenyi Istv\u00e1n (Ferenc J\u00f3zsef) t\u00e9r, szemben a Magyar Tudom\u00e1nyos Akad\u00e9mia, 1880-1887 k\u00f6z\u00f6tt. - Fortepan 82275.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Sz\u00e9chenyi_Istv\u00e1n_(Ferenc_J\u00f3zsef)_t\u00e9r,_szemben_a_Magyar_Tudom\u00e1nyos_Akad\u00e9mia,_1880-1887_k\u00f6z\u00f6tt._-_Fortepan_82275.jpg",
+  "license": "Public domain",
+  "artist": "FOTO:Fortepan \u2014 ID 82275: Adom\u00e1nyoz\u00f3/Donor: Budapest F\u0151v\u00e1ros Lev\u00e9lt\u00e1ra. archive copy at the Wayback Machine",
+  "query": "Budapest 1880",
+  "width": 5906,
+  "height": 4730,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 1538
+ },
+ {
+  "file": "8f_014.jpg",
+  "title": "File:Margit-f\u00fcrd\u0151 (Ybl Mikl\u00f3s, 1869.). A felv\u00e9tel 1880-1890 k\u00f6z\u00f6tt k\u00e9sz\u00fclt. - Budapest, Fortepan 82287.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Margit-f\u00fcrd\u0151_(Ybl_Mikl\u00f3s,_1869.)._A_felv\u00e9tel_1880-1890_k\u00f6z\u00f6tt_k\u00e9sz\u00fclt._-_Budapest,_Fortepan_82287.jpg",
+  "license": "Public domain",
+  "artist": "Gy\u00f6rgy Kl\u00f6sz",
+  "query": "Budapest 1880",
+  "width": 5906,
+  "height": 4730,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 1538
+ },
+ {
+  "file": "8f_015.jpg",
+  "title": "File:Nyugati p\u00e1lyaudvar a Nyugati t\u00e9r fel\u0151l n\u00e9zve. A felv\u00e9tel 1880-1887 k\u00f6z\u00f6tt k\u00e9sz\u00fclt. - Budapest, Fortepan 82286.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyugati_p\u00e1lyaudvar_a_Nyugati_t\u00e9r_fel\u0151l_n\u00e9zve._A_felv\u00e9tel_1880-1887_k\u00f6z\u00f6tt_k\u00e9sz\u00fclt._-_Budapest,_Fortepan_82286.jpg",
+  "license": "Public domain",
+  "artist": "FOTO:Fortepan \u2014 ID 82286: Adom\u00e1nyoz\u00f3/Donor: Budapest F\u0151v\u00e1ros Lev\u00e9lt\u00e1ra.",
+  "query": "Budapest 1880",
+  "width": 5808,
+  "height": 4730,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 1564
+ },
+ {
+  "file": "8f_016.jpg",
+  "title": "File:Budapest, Akad\u00e9mia utca \u2013 Arany J\u00e1nos utca sarok, a Magyar Tudom\u00e1nyos Akad\u00e9mia b\u00e9rh\u00e1za, 1880-1890 k\u00f6z\u00f6tt. Fortepan 82119.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Akad\u00e9mia_utca_\u2013_Arany_J\u00e1nos_utca_sarok,_a_Magyar_Tudom\u00e1nyos_Akad\u00e9mia_b\u00e9rh\u00e1za,_1880-1890_k\u00f6z\u00f6tt._Fortepan_82119.jpg",
+  "license": "Public domain",
+  "artist": "FOTO:Fortepan \u2014 ID 82119: Adom\u00e1nyoz\u00f3/Donor: Budapest F\u0151v\u00e1ros Lev\u00e9lt\u00e1ra.",
+  "query": "Budapest 1880",
+  "width": 5756,
+  "height": 4730,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 1578
+ },
+ {
+  "file": "8g_017.jpg",
+  "title": "File:1888 Caillebotte Bank of the Seine ner Argenteuil Tel Aviv Museum of Art anagoria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1888_Caillebotte_Bank_of_the_Seine_ner_Argenteuil_Tel_Aviv_Museum_of_Art_anagoria.jpg",
+  "license": "Public domain",
+  "artist": "Gustave Caillebotte",
+  "query": "Seine Paris 1880s painting",
+  "width": 12000,
+  "height": 14101,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 2256
+ },
+ {
+  "file": "8g_019.jpg",
+  "title": "File:Alfred Sisley - Road Along the Seine at Saint-Mammes - 1985.R.69 - Dallas Museum of Art.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfred_Sisley_-_Road_Along_the_Seine_at_Saint-Mammes_-_1985.R.69_-_Dallas_Museum_of_Art.jpg",
+  "license": "Public domain",
+  "artist": "Alfred Sisley",
+  "query": "Seine Paris 1880s painting",
+  "width": 7093,
+  "height": 9406,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 2546
+ },
+ {
+  "file": "8g_020.jpg",
+  "title": "File:Alfred Sisley - Banks of the Seine at By - 1955.534 - Clark Art Institute.tiff",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfred_Sisley_-_Banks_of_the_Seine_at_By_-_1955.534_-_Clark_Art_Institute.tiff",
+  "license": "Public domain",
+  "artist": "Alfred Sisley",
+  "query": "Seine Paris 1880s painting",
+  "width": 6943,
+  "height": 4881,
+  "asset_set": "tes8",
+  "w2": 3200,
+  "h2": 2250
+ },
+ {
+  "file": "8g_021.jpg",
+  "title": "File:De Seine, ochtend (Saint-Ouen) - s0524S2012 - Van Gogh Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:De_Seine,_ochtend_(Saint-Ouen)_-_s0524S2012_-_Van_Gogh_Museum.jpg",
+  "license": "Public domain",
+  "artist": "Charles Angrand",
+  "query": "Seine Paris 1880s painting",
+  "width": 6297,
+  "height": 5210,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 1589
+ },
+ {
+  "file": "8i_023.jpg",
+  "title": "File:Malerische Ansichtenzum Andenken an die Er\u00f6ffnung der Bahnstrecke von Cilli bis Laibach 1849 - Laibach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Malerische_Ansichtenzum_Andenken_an_die_Er\u00f6ffnung_der_Bahnstrecke_von_Cilli_bis_Laibach_1849_-_Laibach.jpg",
+  "license": "Public domain",
+  "artist": "Franti\u0161ek Xaver Sandmann",
+  "query": "Strasbourg cathedral 19th century",
+  "width": 7546,
+  "height": 5203,
+  "asset_set": "tes8",
+  "w2": 3200,
+  "h2": 2207
+ },
+ {
+  "file": "8i_024.jpg",
+  "title": "File:Charles Marville - Tympanum, Strasbourg Cathedral - 2001.149 - Cleveland Museum of Art.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Marville_-_Tympanum,_Strasbourg_Cathedral_-_2001.149_-_Cleveland_Museum_of_Art.tif",
+  "license": "CC0",
+  "artist": "\nCharles Marville",
+  "query": "Strasbourg cathedral 19th century",
+  "width": 6784,
+  "height": 5128,
+  "asset_set": "tes8",
+  "w2": 3200,
+  "h2": 2418
+ },
+ {
+  "file": "8i_026.jpg",
+  "title": "File:King Solomon on the south portal of the cathedral of Strasbourg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:King_Solomon_on_the_south_portal_of_the_cathedral_of_Strasbourg.jpg",
+  "license": "Public domain",
+  "artist": "Tangopaso",
+  "query": "Strasbourg cathedral 19th century",
+  "width": 3312,
+  "height": 4416,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 2560
+ },
+ {
+  "file": "8j_028.jpg",
+  "title": "File:Horv\u00e1torsz\u00e1g 1909, vas\u00fati h\u00edd a Kulpa (Kupa) foly\u00f3n. Fortepan 17850.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Horv\u00e1torsz\u00e1g_1909,_vas\u00fati_h\u00edd_a_Kulpa_(Kupa)_foly\u00f3n._Fortepan_17850.jpg",
+  "license": "Public domain",
+  "artist": "FOTO:Fortepan \u2014 ID 17850: Adom\u00e1nyoz\u00f3/Donor: Schoch Frigyes.",
+  "query": "Karlovac Kupa",
+  "width": 3375,
+  "height": 2793,
+  "asset_set": "tes8",
+  "w2": 1920,
+  "h2": 1589
+ },
+ {
+  "file": "8j_029.jpg",
+  "title": "File:A Kulpa foly\u00f3 partj\u00e1n emelked\u0151 szikl\u00e1n Ozaly v\u00e1ra. Fortepan 17854.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Kulpa_foly\u00f3_partj\u00e1n_emelked\u0151_szikl\u00e1n_Ozaly_v\u00e1ra._Fortepan_17854.jpg",
+  "license": "Public domain",
+  "artist": "FOTO:Fortepan \u2014 ID 17854: Adom\u00e1nyoz\u00f3/Donor: Schoch Frigyes.",
+  "query": "Karlovac Kupa",
+  "width": 3207,
+  "height": 2354,
+  "asset_set": "tes8",
+  "w2": 3200,
+  "h2": 2348
+ },
+ {
+  "file": "8j_030.jpg",
+  "title": "File:Kulpa foly\u00f3, h\u00e1tt\u00e9rben a k\u00f6z\u00fati h\u00edd \u00e9s a Munjara v\u00edzer\u0151m\u0171. Fortepan 17853.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kulpa_foly\u00f3,_h\u00e1tt\u00e9rben_a_k\u00f6z\u00fati_h\u00edd_\u00e9s_a_Munjara_v\u00edzer\u0151m\u0171._Fortepan_17853.jpg",
+  "license": "Public domain",
+  "artist": "FOTO:Fortepan \u2014 ID 17853: Adom\u00e1nyoz\u00f3/Donor: Schoch Frigyes.",
+  "query": "Karlovac Kupa",
+  "width": 3189,
+  "height": 2200,
+  "asset_set": "tes8",
+  "w2": 3200,
+  "h2": 2208
+ },
+ {
+  "file": "9b_005.jpg",
+  "title": "File:John Frederick Kensett - Bergen Park (Colorado).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Frederick_Kensett_-_Bergen_Park_(Colorado).jpg",
+  "license": "Public domain",
+  "artist": "John Frederick Kensett",
+  "query": "Colorado plains painting",
+  "width": 4764,
+  "height": 2384,
+  "asset_set": "tes9",
+  "w2": 3200,
+  "h2": 1602
  },
  {
   "file": "t1a_000.jpg",
