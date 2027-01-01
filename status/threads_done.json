@@ -1857,7 +1857,8 @@
   "paycheck/2026-12-31-03.json",
   "paycheck/2026-12-31-05.json",
   "paycheck/2026-12-31-07.json",
-  "paycheck/2027-01-01-01.json"
+  "paycheck/2027-01-01-01.json",
+  "paycheck/2027-01-01-03.json"
  ],
  "log": [
   "adda|2026-12-30T12:07:57.283071+00:00",
