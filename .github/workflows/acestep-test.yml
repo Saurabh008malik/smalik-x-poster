@@ -6,7 +6,7 @@ on:
     branches: [test/acestep-cpu]
     paths: [".github/workflows/acestep-test.yml", "tools/acestep_test/**"]
 permissions:
-  contents: read
+  contents: write   # only to save test samples on this test branch
 concurrency:
   group: acestep-test
   cancel-in-progress: true
@@ -44,27 +44,18 @@ jobs:
       - name: Analyse
         if: always()
         run: |
-          mkdir -p out/ref
-          python - <<'EOF'
+          mkdir -p out/ref samples
+          pip install -q librosa
+          python - <<'EOF2'
           import json, urllib.request
           d = json.load(open("warmmug/inbox.json"))
           urllib.request.urlretrieve(d[0]["url"], "out/ref/vidiq_ref.wav")
-          EOF
-          for f in $(find out -name '*.wav'); do
-            echo "== $f"
-            ffprobe -v error -show_entries format=duration:stream=sample_rate,channels -of compact "$f"
-            ffmpeg -hide_banner -nostats -i "$f" -af ebur128=peak=true -f null - 2>&1 | tail -12 | grep -E 'I:|LRA:|Peak:'
-            ffmpeg -hide_banner -nostats -i "$f" -af silencedetect=n=-45dB:d=2 -f null - 2>&1 | grep -c silence_start || true
-            ffmpeg -hide_banner -loglevel error -y -i "$f" -lavfi showspectrumpic=s=1200x400:legend=0 "${f%.wav}_spec.png"
-            ffmpeg -hide_banner -loglevel error -y -i "$f" -b:a 192k "${f%.wav}.mp3"
-          done
-          cat out/report.json || true
-      - uses: actions/upload-artifact@v4
+          EOF2
+          python tools/acestep_test/analyse.py out samples
+          cp out/report.json samples/ 2>/dev/null || true
+      - name: Save samples to this test branch
         if: always()
-        with:
-          name: acestep-test
-          path: |
-            out/**/*.mp3
-            out/**/*.png
-            out/report.json
-          retention-days: 14
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          mkdir -p tools/acestep_test/samples && cp samples/* tools/acestep_test/samples/
+          git add tools/acestep_test/samples && git commit -q -m "acestep test samples [skip ci]" && git push -q origin HEAD:test/acestep-cpu
