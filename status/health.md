@@ -1,10 +1,10 @@
 # Posting health
 
-checked: 2027-01-01T13:35:22Z (01 Jan, 7:05 PM IST)
+checked: 2027-01-01T17:05:51Z (01 Jan, 10:35 PM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 ACTION: Laltain Kahaniyan Instagram missed its 31 Dec 9:00 PM IST post
-ACTION: story channels gave up on lk-short-1223|instagram
+ACTION: story channels gave up on lk-short-1223|instagram, lk-full-ep1|instagram
 
 - X API credit: ok
 
@@ -17,7 +17,7 @@ ACTION: story channels gave up on lk-short-1223|instagram
 - Cricket Ki Baat: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
 - Paycheck Truths: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
 - Credit Score Truths: 2 Facebook (2 of 2 planned reels), 0 Instagram; all first comments in; Instagram: not linked to the Page
-- Creator Adda: 2 Facebook (2 of 2 planned reels), 3 Instagram (3 of 3 planned reels); all first comments in
+- Creator Adda: 2 Facebook (1 of 1 planned reels), 3 Instagram (2 of 2 planned reels); all first comments in
 
 ## YouTube, ready until
 - Lamplight Shorts: 31 Jan 2027
@@ -27,11 +27,11 @@ ACTION: story channels gave up on lk-short-1223|instagram
 - The Sleepy Biographer long videos: 13 Jan 2027
 
 ## Meta access
-- Facebook and Instagram access runs until 25 Mar 2027 (83 days)
+- Facebook and Instagram access runs until 25 Mar 2027 (82 days)
 
 ## Story channels (Facebook + Instagram)
-- Laltain Kahaniyan Facebook: 1 posted in 24 h, 16 videos left
-- Laltain Kahaniyan Instagram: 0 posted in 24 h, 20 videos left
+- Laltain Kahaniyan Facebook: 1 posted in 24 h, 15 videos left
+- Laltain Kahaniyan Instagram: 1 posted in 24 h, 19 videos left
 - The Sleepy Biographer Facebook: 2 posted in 24 h, 12 videos left
 - The Sleepy Biographer Instagram: 2 posted in 24 h, 12 videos left
 - Lamplight Scripture Facebook: 2 posted in 24 h, 12 videos left
