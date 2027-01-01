@@ -1,0 +1,15 @@
+{
+ "text": "𝗝𝗨𝗦𝗧 𝗜𝗡: Anthropic's CTO apologized for two Claude privacy incidents\n→ Chat titles went to vendor Sift, June 2024 to Dec 2026\n→ Full chats weren't shared, per Anthropic\n→ A vendor audit is under way; more privacy rules to come",
+ "image": "inf-2027-01-01-1200.png",
+ "video": "inf-2027-01-01-1200.mp4",
+ "created_at": "2027-01-01T17:06:51+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "sources": [
+  "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+  "https://www.rappler.com/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2139045740693586239",
+ "posted_at": "2027-01-01T17:07:05.118861+00:00",
+ "confirmed_live": true
+}
