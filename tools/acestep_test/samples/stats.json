@@ -1,0 +1,108 @@
+{
+ "ace_0": {
+  "file": "2ea24c34-199a-70aa-0b6d-e4016a30e745.wav",
+  "seconds": 150.0,
+  "lufs": "-18.52",
+  "true_peak": "-1.00",
+  "lra": "12.30",
+  "tempo": 71.77734375,
+  "beat_interval_cv": 0.013,
+  "rms_by_tenth": [
+   0.0655,
+   0.0773,
+   0.0538,
+   0.0743,
+   0.0621,
+   0.0676,
+   0.028,
+   0.0157,
+   0.0583,
+   0.067
+  ],
+  "flatness": 0.0,
+  "centroid_hz": 459,
+  "clipped_fraction": 0.0,
+  "silences": []
+ },
+ "ace_1": {
+  "file": "38e7deb2-b0de-94c4-6357-4396ac9932e7.wav",
+  "seconds": 150.0,
+  "lufs": "-22.09",
+  "true_peak": "-1.00",
+  "lra": "11.00",
+  "tempo": 69.83741554054055,
+  "beat_interval_cv": 0.007,
+  "rms_by_tenth": [
+   0.0178,
+   0.0206,
+   0.0242,
+   0.021,
+   0.024,
+   0.0392,
+   0.0308,
+   0.0379,
+   0.0401,
+   0.0247
+  ],
+  "flatness": 0.0,
+  "centroid_hz": 404,
+  "clipped_fraction": 0.0,
+  "silences": [
+   "start: 144.643458",
+   "end: 150 |"
+  ]
+ },
+ "ace_2": {
+  "file": "f21e570b-9349-42bb-f137-9e2e40ec20ed.wav",
+  "seconds": 150.0,
+  "lufs": "-12.53",
+  "true_peak": "-1.00",
+  "lra": "18.10",
+  "tempo": 39.75360576923077,
+  "beat_interval_cv": 0.008,
+  "rms_by_tenth": [
+   0.0145,
+   0.0841,
+   0.1656,
+   0.1923,
+   0.166,
+   0.1693,
+   0.1765,
+   0.2008,
+   0.0561,
+   0.0146
+  ],
+  "flatness": 0.0016,
+  "centroid_hz": 685,
+  "clipped_fraction": 0.0,
+  "silences": [
+   "start: 146.777208",
+   "end: 150 |"
+  ]
+ },
+ "ref_vidiq": {
+  "file": "vidiq_ref.wav",
+  "seconds": 177.8,
+  "lufs": "-12.96",
+  "true_peak": "0.01",
+  "lra": "7.10",
+  "tempo": 151.99908088235293,
+  "beat_interval_cv": 0.042,
+  "rms_by_tenth": [
+   0.1865,
+   0.1713,
+   0.1832,
+   0.1812,
+   0.1934,
+   0.173,
+   0.1561,
+   0.2014,
+   0.1475,
+   0.0305
+  ],
+  "flatness": 0.0034,
+  "centroid_hz": 933,
+  "clipped_fraction": 2.5501044522783654e-07,
+  "silences": []
+ }
+}
