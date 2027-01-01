@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2026-12-31T21:09:12Z (01 Jan, 2:39 AM IST)
+checked: 2027-01-01T00:38:36Z (01 Jan, 6:08 AM IST)
 
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 ACTION: Laltain Kahaniyan Instagram missed its 31 Dec 9:00 PM IST post
@@ -9,7 +9,7 @@ ACTION: story channels gave up on lk-short-1223|instagram
 - X API credit: ok
 
 ## X slots, last 24 hours
-- Wall St Pulse: 5 of 5 posted
+- Wall St Pulse: 4 of 4 posted
 - The Inference: 5 of 5 posted
 - @Smalik_wc: 12 of 12 posted
 
@@ -32,8 +32,8 @@ ACTION: story channels gave up on lk-short-1223|instagram
 ## Story channels (Facebook + Instagram)
 - Laltain Kahaniyan Facebook: 1 posted in 24 h, 16 videos left
 - Laltain Kahaniyan Instagram: 0 posted in 24 h, 20 videos left
-- The Sleepy Biographer Facebook: 2 posted in 24 h, 10 videos left
-- The Sleepy Biographer Instagram: 2 posted in 24 h, 10 videos left
-- Lamplight Scripture Facebook: 2 posted in 24 h, 10 videos left
-- Lamplight Scripture Instagram: 2 posted in 24 h, 10 videos left
+- The Sleepy Biographer Facebook: 2 posted in 24 h, 9 videos left
+- The Sleepy Biographer Instagram: 2 posted in 24 h, 9 videos left
+- Lamplight Scripture Facebook: 2 posted in 24 h, 9 videos left
+- Lamplight Scripture Instagram: 2 posted in 24 h, 9 videos left
 - Key good until 25 Mar 2027
