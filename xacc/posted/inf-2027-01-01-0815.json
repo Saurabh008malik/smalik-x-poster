@@ -1,0 +1,16 @@
+{
+ "text": "New York's RAISE Act, a frontier AI safety law, is due to take effect today\n→ Critical safety incidents must be reported within 72 hours\n→ Fines: up to $1M first violation, $3M after\n→ Large developers (over $500M revenue) must publish a safety framework",
+ "image": "inf-2027-01-01-0815.png",
+ "created_at": "2027-01-01T13:25:00+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+  "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/",
+  "https://news.bloomberglaw.com/daily-labor-report/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2138988730035622163",
+ "posted_at": "2027-01-01T13:20:32.809877+00:00",
+ "confirmed_live": true
+}
