@@ -527,6 +527,22 @@
    "slot": "sleepy|instagram|2026-12-31|20:30",
    "posted_at": "2027-01-01T01:50:11+00:00",
    "comment_error": ""
+  },
+  "lamplight-c02-selah|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/2178964406054715",
+   "object_id": "2178964406054715",
+   "slot": "lamplight|facebook|2026-12-31|21:15",
+   "posted_at": "2027-01-01T02:35:08+00:00",
+   "comment_error": ""
+  },
+  "lamplight-c02-selah|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/Dhovhyyy8ed/",
+   "object_id": "17919831669481569",
+   "slot": "lamplight|instagram|2026-12-31|21:15",
+   "posted_at": "2027-01-01T02:36:08+00:00",
+   "comment_error": ""
   }
  }
 }
