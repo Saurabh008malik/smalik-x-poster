@@ -1,8 +1,15 @@
 name: Warm Mug Radio - upload creative Shorts ahead
 
-# Started by hand only. Sends the Shorts in warmmug/creative.json that have no video_id yet to YouTube as UNLISTED, with their
+# 1 Jan 2027: the timers are a safety net. At each slot (12:30 AM and 6 AM IST) a ready Short that is not on YouTube yet is posted
+# public, so a day is never missed when the laptop is closed. Shorts already scheduled in Studio are left alone.
+# Started by hand: sends the Shorts in warmmug/creative.json that have no video_id yet to YouTube as UNLISTED, with their
 # first comment. The schedule time and the Related video are then set in YouTube Studio.
 on:
+  schedule:
+    - cron: "18 18 * * *"   # 11:48 PM IST, waits for the 12:30 AM slot
+    - cron: "7 19 * * *"    # 12:37 AM IST, second try
+    - cron: "48 23 * * *"   # 5:18 AM IST, waits for the 6 AM slot
+    - cron: "37 0 * * *"    # 6:07 AM IST, second try
   workflow_dispatch:
     inputs:
       ids:
@@ -19,7 +26,7 @@ concurrency:
 jobs:
   creative:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       # 19 Dec 2026: GitHub itself sometimes fails for a few minutes (503 / cannot connect). The checkout is
       # tried up to 3 times with waits, so a short GitHub hiccup no longer fails the run or skips a post.
@@ -72,7 +79,7 @@ jobs:
           IDS: ${{ inputs.ids }}
         run: |
           pip install -q requests
-          python3 warmmug/creative.py upload "$IDS"
+          if [ "${{ github.event_name }}" = "schedule" ]; then python3 warmmug/creative.py due; else python3 warmmug/creative.py upload "$IDS"; fi
 
       - name: Save
         if: always()

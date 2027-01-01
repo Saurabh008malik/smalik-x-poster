@@ -44,11 +44,11 @@ no track reused across mixes, no claims the audio does not back up. Add a new da
 ## Animated Shorts from 30 Nov 2026
 `warmmug/anim.py` (called by shorts.py, falls back to the old slow zoom on any error): slow push-in, theme particles (rain, snow, leaves, stars, morning dust), a music-reactive equaliser built from the excerpt itself, the window glow breathing with the bass, and a 4 s end card ("Full mix on the channel", arrow up to the related-video link above the title). First comments now point to that link (links in Shorts comments are not clickable). The laptop-first task sets each Short's Related video to the matching long mix in Studio.
 
-## Creative Shorts, week of 28 Dec 2026 (2 a day)
+## Creative Shorts, since 28 Dec 2026 (2 a day)
 Fourteen drawn-from-zero animated Shorts (18 to 22 s, seamless loop), each with its own scene and idea, moved by the real beats and notes of one of the channel's own tracks. No template and no reused file.
 - `creative.json`: the list (slot in IST, title, description, comment, matching long mix, video id, `scheduled`).
 - `creative.py`: `upload` sends ready files from branch `wm-creative` as unlisted with the first comment; `cover <day>` tells the old daily job whether both slots are already filled.
-- `warmmug-creative.yml`: started by hand with the ids to upload. Slot time and Related video are then set in YouTube Studio; `scheduled: true` is written only after Studio shows it.
+- `warmmug-creative.yml`: timers at each slot (`creative.py due`) post a ready Short that nobody uploaded before, public, so a closed laptop never costs a post; only its Related video is then left. Also started by hand with the ids to upload. Slot time and Related video are then set in YouTube Studio; `scheduled: true` is written only after Studio shows it.
 - `warmmug-shorts.yml` (old 40 s Shorts): switched off for good on 31 Dec 2026 (Saurabh). It never posts any more; the channel gets only creative Shorts.
 
 ## Never upload the same video twice (28 Dec 2026)
