@@ -511,6 +511,22 @@
    "slot": "lamplight|instagram|2026-12-31|16:30",
    "posted_at": "2026-12-31T21:43:54+00:00",
    "comment_error": ""
+  },
+  "sleepy-c14-twobirthdays|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/2741292212979819",
+   "object_id": "2741292212979819",
+   "slot": "sleepy|facebook|2026-12-31|20:30",
+   "posted_at": "2027-01-01T01:42:26+00:00",
+   "comment_error": ""
+  },
+  "sleepy-c14-twobirthdays|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/DhoqRXgh7Va/",
+   "object_id": "18105158288479235",
+   "slot": "sleepy|instagram|2026-12-31|20:30",
+   "posted_at": "2027-01-01T01:50:11+00:00",
+   "comment_error": ""
   }
  }
 }
