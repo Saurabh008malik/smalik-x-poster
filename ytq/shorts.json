@@ -5027,12 +5027,14 @@
     "hook": "Andersen Cut Paper While Telling Stories",
     "source": "creative/sleepy-c05-scissors",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Hans Christian Andersen: The Storyteller of Winter Tales | Biography for Sleep",
     "long_url": "https://youtu.be/CAJ_rk-E5-Y",
     "video_id": "E5AQEhZmLDI",
     "uploaded_at": "2026-12-28T02:57:07+00:00",
-    "scheduled_for": "2027-01-01T19:30:00Z"
+    "scheduled_for": "2027-01-01T19:30:00Z",
+    "posted_at": "2027-01-01T19:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "sleepy-c13-foursights",
@@ -5483,12 +5485,14 @@
     "hook": "This Dot Grows Taller Than You: The Mustard Seed",
     "source": "creative/lamplight-c05-mustard",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "The Parables of Jesus for Sleep: Lost Sheep, Lamps and a Father Who Runs | Bible Stories for Sleep",
     "long_url": "https://youtu.be/hZnglj_9oUY",
     "video_id": "BvQHoEzR_uU",
     "uploaded_at": "2026-12-28T02:56:34+00:00",
-    "scheduled_for": "2027-01-01T19:30:00Z"
+    "scheduled_for": "2027-01-01T19:30:00Z",
+    "posted_at": "2027-01-01T19:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c14-robe",
