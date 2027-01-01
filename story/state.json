@@ -477,7 +477,7 @@
    "error": "Instagram upload: 400 code None/None {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "lk-full-ep1|instagram": {
-   "attempts": 2,
+   "attempts": 3,
    "error": "Instagram upload: 400 code None/None {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "sleepy-c11-hat|facebook": {
@@ -542,6 +542,14 @@
    "object_id": "17919831669481569",
    "slot": "lamplight|instagram|2026-12-31|21:15",
    "posted_at": "2027-01-01T02:36:08+00:00",
+   "comment_error": ""
+  },
+  "lk-short-0101|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/1043156624935137",
+   "object_id": "1043156624935137",
+   "slot": "laltain|facebook|2027-01-01|21:00",
+   "posted_at": "2027-01-01T15:38:32+00:00",
    "comment_error": ""
   }
  }
