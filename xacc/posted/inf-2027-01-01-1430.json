@@ -1,0 +1,15 @@
+{
+ "text": "OpenAI's GPT-4o and GPT-4.1 leave the API on Jan 14, 13 days away\n→ Also gpt-4o-mini and gpt-4.1-mini, plus fine-tunes built on them\n→ OpenAI's listed replacement: gpt-6-luna\n→ Self-serve fine-tuning already ended Dec 15",
+ "image": "inf-2027-01-01-1430.png",
+ "created_at": "2027-01-01T19:35:12+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://developers.openai.com/api/docs/deprecations",
+  "https://mixed-news.com/en/openai-gpt-4o-gpt-4-1-shutdown-january-14-2027-92-days-notice"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2139083064110416243",
+ "posted_at": "2027-01-01T19:35:23.813570+00:00",
+ "confirmed_live": true
+}
