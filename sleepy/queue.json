@@ -543,5 +543,42 @@
     "video_id": "7zHiJOKWQnk",
     "url": "https://youtu.be/7zHiJOKWQnk",
     "posted_at": "2026-12-26T10:42:27+00:00"
+  },
+  {
+    "id": "tesla",
+    "kind": "long",
+    "publish_after": "2027-01-01T13:20:56Z",
+    "schedule_at": "2027-01-13T00:00:00Z",
+    "parts_branch": "backup-sleepy-tesla",
+    "parts_dir": "sleepy_v18",
+    "sha256": "065f95887d4a9674a404665c83fd318b4fc34426622dff48364560332195bce1",
+    "video": "sleepy_v18_tesla.mp4",
+    "thumbnail": "thumbnail.jpg",
+    "thumbnail_main": "sleepy/video18/thumbnail.jpg",
+    "title": "Nikola Tesla in Twelve Places | A Calm History Story to Fall Asleep To",
+    "description": "A park in Budapest at sunset, a stick, and lines drawn in the sand: that is where this story of Nikola Tesla begins. Instead of running from birth to death, it visits twelve places he knew, one chapter each: the parish house in Smiljan, Gospić and Karlovac, the lecture hall in Graz, Paris and a station in Strasbourg, the Edison works in New York, his own laboratory on Liberty Street, the White City of the 1893 Chicago fair, Niagara Falls, the wooden laboratory in Colorado Springs, the tower at Wardenclyffe, and at last room 3327 of the Hotel New Yorker, with pigeons on the ledge. Along the way it asks one quiet question: what did it mean to carry your whole workshop inside your head? It also looks honestly at the legends: who really invented radio, what the Supreme Court decided in 1943, the fifty-thousand-dollar story, the signals from Mars and the \"death ray\". About 133 minutes of gentle narration over a soft fireside sound, with a calm animated opening, chapter cards, quote cards in Tesla's own words, and a map of his life that lights up place by place.\n\n🌙 CHAPTERS\n0:00 1. The Park at Sunset\n11:58 2. The House Beside the Church\n22:58 3. A Town, a River and a Promise\n32:40 4. The Lecture Hall in Graz\n43:17 5. Paris, and a Station in Strasbourg\n53:59 6. A Ship, and a Workshop on Goerck Street\n1:06:57 7. A Room on Liberty Street\n1:18:40 8. A Walk Through the White City\n1:26:36 9. The Falls\n1:36:21 10. A Barn Under the Colorado Sky\n1:47:03 11. The Tower by the Sea\n2:00:46 12. Room Three Three Two Seven\n\n📚 SOURCES\n- Nikola Tesla, My Inventions (Electrical Experimenter, 1919, public domain; every quotation on screen is his own words from it)\n- Tesla Science Center at Wardenclyffe; Nikola Tesla Memorial Centre, Smiljan; Nikola Tesla Museum, Belgrade; Graz University of Technology (Tesla at TU Graz); Tesla Universe timeline\n- PBS American Experience and PBS Tesla: Master of Lightning; Library of Congress; Encyclopaedia Britannica\n- US Supreme Court, Marconi Wireless Telegraph Co. of America v. United States, 320 U.S. 1 (21 June 1943)\n- John J. O'Neill, Prodigal Genius (1944), for the pigeon stories, told here as his account\nStories that come from Tesla's own later memories or from single accounts (the midnight storm, the fifty-thousand-dollar joke, the Colorado blackout, the white pigeon) are told as stories, and imagined moments are framed as imagined.\n\n🎙 Narration: AI-generated voice (Kokoro, open source). Research, script writing, fact-checking and production: The Sleepy Biographer. This video is labelled as altered/synthetic content. No music recordings are used: the only sound under the voice is a fireside sound synthesized by us.\n🖼 Images: public-domain photographs, patent drawings, engravings and paintings from Wikimedia Commons and the open collections it draws on (Library of Congress and others). Animated title, chapter cards, quote cards and the map of his life (coastlines and borders from Natural Earth, public domain): made by us.\n\nThis is a calm history story for rest and sleep. It is not medical, legal or financial advice.\n\nNew calm history every Tuesday and Friday. Subscribe for more stories to fall asleep to.\n\n#HistoryForSleep #NikolaTesla #SleepStory",
+    "tags": [
+      "nikola tesla",
+      "tesla biography",
+      "tesla for sleep",
+      "nikola tesla story",
+      "history of electricity",
+      "alternating current",
+      "war of the currents",
+      "wardenclyffe tower",
+      "tesla coil",
+      "inventors for sleep",
+      "scientists for sleep",
+      "history for sleep",
+      "fall asleep to history",
+      "sleep story for adults",
+      "bedtime history",
+      "calm biography",
+      "boring history for sleep",
+      "the sleepy biographer"
+    ],
+    "playlist": "Scientists & Inventors for Sleep",
+    "category": "27",
+    "done": false
   }
 ]

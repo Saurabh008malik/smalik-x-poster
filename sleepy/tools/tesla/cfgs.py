@@ -1,0 +1,14 @@
+import json,subprocess,sys
+C={
+'tes1':[('c','Nikola Tesla',60,'t1a'),('c','Portraits of Nikola Tesla',40,'t1b'),('q','Nikola Tesla photograph',30,'t1c'),('q','Tesla patent drawing',25,'t1d'),('c','Nikola Tesla in Colorado Springs',30,'t1e')],
+'tes2':[('q','Smiljan',15,'t2a'),('q','Gospić',15,'t2b'),('q','Karlovac 19th century',12,'t2c'),('q','Lika Croatia mountains',15,'t2d'),('q','Velebit',12,'t2e'),('q','Serbian Orthodox church Lika',8,'t2f'),('q','Graz 19th century',15,'t2g'),('q','Technische Universität Graz',8,'t2h'),('q','Prague 1880',8,'t2i'),('q','Maribor 19th century',6,'t2j')],
+'tes3':[('q','Budapest Városliget 19th century',12,'t3a'),('q','Budapest 1880s photograph',15,'t3b'),('q','Gramme dynamo',8,'t3c'),('q','telephone exchange 1880s',8,'t3d'),('q','Paris 1880s photograph',15,'t3e'),('q','Strasbourg gare 19th century',8,'t3f'),('q','Goethe Faust illustration sunset',6,'t3g'),('q','steamship Atlantic 1880s',10,'t3h'),('q','Castle Garden New York immigrants',10,'t3i'),('q','New York 1884 street',12,'t3j')],
+'tes4':[('q','Thomas Edison 1880s',10,'t4a'),('q','Edison Machine Works Goerck Street',6,'t4b'),('q','George Westinghouse portrait',8,'t4c'),('q','Pearl Street Station 1882',6,'t4d'),('q','New York electric wires 1888',8,'t4e'),('q','World Columbian Exposition 1893 night illumination',20,'t4f'),('q','World Columbian Exposition Electricity Building',12,'t4g'),('q','Court of Honor 1893 Chicago',12,'t4h'),('q','induction motor 19th century',6,'t4i'),('q','Pittsburgh 1890s',8,'t4j')],
+'tes5':[('q','Niagara Falls 1890s photograph',20,'t5a'),('q','Adams Power Plant Niagara',10,'t5b'),('q','Niagara Falls winter 19th century',10,'t5c'),('q','Niagara Falls painting',10,'t5d'),('q','Colorado Springs 1899 Pikes Peak',12,'t5e'),('q','Pikes Peak 1890s',10,'t5f'),('q','lightning storm photograph',10,'t5g'),('q','Tesla coil',12,'t5h'),('q','Wardenclyffe Tower',15,'t5i'),('q','Shoreham Long Island',6,'t5j')],
+'tes6':[('q','Waldorf-Astoria hotel 1900s',10,'t6a'),('q','Fifth Avenue New York 1900s',15,'t6b'),('q','Bryant Park New York 1900s',10,'t6c'),('q','New York Public Library 1911',8,'t6d'),('q','Hotel New Yorker',8,'t6e'),('q','Manhattan skyline 1930s',10,'t6f'),('q','pigeon painting',10,'t6g'),('q','Electrical Experimenter 1919',10,'t6h'),('q','J. P. Morgan portrait',6,'t6i'),('q','Stanford White',4,'t6j'),('q','Guglielmo Marconi 1901',6,'t6k'),('q','Nikola Tesla Museum Belgrade',6,'t6l')]}
+sel=sys.argv[1:] or list(C)
+for name in sel:
+    jobs=C[name]
+    cfg={'commons':[({'category':v} if k=='c' else {'q':v})|{'n':n,'tag':t} for k,v,n,t in jobs],'min_width':1500,'thumb':2400}
+    r=subprocess.run(['gh','api','-X','POST','repos/Saurabh008malik/smalik-x-poster/actions/workflows/fetch-assets.yml/dispatches','-f','ref=main','-f',f'inputs[config]={json.dumps(cfg)}','-f',f'inputs[name]={name}'],capture_output=True,text=True)
+    print(name,r.returncode,r.stderr[:200])

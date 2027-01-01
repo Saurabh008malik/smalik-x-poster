@@ -1,0 +1,27 @@
+## Chapter 8: A Walk Through the White City
+
+Let us take a walk tonight, you and I, through a city that no longer exists.
+
+It is the summer of eighteen ninety-three, in Chicago, on the shore of Lake Michigan. The World's Columbian Exposition, a great world's fair, has been built here to mark four hundred years since Columbus crossed the Atlantic. It opened on the first of May, when President Grover Cleveland pressed a golden key and the machinery of the fair came to life. And the buildings are white. Enormous, classical, columned palaces, coated in a kind of white plaster, standing around lagoons and canals and a long reflecting basin. People have started calling it the White City.
+
+We will come after dark, because that is when it is most beautiful.
+
+The sun has set over the prairie. The crowds, in their straw hats and long skirts, are drifting along the walkways, tired and happy. And then, all at once, the lights come on. Along the edges of the roofs, up the columns, around the domes, along the water's edge, thousands upon thousands of small electric lamps begin to glow, until every building is outlined in light, and the light lies doubled in the still water of the basin. Great searchlights sweep across the sky. Fountains throw up water lit from beneath in soft colours.
+
+All of this light is alternating current.
+
+George Westinghouse had won the contract to light the fair, by offering to do it for much less than Edison's successor company, General Electric. It was a huge risk. He could not use Edison's patented light bulbs, so his engineers designed a new kind of lamp in a hurry, and his factories made them by the tens of thousands. Then he built a great power plant at the fair itself, with big alternating current generators, and wires running out to every corner of the grounds. For many visitors, it was the first time they had seen electric light at all. And it was Tesla's kind of electricity, the kind his motors were made for.
+
+Let us go inside the Electricity Building. It is a vast hall with tall windows and a high roof, filled with the exhibits of companies from many countries: telegraphs, telephones, dynamos, arc lamps, electric kitchens and electric fans. The air hums. It smells faintly of hot oil and varnish.
+
+In the Westinghouse space there is a display of Tesla's inventions. Motors and generators of the polyphase system. Glass tubes that glow without filaments. And a small, famous toy. On a round table lies a copper egg. When the current is switched on, the coils hidden beneath the table create a turning magnetic field, and the egg begins to spin. Faster and faster. Then, to the delight of the crowd, it rises up onto its end and spins there, standing upright, like a top. Tesla called it the Egg of Columbus, after the old story of Columbus making an egg stand on its end. It is a joke, and it is also the whole idea of the rotating magnetic field, shown in a way anyone can understand.
+
+Over the summer, the fair also held a great congress of electricians, and Tesla lectured there. He demonstrated his high frequency currents once more, letting them flow over his body and flicker in sparks around him, while the audience watched in silence. He was thirty-seven years old, and at the height of his fame.
+
+Now let us come back out into the night air, and walk slowly along the Court of Honour, beside the long basin. To the west, beyond the buildings, there is a giant wheel turning slowly against the stars, with cars the size of small railway carriages hanging from its rim. It is the first Ferris wheel, built for this fair, and from the top you can see the whole lit city laid out beneath you, white and gold on the black water. Somewhere out on the lake, a steamer sounds its horn.
+
+The fair closed at the end of October. Within a year, most of its white palaces had burned down, or been pulled apart, because they had only ever been built of plaster, wood and iron, for one summer.
+
+But the idea did not burn. More than twenty-five million visits were made to the fair, and people went home to farms and towns all across the country having seen what alternating current could do. The war of the currents was not quite over. But in that lit city beside the lake, it had, in a sense, been decided.
+
+And there was a much bigger test coming. Far to the east, on the border between New York and Canada, the thunder of falling water was waiting to be turned into light.

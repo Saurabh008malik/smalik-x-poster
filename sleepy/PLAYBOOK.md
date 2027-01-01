@@ -93,6 +93,12 @@ Applies to The Sleepy Biographer AND Lamplight Scripture Shorts from now on (and
 - Handwritten letters/manuscripts behind Short captions are unreadable: tone them down first (contrast 0.4 + sepia colorize) before anim_short.py.
 - ytq/shorts.json and ytq/comments.json use indent=2; status/yt-buffer.json uses indent=1. Keep the file's own indent when rewriting JSON.
 
+### Notes from video 18 (Tesla, 1 Jan 2027)
+- fetch-assets: run ONE set at a time. Six sets in parallel got HTTP 429 on almost every picture and all timed out at 60 min (lost). One set at a time with thumb 1920 gave 0-2 errors (about 20-35 min per set of 40-60 pictures). Keep each set to about 10 queries.
+- EDSR x4 takes about 3 min per picture on 2 cores (too slow for 130 pictures). Used OpenCV FSRCNN x2 (FSRCNN_x2.pb from raw.githubusercontent.com/Saafke/FSRCNN_Tensorflow, about 1 s per picture) for pictures under 1500 px (tools/tesla/prep.py).
+- Clip names now carry the picture and length (assemble_ma.clip_name), so chapters can be rendered as soon as their pictures are final (renderch.py N ...). Never start a second render while a killed one's ffmpeg may still be writing: two writers on the same .tmp file made 2 corrupt clips (found by decoding every clip).
+- Look at every picture on one contact sheet before the final render: search results included a nude mythological painting, a random lady's portrait and modern hotel-room photos.
+
 ## Upgrade 25 Dec 2026: make each video clearly different (long videos with a slot AFTER 6 Jan 2027 only)
 Applies to The Sleepy Biographer; lamplight/README.md has the matching section for Lamplight Scripture. Do not touch any video, Short, thumbnail or queue item that is already made, queued or scheduled.
 
@@ -125,6 +131,7 @@ Applies to The Sleepy Biographer; lamplight/README.md has the matching section f
 **Format log** (date | video | shape | point of view | colour | thumbnail layout)
 - up to 6 Jan 2027 | videos 1 to 16 | A | none written down | brown | 5
 - 26 Dec 2026 | video 17 Shackleton (slot 9 Jan 2027) | B (one night: 27 Oct 1915, back and forward) | his gift was care, not daring; twice he turned back | ice blue / snow, warm lamp accent | 2 (scene: Endurance in the ice, name across the bottom); B = night ship, 'Trapped in the Ice'. One-off visual: a drift map that grows (chapters 7, 9, 10, 11)
+- 1 Jan 2027 | video 18 Nikola Tesla (slot 13 Jan 2027) | C (places: twelve places he knew, opening in the Budapest park, 1882) | his real workshop was his own mind; the same inward life that gave us AC left him alone | night violet / electric blue, silver spark accent | 1 (portrait close up, name across the bottom); B = (3) Wardenclyffe tower, 'the tower by the sea'. One-off visual: the current map (a line of light that lights each place like a lamp, at chapters 1, 5, 6, 9, 12). First 56 s all animation (31 Dec rule)
 
 **To undo:** delete this section (or revert its commit). Nothing else depends on it.
 

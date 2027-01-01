@@ -284,5 +284,12 @@
     "go_live": "2027-01-09T00:00:00Z",
     "text": "Goodnight, and welcome. 🌙 Samuel's whole life seems to turn on one quiet sentence: Speak, for your servant hears. Which moment stayed with you: Hannah's silent prayer, the little robe every year, the boy running three times to Eli's bed, or the cows lowing on the road home? And which Bible story should Lamplight Scripture tell next?",
     "done": false
+  },
+  {
+    "channel": "sleepy",
+    "title_contains": "Nikola Tesla in Twelve Places",
+    "go_live": "2027-01-13T00:00:00Z",
+    "text": "Goodnight, and thank you for listening. 🌙 Tesla died 84 years ago this month, in room 3327 of the Hotel New Yorker. Of the twelve places tonight, which would you most like to stand in for one evening: the park in Budapest, the barn in Colorado, or the tower by the sea? And whose life should we visit next?",
+    "done": false
   }
 ]

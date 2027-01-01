@@ -747,12 +747,16 @@
     {
       "channel": "sleepy",
       "slot": "2027-01-13",
-      "title": "Nikola Tesla (sleep biography, places shape)",
-      "status": "made-in-progress",
+      "title": "Nikola Tesla in Twelve Places | A Calm History Story to Fall Asleep To",
+      "status": "ready-cloud",
       "repo_folder": "sleepy/video18",
       "work_branch": "work-sleepy-tesla",
       "schedule_utc": "2027-01-13T00:00:00Z",
-      "started": "2027-01-01"
+      "started": "2027-01-01",
+      "backup_branch": "backup-sleepy-tesla",
+      "duration": "2:12:56",
+      "finished": "2027-01-01",
+      "thumbnail_b": "sleepy/video18/thumbnail_b.jpg"
     }
   ],
   "updated": "2027-01-01",
