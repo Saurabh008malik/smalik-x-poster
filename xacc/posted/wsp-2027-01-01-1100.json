@@ -1,0 +1,17 @@
+{
+ "text": "The December jobs report lands Friday, Jan. 8, after November payrolls fell 6,000, per Fox Business.\n\nThe jobless rate slipped to 4.0% as the labor force shrank.\nThe Fed's next decision is Jan. 27 at 2 p.m. ET.",
+ "image": "wsp-2027-01-01-1100.png",
+ "created_at": "2027-01-01T16:04:56+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://foxbusiness.com/economy/us-jobs-report-november-2026",
+  "https://www.ibtimes.co.uk/us-employers-cut-jobs-november-labour-market-slowdown-1836798",
+  "https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast",
+  "https://www.bls.gov/schedule/news_release/empsit.htm"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2139030147378667989",
+ "posted_at": "2027-01-01T16:05:07.394307+00:00",
+ "confirmed_live": true
+}
