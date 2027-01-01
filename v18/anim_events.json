@@ -1,0 +1,112 @@
+[
+ {
+  "t": 0.0,
+  "secs": 24.0,
+  "path": "/home/claude/tes/anim/title.mp4"
+ },
+ {
+  "t": 24.0,
+  "secs": 20.0,
+  "path": "/home/claude/tes/anim/map0.mp4"
+ },
+ {
+  "t": 44.0,
+  "secs": 12.0,
+  "path": "/home/claude/tes/anim/q_idea.mp4"
+ },
+ {
+  "t": 482.63983617094016,
+  "secs": 12.0,
+  "path": "/home/claude/tes/anim/q_flash.mp4"
+ },
+ {
+  "t": 718.9853333333333,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch02.mp4"
+ },
+ {
+  "t": 898.0799753412593,
+  "secs": 12.0,
+  "path": "/home/claude/tes/anim/q_mother.mp4"
+ },
+ {
+  "t": 1378.1813333333334,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch03.mp4"
+ },
+ {
+  "t": 1775.7215687143503,
+  "secs": 12.0,
+  "path": "/home/claude/tes/anim/q_promise.mp4"
+ },
+ {
+  "t": 1960.3373333333334,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch04.mp4"
+ },
+ {
+  "t": 2597.2586666666666,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch05.mp4"
+ },
+ {
+  "t": 2647.170330692023,
+  "secs": 20.0,
+  "path": "/home/claude/tes/anim/map1.mp4"
+ },
+ {
+  "t": 3239.9986666666664,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch06.mp4"
+ },
+ {
+  "t": 3853.7851024774773,
+  "secs": 20.0,
+  "path": "/home/claude/tes/anim/map2.mp4"
+ },
+ {
+  "t": 4017.2426666666665,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch07.mp4"
+ },
+ {
+  "t": 4720.523999999999,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch08.mp4"
+ },
+ {
+  "t": 5196.312,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch09.mp4"
+ },
+ {
+  "t": 5687.209870384326,
+  "secs": 20.0,
+  "path": "/home/claude/tes/anim/map3.mp4"
+ },
+ {
+  "t": 5781.684,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch10.mp4"
+ },
+ {
+  "t": 6423.896000000001,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch11.mp4"
+ },
+ {
+  "t": 6576.361724896341,
+  "secs": 12.0,
+  "path": "/home/claude/tes/anim/q_tower.mp4"
+ },
+ {
+  "t": 7246.588000000001,
+  "secs": 7.0,
+  "path": "/home/claude/tes/anim/ch12.mp4"
+ },
+ {
+  "t": 7762.187529459324,
+  "secs": 24.0,
+  "path": "/home/claude/tes/anim/map4.mp4"
+ }
+]

@@ -22,6 +22,6 @@ dict(t=at(9,'On the current map, far from Smiljan'),secs=20.0,path=A+'map3.mp4')
 dict(t=at(11,'Tesla described it himself, in My Inventions.'),secs=12.0,path=A+'q_tower.mp4'),
 dict(t=at(12,'So here is where the thin line of light ends'),secs=24.0,path=A+'map4.mp4')]
 ev.sort(key=lambda e:e['t'])
-for a,b in zip(ev,ev[1:]): assert a['t']+a['secs']<b['t'],(a,b)
+for a,b in zip(ev,ev[1:]): assert a['t']+a['secs']<=b['t']+1e-6,(a,b)
 json.dump(ev,open(B+'/anim_events.json','w'),indent=1)
 print(len(ev),'animations',round(sum(e['secs'] for e in ev)),'s')
