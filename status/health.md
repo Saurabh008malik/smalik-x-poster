@@ -1,11 +1,12 @@
 # Posting health
 
-checked: 2027-01-01T20:09:56Z (02 Jan, 1:39 AM IST)
+checked: 2027-01-01T23:38:22Z (02 Jan, 5:08 AM IST)
 
+ACTION: X API credit is low, under about 4 days left. Top up at console.x.com
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
 ACTION: story channels gave up on lk-short-1223|instagram, lk-full-ep1|instagram
 
-- X API credit: ok
+- X API credit: low
 
 ## X slots, last 24 hours
 - Wall St Pulse: 5 of 5 posted
@@ -31,8 +32,8 @@ ACTION: story channels gave up on lk-short-1223|instagram, lk-full-ep1|instagram
 ## Story channels (Facebook + Instagram)
 - Laltain Kahaniyan Facebook: 1 posted in 24 h, 15 videos left
 - Laltain Kahaniyan Instagram: 1 posted in 24 h, 19 videos left
-- The Sleepy Biographer Facebook: 2 posted in 24 h, 12 videos left
-- The Sleepy Biographer Instagram: 2 posted in 24 h, 12 videos left
-- Lamplight Scripture Facebook: 2 posted in 24 h, 12 videos left
-- Lamplight Scripture Instagram: 2 posted in 24 h, 12 videos left
+- The Sleepy Biographer Facebook: 2 posted in 24 h, 11 videos left
+- The Sleepy Biographer Instagram: 2 posted in 24 h, 11 videos left
+- Lamplight Scripture Facebook: 2 posted in 24 h, 11 videos left
+- Lamplight Scripture Instagram: 2 posted in 24 h, 11 videos left
 - Key good until 25 Mar 2027
