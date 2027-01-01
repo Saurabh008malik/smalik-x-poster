@@ -1,0 +1,15 @@
+{
+ "text": "$TSLA reports Q4 deliveries in the first days of January. Analysts average 481,871 cars, up 15% from 418,227 a year ago.\n\nTesla needs 483,901 to top its 2023 record year (1,808,581).\nQuarterly record: 497,099 (Q3 2025).\n\nPer Tesla North, Electrek.",
+ "image": "wsp-2027-01-01-1330.png",
+ "created_at": "2027-01-01T18:35:22+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record/",
+  "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2139068002473542030",
+ "posted_at": "2027-01-01T18:35:32.879196+00:00",
+ "confirmed_live": true
+}
