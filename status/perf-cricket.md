@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2026-12-31)
+# What performed best on this page (last 14 days, updated 2027-01-01)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 
@@ -12,9 +12,9 @@ Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Insta
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗛𝗘𝗔𝗧 𝗡𝗘 𝗖𝗛𝗔𝗦𝗘 𝗞𝗜𝗬𝗔 𝗠𝗨𝗞𝗔𝗕𝗟𝗔! 🔥🏏 | 2026-12-17-evening
-- [reel] score 0.0 | 𝟯𝟬 𝗥𝗨𝗡 𝟮 𝗢𝗩𝗘𝗥 𝗠𝗘𝗜𝗡! 🔥🏏 | 2026-12-17-evening-reel
-- [card] score 0.0 | 𝗡𝗢𝗥𝗧𝗝𝗘 𝗞𝗔 𝗣𝗔𝗡𝗝𝗔! 🔥🇿🇦 | 2026-12-17-flash-2100
+- [card] score 0.0 | 𝗠𝗔𝗫𝗪𝗘𝗟𝗟 𝗞𝗔 𝟱𝟯, 𝗦𝗧𝗔𝗥𝗦 𝗞𝗜 𝗝𝗘𝗘𝗧! 🔥🏏 | 2026-12-18-evening
+- [reel] score 0.0 | 𝟱𝟯 𝗢𝗙𝗙 𝟯𝟰, 𝗠𝗔𝗫𝗪𝗘𝗟𝗟 𝗦𝗘 𝗝𝗘𝗘𝗧! 😳🔥 | 2026-12-18-evening-reel
+- [card] score 0.0 | 𝗦𝗘𝗥𝗜𝗘𝗦 𝗞𝗔 𝗙𝗜𝗡𝗔𝗟 𝗙𝗔𝗜𝗦𝗟𝗔! 🇮🇳🏏 | 2026-12-18-flash-0900
 
 ## Average score by format
 
