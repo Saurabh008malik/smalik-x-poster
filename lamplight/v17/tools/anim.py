@@ -10,8 +10,8 @@ FD = '/home/claude/fonts/'
 GLOOCK = FD + 'Gloock-Regular.ttf'
 CRIM = FD + 'CrimsonPro.ttf'
 CRIMI = FD + 'CrimsonPro-Italic.ttf'
-GOLD = (226, 186, 108); CREAM = (240, 234, 220); DIM = (168, 172, 196)
-TINT = np.array([0.74, 0.82, 1.08])  # v16 Samuel: night indigo
+GOLD = (226, 198, 138); CREAM = (238, 236, 224); DIM = (164, 188, 184)
+TINT = np.array([0.78, 0.98, 0.96])  # v17 Jonah: sea green / storm slate, sand-gold accent
 
 def ease(t):
     t = min(max(t, 0.0), 1.0); return t * t * (3 - 2 * t)
@@ -37,12 +37,12 @@ def bg_from_image(path, dim=0.30, blur=18, scale=1.12):
     a = np.asarray(im).astype(np.float32) * TINT * dim
     return a
 
-def bg_plain(scale=1.12, warm=(24, 30, 66)):
+def bg_plain(scale=1.12, warm=(18, 46, 50)):
     BW, BH = int(W * scale), int(H * scale)
     yy, xx = np.mgrid[0:BH, 0:BW].astype(np.float32)
     d = np.sqrt(((xx - BW / 2) / (BW / 2)) ** 2 + ((yy - BH * 0.55) / (BH / 2)) ** 2)
     g = np.clip(1.0 - 0.6 * d, 0, 1)[..., None] * np.array(warm, np.float32)
-    return g + np.array([7, 8, 14], np.float32)
+    return g + np.array([6, 12, 14], np.float32)
 
 _vig = None
 def vignette():
@@ -140,6 +140,20 @@ def flame(f, t, cx, cy, sc=1.0, alpha=1.0):
     reg[body] = reg[body] * (1 - 0.85 * alpha) + np.array([92, 62, 40], np.float32) * 0.85 * alpha
     return f
 
+
+_wx = np.arange(W, dtype=np.float32)
+def waves(f, t, y, alpha=1.0, n=4, amp=9.0):
+    """v17 one-off visual: slow, soft sea swells drawn as thin pale lines that roll gently (no flashes)."""
+    for k in range(n):
+        ph = t * (0.35 + 0.08 * k) + k * 1.7
+        yy = y + k * 22 + amp * np.sin(_wx / (180 + 40 * k) + ph) + 0.5 * amp * np.sin(_wx / (77 + 11 * k) - ph * 1.3)
+        a = alpha * (0.42 - 0.08 * k) * np.clip(1 - np.abs(_wx - W / 2) / (W * 0.52), 0, 1) ** 0.7
+        col = np.array(GOLD if k == 0 else (150, 196, 190), np.float32)
+        for dy, w in ((0, 1.0), (1, 0.6), (-1, 0.6)):
+            yi = np.clip((yy + dy).astype(int), 0, H - 1)
+            f[yi, _wx.astype(int)] = f[yi, _wx.astype(int)] * (1 - a[:, None] * w) + col * (a[:, None] * w)
+    return f
+
 def card(out, secs, bg, items, timings, rule=None, fade_in=1.2, fade_out=1.2, seed=1, lamp=None):
     """timings: list of (start, dur_in) per item; rule: (y, max_halfwidth, start, dur) gold line drawing out from centre."""
     if os.path.exists(out): return out
@@ -154,7 +168,7 @@ def card(out, secs, bg, items, timings, rule=None, fade_in=1.2, fade_out=1.2, se
             if w > 2:
                 f[ry - 1:ry + 1, W // 2 - w:W // 2 + w] = f[ry - 1:ry + 1, W // 2 - w:W // 2 + w] * 0.2 + np.array(GOLD, np.float32) * 0.8
         if lamp:
-            lx, ly, lsc = lamp; f = flame(f, t, lx, ly, lsc, ease(t / 1.5))
+            lx, ly, lsc = lamp; f = waves(f, t, ly, ease(t / 1.5))
         f = finish(f, t, dust, rng)
         g = min(ease(t / fade_in), ease((secs - t) / fade_out))
         wr.put(f * g)
@@ -167,7 +181,7 @@ def chapter_card(out, n, title, bg_img, secs=7.0):
     sz = 92 if len(title) < 34 else (76 if len(title) < 46 else 62)
     items = [(spaced('CHAPTER ' + NUM[n].upper(), 1), CRIM, 38, GOLD, 430, None),
              (title, GLOOCK, sz, CREAM, 540, None)]
-    return card(out, secs, bg, items, [(0.6, 1.6), (1.4, 1.8)], rule=(625, 230, 2.0, 2.2), seed=n, lamp=(W // 2, 300, 0.9))
+    return card(out, secs, bg, items, [(0.6, 1.6), (1.4, 1.8)], rule=(625, 230, 2.0, 2.2), seed=n, lamp=(W // 2, 790, 0.9))
 
 def quote_card(out, quote_lines, attribution, bg_img=None, secs=12.0):
     bg = bg_from_image(bg_img, dim=0.22, blur=20) if bg_img else bg_plain()
@@ -180,9 +194,9 @@ def quote_card(out, quote_lines, attribution, bg_img=None, secs=12.0):
 def title_card(out, channel, title, subtitle, foot, bg_img, secs=24.0):
     bg = bg_from_image(bg_img, dim=0.34, blur=10, scale=1.16)
     items = [(spaced(channel, 1), CRIM, 40, GOLD, 330, None), (title, GLOOCK, 150, CREAM, 490, None),
-             (subtitle, CRIMI, 70, (232, 206, 160), 640, None), (foot, CRIM, 34, DIM, 900, None)]
+             (subtitle, CRIMI, 70, (232, 206, 160), 640, None), (foot, CRIM, 34, DIM, 960, None)]
     return card(out, secs, bg, items, [(1.0, 2.0), (2.2, 2.6), (3.6, 2.4), (5.2, 2.0)], rule=(715, 260, 4.2, 2.6),
-                fade_in=2.0, fade_out=2.5, seed=11, lamp=(W // 2, 190, 1.1))
+                fade_in=2.0, fade_out=2.5, seed=11, lamp=(W // 2, 800, 1.1))
 
 # ---------------- journey map ----------------
 def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, secs=20.0, label_side=None):
@@ -196,14 +210,14 @@ def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, s
     P = lambda lon, lat: (ox + (lon - lon0) * kx * s, oy + (lat1 - lat) * s)
     # parchment base
     rng = np.random.default_rng(5)
-    base = bg_plain(scale=1.0, warm=(30, 38, 74)) + rng.normal(0, 4, (H, W, 1))
+    base = bg_plain(scale=1.0, warm=(22, 52, 58)) + rng.normal(0, 4, (H, W, 1))
     bim = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
     d = ImageDraw.Draw(bim)
     d.rectangle((mx - 30, my - 30, mx + mw + 30, my + mh + 30), outline=(120, 110, 80), width=2)
     d.rectangle((mx - 40, my - 40, mx + mw + 40, my + mh + 40), outline=(80, 80, 96), width=1)
     if rivers:
         rl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); rd = ImageDraw.Draw(rl)
-        for r in rivers: rd.line([P(*q) for q in r], fill=(78, 92, 98, 255), width=4, joint='curve')
+        for r in rivers: rd.line([P(*q) for q in r], fill=(96, 136, 138, 255), width=4, joint='curve')
         mask = Image.new('L', (W, H), 0); ImageDraw.Draw(mask).rectangle((mx - 28, my - 28, mx + mw + 28, my + mh + 28), fill=255)
         rl.putalpha(Image.fromarray(np.minimum(np.asarray(rl.getchannel('A')), np.asarray(mask))))
         bim = Image.alpha_composite(bim.convert('RGBA'), rl).convert('RGB'); d = ImageDraw.Draw(bim)
@@ -231,8 +245,9 @@ def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, s
                 f = rem / sg if sg else 0; head = (pts[k][0] + (pts[k + 1][0] - pts[k][0]) * f, pts[k][1] + (pts[k + 1][1] - pts[k][1]) * f)
                 path.append(head); break
         if len(path) > 1: d.line(path, fill=GOLD + (235,), width=5, joint='curve')
-        if dashed_tail and t > draw_t1:
-            a = P(*dashed_tail[0]); b = P(*dashed_tail[1]); e = ease((t - draw_t1) / 1.5)
+        dt0 = reveal[dashed_tail[3]] if dashed_tail and len(dashed_tail) > 3 else draw_t1
+        if dashed_tail and t > dt0:
+            a = P(*dashed_tail[0]); b = P(*dashed_tail[1]); e = ease((t - dt0) / 1.8)
             for j in range(12):
                 f0, f1 = j / 12, (j + 0.5) / 12
                 if f0 > e: break
@@ -257,4 +272,17 @@ def journey_map(out, title, caption, stops, bbox, rivers=(), dashed_tail=None, s
         fr = finish(fr, t, dust, rng)
         g = min(ease(t / 1.2), ease((secs - t) / 1.4))
         wr.put(fr * g)
+    wr.close(); return out
+
+def storm_scene(out, img, secs=16.0):
+    """v17 opening: the storm painting itself (not blurred), slow push-in, rolling sea lines and drifting spray."""
+    if os.path.exists(out): return out
+    bg = bg_from_image(img, dim=0.62, blur=0, scale=1.14)
+    wr = Writer(out, secs); dust = Dust(n=70, seed=21); rng = np.random.default_rng(21)
+    for i in range(wr.n):
+        t = i / FPS
+        f = drift_bg(bg, t, secs, 1.0, 1.10)
+        f = waves(f, t * 1.6, 880, 0.8, n=5, amp=12.0)
+        f = finish(f, t * 1.8, dust, rng)
+        wr.put(f * min(ease(t / 1.0), ease((secs - t) / 1.6)))
     wr.close(); return out

@@ -69,11 +69,11 @@ def build_audio():
 
 # ---------------- pictures ----------------
 def grade(im):
-    """v16 Samuel: slightly darkened night grade (faint indigo), gentle vignette, full frame."""
+    """v17 Jonah: soft sea-green grade, slightly darkened, gentle vignette, full frame."""
     im = ImageEnhance.Color(im).enhance(0.80)
     a = np.asarray(im).astype(np.float32)
-    a *= np.array([0.95, 0.96, 1.03], np.float32)
-    a *= 0.86
+    a *= np.array([0.94, 1.0, 0.99], np.float32)
+    a *= 0.88
     h, w = a.shape[:2]
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     d = np.sqrt(((xx - w / 2) / (w / 2)) ** 2 + ((yy - h / 2) / (h / 2)) ** 2)
