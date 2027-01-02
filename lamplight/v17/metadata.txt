@@ -1,0 +1,64 @@
+TITLE
+Jonah and the Great Fish: The Long Road to Nineveh | A Calm Bible Story for Sleep
+
+DESCRIPTION
+A ship is breaking up in a storm, and far down in the hold a man is fast asleep. "What do you mean, sleeper?" This is the story of Jonah, told slowly for sleep, one place at a time along his road.
+
+From the hill village of Gath-hepher in Galilee, down to the old port of Joppa, out onto the sea toward Tarshish, into the deep for three days and three nights, up onto the dry land, along the long road east past Damascus and over the Euphrates, into the streets of Nineveh, and out to a little shelter on the east side of the city, under a plant that came up in a night. Told in plain words, with most of the book of Jonah read from the World English Bible along the way. The thread through it all: a mercy wider than the one who carries it, and a book that ends with God's question.
+
+🌙 Best with a low volume and the screen dimmed. You can let it play through the night.
+
+CHAPTERS
+0:00 Asleep in the Storm
+10:22 A Hill Village in Galilee
+23:18 Down to Joppa
+35:02 The Ships of Tarshish
+46:38 The Lot Falls
+58:15 Three Days and Three Nights
+1:11:09 The Dry Land
+1:17:49 The Long Road East
+1:27:44 Nineveh, That Great City
+1:41:54 A Booth on the East Side
+1:56:23 The Question With No Answer
+2:10:04 Goodnight, Sleeper
+
+ABOUT THIS VIDEO
+The narration is AI-generated (an open-source text-to-speech voice) and is disclosed as altered or synthetic content. The script was written for this channel and checked against the biblical text and standard reference sources. Background notes (Gath-hepher and Jerome's note on Jonah's tomb, Jeroboam II, Joppa and Josephus, the ships of Tarshish and where Tarshish may have been, Nineveh, Kuyunjik and Nebi Yunus, Sennacherib's city and Layard's excavations, the Yom Kippur reading, the sign of Jonah in Matthew and Luke, Jonah in early Christian art, the Talmud on who wrote down the Twelve, the Septuagint's "three days", and Augustine's letter to Jerome about the gourd and the ivy) follow standard reference sources. Traditions are labelled as traditions, and the places where readers and scholars disagree are told as open questions. The journey from the sea to Nineveh is not described in the Bible: that chapter is imagined and framed as imagined, and the maps show one likely route, simplified.
+
+SCRIPTURE
+Scripture quotations are from the World English Bible (public domain), with Yahweh rendered "the Lord", read aloud. Passages read: Jonah 1:4-6; 2 Kings 14:23-25; Jonah 1:1-2; Psalm 104:25-26; 2 Chronicles 2:16; Acts 10:5-6; Psalm 139:7-10; Ezekiel 27:12; 1 Kings 10:22; Jonah 1:4-5; Psalm 107:23-27; Proverbs 16:33; Jonah 1:7-8; Jonah 1:9-10; Jonah 1:11-12; Jonah 1:13; Jonah 1:14-16; Jonah 1:17; Jonah 2:1-9; Psalm 18:4-6; Psalm 42:7; Jonah 2:10; Genesis 1:9-10; Jonah 3:1-2; Jonah 3:3; Psalm 121:1-4; Genesis 10:11-12; Jonah 3:3-4; Jonah 3:5; Jonah 3:6-9; Joel 2:13-14; Jonah 3:10; Jeremiah 18:7-8; Jonah 4:1-3; Exodus 34:6-7; Psalm 103:8-13; Jonah 4:4; Jonah 4:5; Jonah 4:6; Jonah 4:7-9; Jonah 4:10-11; Matthew 12:39-41; Luke 11:29-30; Luke 11:32; Psalm 4:8.
+
+IMAGES
+Public-domain paintings, engravings, drawings, reliefs and early photographs from Wikimedia Commons and museum collections (the Rijksmuseum, the Metropolitan Museum of Art, Royal Museums Greenwich and others), including works by David Roberts, Ivan Aivazovsky, Maarten van Heemskerck, Philip Galle, Jean-Léon Gérôme, Carlo Antonio Tavella, Gustave Doré, Caspar David Friedrich, Willem van de Velde the Younger, Jan Porcellis, Félix Bonfils, Aleijadinho, Johann Wolfgang Baumgartner and the plates of Austen Henry Layard. Full list of file pages on request in the comments.
+
+This video is for rest and reflection. It is not medical advice. If you have trouble sleeping regularly, please talk to a doctor.
+
+Subscribe to Lamplight Scripture for calm Bible stories for sleep.
+
+#Jonah #BibleStoriesForSleep #OldTestament #SleepStory #ScriptureForSleep
+
+TAGS (comma separated)
+jonah, jonah and the whale, jonah and the great fish, story of jonah, book of jonah, prophet jonah, nineveh, jonah bible story, sign of jonah, minor prophets, bible stories for sleep, fall asleep to the bible, bible for sleep, bible sleep stories, scripture for sleep, christian sleep stories, calm bible reading, old testament stories, lamplight scripture
+
+FIRST COMMENT (posted automatically 60 minutes after it goes public via ytq/comments.json; pin it by hand)
+Sleep well. 🌊 The book of Jonah ends not with an answer but with a question: Shouldn't I be concerned for that great city? Which stop on Jonah's road stayed with you: the sailors rowing hard to save him, the song from inside the fish, the king of Nineveh sitting in ashes, or the little plant that came up in a night? And which Bible story should we tell next?
+
+PLAYLIST
+Bible Stories for Sleep
+
+THUMBNAILS
+thumbnail.jpg (A: the ship in the storm, JONAH across the bottom) and thumbnail_b.jpg (B: the great fish, The Long Road to Nineveh) for Test & compare (both in the GitHub repo folder lamplight/v17)
+
+UPLOAD CHECKLIST (YouTube Studio)
+1. Upload video.mp4 (join the parts on branch backup-lamplight-jonah), set the thumbnail to thumbnail.jpg (add thumbnail_b.jpg in Test & compare if available).
+2. Visibility: schedule for Wed 13 Jan 2027 05:30 IST (= Tue 12 Jan 2027 7:00 pm New York = 2027-01-13T00:00:00Z).
+3. Audience: No, it's not made for kids.
+4. Altered content: Yes (AI-generated voice).
+5. Category: Education. Language: English.
+6. Playlist: Bible Stories for Sleep.
+7. First comment posts automatically; pin it.
+
+SLOT
+lamplight 2027-01-13 05:30 IST (2027-01-13T00:00:00Z)
+
+Length: 2:19:11

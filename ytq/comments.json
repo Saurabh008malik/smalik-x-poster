@@ -295,5 +295,12 @@
     "go_live": "2027-01-13T00:00:00Z",
     "text": "Goodnight, and thank you for listening. 🌙 Tesla died 84 years ago this month, in room 3327 of the Hotel New Yorker. Of the twelve places tonight, which would you most like to stand in for one evening: the park in Budapest, the barn in Colorado, or the tower by the sea? And whose life should we visit next?",
     "done": false
+  },
+  {
+    "channel": "lamplight",
+    "title_contains": "Jonah and the Great Fish: The Long Road",
+    "go_live": "2027-01-13T00:00:00Z",
+    "text": "Sleep well. 🌊 The book of Jonah ends not with an answer but with a question: Shouldn't I be concerned for that great city? Which stop on Jonah's road stayed with you: the sailors rowing hard to save him, the song from inside the fish, the king of Nineveh sitting in ashes, or the little plant that came up in a night? And which Bible story should we tell next?",
+    "done": false
   }
 ]

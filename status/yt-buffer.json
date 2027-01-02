@@ -764,13 +764,18 @@
     {
       "channel": "lamplight",
       "slot": "2027-01-13",
-      "title": "Jonah and the Great Fish: The Long Road to Nineveh (working title)",
-      "status": "made-in-progress",
+      "title": "Jonah and the Great Fish: The Long Road to Nineveh | A Calm Bible Story for Sleep",
+      "status": "ready-cloud",
       "repo_folder": "lamplight/v17",
       "work_branch": "work-lamplight-jonah",
       "started": "2027-01-02",
       "playlist": "Bible Stories for Sleep",
-      "topic_source": "catalogue gap (Jonah never covered), shape C road per the 25 Dec rules, no vidIQ"
+      "topic_source": "catalogue gap (Jonah never covered), shape C road per the 25 Dec rules, no vidIQ",
+      "backup_branch": "backup-lamplight-jonah",
+      "duration": "2:19:11",
+      "finished": "2027-01-02",
+      "schedule_utc": "2027-01-13T00:00:00Z",
+      "thumbnail_b": "lamplight/v17/thumbnail_b.jpg"
     }
   ],
   "updated": "2027-01-02",
