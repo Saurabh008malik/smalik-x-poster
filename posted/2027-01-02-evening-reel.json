@@ -1,0 +1,31 @@
+{
+  "text": "",
+  "created_at": "2027-01-02T14:18:02+00:00",
+  "platforms": [
+    "facebook"
+  ],
+  "facebook": {
+    "caption": "𝗘𝗞 𝗔𝗨𝗧𝗢𝗚𝗥𝗔𝗣𝗛, 𝗕𝗔𝗗𝗜 𝗬𝗔𝗔𝗗! 🤝🏏\n\n👉 Eden Gardens ke bahar saikdon fans jama the\n👉 Training ke baad Kohli wheelchair cricketer Dharamveer Pal se mile\n👉 Autograph aur photos — ek chhota sa pal, badi yaad\n\nAapne apne hero ki ek jhalak ke liye kitna intezaar kiya hai?\n\n#CricketKiBaat #ViratKohli #WheelchairCricket",
+    "first_comment": "Aisi dil wali cricket kahaniyon ke liye Cricket Ki Baat ko Follow karo 🏏❤️",
+    "video": "2027-01-02-evening-reel.mp4"
+  },
+  "voice_script": [
+    "crowd: Shukrvaar shaam, Eden Gardens ke bahar saikdon fans jama the.",
+    "stadium: Chhah baje se pehle team bus pahunchi, aur shor mach gaya.",
+    "kitbag: Training ke baad Virat Kohli ek khaas fan se mile.",
+    "scoreboard: Wo hain Dharamveer Pal, wheelchair cricketer. 2022 mein Kohli ne unhe apni jersey di thi.",
+    "tvroom: Reports ke mutabik wo barson se lagbhag har Bharatiya match mein pahunchte hain.",
+    "gully: Is baar autograph mila, aur saath mein photo bhi.",
+    "terrace: Aapne apne hero ki ek jhalak ke liye kitna intezaar kiya hai?"
+  ],
+  "instagram": {
+    "first_comment": "Hero ki jhalak ka intezaar — aapki kahani comments mein batayein 👇 @realcricketkibaat"
+  },
+  "sources": [
+    "https://www.freepressjournal.in/sports/virat-kohli-new-year-gift-dharamveer-pal-eden-gardens",
+    "pattern: emotional moment story"
+  ],
+  "posted_at": "2027-01-02T19:55:12.859187+05:30",
+  "facebook_url": "https://www.facebook.com/reel/1203238842401509",
+  "instagram_url": "https://www.instagram.com/reel/DhsldRIBWTY/"
+}
