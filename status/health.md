@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2027-01-02T03:04:20Z (02 Jan, 8:34 AM IST)
+checked: 2027-01-02T06:05:47Z (02 Jan, 11:35 AM IST)
 
 ACTION: X API credit is low, under about 4 days left. Top up at console.x.com
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
