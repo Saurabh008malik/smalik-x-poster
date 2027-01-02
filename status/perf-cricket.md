@@ -1,4 +1,4 @@
-# What performed best on this page (last 14 days, updated 2027-01-01)
+# What performed best on this page (last 14 days, updated 2027-01-02)
 
 Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Instagram together).
 
@@ -12,9 +12,9 @@ Score = likes + 3×comments + 2×shares + 2×saves + views/100 (Facebook + Insta
 
 ## Weakest — avoid repeating these patterns
 
-- [card] score 0.0 | 𝗠𝗔𝗫𝗪𝗘𝗟𝗟 𝗞𝗔 𝟱𝟯, 𝗦𝗧𝗔𝗥𝗦 𝗞𝗜 𝗝𝗘𝗘𝗧! 🔥🏏 | 2026-12-18-evening
-- [reel] score 0.0 | 𝟱𝟯 𝗢𝗙𝗙 𝟯𝟰, 𝗠𝗔𝗫𝗪𝗘𝗟𝗟 𝗦𝗘 𝗝𝗘𝗘𝗧! 😳🔥 | 2026-12-18-evening-reel
-- [card] score 0.0 | 𝗦𝗔 𝟭𝟱𝟬 𝗣𝗘 𝗦𝗜𝗠𝗔𝗧 𝗚𝗔𝗬𝗘! 🔥🏏 | 2026-12-18-flash-2100
+- [card] score 0.0 | 𝗕𝗘𝗡𝗚𝗔𝗟 𝟰𝟰𝟮/𝟰, 𝗧𝗜𝗡 𝗦𝗘𝗡𝗧𝗨𝗥𝗜𝗘𝗦! 🔥🏏 | 2026-12-19-evening
+- [reel] score 0.0 | 𝟰𝟬𝟬+ 𝗞𝗔 𝗦𝗖𝗢𝗥𝗘, 𝗣𝗛𝗜𝗥 𝗕𝗛𝗜 𝗛𝗔𝗔𝗥! 😳🔥 | 2026-12-19-evening-reel
+- [card] score 0.0 | 𝗔𝗗𝗘𝗟𝗔𝗜𝗗𝗘 𝗧𝗘𝗦𝗧 𝗟𝗜𝗩𝗘! 🏏🔥 | 2026-12-19-flash-0900
 
 ## Average score by format
 
