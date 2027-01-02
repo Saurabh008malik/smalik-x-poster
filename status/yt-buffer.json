@@ -760,9 +760,20 @@
       "video_id": "vlWEqaSVhJI",
       "drive_folder": "YouTube 2-week buffer/The Sleepy Biographer/2027-01-13 Nikola Tesla in Twelve Places",
       "drive_folder_id": "1_UlKeozf0c9KQeU0LoKzQPpU4W0rczLY"
+    },
+    {
+      "channel": "lamplight",
+      "slot": "2027-01-13",
+      "title": "Jonah and the Great Fish: The Long Road to Nineveh (working title)",
+      "status": "made-in-progress",
+      "repo_folder": "lamplight/v17",
+      "work_branch": "work-lamplight-jonah",
+      "started": "2027-01-02",
+      "playlist": "Bible Stories for Sleep",
+      "topic_source": "catalogue gap (Jonah never covered), shape C road per the 25 Dec rules, no vidIQ"
     }
   ],
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "notes": [
     "2026-11-17: branch backup-newton holds a finished Isaac Newton video (2h29m, made 14 Nov) with no ledger entry or metadata; not used, because it may already be on the channel. Saurabh to confirm before it is scheduled anywhere.",
     "2026-11-18 run: horizon 2 Dec. Covered: sleepy 21 Nov, 25 Nov (Lincoln, made this run); lamplight 21 Nov. Still open: lamplight 25 Nov, sleepy+lamplight 28 Nov and 2 Dec (next runs, earliest first). Shorts: sleepy to 6 Dec, lamplight to 11 Dec (1/day). Warm Mug: plan.json mixes 22 Nov, 27 Nov, 2 Dec each have 12 tagged unused tracks; no untagged unused tracks left, so no mix date after 2 Dec until the monthly free-music task refills on 3 Dec; Short excerpts still plentiful.",
