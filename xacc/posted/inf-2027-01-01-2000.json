@@ -1,0 +1,17 @@
+{
+ "text": "Today in AI, Jan 1:\n1. New York: RAISE Act takes effect, 72-hour AI incident reports\n2. Google: Gemini 3.8 Flash API prices doubled\n3. Anthropic: CTO apologized for two Claude privacy incidents\n4. OpenAI: GPT-4o leaves the API Jan 14",
+ "image": "inf-2027-01-01-2000.png",
+ "created_at": "2027-01-02T01:10:00+00:00",
+ "kind": "news",
+ "max_age_minutes": 120,
+ "rules": "dec28",
+ "sources": [
+  "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+  "https://aistudio.google.com/docs/pricing",
+  "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+  "https://developers.openai.com/api/docs/deprecations"
+ ],
+ "x_url": "https://x.com/TheInferenceHQ/status/2139166098905817195",
+ "posted_at": "2027-01-02T01:05:20.800290+00:00",
+ "confirmed_live": true
+}
