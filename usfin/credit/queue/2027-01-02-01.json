@@ -1,0 +1,97 @@
+{
+  "caption": "Since January 1, FHA lenders can use more than one credit score model. 🏠\nClassic FICO is still accepted, and FICO 10T and VantageScore 4.0 now join it.\nYour own score does not change on its own, and the minimum scores stay the same.\nIf you were planning to buy with an FHA loan, did you know which score your lender pulls?",
+  "first_comment": "Which score model does your lender use? Worth asking before you apply.",
+  "sources": [
+    "https://investors.fico.com/news-releases/news-release-details/fico-score-10t-available-fha-mortgage-underwriting-january-1",
+    "https://vantagescore.com/resources/knowledge-center/press_releases/fha-to-accept-vantagescore-4-0-starting-january-2027",
+    "pattern: story in one number"
+  ],
+  "instagram": {
+    "first_comment": "Ask your lender which score it pulls. Follow @creditscoretruths for more."
+  },
+  "card": {
+    "kicker": "NEWS",
+    "headline": "FHA loans now accept <em>3</em> score models",
+    "sub": "Your own score does not change on its own",
+    "theme": "blue",
+    "source": "Source: FICO, VantageScore",
+    "big": "3",
+    "voice": {
+      "music": "calm",
+      "scenes": [
+        {
+          "art": "house",
+          "big": "Jan 1",
+          "label": "FHA rules changed",
+          "mood": "dawn",
+          "title": "FHA loans just got *3* score options",
+          "say": "Since January first, FHA lenders can use three credit score models.",
+          "show": "Since January first, FHA lenders can use three credit score models."
+        },
+        {
+          "art": "card",
+          "big": "FICO",
+          "label": "Classic, still accepted",
+          "say": "Classic FICO is still accepted. It is not going away.",
+          "show": "Classic FICO is still accepted. It is not going away."
+        },
+        {
+          "art": "number",
+          "big": "10T",
+          "label": "FICO Score 10T",
+          "say": "FICO Score ten T is now allowed too.",
+          "show": "FICO Score ten T is now allowed too."
+        },
+        {
+          "art": "number",
+          "big": "4.0",
+          "label": "VantageScore",
+          "say": "So is VantageScore four point zero. It can score people older models skip.",
+          "show": "So is VantageScore four point zero. It can score people older models skip."
+        },
+        {
+          "art": "mailbox",
+          "title": "Your score did *not* change",
+          "say": "This does not change your own score overnight. The minimum scores stay the same.",
+          "show": "This does not change your own score overnight. The minimum scores stay the same."
+        },
+        {
+          "art": "receipt",
+          "label": "Before you apply",
+          "rows": [
+            [
+              "Ask",
+              "Which model?"
+            ],
+            [
+              "Check",
+              "Your report"
+            ],
+            [
+              "Compare",
+              "Lenders"
+            ]
+          ],
+          "say": "Before you apply, ask the lender which score it will pull. Then read your own report.",
+          "show": "Before you apply, ask the lender which score it will pull. Then read your own report."
+        },
+        {
+          "art": "apartment",
+          "say": "Rules differ by lender, so check your own situation. Do you know which score yours would use?",
+          "show": "Rules differ by lender, so check your own situation. Do you know which score yours would use?"
+        }
+      ]
+    }
+  },
+  "video": "2027-01-02-01.mp4",
+  "voice_script": [
+    "house: Since January first, FHA lenders can use three credit score models.",
+    "card: Classic FICO is still accepted. It is not going away.",
+    "number: FICO Score ten T is now allowed too.",
+    "number: So is VantageScore four point zero. It can score people older models skip.",
+    "mailbox: This does not change your own score overnight. The minimum scores stay the same.",
+    "receipt: Before you apply, ask the lender which score it will pull. Then read your own report.",
+    "apartment: Rules differ by lender, so check your own situation. Do you know which score yours would use?"
+  ],
+  "publish_at": "2027-01-02T15:00:00+00:00"
+}

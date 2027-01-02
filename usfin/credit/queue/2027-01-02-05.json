@@ -1,0 +1,97 @@
+{
+  "caption": "What really happens when you check your own credit score? 🔍\nIt is a soft inquiry. It does not lower your score.\nOnly a hard inquiry, from applying for new credit, can.\nWhen did you last look at yours?",
+  "first_comment": "Soft check or hard check, do you know which one you have done most?",
+  "sources": [
+    "https://www.myfico.com/credit-education/credit-reports/does-checking-credit-score-lower-it",
+    "https://www.creditkarma.com/credit/i/hard-credit-inquiries-and-soft-credit-inquiries",
+    "pattern: what really happens when"
+  ],
+  "instagram": {
+    "first_comment": "Checking your own score is safe. More truths at @creditscoretruths."
+  },
+  "card": {
+    "kicker": "CREDIT MYTH",
+    "headline": "Checking your own score <em>won't</em> lower it",
+    "sub": "Only applying for new credit can",
+    "theme": "green",
+    "source": "Source: myFICO",
+    "voice": {
+      "music": "uplift",
+      "scenes": [
+        {
+          "art": "phone",
+          "big": "0",
+          "label": "points lost for looking",
+          "tone": "good",
+          "title": "What happens when you *look*?",
+          "say": "What really happens when you check your own credit score?",
+          "show": "What really happens when you check your own credit score?"
+        },
+        {
+          "art": "kitchen",
+          "mood": "night",
+          "say": "Many people avoid looking. They worry the check itself will cost them points.",
+          "show": "Many people avoid looking. They worry the check itself will cost them points."
+        },
+        {
+          "art": "card",
+          "big": "SOFT",
+          "label": "Checking your own",
+          "say": "But checking your own score is a soft inquiry. Those do not lower your score.",
+          "show": "But checking your own score is a soft inquiry. Those do not lower your score."
+        },
+        {
+          "art": "number",
+          "big": "HARD",
+          "label": "Applying for credit",
+          "say": "A hard inquiry is different. It happens when a lender checks because you applied.",
+          "show": "A hard inquiry is different. It happens when a lender checks because you applied."
+        },
+        {
+          "art": "receipt",
+          "label": "Quick guide",
+          "rows": [
+            [
+              "Your own check",
+              "Soft"
+            ],
+            [
+              "Lender check",
+              "Hard"
+            ],
+            [
+              "Hard effect",
+              "Small"
+            ]
+          ],
+          "say": "Even then, the effect is usually small, and it fades with time.",
+          "show": "Even then, the effect is usually small, and it fades with time."
+        },
+        {
+          "art": "mailbox",
+          "title": "Look *before* you apply",
+          "say": "Looking first lets you catch mistakes before a lender does.",
+          "show": "Looking first lets you catch mistakes before a lender does."
+        },
+        {
+          "art": "jar",
+          "big": "Free",
+          "label": "annualcreditreport.com",
+          "say": "Is there a reason you have been avoiding your own report?",
+          "show": "Is there a reason you have been avoiding your own report?"
+        }
+      ]
+    }
+  },
+  "video": "2027-01-02-05.mp4",
+  "voice_script": [
+    "phone: What really happens when you check your own credit score?",
+    "kitchen: Many people avoid looking. They worry the check itself will cost them points.",
+    "card: But checking your own score is a soft inquiry. Those do not lower your score.",
+    "number: A hard inquiry is different. It happens when a lender checks because you applied.",
+    "receipt: Even then, the effect is usually small, and it fades with time.",
+    "mailbox: Looking first lets you catch mistakes before a lender does.",
+    "jar: Is there a reason you have been avoiding your own report?"
+  ],
+  "publish_at": "2027-01-02T22:00:00+00:00"
+}
