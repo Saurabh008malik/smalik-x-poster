@@ -1,0 +1,22 @@
+{
+  "caption": "A $1,000 surprise bill. Could you pay it tomorrow? 🤔\nIn Bankrate's December 2025 poll, 47% said they could cover it, and 33% said they would borrow.\nAt $25 a week, a first $1,000 takes 40 weeks. At $50, 20.\nWhat would you do first if that bill landed this week?",
+  "first_comment": "What is the smallest amount that would make you feel safer? 👇",
+  "sources": [
+    "https://www.bankrate.com/banking/savings/emergency-savings-report/",
+    "pattern: simple formula in steps"
+  ],
+  "instagram": {
+    "first_comment": "Where does your emergency money live right now? @paychecktruths 👇"
+  },
+  "video": "2027-01-02-03.mp4",
+  "voice_script": [
+    "jar: A $1,000 surprise bill. Could you pay it tomorrow?",
+    "number: In Bankrate's December poll, 47% of Americans said they could cover it.",
+    "card: 33% said they would borrow, on a card, a loan, or from family.",
+    "receipt: Say you want to build that $1,000. $25 a week takes 40 weeks. $50 a week, 20. $100, 10.",
+    "payday: You can start smaller. A first $500 at $25 a week is 20 weeks.",
+    "kitchen: And about one in four Americans has no emergency savings at all.",
+    "apartment: What would a thousand dollar surprise do to your month?"
+  ],
+  "publish_at": "2027-01-02T18:00:00+00:00"
+}

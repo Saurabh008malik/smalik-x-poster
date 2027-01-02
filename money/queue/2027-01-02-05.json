@@ -1,0 +1,23 @@
+{
+  "caption": "$1,500 rent: how many hours is that? 🏠\nAt the $7.25 federal minimum, about 207 hours. At Washington's new $17.73, about 85.\nSixteen states raised their minimum wage on January 1, for about 6.6 million workers, per EPI.\nHow many hours of work is your rent?",
+  "first_comment": "Do you know your state's minimum wage off the top of your head? 👇",
+  "sources": [
+    "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
+    "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/",
+    "pattern: paycheck relatability / hours of life"
+  ],
+  "instagram": {
+    "first_comment": "How many hours does your rent take? @paychecktruths 👇"
+  },
+  "video": "2027-01-02-05.mp4",
+  "voice_script": [
+    "house: Say your rent is $1,500. How many hours is that?",
+    "receipt: At the federal minimum, it is about 207 hours. At Washington's new rate, about 85.",
+    "number: The federal minimum is still $7.25 an hour.",
+    "payday: On January 1, sixteen states raised theirs.",
+    "number: The Economic Policy Institute counts about 6.6 million workers getting a raise.",
+    "mailbox: Michigan's jump is the biggest, $1.27 an hour. Nebraska's is the smallest, 26 cents.",
+    "kitchen: Where you live decides how long the rent takes. How many hours is yours?"
+  ],
+  "publish_at": "2027-01-02T22:00:00+00:00"
+}

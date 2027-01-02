@@ -1,0 +1,23 @@
+{
+  "caption": "Your pay rose. Prices rose more. 📉\nPrices are up 3.7% over 12 months, but average hourly pay after prices fell 0.7%.\nSay you make $25 an hour: that's about $364 a year, roughly 15 hours of work.\nWhen did your paycheck last grow faster than your bills?",
+  "first_comment": "Be honest: did your last raise cover your rent going up? 👇",
+  "sources": [
+    "https://www.bls.gov/news.release/realer.nr0.htm",
+    "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "pattern: paycheck relatability + math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "What bill grew fastest for you this year? Tell @paychecktruths 👇"
+  },
+  "video": "2027-01-02-01.mp4",
+  "voice_script": [
+    "payday: Your paycheck got bigger this year. You can still buy less with it.",
+    "number: Prices are up 3.7% over the last twelve months.",
+    "phone: After prices, average hourly pay actually fell 0.7%.",
+    "receipt: Say you make $25 an hour, about $52,000 a year. 0.7% of that is about $364.",
+    "number: That is roughly 15 hours of work, gone to prices.",
+    "kitchen: This is the average. Your own raise and your own bills may look different.",
+    "office: When did your paycheck last grow faster than your bills?"
+  ],
+  "publish_at": "2027-01-02T15:00:00+00:00"
+}

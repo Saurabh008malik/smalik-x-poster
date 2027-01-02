@@ -1,0 +1,22 @@
+{
+  "caption": "A letter about next year's health premium is coming. 📬\nAcross 276 insurers, the median proposed 2027 increase is about 15%, per KFF.\nSay you pay $500 a month: that's $75 more, $900 a year. These are proposed rates and can change.\nIf your premium rose 15%, what would you cut first?",
+  "first_comment": "Do you check your plan every year, or just let it renew? 👇",
+  "sources": [
+    "https://www.healthsystemtracker.org/spending/how-much-and-why-aca-marketplace-premiums-are-going-up-in-2027/",
+    "pattern: math nobody says out loud"
+  ],
+  "instagram": {
+    "first_comment": "What is your biggest health cost each month? @paychecktruths 👇"
+  },
+  "video": "2027-01-02-07.mp4",
+  "voice_script": [
+    "mailbox: Picture a letter from your health insurer, about next year's premium.",
+    "number: Across 276 insurers, the median proposed increase for 2027 is about 15%.",
+    "receipt: Say you pay $500 a month now. 15% more is $575.",
+    "payday: That is $75 more a month. $900 a year.",
+    "kitchen: These are proposed rates. Final ones can change, and subsidies change what people really pay.",
+    "phone: The extra tax credits expired at the end of 2025, and Congress has not renewed them.",
+    "apartment: If your premium rose fifteen percent, what would you cut first?"
+  ],
+  "publish_at": "2027-01-03T01:00:00+00:00"
+}
