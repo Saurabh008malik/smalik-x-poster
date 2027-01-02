@@ -1034,17 +1034,6 @@
   "asset_set": "jon6"
  },
  {
-  "file": "jon6_t2_009.jpg",
-  "title": "File:Willem van de Velde II - Dutch Vessels lying Inshore in a Calm, one Saluting.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_II_-_Dutch_Vessels_lying_Inshore_in_a_Calm,_one_Saluting.jpg",
-  "license": "Public domain",
-  "artist": "Willem van de Velde the Younger",
-  "query": "Willem van de Velde calm",
-  "width": 5468,
-  "height": 4226,
-  "asset_set": "jon6"
- },
- {
   "file": "jon6_t2_010.jpg",
   "title": "File:Willem van de Velde II - Dutch Ships in a Calm.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_II_-_Dutch_Ships_in_a_Calm.jpg",
@@ -1053,17 +1042,6 @@
   "query": "Willem van de Velde calm",
   "width": 5114,
   "height": 4226,
-  "asset_set": "jon6"
- },
- {
-  "file": "jon6_t2_011.jpg",
-  "title": "File:Willem van de Velde the Yonger - A yacht and other vessels in a calm.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_the_Yonger_-_A_yacht_and_other_vessels_in_a_calm.jpg",
-  "license": "Public domain",
-  "artist": "Willem van de Velde the Younger",
-  "query": "Willem van de Velde calm",
-  "width": 5111,
-  "height": 3861,
   "asset_set": "jon6"
  },
  {
@@ -1133,36 +1111,80 @@
   "asset_set": "jon6"
  },
  {
-  "file": "jon6_t6_032.jpg",
-  "title": "File:Friedrich, Caspar-David - The-North-Sea-in-Moonlight.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar-David_-_The-North-Sea-in-Moonlight.jpg",
-  "license": "Public domain",
-  "artist": "Caspar David Friedrich",
-  "query": "moonlight sea painting",
-  "width": 10000,
-  "height": 7100,
-  "asset_set": "jon6"
+  "file": "jon8_t2_006.jpg",
+  "title": "File:David Roberts - Bethlehem - 1927.131 - Cleveland Museum of Art.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Bethlehem_-_1927.131_-_Cleveland_Museum_of_Art.tif",
+  "license": "CC0",
+  "artist": "\nDavid Roberts",
+  "query": "Holy Land David Roberts",
+  "width": 6429,
+  "height": 4496,
+  "asset_set": "jon8"
  },
  {
-  "file": "jon6_t6_035.jpg",
-  "title": "File:1835 Friedrich Meeresufer im Mondschein anagoria.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:1835_Friedrich_Meeresufer_im_Mondschein_anagoria.JPG",
-  "license": "Public domain",
-  "artist": "Caspar David Friedrich",
-  "query": "moonlight sea painting",
-  "width": 4705,
-  "height": 3485,
-  "asset_set": "jon6"
+  "file": "jon8_t2_007.jpg",
+  "title": "File:David Roberts - Jericho - 1927.106 - Cleveland Museum of Art.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jericho_-_1927.106_-_Cleveland_Museum_of_Art.tif",
+  "license": "CC0",
+  "artist": "\nDavid Roberts",
+  "query": "Holy Land David Roberts",
+  "width": 6358,
+  "height": 4343,
+  "asset_set": "jon8"
  },
  {
-  "file": "jon6_t6_037.jpg",
-  "title": "File:Albert Pinkham Ryder - Sailing by Moonlight - Google Art Project.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Albert_Pinkham_Ryder_-_Sailing_by_Moonlight_-_Google_Art_Project.jpg",
+  "file": "jon8_t2_011.jpg",
+  "title": "File:David Roberts - Bethany - 1927.89 - Cleveland Museum of Art.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Bethany_-_1927.89_-_Cleveland_Museum_of_Art.tif",
+  "license": "CC0",
+  "artist": "\nDavid Roberts",
+  "query": "Holy Land David Roberts",
+  "width": 4798,
+  "height": 3355,
+  "asset_set": "jon8"
+ },
+ {
+  "file": "jon8_t5_027.jpg",
+  "title": "File:J\u00f3zsef Heicke28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:J\u00f3zsef_Heicke28.jpg",
   "license": "Public domain",
-  "artist": "Albert Pinkham Ryder",
-  "query": "moonlight sea painting",
-  "width": 4001,
-  "height": 3457,
-  "asset_set": "jon6"
+  "artist": "Joseph Heicke",
+  "query": "Bedouin tent painting",
+  "width": 2328,
+  "height": 1875,
+  "asset_set": "jon8"
+ },
+ {
+  "file": "jon8_t6_032.jpg",
+  "title": "File:Northern views. Threshing floor at Samaria LOC matpc.01071.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Northern_views._Threshing_floor_at_Samaria_LOC_matpc.01071.jpg",
+  "license": "Public domain",
+  "artist": "Matson Collection",
+  "query": "threshing floor Palestine",
+  "width": 5710,
+  "height": 4145,
+  "asset_set": "jon8"
+ },
+ {
+  "file": "jon8_t7_033.jpg",
+  "title": "File:Workers reaping barley harvest 1919.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Workers_reaping_barley_harvest_1919.tif",
+  "license": "Public domain",
+  "artist": "American Colony Photo Department",
+  "query": "olive harvest Palestine",
+  "width": 4711,
+  "height": 3788,
+  "asset_set": "jon8"
+ },
+ {
+  "file": "jon8_t7_034.jpg",
+  "title": "File:Picking olives in Palestine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Picking_olives_in_Palestine.jpg",
+  "license": "Public domain",
+  "artist": "Frank and Frances Carpenter Collection",
+  "query": "olive harvest Palestine",
+  "width": 2853,
+  "height": 3625,
+  "asset_set": "jon8"
  }
 ]

@@ -1,5 +1,5 @@
 import json, sys, shutil, os, glob, datetime as dt, re
-R='/home/claude/smalik-x-poster'; B='/home/claude/lamp17'
+R='/home/claude/poster'; B='/home/claude/lamp17'
 sha=sys.argv[1]
 D=R+'/lamplight/v17'; os.makedirs(D,exist_ok=True)
 for sub in ('script','draft','tools','shorts','cfg'):
@@ -15,13 +15,13 @@ tags=[t.strip() for t in re.search(r'^TAGS \(comma separated\)\n(.*?)\n\n',txt,r
 comment=re.search(r'^FIRST COMMENT[^\n]*\n(.*?)\n\n',txt,re.S|re.M).group(1).strip()
 assert len(title)<=100 and len(desc)<5000
 now=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-q=json.load(open(R+'/lamplight/queue.json')); q=[i for i in q if i['id']!='samuel']
-q.append(dict(id='samuel',kind='long',publish_after=now,schedule_at='2027-01-09T00:00:00Z',parts_branch='backup-lamplight-samuel',parts_dir='lamplight_v16',
-  sha256=sha,video='lamplight_v16_samuel.mp4',thumbnail='thumbnail.jpg',thumbnail_main='lamplight/v17/thumbnail.jpg',title=title,description=desc,tags=tags,
+q=json.load(open(R+'/lamplight/queue.json')); q=[i for i in q if i['id']!='jonah']
+q.append(dict(id='jonah',kind='long',publish_after=now,schedule_at='2027-01-13T00:00:00Z',parts_branch='backup-lamplight-jonah',parts_dir='lamplight_v17',
+  sha256=sha,video='lamplight_v17_jonah.mp4',thumbnail='thumbnail.jpg',thumbnail_main='lamplight/v17/thumbnail.jpg',title=title,description=desc,tags=tags,
   playlist='Bible Stories for Sleep',category='27',done=False))
 json.dump(q,open(R+'/lamplight/queue.json','w'),indent=2,ensure_ascii=False)
 c=json.load(open(R+'/ytq/comments.json'))
-if not any(i.get('title_contains')=='Fall Asleep to the Story of Samuel' for i in c):
-    c.append(dict(channel='lamplight',title_contains='Fall Asleep to the Story of Samuel',go_live='2027-01-09T00:00:00Z',text=comment,done=False))
+if not any(i.get('title_contains')=='Jonah and the Great Fish: The Long Road' for i in c):
+    c.append(dict(channel='lamplight',title_contains='Jonah and the Great Fish: The Long Road',go_live='2027-01-13T00:00:00Z',text=comment,done=False))
 json.dump(c,open(R+'/ytq/comments.json','w'),indent=2,ensure_ascii=False)
 print('ok',title)

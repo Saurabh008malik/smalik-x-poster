@@ -13,7 +13,7 @@ src = json.load(open(f'{B}/img/sources.json')); used = set(f for v in json.load(
 BAD=('American Colony (Jerusalem)','Daderot','Rijksmuseum','Internet Archive','Matson','Marie-Lan','Unknown','unknown','Coyau','Descouens','NYPL','anonymous','Anonymous','Google','Museum','Library','Byzantine Institute','After ')
 arts = collections.Counter(i['artist'].strip().split(chr(10))[0].strip() for i in src if i['file'] in used and i['artist'].strip() and not any(b in i['artist'] for b in BAD) and 3<len(i['artist'].strip().split(chr(10))[0].strip())<60)
 artists = ', '.join(a for a, _ in arts.most_common(14))
-artists = artists or 'various artists'
+artists = 'David Roberts, Ivan Aivazovsky, Maarten van Heemskerck, Philip Galle, Jean-Léon Gérôme, Carlo Antonio Tavella, Gustave Doré, Caspar David Friedrich, Willem van de Velde the Younger, Jan Porcellis, Félix Bonfils, Aleijadinho, Johann Wolfgang Baumgartner and the plates of Austen Henry Layard'
 length = ts(tl['total'])
 import re as _re, glob as _g
 _ps=[]
@@ -30,7 +30,7 @@ PASSAGES='; '.join(_ps)
 title = "Jonah and the Great Fish: The Long Road to Nineveh | A Calm Bible Story for Sleep"
 desc = f"""A ship is breaking up in a storm, and far down in the hold a man is fast asleep. "What do you mean, sleeper?" This is the story of Jonah, told slowly for sleep, one place at a time along his road.
 
-From the hill village of Gath-hepher in Galilee, down to the old port of Joppa, out onto the sea toward Tarshish, into the deep for three days and three nights, up onto the dry land, along the long road east past Damascus and over the Euphrates, into the streets of Nineveh, and out to a little shelter on the east side of the city, under a plant that came up in a night. Told in plain words, with the whole book of Jonah read from the World English Bible along the way. The thread through it all: a mercy wider than the one who carries it, and a book that ends with God's question.
+From the hill village of Gath-hepher in Galilee, down to the old port of Joppa, out onto the sea toward Tarshish, into the deep for three days and three nights, up onto the dry land, along the long road east past Damascus and over the Euphrates, into the streets of Nineveh, and out to a little shelter on the east side of the city, under a plant that came up in a night. Told in plain words, with most of the book of Jonah read from the World English Bible along the way. The thread through it all: a mercy wider than the one who carries it, and a book that ends with God's question.
 
 🌙 Best with a low volume and the screen dimmed. You can let it play through the night.
 
@@ -53,7 +53,7 @@ Subscribe to Lamplight Scripture for calm Bible stories for sleep.
 #Jonah #BibleStoriesForSleep #OldTestament #SleepStory #ScriptureForSleep"""
 desc = desc.replace('<', '').replace('>', '')
 tags = "jonah, jonah and the whale, jonah and the great fish, story of jonah, book of jonah, prophet jonah, nineveh, jonah bible story, sign of jonah, minor prophets, bible stories for sleep, fall asleep to the bible, bible for sleep, bible sleep stories, scripture for sleep, christian sleep stories, calm bible reading, old testament stories, lamplight scripture"
-comment = "Sleep well. 🌊 The book of Jonah is the only one in the Bible that ends with a question: Shouldn't I be concerned for that great city? Which stop on Jonah's road stayed with you: the sailors rowing hard to save him, the song from inside the fish, the king of Nineveh sitting in ashes, or the little plant that came up in a night? And which Bible story should we tell next?"
+comment = "Sleep well. 🌊 The book of Jonah ends not with an answer but with a question: Shouldn't I be concerned for that great city? Which stop on Jonah's road stayed with you: the sailors rowing hard to save him, the song from inside the fish, the king of Nineveh sitting in ashes, or the little plant that came up in a night? And which Bible story should we tell next?"
 txt = f"""TITLE
 {title}
 
