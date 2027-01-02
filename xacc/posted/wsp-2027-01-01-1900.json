@@ -1,0 +1,15 @@
+{
+ "text": "Minimum wages rose today in 16 states, per Fisher Phillips.\n\nWashington: $17.73 an hour\nConnecticut: $17.48\nCalifornia: $17.40\nColorado: $15.71\n\nThe federal minimum stays at $7.25.",
+ "image": "wsp-2027-01-01-1900.png",
+ "created_at": "2027-01-02T00:05:01+00:00",
+ "kind": "news",
+ "max_age_minutes": 90,
+ "rules": "dec28",
+ "sources": [
+  "https://fisherphillips.com/en/insights/insights/employer-cheat-sheet-for-workplace-laws-taking-effect-january-1-2027",
+  "https://www.azfamily.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+ ],
+ "x_url": "https://x.com/WallStPulseHQ/status/2139150955358896464",
+ "posted_at": "2027-01-02T00:05:10.261396+00:00",
+ "confirmed_live": true
+}
