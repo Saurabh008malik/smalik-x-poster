@@ -607,6 +607,22 @@
    "slot": "sleepy|instagram|2027-01-01|20:30",
    "posted_at": "2027-01-02T01:42:07+00:00",
    "comment_error": ""
+  },
+  "lamplight-c10-swords|facebook": {
+   "attempts": 1,
+   "url": "https://www.facebook.com/reel/1746582820521923",
+   "object_id": "1746582820521923",
+   "slot": "lamplight|facebook|2027-01-01|21:15",
+   "posted_at": "2027-01-02T02:36:27+00:00",
+   "comment_error": ""
+  },
+  "lamplight-c10-swords|instagram": {
+   "attempts": 1,
+   "url": "https://www.instagram.com/reel/DhrUeWfNzfb/",
+   "object_id": "17986297812139485",
+   "slot": "lamplight|instagram|2027-01-01|21:15",
+   "posted_at": "2027-01-02T02:37:33+00:00",
+   "comment_error": ""
   }
  }
 }
