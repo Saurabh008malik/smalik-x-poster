@@ -133,11 +133,16 @@ def intro_canvas():
     ctext(950, 'A calm biography for sleep  ·  AI-generated narration', fr, 44, (176, 146, 102))
     im.save(p); return p
 
+def clip_name(job):
+    k, typ, canv, kind, frames, variant = job
+    return f"{CLIPS}/c_{os.path.splitext(os.path.basename(canv))[0]}_{frames}_{variant % 2}.mp4"
+
+JOBCH = {}
 def render_clip(job):
     k, typ, canv, kind, frames, variant = job
     if typ == 'anim':
         return k
-    out = f'{CLIPS}/clip_{k:04d}.mp4'
+    out = clip_name(job)
     if os.path.exists(out) and os.path.getsize(out) > 1000:
         return k
     secs = frames / FPS
@@ -192,7 +197,7 @@ def plan():
                 f0 = x0 + (x1 - x0) * s_ // k; f1 = x0 + (x1 - x0) * (s_ + 1) // k
                 fn = imgs[use[n] % len(imgs)]; use[n] += 1
                 p, kind = canvas(fn)
-                jobs.append(('img', p, kind, f1 - f0, len(jobs)))
+                JOBCH[len(jobs)] = n; jobs.append(('img', p, kind, f1 - f0, len(jobs)))
         if path: jobs.append(('anim', path, None, b - a, len(jobs)))
         cursor = b
     return [(i,) + j for i, j in enumerate(jobs)]
@@ -205,7 +210,7 @@ def build_video():
             if k % 10 == 0: print('clip', k, flush=True)
     with open(BASE + '/clips.txt', 'w') as f:
         for j in jobs:
-            f.write(f"file '{j[2]}'\n" if j[1] == 'anim' else f"file '{CLIPS}/clip_{j[0]:04d}.mp4'\n")
+            f.write(f"file '{j[2]}'\n" if j[1] == 'anim' else f"file '{clip_name(j)}'\n")
     out = f"{BASE}/{META['out']}"
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', BASE + '/clips.txt',
                     '-i', BASE + '/audio_final.m4a', '-map', '0:v', '-map', '1:a', '-c', 'copy', '-movflags', '+faststart', '-shortest', out], check=True)
