@@ -5155,12 +5155,14 @@
     "hook": "Can You Read Leonardo's Mirror Writing?",
     "source": "creative/sleepy-c03-mirror",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Fall Asleep to the Life of Leonardo da Vinci | Biography for Sleep",
     "long_url": "https://youtu.be/Bh4z_IDu52A",
     "video_id": "gRJD5FCWigg",
     "uploaded_at": "2026-12-28T02:57:20+00:00",
-    "scheduled_for": "2027-01-02T01:30:00Z"
+    "scheduled_for": "2027-01-02T01:30:00Z",
+    "posted_at": "2027-01-02T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c01-twoboats",
@@ -5581,12 +5583,14 @@
     "hook": "The Bible Verse Outside the United Nations",
     "source": "creative/lamplight-c10-swords",
     "format": "anim-v3",
-    "done": false,
+    "done": true,
     "long_title": "Isaiah for Sleep: Comfort, My People, and the Promise of Light | Bible Stories for Sleep",
     "long_url": "https://youtu.be/3ygFrqaJNeA",
     "video_id": "bA0mufh_8-4",
     "uploaded_at": "2026-12-28T02:56:52+00:00",
-    "scheduled_for": "2027-01-02T01:30:00Z"
+    "scheduled_for": "2027-01-02T01:30:00Z",
+    "posted_at": "2027-01-02T01:30:00+00:00",
+    "comment_done": true
   },
   {
     "id": "lamplight-c07-daniel",
