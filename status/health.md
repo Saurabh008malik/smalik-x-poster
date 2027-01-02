@@ -1,6 +1,6 @@
 # Posting health
 
-checked: 2027-01-02T09:36:24Z (02 Jan, 3:06 PM IST)
+checked: 2027-01-02T13:02:54Z (02 Jan, 6:32 PM IST)
 
 ACTION: X API credit is low, under about 4 days left. Top up at console.x.com
 ACTION: the Instagram account of Credit Score Truths is not linked to its Facebook Page, so nothing goes to that Instagram
@@ -23,7 +23,7 @@ ACTION: story channels gave up on lk-short-1223|instagram, lk-full-ep1|instagram
 - Lamplight Shorts: 31 Jan 2027
 - Sleepy Shorts: 24 Jan 2027
 - Laltain Kahaniyan: 16 Jan 2027
-- Lamplight Scripture long videos: 09 Jan 2027
+- Lamplight Scripture long videos: 13 Jan 2027
 - The Sleepy Biographer long videos: 13 Jan 2027
 
 ## Meta access
